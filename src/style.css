@@ -60,3 +60,5 @@ html:has(#glossaire[open]){overflow:hidden;scrollbar-gutter:stable}
 #glossaire .fermer{flex:none;width:2.75rem;height:2.75rem;margin:-.4rem -.4rem 0 0;font-size:1.7rem;line-height:1;border:0;border-radius:.5rem;background:var(--pale);color:var(--accent);cursor:pointer}
 .lire{border-top:1px solid var(--trait);margin-top:1.5rem;padding-top:1rem;font-size:.95rem}.lire ul{margin:.25rem 0 0;padding-left:1.1rem}
 @media (prefers-reduced-motion:no-preference){#glossaire[open]{animation:glisse .2s ease-out}@keyframes glisse{from{transform:translateX(100%)}}}
+.hemicycle{display:block;width:100%;height:auto;fill:none;stroke:#d5d2dd;stroke-width:13;stroke-linecap:round}
+.hemicycle .occupees{stroke:var(--accent)}.hemicycle .rares{stroke-width:26}.hemicycle text{fill:currentColor;stroke:none;font-size:30px;text-anchor:middle}

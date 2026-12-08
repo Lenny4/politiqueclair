@@ -1,0 +1,15 @@
+---
+// Places des députés d'un parti à l'Assemblée. Les places (src/data/hemicycle.json) viennent du plan officiel ; le dessin est le nôtre.
+// Une seule couleur pour tous les partis : c'est la place qui parle. Perchoir en bas, donc la gauche du président est à gauche du dessin.
+import Ref from './Ref.astro';
+import hemicycle from '../data/hemicycle.json';
+const { id, i, titre } = Astro.props;
+const places = (hemicycle.partis as Record<string, string>)[id];
+---
+<h3>À l’Assemblée nationale</h3>
+{places && <svg class="hemicycle" viewBox="0 10 846 495" role="img" aria-label={`Places des députés dans l’hémicycle : ${titre}`}>
+  <use href="#sieges" /><path class:list={["occupees", { rares: places.length < 30 }]} d={places} />
+  <text x="95" y="495">Gauche</text><text x="423" y="420">Président</text><text x="751" y="495">Droite</text>
+</svg>}
+<p>{i.texte}<Ref s={i.sources} /></p>
+{places && <p>Les députés des partis de gauche sont assis à la gauche du président de séance, ceux des partis de droite à sa droite<Ref s="anGaucheDroite" passage="à la gauche du Président de séance" />.</p>}

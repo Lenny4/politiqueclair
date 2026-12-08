@@ -38,38 +38,38 @@
     { "texte": "La nouvelle lecture a lieu quand la recherche d’un compromis a échoué. Le gouvernement peut ensuite donner le dernier mot à l’Assemblée.", "sources": ["anProcedure"], "passage": "Cette procédure comporte trois étapes se déroulant dans l’ordre suivant" } ] },
   "abrogation": { "titre": "Abrogation", "texte": [
     { "texte": "Le fait de mettre fin à une règle, pour l’avenir seulement. Une annulation, elle, l’efface aussi pour le passé.", "sources": ["ccAbrogation"], "passage": "qui y met fin seulement pour" } ] },
-  "parti-lutte-ouvriere": { "titre": "Lutte ouvrière (LO)", "texte": [
+  "parti-lutte-ouvriere": { "titre": "Lutte ouvrière (LO)", "hemicycle": {"texte": "Aucun député ne s’est déclaré rattaché à ce parti.", "sources": ["anPartis"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : le renversement révolutionnaire du capitalisme, pour bâtir « un monde dirigé par la population elle-même ».", "sources": ["loPresentation"], "passage": "renversement révolutionnaire de la société capitaliste" },
     { "texte": "Qui le dirige : un comité central élu chaque année par ses militants. Il n’a pas de président.", "sources": ["loFonctionnement"], "passage": "Le Comité central est élu par les militants" },
     { "texte": "Nathalie Arthaud en est porte-parole.", "sources": ["loAccueil"], "passage": "porte-parole de Lutte ouvrière" } ] },
-  "parti-renaissance": { "titre": "Renaissance", "texte": [
+  "parti-renaissance": { "titre": "Renaissance", "hemicycle": {"texte": "En couleur : les places du groupe Ensemble pour la République, présidé par Gabriel Attal.", "sources": ["anAttal", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : le travail, une écologie « réaliste et ambitieuse », la fermeté républicaine et l’égalité des chances.", "sources": ["renParti"], "passage": "le travail comme moteur de progrès" },
     { "texte": "Qui le dirige : Gabriel Attal, secrétaire général. Emmanuel Macron en est président d’honneur.", "sources": ["renParti"] } ] },
-  "parti-debout-la-france": { "titre": "Debout la France (DLF)", "texte": [
+  "parti-debout-la-france": { "titre": "Debout la France (DLF)", "hemicycle": {"texte": "En couleur : la place du seul député qui s’est déclaré rattaché à ce parti, Daniel Grenon.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : retrouver l’indépendance de la France et la liberté des Français.", "sources": ["dlfProjet"], "passage": "retrouver l'indépendance de la France et la liberté des Français" },
     { "texte": "Qui le dirige : Nicolas Dupont-Aignan, président.", "sources": ["dlfBureau"], "passage": "Président de Debout la France" } ] },
-  "parti-place-publique": { "titre": "Place publique", "texte": [
+  "parti-place-publique": { "titre": "Place publique", "hemicycle": {"texte": "En couleur : les places de ses deux députés, Aurélien Rousseau et Sacha Houlié.", "sources": ["ppElus", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : une France motrice d’une « Europe souveraine », une démocratie régénérée, un modèle social refondé et la révolution écologique.", "sources": ["ppParti"], "passage": "elle doit s’affirmer comme la locomotive" },
     { "texte": "Qui le dirige : Raphaël Glucksmann et Aurore Lalucq, coprésidents.", "sources": ["ppMembres"], "passage": "Co-présidence" } ] },
-  "parti-rassemblement-national": { "titre": "Rassemblement national (RN)", "texte": [
+  "parti-rassemblement-national": { "titre": "Rassemblement national (RN)", "hemicycle": {"texte": "En couleur : les 120 places des députés qui se sont déclarés rattachés à ce parti.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : « la souveraineté, l’indépendance et l’identité de la nation ».", "sources": ["rnStatuts"] },
     { "texte": "Qui le dirige : Jordan Bardella, président, réélu le 24 octobre 2026 selon LCP.", "sources": ["lcpBardella"], "passage": "Jordan Bardella a été réélu président du Rassemblement national" } ] },
-  "parti-la-france-insoumise": { "titre": "La France insoumise (LFI)", "texte": [
+  "parti-la-france-insoumise": { "titre": "La France insoumise (LFI)", "hemicycle": {"texte": "En couleur : les 66 places des députés qui se sont déclarés rattachés à ce parti.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : la souveraineté populaire, la justice sociale, la laïcité et l’écologie.", "sources": ["lfiPrincipes"], "passage": "la souveraineté populaire, la justice sociale, la laïcité" },
     { "texte": "Qui le dirige : Manuel Bompard, coordinateur, avec une équipe de 24 membres dont fait partie Jean-Luc Mélenchon.", "sources": ["lfiOrganisation"], "passage": "est composée de 24 membres" } ] },
-  "parti-horizons": { "titre": "Horizons", "texte": [
+  "parti-horizons": { "titre": "Horizons", "hemicycle": {"texte": "En couleur : les 35 places des députés qui se sont déclarés rattachés à ce parti.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : notamment la liberté, l’ordre dans les comptes et dans la rue, la priorité à l’éducation et une ambition écologique.", "sources": ["horManifeste"], "passage": "L’ordre dans les comptes de la Nation" },
     { "texte": "Qui le dirige : Édouard Philippe, président.", "sources": ["horOrganisation"] } ] },
-  "parti-les-republicains": { "titre": "Les Républicains (LR)", "texte": [
-    { "texte": "Ce qu’il défend, selon lui : « la France des honnêtes gens », celle qui travaille et respecte les règles. Il se présente comme un parti de droite.", "sources": ["lrParti"], "passage": "Nous sommes la droite qui défend" },
+  "parti-les-republicains": { "titre": "Les Républicains (LR)", "hemicycle": {"texte": "En couleur : les 42 places des députés qui se sont déclarés rattachés à ce parti.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
+    { "texte": "Ce qu’il défend, selon lui : « la France des honnêtes gens », celle qui travaille et respecte les règles.", "sources": ["lrParti"], "passage": "Nous sommes la droite qui défend" },
     { "texte": "Qui le dirige : Bruno Retailleau, président.", "sources": ["lrParti"], "passage": "Président des Républicains" } ] },
-  "parti-pcf": { "titre": "Parti communiste français (PCF)", "texte": [
+  "parti-pcf": { "titre": "Parti communiste français (PCF)", "hemicycle": {"texte": "En couleur : les 17 places des députés qui se sont déclarés rattachés à ce parti.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : un projet communiste et révolutionnaire, face à un capitalisme qui entraîne « l’humanité vers l’abîme ».", "sources": ["pcfHistoire"], "passage": "la question communiste n’a jamais été aussi brûlante" },
     { "texte": "Qui le dirige : Fabien Roussel, secrétaire national, réélu le 5 juillet 2026 selon franceinfo.", "sources": ["fiRoussel"], "passage": "a été reconduit dans ses fonctions, dimanche 5 juillet" } ] },
-  "parti-les-ecologistes": { "titre": "Les Écologistes", "texte": [
+  "parti-les-ecologistes": { "titre": "Les Écologistes", "hemicycle": {"texte": "En couleur : les 30 places des députés qui se sont déclarés rattachés à ce parti.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : une « nouvelle manière de produire, de vivre et d’organiser la solidarité », sans épuiser les ressources ni le vivant.", "sources": ["ecoAccueil"], "passage": "pour une nouvelle manière de produire" },
     { "texte": "Qui le dirige : Marine Tondelier, secrétaire nationale, élue au congrès de 2025.", "sources": ["ecoCongres"], "passage": "La Secrétaire Nationale" } ] },
-  "parti-reconquete": { "titre": "Reconquête", "texte": [
+  "parti-reconquete": { "titre": "Reconquête", "hemicycle": {"texte": "Aucun député ne s’est déclaré rattaché à ce parti.", "sources": ["anPartis"]}, "texte": [
     { "texte": "Ce qu’il défend, selon lui : l’identité, les familles, les terroirs, la sécurité, les libertés et la souveraineté de la France.", "sources": ["recMouvement"], "passage": "il veut assurer la défense de notre identité" },
     { "texte": "Qui le dirige : Éric Zemmour, président, selon franceinfo.", "sources": ["fiPortraits"], "passage": "Président du parti Reconquête" } ] }
 }

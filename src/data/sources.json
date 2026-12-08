@@ -460,5 +460,40 @@
     "nom": "franceinfo, « Qui sont les candidats déclarés ? »",
     "date": "consulté le 8 décembre 2026",
     "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+  },
+  "anHemicycle": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, « Situez votre député dans l’hémicycle »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/vos-deputes/hemicycle"
+  },
+  "anPartis": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, rattachement des députés à un parti pour 2027",
+    "date": "novembre 2026",
+    "url": "https://www2.assemblee-nationale.fr/deputes/liste/partis-politiques?annee=2027"
+  },
+  "anGaucheDroite": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, « Enseignants »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/juniors/enseignants"
+  },
+  "anAttal": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, fonctions de Gabriel Attal",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA722190/fonctions"
+  },
+  "ppElus": {
+    "type": "candidat",
+    "court": "Place publique",
+    "nom": "Place publique, « Nos élus »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://place-publique.eu/pages/3jXB7eODOrjUl2x99Q7azY/nos-elus"
   }
 }

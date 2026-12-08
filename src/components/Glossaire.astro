@@ -3,14 +3,19 @@
 import Ref from './Ref.astro';
 import glossaire from '../data/glossaire.json';
 import sources from '../data/sources.json';
+import Hemicycle from './Hemicycle.astro';
+import hemicycle from '../data/hemicycle.json';
+const termes = Object.entries(glossaire) as [string, any][];
 ---
 <dialog id="glossaire" aria-labelledby="glossaire-titre">
   <div class="entete"><h2 id="glossaire-titre"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
-  {Object.entries(glossaire).map(([id, t]) => (
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="sieges" d={hemicycle.toutes} /></defs></svg>
+  {termes.map(([id, t]) => (
     <article class="definition" id={`def-${id}`} data-titre={t.titre} hidden>
       {t.texte.map((i: any) => <p>{i.texte}<Ref s={i.sources} passage={i.passage} /></p>)}
+      {t.hemicycle && <Hemicycle id={id} i={t.hemicycle} titre={t.titre} />}
       <div class="lire" data-sans-source="references"><h3>Sources</h3><ul>
-        {[...new Set(t.texte.flatMap(i => i.sources))].map(s => <li><a href={sources[s].url} target="_blank" rel="noopener">{sources[s].nom}</a>, {sources[s].date}.</li>)}
+        {[...new Set<string>([...t.texte, ...(t.hemicycle ? [t.hemicycle, ...((hemicycle.partis as any)[id] ? [{ sources: ['anGaucheDroite'] }] : [])] : [])].flatMap(i => i.sources))].map((s: string) => <li><a href={(sources as any)[s].url} target="_blank" rel="noopener">{(sources as any)[s].nom}</a>, {(sources as any)[s].date}.</li>)}
       </ul></div>
     </article>
   ))}
