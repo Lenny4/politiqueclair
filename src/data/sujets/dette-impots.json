@@ -3,7 +3,7 @@
  "titre": "Dette et impôts",
  "question": "Qui doit payer, et où économiser ?",
  "description": "Dette, déficit, impôts, héritages, dépenses publiques : les chiffres, le budget 2027 et les propositions des candidats à la présidentielle 2027, avec les sources.",
- "maj": "10 décembre 2026",
+ "maj": "9 décembre 2026",
  "essentiel": [
   "La dette publique atteint **119 % du [[pib|PIB]]**{{dette-impots-insee|le ratio de dette publique s’établit à 119,0 %}}. Dans la zone euro, seules la Grèce et l’Italie sont plus endettées{{dette-impots-cour|troisième pays le plus endetté de la zone euro}}.",
   "**Le budget 2027 n’est pas encore voté.** L’Assemblée a rejeté le projet le 4 novembre{{dette-impots-plf|le texte a été rejeté par l'Assemblée nationale}}. Le Sénat a adopté les recettes le 29 novembre{{dette-impots-plf|le Sénat a adopté la première partie}}.",
