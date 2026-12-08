@@ -2,6 +2,10 @@ import { defineMiddleware } from 'astro:middleware';
 import { ajouterLiens } from './logos';
 import sources from './data/sources.json';
 
+// Espaces insécables du français : « % ? ! : ; » € » ne passent jamais seuls à la ligne. Seulement dans le texte, pas dans les balises ni les scripts.
+const espaces = (html: string) => html.replace(/<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1>|<[a-zA-Z/!](?:"[^"]*"|'[^']*'|[^>"'])*>|[^<]+/g, m => m[0] === '<' ? m
+  : m.replace(/« /g, '«\u00a0').replace(/ (?=[»%?!:;€])/g, '\u00a0').replace(/(\d) (?=(Md€|M€|ans?\b))/g, '$1\u00a0'));
+
 // Numérote les appels de source dans l'ordre de la page et écrit la liste des références.
 export const onRequest = defineMiddleware(async (_, next) => {
   const rep = await next();
@@ -28,6 +32,6 @@ export const onRequest = defineMiddleware(async (_, next) => {
   });
   const suite = liste.slice(dansTexte).join('');
   html = html.replace('<div id="references"></div>', liste.length ? `<section class="references" id="references" data-sans-source="references"><h2>Sources</h2>${dansTexte ? `<ol>${liste.slice(0, dansTexte).join('')}</ol>` : ''}${suite ? `<details><summary>Sources des fiches (partis, candidats, définitions)</summary><ol start="${dansTexte + 1}">${suite}</ol></details>` : ''}</section>` : '');
-  html = ajouterLiens(html);
+  html = espaces(ajouterLiens(html));
   return new Response(html, { status: rep.status, headers: rep.headers });
 });

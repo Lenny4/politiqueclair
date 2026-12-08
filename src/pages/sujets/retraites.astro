@@ -28,7 +28,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
     <div class="essentiel">
       <h2>L’essentiel</h2>
       <ul>
-        <li>La réforme de 2023 porte peu à peu l’<Terme id="age-legal">âge légal</Terme> de 62 à 64 ans<Ref s="cc70" />. Elle est <strong>suspendue jusqu’en 2028</strong><Ref s="spSuspension" passage="sont suspendus jusqu’en 2028" />.</li>
+        <li>La réforme de 2023 porte peu à peu <Terme id="age-legal">l’âge légal</Terme> de 62 à 64 ans<Ref s="cc70" />. Elle est <strong>suspendue jusqu’en 2028</strong><Ref s="spSuspension" passage="sont suspendus jusqu’en 2028" />.</li>
         <li>Sans nouvelle loi, <strong>elle reprendra</strong> en 2028<Ref s="csr" />.</li>
         <li><strong>Cela peut changer :</strong> le Sénat a voté l’annulation de cette suspension<Ref s="senatSecu" passage="annulé la suspension de la réforme des retraites de 2023" />. Au 9 décembre, <a href="#suite">rien n’est décidé</a><Ref s="anSecu" passage="Nouvelle lecture à l'Assemblée nationale" />.</li>
         <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="melenchon" passage="restaurer le droit à la retraite à 60 ans à taux plein" /><Ref s="roussel" passage="retour de la retraite à 60 ans à taux plein" /> <strong>à 65 ans</strong><Ref s="philippe" passage="Porter progressivement l’âge de départ à 65 ans" /><Ref s="neProgramme" passage="la norme de l’âge légal de 65 ans" />. Certains veulent que chacun choisisse son âge de départ<Ref s="villepinRetraites" passage="Chacun part à l’âge qu’il souhaite" /> ou supprimer l’âge légal<Ref s="attalAge" passage="supprimer l'âge légal de départ et de ne conserver que la durée de cotisation" />.</li>
@@ -62,7 +62,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
 
   <section id="candidats">
     <h2>Ce que proposent les candidats</h2>
-    <p data-sans-source="consigne">Choisissez une question pour comparer les réponses. Cliquez sur un nom ou une photo pour voir la fiche. Les candidats sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
+    <p data-sans-source="consigne">Choisissez une question pour comparer les réponses. Cliquez sur un nom ou une photo pour voir la fiche. Pour partager votre comparaison, copiez l’adresse de la page. Les candidats sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
     <div id="comparateur" hidden>
       <fieldset class="onglets"><legend>Question à comparer</legend>
         {rubriques.map(([cle, nom], k) => <label><input type="radio" name="rubrique" value={cle} checked={k === 0} autocomplete="off" />{nom}</label>)}
@@ -154,19 +154,31 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
     boite.querySelectorAll<HTMLElement>('[data-r]').forEach(x => x.classList.toggle('actif', x.dataset.r === r));
   };
   const toutDecocher = () => { choix.clear(); puces.querySelectorAll('input').forEach(i => i.checked = false); filtrer(); };
-  radios.forEach(x => x.addEventListener('change', () => poser(x.value)));
-  tous.addEventListener('click', () => { toutDecocher(); puces.querySelector('input')!.focus(); });
+  radios.forEach(x => x.addEventListener('change', () => { poser(x.value); noter(); }));
+  tous.addEventListener('click', () => { toutDecocher(); noter(); puces.querySelector('input')!.focus(); });
   for (const c of cartes) {
     const nom = c.dataset.nom!;
     const puce = document.createElement('label'), case_ = document.createElement('input');
     const photo = c.querySelector<HTMLImageElement>('.portrait')!.cloneNode() as HTMLImageElement;
     photo.alt = ''; photo.width = photo.height = 32;
     case_.type = 'checkbox'; case_.autocomplete = 'off';
-    case_.onchange = () => { case_.checked ? choix.add(nom) : choix.delete(nom); filtrer(); };
+    case_.onchange = () => { case_.checked ? choix.add(nom) : choix.delete(nom); filtrer(); noter(); };
     puce.className = 'puce'; puce.append(case_, photo, nom);
     puces.append(puce);
   }
-  poser('age'); filtrer();
+  // La comparaison est dans l'adresse, pour pouvoir la partager : ?question=finance&candidats=a,b
+  const noter = () => {
+    const u = new URL(location.href), r = radios.find(x => x.checked)!.value || 'toutes';
+    u.hash = 'candidats';
+    r === 'age' ? u.searchParams.delete('question') : u.searchParams.set('question', r);
+    // Toujours dans l'ordre de la page, de la gauche vers la droite.
+    const ids = cartes.filter(c => choix.has(c.dataset.nom!)).map(c => c.dataset.candidat);
+    ids.length ? u.searchParams.set('candidats', ids.join(',')) : u.searchParams.delete('candidats');
+    history.replaceState(null, '', u.href.replaceAll('%2C', ','));
+  };
+  const params = new URLSearchParams(location.search), q = params.get('question') ?? 'age', demandes = (params.get('candidats') ?? '').split(',');
+  cartes.forEach((c, k) => { if (demandes.includes(c.dataset.candidat!)) { choix.add(c.dataset.nom!); puces.querySelectorAll('input')[k].checked = true; } });
+  poser(q === 'toutes' ? '' : radios.some(x => x.value && x.value === q) ? q : 'age'); filtrer();
   comparateur.hidden = false;
   // Un lien vers une carte (« Ses propositions ») ou vers un appel de source dans une carte : la montrer en entier.
   const reveler = (hash: string) => {
