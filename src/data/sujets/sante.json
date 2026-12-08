@@ -1,0 +1,1108 @@
+{
+ "id": "sante",
+ "titre": "Santé",
+ "question": "Comment trouver un médecin, et qui paie ?",
+ "description": "Déserts médicaux, hôpital, remboursements, propositions des candidats à la présidentielle 2027 : l’essentiel sur la santé, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "**6,3 millions d’assurés** n’avaient pas de [[medecin-traitant|médecin traitant]] en 2025{{sante-cour}}.",
+  "Aujourd’hui, un médecin libéral choisit où il s’installe{{sante-senat71}}. Les députés ont voté une autorisation obligatoire{{sante-loi|Il crée une autorisation d’installation des médecins}}. Le Sénat n’a pas terminé l’examen du texte : **la règle n’a pas changé**{{sante-loi|L’examen du texte n’ayant pas été achevé}}.",
+  "Depuis le 1er octobre 2026, les [[franchise|franchises]] et participations forfaitaires peuvent vous coûter jusqu’à **140 € par an**, contre 100 € avant{{sante-franchise|pourra désormais atteindre 140 € par an}}.",
+  "Les candidats s’opposent sur **l’installation des médecins** : la réguler{{sante-melenchon|Réguler l’installation des médecins et généraliser les guichets uniques}}, négocier d’abord{{sante-philippe|Régulation de l’installation des médecins si la concertation échoue}}, ou la laisser libre{{sante-lisnard-desert|veulent garantir la liberté d’installation des médecins}}. Sur **les remboursements**, les idées vont de la Sécu à 100 %{{sante-roussel-100|qu'elle prenne en charge 100% des soins prescrits}} à sa mise en concurrence{{sante-lisnard-secu|mettre la Sécurité sociale en concurrence sur le modèle des Pays-Bas}}."
+ ],
+ "vous": [
+  "**Vous consultez votre médecin traitant.** Sur 30 € chez un généraliste sans dépassement d’honoraires, la Sécu vous rend 19 €{{sante-ticket|vous êtes donc remboursé de 19 €}}. Votre complémentaire peut payer les 9 € du [[ticket-moderateur|ticket modérateur]]{{sante-ticket|Votre complémentaire santé peut vous le rembourser}}. Les 2 € restants sont la participation forfaitaire{{sante-ticket|la participation forfaitaire de 2 €}}.",
+  "**Vous n’en trouvez pas ?** Contactez l’organisation de soignants de votre territoire ou, à défaut, votre caisse d’assurance maladie{{sante-mt|vous pouvez contacter une organisation coordonnée territoriale}}. Sans médecin traitant, vous êtes en général moins bien remboursé, mais pas en cas d’urgence{{sante-mt|vous êtes moins bien remboursé}}.",
+  "**Vos revenus sont faibles ?** La [[c2s|Complémentaire santé solidaire]] est gratuite jusqu’à 10 421 € par an pour une personne seule{{sante-c2s|1 personne 10 421 €}}. Elle supprime franchises et participations forfaitaires{{sante-c2s|de participation forfaitaire de 2 € à payer}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "6,3 millions",
+   "texte": "d’assurés sans médecin traitant en 2025{{sante-cour}}"
+  },
+  {
+   "valeur": "495 €",
+   "texte": "payés en moyenne par chaque habitant pour sa santé en 2025, après tous les remboursements{{sante-depenses|Les 495 euros restants sont à la charge du patient}}"
+  },
+  {
+   "valeur": "353 Md€",
+   "texte": "dépensés pour la santé en 2025, soit 11,8 % du [[pib|PIB]]{{sante-depenses|353 milliards d’euros dépensés pour la santé en France}}"
+  },
+  {
+   "valeur": "367 100",
+   "texte": "lits d’hospitalisation complète fin 2024, soit 45 700 de moins que fin 2013{{sante-lits}}"
+  }
+ ],
+ "explication": [
+  "**Qui paie ?** Sur 5 130 € de dépenses par habitant en 2025, la Sécurité sociale paie 3 620 € et les complémentaires 630 €{{sante-depenses|3 620 euros sont financés par la Sécurité sociale}}. Les ménages paient directement 495 €{{sante-depenses|Les 495 euros restants sont à la charge du patient}}. Le reste vient surtout de l’État et des collectivités{{sante-depenses|353 euros par les administrations publiques centrales et locales}}.",
+  "**Et pour 2027 ?** Le [[budget-secu|budget de la Sécurité sociale]] n’est pas encore voté au 9 décembre{{anSecu|Nouvelle lecture à l'Assemblée nationale}}. La veille, le gouvernement a utilisé l’[[49-3|article 49.3]] sur sa première partie{{anSecu|Engagement de responsabilité du Gouvernement (Art.49.3)}}. Les sénateurs y ont ajouté une « taxe lapin » contre les rendez-vous médicaux non honorés{{senatSecu|« taxe lapin » pour lutter contre les rendez-vous médicaux}}."
+ ],
+ "rubriques": [
+  [
+   "installation",
+   "Installation des médecins"
+  ],
+  [
+   "proximite",
+   "Soins près de chez soi"
+  ],
+  [
+   "hopital",
+   "Hôpital"
+  ],
+  [
+   "remboursement",
+   "Remboursements",
+   "ticket-moderateur"
+  ],
+  [
+   "prevention",
+   "Prévention"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "installation": {
+    "texte": "Réfléchir à un système d’installation des médecins selon les besoins de la population (déclaration de 2022)",
+    "sources": [
+     "sante-arthaud22"
+    ]
+   },
+   "proximite": {
+    "texte": "Rouvrir les maternités, cliniques et centres de santé de proximité fermés (déclaration de 2022)",
+    "sources": [
+     "sante-arthaud22"
+    ]
+   },
+   "hopital": {
+    "texte": "Embaucher, d’après une liste des besoins établie par le personnel",
+    "sources": [
+     "sante-arthaud26"
+    ]
+   },
+   "remboursement": {
+    "texte": "Refuser les baisses de remboursement des médicaments",
+    "sources": [
+     "sante-arthaud-edito"
+    ],
+    "passage": "aux salaires des fonctionnaires, au remboursement des médicaments"
+   },
+   "prevention": {
+    "texte": "Embaucher massivement pour l’éducation à la santé, à l’école et au travail notamment (déclaration de 2022)",
+    "sources": [
+     "sante-arthaud22"
+    ]
+   }
+  },
+  "melenchon": {
+   "installation": {
+    "texte": "Réguler l’installation des médecins",
+    "sources": [
+     "sante-melenchon"
+    ],
+    "passage": "Réguler l’installation des médecins et généraliser les guichets uniques"
+   },
+   "proximite": {
+    "texte": "Créer un réseau de centres de santé publics ou communautaires, avec des équipes salariées",
+    "sources": [
+     "sante-melenchon"
+    ],
+    "passage": "Développer un réseau de centres de santé publics ou communautaires"
+   },
+   "hopital": {
+    "texte": "Rouvrir progressivement des lits, avec un objectif de 20 % de lits libres",
+    "sources": [
+     "sante-melenchon"
+    ],
+    "passage": "garder un taux de lits vacants disponibles de 20 %"
+   },
+   "remboursement": {
+    "texte": "Intégrer les complémentaires à la Sécu pour rembourser à 100 % les soins prescrits",
+    "sources": [
+     "sante-melenchon"
+    ],
+    "passage": "rembourser à 100 % les soins de santé prescrits"
+   },
+   "prevention": {
+    "texte": "Fixer des taux maximaux de sel, de sucre et de graisses saturées dans les aliments transformés",
+    "sources": [
+     "sante-melenchon"
+    ],
+    "passage": "Fixer des taux maximaux de sel, de sucre"
+   }
+  },
+  "roussel": {
+   "installation": {
+    "texte": "Contraindre l’installation des jeunes médecins dans les territoires qui en manquent (déclaration d’avant le congrès du PCF de 2023)",
+    "sources": [
+     "sante-roussel-mayenne"
+    ],
+    "passage": "contraindre l’installation des jeunes médecins sur les territoires sous dotés"
+   },
+   "proximite": {
+    "texte": "Développer massivement les centres de santé",
+    "sources": [
+     "sante-roussel-pcf"
+    ],
+    "passage": "développer massivement les centres de santé"
+   },
+   "hopital": {
+    "texte": "Créer 100 000 emplois à l’hôpital public",
+    "sources": [
+     "sante-roussel-hop"
+    ],
+    "passage": "l'ouverture de 100 000 emplois"
+   },
+   "remboursement": {
+    "texte": "Faire prendre en charge 100 % des soins prescrits par la Sécurité sociale",
+    "sources": [
+     "sante-roussel-100"
+    ],
+    "passage": "qu'elle prenne en charge 100% des soins prescrits"
+   },
+   "prevention": {
+    "texte": "Un médecin scolaire pour 3 000 élèves du secondaire",
+    "sources": [
+     "sante-roussel-jeune"
+    ]
+   }
+  },
+  "tondelier": {
+   "installation": {
+    "texte": "Soumettre l’installation à autorisation, de droit là où les médecins manquent, ailleurs liée à un départ",
+    "sources": [
+     "sante-tondelier151"
+    ]
+   },
+   "proximite": {
+    "texte": "Créer 2 000 centres de santé d’ici 2030",
+    "sources": [
+     "sante-tondelier114"
+    ]
+   },
+   "hopital": {
+    "texte": "Recruter, poursuivre la hausse des salaires et réduire la part du financement à l’activité",
+    "sources": [
+     "sante-tondelier114"
+    ]
+   },
+   "remboursement": {
+    "texte": "Rembourser à 100 % les soins essentiels et supprimer les franchises",
+    "sources": [
+     "sante-tondelier111"
+    ]
+   },
+   "prevention": {
+    "texte": "Développer la prévention des cancers et de l’obésité ; interdire la vente de tabac aux personnes nées à partir de 2014",
+    "sources": [
+     "sante-tondelier111"
+    ]
+   }
+  },
+  "glucksmann": {
+   "installation": {
+    "texte": "Soutenir l’installation et encourager l’exercice mixte entre l’hôpital et la ville",
+    "sources": [
+     "sante-glucks50"
+    ]
+   },
+   "proximite": {
+    "texte": "Développer centres et maisons de santé, dispensaires et permanences mobiles",
+    "sources": [
+     "sante-glucks50"
+    ]
+   },
+   "hopital": {
+    "texte": "En finir avec la tarification à l’acte et instaurer un financement global sur plusieurs années",
+    "sources": [
+     "sante-glucks50"
+    ]
+   },
+   "remboursement": {
+    "texte": "Mettre en commun l’informatique de la Sécu et des complémentaires pour simplifier les remboursements",
+    "sources": [
+     "sante-glucks50"
+    ]
+   },
+   "prevention": {
+    "texte": "Créer un fonds territorial de prévention",
+    "sources": [
+     "sante-glucks52"
+    ]
+   }
+  },
+  "lassalle": {
+   "installation": {
+    "texte": "Financer les études de ceux qui s’engagent 6 ans dans les territoires en manque (projet de 2022)",
+    "sources": [
+     "sante-lassalle"
+    ]
+   },
+   "proximite": {
+    "texte": "Augmenter le nombre de places dans les universités de médecine (projet de 2022)",
+    "sources": [
+     "sante-lassalle"
+    ]
+   },
+   "hopital": {
+    "texte": "Un hôpital à moins de 40 minutes de route partout et 20 000 lits ouverts (projet de 2022)",
+    "sources": [
+     "sante-lassalle"
+    ]
+   },
+   "remboursement": {
+    "texte": "Faire couvrir toutes les dépenses de santé par la Sécurité sociale (projet de 2022)",
+    "sources": [
+     "sante-lassalle"
+    ]
+   },
+   "prevention": null
+  },
+  "polony": {
+   "installation": {
+    "texte": "Des aides et des postes garantis pour les psychiatres qui s’installent là où il en manque",
+    "sources": [
+     "sante-polony-h"
+    ],
+    "passage": "Déployer un plan d’urgence contre les déserts psychiatriques"
+   },
+   "proximite": {
+    "texte": "Un médecin ou une équipe traitante sous 6 mois pour les plus fragiles ; 500 maisons de santé",
+    "sources": [
+     "sante-polony"
+    ],
+    "passage": "Un médecin ou une équipe traitante sous 6 mois"
+   },
+   "hopital": {
+    "texte": "Mieux orienter les soins non urgents, fidéliser les soignants et réduire la paperasse",
+    "sources": [
+     "sante-polony"
+    ],
+    "passage": "mieux orienter les soins non urgents"
+   },
+   "remboursement": {
+    "texte": "Rembourser à 100 % les bilans de dépistage dès la suspicion d’un trouble (projet sur le handicap)",
+    "sources": [
+     "sante-polony-h"
+    ],
+    "passage": "Je rembourserai à 100 % les bilans de dépistage"
+   },
+   "prevention": {
+    "texte": "Outre-mer, renforcer la prévention du diabète et de l’obésité",
+    "sources": [
+     "sante-polony-om"
+    ],
+    "passage": "Renforcer la prévention du diabète et de l’obésité"
+   }
+  },
+  "riner": {
+   "installation": null,
+   "proximite": {
+    "texte": "En finir avec les déserts médicaux et simplifier l’accès aux soins",
+    "sources": [
+     "sante-riner"
+    ],
+    "passage": "En finir avec les déserts médicaux, simplifier l’accès aux soins"
+   },
+   "hopital": {
+    "texte": "Réinvestir dans les hôpitaux et donner des moyens suffisants aux soignants",
+    "sources": [
+     "sante-riner"
+    ],
+    "passage": "réinvestir dans les hôpitaux et donner aux soignants"
+   },
+   "remboursement": null,
+   "prevention": null
+  },
+  "villepin": {
+   "installation": {
+    "texte": "Des bourses aux étudiants en médecine qui s’engagent à exercer là où il en manque le plus",
+    "sources": [
+     "sante-villepin-art"
+    ],
+    "passage": "conditionnant l’attribution de bourses exceptionnelles aux étudiants en médecine"
+   },
+   "proximite": {
+    "texte": "Davantage de maisons de santé et de téléconsultations",
+    "sources": [
+     "sante-villepin"
+    ],
+    "passage": "un maillage renforcé de structures de soins sur le territoire"
+   },
+   "hopital": {
+    "texte": "Réduire la bureaucratie ; laisser les hôpitaux publics choisir un statut privé à but non lucratif",
+    "sources": [
+     "sante-villepin"
+    ],
+    "passage": "Débureaucratiser l’hôpital et redonner du pouvoir aux équipes médicales"
+   },
+   "remboursement": {
+    "texte": "Plafonner ce que chacun paie par an, selon son revenu",
+    "sources": [
+     "sante-villepin"
+    ],
+    "passage": "Plafonner le montant du reste à charge annuel des assurés"
+   },
+   "prevention": {
+    "texte": "Augmenter de 50 % les dépenses de prévention en cinq ans",
+    "sources": [
+     "sante-villepin"
+    ],
+    "passage": "en accroissant de 50 % le montant des dépenses"
+   }
+  },
+  "attal": {
+   "installation": {
+    "texte": "Ne pas imposer aux généralistes leur lieu d’installation",
+    "sources": [
+     "sante-attal"
+    ],
+    "passage": "Imposer aux généralistes leur lieu d'installation serait contre-productif"
+   },
+   "proximite": {
+    "texte": "Former 20 000 médecins et s’appuyer davantage sur les infirmiers, pharmaciens et kinés",
+    "sources": [
+     "sante-attal"
+    ],
+    "passage": "aller plus loin pour arriver à 20 000 formés"
+   },
+   "hopital": null,
+   "remboursement": null,
+   "prevention": {
+    "texte": "Rendre obligatoire le vaccin contre les papillomavirus entre 11 et 14 ans",
+    "sources": [
+     "sante-attal-cancer"
+    ],
+    "passage": "rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans"
+   }
+  },
+  "philippe": {
+   "installation": {
+    "texte": "Négocier un an ; en cas d’échec, une installation pour un départ dans les zones bien dotées",
+    "sources": [
+     "sante-philippe"
+    ],
+    "passage": "sera conditionnée au départ d’un confrère"
+   },
+   "proximite": {
+    "texte": "Former 14 000 médecins par an ; chaque médecin donnera une semaine par an aux zones en manque",
+    "sources": [
+     "sante-philippe"
+    ],
+    "passage": "14 000 médecins formés par an pendant le quinquennat"
+   },
+   "hopital": {
+    "texte": "Laisser les hôpitaux recruter leurs médecins et lancer un plan d’investissement",
+    "sources": [
+     "sante-philippe"
+    ],
+    "passage": "recruter eux-mêmes leurs médecins, investir plus facilement"
+   },
+   "remboursement": {
+    "texte": "Ni déremboursement général, ni hausse du reste à charge",
+    "sources": [
+     "sante-philippe"
+    ],
+    "passage": "ni déremboursement général, ni hausse du reste à charge"
+   },
+   "prevention": {
+    "texte": "Rendre obligatoires des vaccins : papillomavirus, et grippe pour les soignants et les résidents d’Ehpad",
+    "sources": [
+     "sante-philippe"
+    ],
+    "passage": "De nouvelles vaccinations obligatoires"
+   }
+  },
+  "retailleau": {
+   "installation": {
+    "texte": "« La régulation de l’installation là où l’offre manque »",
+    "sources": [
+     "sante-retailleau"
+    ],
+    "passage": "la régulation de l'installation là où l'offre manque"
+   },
+   "proximite": {
+    "texte": "Soutenir les maisons de santé",
+    "sources": [
+     "sante-retailleau"
+    ],
+    "passage": "le soutien aux maisons de santé pluriprofessionnelles"
+   },
+   "hopital": {
+    "texte": "Revaloriser les carrières hospitalières",
+    "sources": [
+     "sante-retailleau"
+    ],
+    "passage": "la revalorisation des carrières hospitalières"
+   },
+   "remboursement": null,
+   "prevention": {
+    "texte": "Confier la prévention aux mutuelles : elles coûteraient moins cher à ceux qui suivent les conseils",
+    "sources": [
+     "sante-retailleau-fi"
+    ],
+    "passage": "Sur la prévention, Bruno Retailleau souhaite confier tout ce secteur"
+   }
+  },
+  "lisnard": {
+   "installation": {
+    "texte": "Garder la liberté d’installation ; mieux rembourser les actes là où les médecins manquent",
+    "sources": [
+     "sante-lisnard-desert"
+    ],
+    "passage": "veulent garantir la liberté d’installation des médecins"
+   },
+   "proximite": {
+    "texte": "Doubler le nombre d’étudiants en médecine d’ici 2030 ; des maisons de santé dans chaque canton",
+    "sources": [
+     "sante-lisnard"
+    ],
+    "passage": "doubler le nombre d’étudiants en médecine d’ici 2030"
+   },
+   "hopital": {
+    "texte": "Supprimer les agences régionales de santé ; rendre aux maires la présidence des hôpitaux",
+    "sources": [
+     "sante-lisnard"
+    ],
+    "passage": "redonner aux maires la présidence des conseils d’administration des hôpitaux"
+   },
+   "remboursement": {
+    "texte": "Mettre la Sécu en concurrence, avec un panier de soins obligatoire et le choix de son organisme",
+    "sources": [
+     "sante-lisnard-secu"
+    ],
+    "passage": "mettre la Sécurité sociale en concurrence sur le modèle des Pays-Bas"
+   },
+   "prevention": {
+    "texte": "Rendre le dépistage précoce obligatoire à l’école et à chaque tranche d’âge",
+    "sources": [
+     "sante-lisnard-hop"
+    ],
+    "passage": "une détection obligatoire précoce à l’école"
+   }
+  },
+  "dupont-aignan": {
+   "installation": {
+    "texte": "Une bourse d’études contre cinq ans d’exercice dans une zone qui manque de médecins",
+    "sources": [
+     "sante-nda"
+    ],
+    "passage": "une bourse pour les étudiants en médecine en échange"
+   },
+   "proximite": {
+    "texte": "Former 12 000 praticiens par an",
+    "sources": [
+     "sante-nda"
+    ],
+    "passage": "Augmenter le nombre de places dans les études de médecine"
+   },
+   "hopital": {
+    "texte": "Arrêter les fermetures de lits et rouvrir un établissement par département",
+    "sources": [
+     "sante-nda"
+    ],
+    "passage": "Arrêter immédiatement les fermetures de lits"
+   },
+   "remboursement": {
+    "texte": "Ne plus rembourser les médicaments aux bénéfices douteux ; rembourser à nouveau l’homéopathie",
+    "sources": [
+     "sante-nda"
+    ],
+    "passage": "supprimer le remboursement de tous les médicaments aux bénéfices douteux"
+   },
+   "prevention": {
+    "texte": "Doubler le nombre de médecins et d’infirmières scolaires",
+    "sources": [
+     "sante-nda"
+    ],
+    "passage": "Reconstruire la médecine scolaire en doublant le nombre médecins"
+   }
+  },
+  "le-pen": {
+   "installation": {
+    "texte": "Des incitations financières fortes contre les déserts médicaux (projet de 2022)",
+    "sources": [
+     "sante-lepen22"
+    ],
+    "passage": "grâce à des incitations financières fortes"
+   },
+   "proximite": {
+    "texte": "Développer la télémédecine (projet de 2022)",
+    "sources": [
+     "sante-lepen22"
+    ],
+    "passage": "le développement de la télémédecine, mesure également soutenue par Marine Le Pen"
+   },
+   "hopital": {
+    "texte": "Climatiser les hôpitaux",
+    "sources": [
+     "sante-lepen26"
+    ],
+    "passage": "climatiser toutes les écoles, ainsi que les Ehpad et les hôpitaux"
+   },
+   "remboursement": null,
+   "prevention": {
+    "texte": "Une infirmière formée à la santé mentale dans chaque établissement scolaire",
+    "sources": [
+     "sante-lepen26"
+    ],
+    "passage": "elle propose une infirmière dans chaque établissement"
+   }
+  },
+  "zemmour": {
+   "installation": {
+    "texte": "Recruter 1 000 médecins salariés de l’État dans les déserts médicaux",
+    "sources": [
+     "sante-zemmour"
+    ]
+   },
+   "proximite": {
+    "texte": "Rouvrir des services hospitaliers de proximité : maternités, urgences, soins palliatifs",
+    "sources": [
+     "sante-zemmour"
+    ]
+   },
+   "hopital": {
+    "texte": "Recruter 40 000 personnels hospitaliers et modifier la tarification à l’activité",
+    "sources": [
+     "sante-zemmour"
+    ]
+   },
+   "remboursement": null,
+   "prevention": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Faire rembourser par la Sécu ce que paient les complémentaires",
+   "pour": "Selon un rapport de 2022 du [[hcaam|HCAAM]], relever les taux de la Sécu pour couvrir les soins essentiels réduirait de 5,4 Md€ par an les frais de gestion des complémentaires{{sante-hcaam}}.",
+   "contre": "Selon le même rapport, il faudrait trouver 22,5 Md€ d’argent public{{sante-hcaam}}. Il juge aussi « inconcevable » que la Sécu rembourse à leur niveau actuel les dépassements d’honoraires, c’est-à-dire ce que le médecin facture au-dessus du tarif de la Sécu{{sante-hcaam2}}."
+  },
+  {
+   "titre": "Réguler l’installation des médecins",
+   "pour": "Selon un rapport de l’Assemblée nationale, les professions de santé déjà soumises à une telle règle sont mieux réparties que les autres{{sante-an|sont mieux réparties sur le territoire que les professions}}.",
+   "contre": "Selon la commission des affaires sociales du Sénat, la règle freine les installations dans les zones bien dotées. Mais, plus de dix ans après, infirmiers et kinés restent parmi les professions les plus inégalement réparties{{sante-senat}}."
+  },
+  {
+   "titre": "Aider financièrement les médecins qui s’installent là où il en manque",
+   "pour": "Selon la Cour des comptes, certaines aides sont utiles : celles de l’Assurance maladie{{sante-aides|Certaines aides financières démontrent au contraire leur utilité}} et les bourses d’études, si l’engagement est contrôlé{{sante-aides|C’est aussi le cas des bourses d’études financées par l’État}}.",
+   "contre": "Selon la même Cour, l’effet global des aides est limité{{sante-aides|se révèle limitée}}. Les aides fiscales accordées dans certaines zones sont coûteuses et n’ont aucun effet tangible{{sante-aides|ne produisent aucun effet tangible dans la lutte}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté la régulation de l’installation des médecins ?",
+  "texte": [
+   "Le 2 avril 2025, les députés ont rétabli l’article 1er de la proposition de loi contre les déserts médicaux{{sante-scrutin|Nombre de votants : 243}}. Il soumet l’installation à une autorisation. Elle est automatique là où les médecins manquent. Ailleurs, il faut qu’un confrère parte{{sante-loi|est délivrée de droit pour toute nouvelle installation}}.",
+   "Ce vote porte sur cette seule mesure, et 243 députés y ont participé{{sante-scrutin|Nombre de votants : 243}}. L’ensemble du texte a été adopté le 7 mai 2025 par 99 voix contre 9{{sante-scrutin2|Pour l'adoption : 99}}. Il n’est pas encore une loi{{sante-loi|L’examen du texte n’ayant pas été achevé}}."
+  ],
+  "pour": 155,
+  "contre": 85,
+  "abst": 3,
+  "groupes": [
+   [
+    "La France insoumise",
+    40,
+    0,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    10,
+    0,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    19,
+    0,
+    0
+   ],
+   [
+    "Socialistes",
+    50,
+    1,
+    0
+   ],
+   [
+    "LIOT",
+    6,
+    1,
+    0
+   ],
+   [
+    "Les Démocrates",
+    7,
+    1,
+    2
+   ],
+   [
+    "Ensemble pour la République",
+    4,
+    18,
+    1
+   ],
+   [
+    "Horizons",
+    8,
+    5,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    8,
+    6,
+    0
+   ],
+   [
+    "Union des droites",
+    2,
+    2,
+    0
+   ],
+   [
+    "Rassemblement National",
+    0,
+    50,
+    0
+   ],
+   [
+    "Non inscrits",
+    1,
+    1,
+    0
+   ]
+  ],
+  "source": "sante-scrutin"
+ },
+ "sources": {
+  "sante-franchise": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Les plafonds annuels des franchises médicales et participations forfaitaires augmentent »",
+   "date": "publié le 16 septembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17166"
+  },
+  "sante-ticket": {
+   "type": "officiel",
+   "court": "Assurance maladie",
+   "nom": "Assurance maladie, « Le ticket modérateur »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ameli.fr/assure/remboursements/reste-charge/ticket-moderateur"
+  },
+  "sante-mt": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Médecin traitant et parcours de soins coordonnés »",
+   "date": "vérifié le 21 août 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F163"
+  },
+  "sante-c2s": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Complémentaire santé solidaire »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10027"
+  },
+  "sante-cour": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « Le dispositif du médecin traitant », p. 8 du PDF",
+   "date": "publié le 30 septembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-09/20260930-Dispositif-du-medecin-traitant.pdf#page=8",
+   "preuve": "ce qui laisse 6,3 millions d’assurés qui en sont dépourvus"
+  },
+  "sante-aides": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « Les aides à l’installation des médecins libéraux »",
+   "date": "publié le 12 novembre 2025",
+   "url": "https://www.ccomptes.fr/fr/publications/les-aides-linstallation-des-medecins-liberaux"
+  },
+  "sante-depenses": {
+   "type": "officiel",
+   "court": "Drees",
+   "nom": "Drees (ministère de la Santé), « Combien coûte la santé en France ? Qui paie ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://drees.solidarites-sante.gouv.fr/actualites-evenements/combien-coute-la-sante-en-france-qui-paie"
+  },
+  "sante-lits": {
+   "type": "officiel",
+   "court": "Drees",
+   "nom": "Drees (ministère de la Santé), « Les établissements de santé, édition 2026 », vue d’ensemble, p. 2 du PDF",
+   "date": "publié en juillet 2026",
+   "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Vue%20d%27ensemble.pdf#page=2",
+   "preuve": "Fin 2024, 367 100 lits d’hospitalisation complète"
+  },
+  "sante-loi": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « Proposition de loi visant à lutter contre les déserts médicaux »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-lutter-contre-les-deserts-medicaux-dinitiative-transpartisane.html"
+  },
+  "sante-senat": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport sur la proposition de loi visant à lutter contre les déserts médicaux, p. 8 du PDF",
+   "date": "2026",
+   "url": "https://www.senat.fr/rap/l25-668/l25-6681.pdf#page=8",
+   "preuve": "S’il est établi que le conventionnement sélectif a permis de freiner la dynamique des installations en zones sur-denses"
+  },
+  "sante-an": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 1180 sur la proposition de loi visant à lutter contre les déserts médicaux",
+   "date": "2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B1180.html"
+  },
+  "sante-hcaam": {
+   "type": "officiel",
+   "court": "HCAAM",
+   "nom": "Haut Conseil pour l’avenir de l’assurance maladie, rapport sur la Sécurité sociale et les complémentaires, p. 79 du PDF",
+   "date": "janvier 2022",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/283401.pdf#page=79",
+   "preuve": "un transfert de financement par les finances publiques de 22,5 Mds d’euros"
+  },
+  "sante-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin public n° 1214",
+   "date": "2 avril 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1214",
+   "preuve": "Nombre de votants : 243"
+  },
+  "sante-scrutin2": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin public n° 1607",
+   "date": "7 mai 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1607"
+  },
+  "sante-hcaam2": {
+   "type": "officiel",
+   "court": "HCAAM",
+   "nom": "Haut Conseil pour l’avenir de l’assurance maladie, rapport sur la Sécurité sociale et les complémentaires, p. 68 du PDF",
+   "date": "janvier 2022",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/283401.pdf#page=68",
+   "preuve": "Un remboursement par la Sécurité sociale à leur"
+  },
+  "sante-senat71": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, compte rendu de la séance du 11 juin 2026",
+   "date": "11 juin 2026",
+   "url": "https://www.senat.fr/seances/s202606/s20260611/s20260611006.html",
+   "preuve": "Cette disposition remet en cause la liberté d’installation"
+  },
+  "sante-arthaud22": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Réponse de Nathalie Arthaud à l’Association de citoyens contre les déserts médicaux",
+   "date": "15 février 2022",
+   "url": "https://audio.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf#page=1",
+   "preuve": "il faut imposer la réouverture des établissements de santé de"
+  },
+  "sante-arthaud26": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de campagne, p. 12 du PDF",
+   "date": "juin 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=12",
+   "preuve": "au personnel des hôpitaux, des Ehpad"
+  },
+  "sante-arthaud-edito": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial de Nathalie Arthaud",
+   "date": "octobre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/vive-mobilisation-lyceenne-faisons-naitre-travailleurs-mardi-6-octobre-mobilises-197642.html"
+  },
+  "sante-melenchon": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, plan « Santé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/"
+  },
+  "sante-roussel-100": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, « Remboursement des soins à 100 % »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/3JOQPnRQWyoq8pfnsMmX1h/remboursement-des-soins-a-100"
+  },
+  "sante-roussel-hop": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, « Recrutement de 100 000 personnels de santé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/4GXIWJ1tKQath0yOFZVBtj/recrutement-de-100-000-personnels-de-sante"
+  },
+  "sante-roussel-jeune": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, « Plan jeunesse 2027-2032 », p. 6 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=6",
+   "preuve": "scolaire pour 3 000 élèves du secondaire"
+  },
+  "sante-roussel-pcf": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, communiqué de Fabien Roussel sur les franchises médicales",
+   "date": "23 juillet 2026",
+   "url": "https://www.pcf.fr/franchises_le_gouvernement_fait_payer_les_malades"
+  },
+  "sante-roussel-mayenne": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, « La santé au cœur de la visite de Fabien Roussel »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/la_sant_au_c_ur_de_la_visite_de_fabien_roussel"
+  },
+  "sante-tondelier111": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 111 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=111",
+   "preuve": "Garantir un remboursement"
+  },
+  "sante-tondelier114": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 114 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=114",
+   "preuve": "Créer 2 000 nouveaux centres de santé d’ici 2030"
+  },
+  "sante-tondelier151": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 151 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=151",
+   "preuve": "l’installation des médecins libéraux par une"
+  },
+  "sante-glucks50": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 50 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=50",
+   "preuve": "Soutenir l’installation, diversifier les pratiques"
+  },
+  "sante-glucks52": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 52 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=52",
+   "preuve": "Créer un fonds territorial de prévention"
+  },
+  "sante-lassalle": {
+   "type": "candidat",
+   "court": "Jean Lassalle",
+   "nom": "Jean Lassalle, programme de 2022, p. 4 du PDF",
+   "date": "février 2022",
+   "url": "https://resistons-france.fr/wp-content/uploads/2022/03/Programme-A4-V5-25_02_22.pdf#page=4",
+   "preuve": "Avoir un hôpital à moins de 40 minutes de route"
+  },
+  "sante-polony": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, proposition « Médecin »",
+   "date": "23 novembre 2026",
+   "url": "https://www.npolony.fr/projet/medecin"
+  },
+  "sante-polony-h": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, projet « Handicap »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/handicap"
+  },
+  "sante-riner": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Teddy Riner, site de campagne",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/"
+  },
+  "sante-villepin": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, programme, chapitre 13",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html"
+  },
+  "sante-attal": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, débats à Blois et à Bourges",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges"
+  },
+  "sante-attal-cancer": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Lutte contre le cancer »",
+   "date": "24 novembre 2026",
+   "url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne"
+  },
+  "sante-philippe": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme « Santé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/sante"
+  },
+  "sante-retailleau": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, questions fréquentes sur le projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/faq"
+  },
+  "sante-lisnard": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, programme « Santé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/"
+  },
+  "sante-lisnard-desert": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, réponse sur les déserts médicaux",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/comment-david-lisnard-compte-t-il-lutter-contre-les-deserts-medicaux/"
+  },
+  "sante-lisnard-secu": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, réponse sur la Sécurité sociale",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-supprimer-la-securite-sociale/"
+  },
+  "sante-lisnard-hop": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, réponse sur l’hôpital public",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-une-reforme-de-l-hopital-public/"
+  },
+  "sante-nda": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet « Santé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/sante/"
+  },
+  "sante-lepen22": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Duel Macron-Le Pen : quelles sont les propositions des candidats en matière de santé ? »",
+   "date": "avril 2022",
+   "url": "https://www.publicsenat.fr/actualites/politique/duel-macron-le-pen-quelles-sont-les-propositions-des-candidats-en-matiere-de-sante",
+   "preuve": "La candidate entend également instaurer un moratoire sur les fermetures des lits"
+  },
+  "sante-lepen26": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "LCP, « Marine Le Pen passe son Brevet présidentiel »",
+   "date": "15 novembre 2026",
+   "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel"
+  },
+  "sante-zemmour": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Éric Zemmour, tract « Urgence pour votre santé », p. 2 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://assets.ericzemmour.fr/ressources/tracts/sante.pdf#page=2",
+   "preuve": "Recruter 1000 médecins salariés par l’État"
+  },
+  "sante-villepin-art": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, « Santé et environnement : pour une exception sanitaire française »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/sante-et-environnement.html"
+  },
+  "sante-polony-om": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, projet « Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "sante-retailleau-fi": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Bruno Retailleau veut économiser 300 000 postes dans la fonction publique »",
+   "date": "12 novembre 2026",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html"
+  }
+ },
+ "glossaire": {
+  "medecin-traitant": {
+   "titre": "Médecin traitant",
+   "texte": [
+    {
+     "texte": "Le médecin que vous choisissez comme premier interlocuteur. Il suit votre santé et vous oriente vers un spécialiste si besoin.",
+     "sources": [
+      "sante-mt"
+     ],
+     "passage": "Il est votre premier interlocuteur pour votre santé"
+    }
+   ]
+  },
+  "franchise": {
+   "titre": "Franchise médicale",
+   "texte": [
+    {
+     "texte": "Une somme retirée de vos remboursements : 1 € par boîte de médicaments ou par acte paramédical, 4 € par transport sanitaire.",
+     "sources": [
+      "sante-franchise"
+     ],
+     "passage": "1 € par boîte de médicaments"
+    }
+   ]
+  },
+  "ticket-moderateur": {
+   "titre": "Ticket modérateur",
+   "texte": [
+    {
+     "texte": "La part qui reste à payer après le remboursement de la Sécu : 30 % pour une consultation, par exemple. Une complémentaire peut la rembourser.",
+     "sources": [
+      "sante-ticket"
+     ],
+     "passage": "30 % pour les consultations médicales"
+    }
+   ]
+  },
+  "c2s": {
+   "titre": "Complémentaire santé solidaire (C2S)",
+   "texte": [
+    {
+     "texte": "Une aide qui paie ce que l’Assurance maladie ne rembourse pas. Elle est gratuite ou payante selon vos revenus.",
+     "sources": [
+      "sante-c2s"
+     ],
+     "passage": "La C2S est gratuite ou payante selon vos revenus"
+    }
+   ]
+  },
+  "hcaam": {
+   "titre": "HCAAM",
+   "texte": [
+    {
+     "texte": "Le Haut Conseil pour l’avenir de l’assurance maladie. Son rapport de 2022 étudie le partage des remboursements entre la Sécu et les complémentaires.",
+     "sources": [
+      "sante-hcaam"
+     ]
+    }
+   ]
+  }
+ }
+}

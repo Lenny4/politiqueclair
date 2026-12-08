@@ -25,10 +25,10 @@ const ici = (url: string) => Astro.url.pathname.startsWith(url.slice(0, -1)) ? '
   <p class="bandeau">Prototype : contenus en attente de relecture.</p>
   <header class="site"><div class="large">
     <a class="logo" href="/"><img src="/favicon.svg" alt="" width="32" height="32" />PolitiqueClair</a>
-    <nav aria-label="Principale"><a href="/sujets/retraites/" aria-current={ici('/sujets/retraites/')}>Retraites</a><a href="/methode/" aria-current={ici('/methode/')}>Méthode</a><button type="button" class="mon-depute">Trouver mon député</button></nav>
+    <nav aria-label="Principale"><a href="/#sujets" aria-current={ici('/sujets/')}>Sujets</a><a href="/methode/" aria-current={ici('/methode/')}>Méthode</a><button type="button" class="mon-depute">Trouver mon député</button></nav>
   </div></header>
   <main id="contenu"><slot /><Glossaire /><Candidat /><Depute /><div id="references"></div>
     <section class="credits-logos" data-sans-source="crédit des images"><details><summary>Crédits des logos</summary><ul>{cles.map(nom => [nom, (images.partis as any)[nom]]).map(([nom, i]) => <li class="credit">{nom}. <Credit type="Logo" i={i} /></li>)}</ul></details></section></main>
-  <footer class="site"><div class="large"><p>Site indépendant, sans publicité ni cookie.</p><nav aria-label="Pied de page"><a href="/">Accueil</a><a href="/sujets/retraites/">Retraites</a><a href="/methode/">Comment nous travaillons</a></nav></div></footer>
+  <footer class="site"><div class="large"><p>Site indépendant, sans publicité ni cookie.</p><nav aria-label="Pied de page"><a href="/">Accueil</a><a href="/#sujets">Sujets</a><a href="/methode/">Comment nous travaillons</a></nav></div></footer>
 </body>
 </html>

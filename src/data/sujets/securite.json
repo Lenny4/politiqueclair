@@ -1,0 +1,1278 @@
+{
+ "id": "securite",
+ "titre": "Sécurité et justice",
+ "question": "Police, peines, prisons : que changer ?",
+ "description": "Police, peines, prisons, justice des mineurs, drogues : les règles, les chiffres et les propositions des candidats à la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "Les prisons comptent **91 511 détenus pour 63 434 places**{{securite-detenus}}. Dès septembre, la Cour des comptes parlait d’un niveau « sans précédent »{{securite-cc7}}.",
+  "La loi Ripost, d’août 2026, **durcit des sanctions** : organiser un rodéo motorisé est puni de trois ans de prison{{securite-ripost|porte à trois ans d'emprisonnement et 75.000 euros d'amende}}.",
+  "Une loi votée en novembre 2026 présume que les policiers et gendarmes ont utilisé leur arme légalement{{securite-armes|instaure une présomption d’usage légal de leur arme}}. Le **Conseil constitutionnel** a été saisi{{securite-armes|le Conseil constitutionnel a informé le Sénat}}.",
+  "**Les candidats s’opposent** sur les prisons : en plafonner l’occupation{{securite-eco170}}, construire 30 000 places{{securite-phiJustice|Construire 30 000 places de prison pour les peines courtes}} ou 100 000{{securite-zem|construction de 100 000 places de prison en 24 mois}}. Sur le cannabis, certains veulent le légaliser{{securite-melDrogues|Légaliser et encadrer par un monopole d’État la consommation}}, d’autres non{{securite-phiSante|Non, ni dépénalisation ni légalisation}}. Plusieurs veulent des [[securite-peine-plancher|peines planchers]]{{securite-lisSecurite|rétablir les peines planchers pour les récidivistes}}."
+ ],
+ "vous": [
+  "**Victime d’un vol ou d’une escroquerie ?** Si vous ne connaissez pas l’auteur, vous pouvez porter plainte en ligne{{securite-plainte|Vous êtes victime d'une atteinte aux biens}}. Vous pouvez aussi écrire au procureur{{securite-plainte|procureur de la République du tribunal judiciaire du lieu des faits}}.",
+  "**Usage de drogue.** L’amende est de 500 €, ou 400 € si vous payez sous 15 jours{{securite-drogue|Le montant de l’amende forfaitaire minorée est de}}. Au tribunal, le maximum est d’un an de prison et 3 750 €{{securite-drogue|est un délit puni d’une peine maximale de}}.",
+  "**Mineurs.** Avant 13 ans, aucune peine n’est possible{{securite-mineurs|S'il a moins de 13 ans, il n’encourt aucune peine}}. Ensuite, grâce à l’[[securite-excuse-minorite|excuse de minorité]], la prison ne dépasse pas en principe la moitié de la peine d’un adulte{{securite-mineurs|inférieure ou égale à la moitié de celle que risquent les majeurs}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "975",
+   "texte": "victimes d’homicide en 2025, un nombre stable sur un an{{securite-ssmsi}}"
+  },
+  {
+   "valeur": "472 400",
+   "texte": "victimes de violences physiques enregistrées en 2025, soit 5 % de plus en un an{{securite-ssmsi}}"
+  },
+  {
+   "valeur": "144,3 %",
+   "texte": "de taux d’occupation des prisons au 1er novembre 2026{{securite-detenus}}"
+  },
+  {
+   "valeur": "11,6",
+   "texte": "juges pour 100 000 habitants en 2024. Dans l’Union européenne, la médiane est de 23,4 : la moitié des pays en ont plus, l’autre moitié moins{{securite-senatJustice|alors que la médiane de l'Union européenne}}."
+  }
+ ],
+ "explication": [
+  "**Que deviennent les condamnés après la prison ?** Selon la Cour des comptes, 62 % récidivent dans les cinq ans{{securite-cc9}}. Une peine de moins d’un an peut être [[securite-amenagement|aménagée]], par exemple avec un bracelet électronique{{securite-cc12}}.",
+  "**Pourquoi la justice des mineurs fait-elle débat ?** En 2025, le Conseil constitutionnel a censuré une loi qui étendait la comparution immédiate, c’est-à-dire un jugement très rapide, à des mineurs d’au moins 16 ans{{securite-conseil|ne réservait pas la procédure d’audience unique avec comparution immédiate}}."
+ ],
+ "rubriques": [
+  [
+   "police",
+   "Police"
+  ],
+  [
+   "peines",
+   "Peines"
+  ],
+  [
+   "prisons",
+   "Prisons"
+  ],
+  [
+   "mineurs",
+   "Justice des mineurs",
+   "securite-excuse-minorite"
+  ],
+  [
+   "drogues",
+   "Drogues"
+  ],
+  [
+   "justice",
+   "Moyens de la justice"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "police": {
+    "texte": "Contre la présomption de légitime défense des policiers (journal de Lutte ouvrière)",
+    "sources": [
+     "securite-loArmes"
+    ],
+    "passage": "Loi “permis de tuer” : impunité policière renforcée"
+   },
+   "peines": null,
+   "prisons": null,
+   "mineurs": null,
+   "drogues": {
+    "texte": "Ne plus considérer les consommateurs comme des délinquants (revue de Lutte ouvrière, 2023)",
+    "sources": [
+     "securite-loDrogues"
+    ],
+    "passage": "Ne plus considérer les consommateurs comme des délinquants"
+   },
+   "justice": {
+    "texte": "Dénonce le manque de moyens des magistrats (éditorial de Lutte ouvrière)",
+    "sources": [
+     "securite-loJustice"
+    ],
+    "passage": "ils n’ont jamais donné les moyens que les magistrats leur demandaient"
+   }
+  },
+  "melenchon": {
+   "police": {
+    "texte": "Rétablir la police de proximité, supprimer les BAC et y intégrer les polices municipales",
+    "sources": [
+     "securite-melPolice"
+    ],
+    "passage": "Rétablir la police de proximité comme pilier du service public et démanteler"
+   },
+   "peines": {
+    "texte": "Sortir de la logique du « tout carcéral »",
+    "sources": [
+     "securite-melPolice"
+    ],
+    "passage": "Sortir de la logique du tout carcéral"
+   },
+   "prisons": {
+    "texte": "Fixer un mécanisme contraignant pour mettre fin à la surpopulation des prisons",
+    "sources": [
+     "securite-melPolice"
+    ],
+    "passage": "mise en place d’un mécanisme contraignant de régulation carcérale"
+   },
+   "mineurs": {
+    "texte": "Donner la priorité à l’éducation et renforcer la protection judiciaire de la jeunesse",
+    "sources": [
+     "securite-melMineurs"
+    ],
+    "passage": "primauté de l’action éducative sur l’action répressive"
+   },
+   "drogues": {
+    "texte": "Légaliser le cannabis, avec un monopole d’État",
+    "sources": [
+     "securite-melDrogues"
+    ],
+    "passage": "Légaliser et encadrer par un monopole d’État la consommation"
+   },
+   "justice": {
+    "texte": "Recruter des magistrats et des greffiers, rétablir pleinement les jurés populaires",
+    "sources": [
+     "securite-melPolice"
+    ],
+    "passage": "recruter davantage de fonctionnaires : magistrats, greffiers"
+   }
+  },
+  "roussel": {
+   "police": {
+    "texte": "Rétablir la police de proximité, avec des recrutements de policiers, gendarmes et douaniers",
+    "sources": [
+     "securite-rouPolice"
+    ],
+    "passage": "recrutements de policiers, gendarmes et douaniers de proximité"
+   },
+   "peines": null,
+   "prisons": null,
+   "mineurs": null,
+   "drogues": {
+    "texte": "Responsabiliser les consommateurs qui alimentent les trafics",
+    "sources": [
+     "securite-rouMeeting"
+    ],
+    "passage": "responsabiliser les consommateurs qui alimentent ces trafics"
+   },
+   "justice": {
+    "texte": "Embaucher 60 000 agents : policiers, enquêteurs, douaniers et magistrats",
+    "sources": [
+     "securite-rouMeeting"
+    ],
+    "passage": "60.000 agents de police, d’enquêteurs, de douaniers, de magistrats"
+   }
+  },
+  "tondelier": {
+   "police": {
+    "texte": "Créer une police nationale de proximité",
+    "sources": [
+     "securite-eco164"
+    ]
+   },
+   "peines": {
+    "texte": "Développer la semi-liberté et le suivi hors de prison",
+    "sources": [
+     "securite-eco171"
+    ]
+   },
+   "prisons": {
+    "texte": "Limiter le nombre de détenus au nombre de places, sans nouvelles prisons sauf remplacement",
+    "sources": [
+     "securite-eco170"
+    ]
+   },
+   "mineurs": {
+    "texte": "Donner la priorité à l’éducation, limiter au maximum la comparution immédiate",
+    "sources": [
+     "securite-eco167"
+    ]
+   },
+   "drogues": {
+    "texte": "Légaliser et encadrer le cannabis",
+    "sources": [
+     "securite-eco184"
+    ]
+   },
+   "justice": {
+    "texte": "Créer 9 000 postes de magistrats et 10 000 de greffiers en dix ans",
+    "sources": [
+     "securite-eco167"
+    ]
+   }
+  },
+  "glucksmann": {
+   "police": {
+    "texte": "Recréer une police de proximité, tournée vers la prévention",
+    "sources": [
+     "securite-pp60"
+    ]
+   },
+   "peines": {
+    "texte": "Développer les travaux d’intérêt général et la justice restaurative",
+    "sources": [
+     "securite-pp61"
+    ]
+   },
+   "prisons": {
+    "texte": "Réduire la surpopulation en adaptant les peines, rénover les prisons",
+    "sources": [
+     "securite-pp61"
+    ]
+   },
+   "mineurs": null,
+   "drogues": {
+    "texte": "Organiser une convention citoyenne, notamment sur la légalisation du cannabis",
+    "sources": [
+     "securite-pp60"
+    ]
+   },
+   "justice": {
+    "texte": "Augmenter et revaloriser les effectifs de la justice",
+    "sources": [
+     "securite-pp61"
+    ]
+   }
+  },
+  "lassalle": {
+   "police": {
+    "texte": "Recruter 6 000 gendarmes et policiers (projet de 2022)",
+    "sources": [
+     "resistons"
+    ],
+    "passage": "Recruter 6 000 gendarmes et policiers"
+   },
+   "peines": {
+    "texte": "Garantir que les peines courtes seront appliquées (projet de 2022)",
+    "sources": [
+     "resistons"
+    ],
+    "passage": "garantir que les peines courtes seront appliquées"
+   },
+   "prisons": {
+    "texte": "Lancer un plan de construction de prisons (projet de 2022)",
+    "sources": [
+     "resistons"
+    ],
+    "passage": "Lancer un plan de construction de prisons"
+   },
+   "mineurs": null,
+   "drogues": {
+    "texte": "Légaliser le cannabis, avec une vente strictement encadrée (projet de 2022)",
+    "sources": [
+     "resistons"
+    ],
+    "passage": "Légaliser le cannabis, en encadrant strictement sa vente"
+   },
+   "justice": {
+    "texte": "Augmenter le nombre de magistrats dans les tribunaux (projet de 2022)",
+    "sources": [
+     "resistons"
+    ],
+    "passage": "Augmenter le nombre de magistrats effectifs dans les tribunaux"
+   }
+  },
+  "polony": {
+   "police": {
+    "texte": "Renforcer les effectifs de police et de gendarmerie en Martinique et en Guadeloupe",
+    "sources": [
+     "securite-polOutremer"
+    ],
+    "passage": "Renforcer les effectifs de police, de gendarmerie, de douanes et de police judiciaire"
+   },
+   "peines": null,
+   "prisons": null,
+   "mineurs": null,
+   "drogues": {
+    "texte": "Aux Antilles et en Guyane, renforcer les contrôles et la coopération contre le narcotrafic",
+    "sources": [
+     "securite-polOutremer"
+    ],
+    "passage": "moyens nautiques et coopération judiciaire contre le narcotrafic"
+   },
+   "justice": {
+    "texte": "Créer une filière judiciaire et un parquet national spécialisés dans les crimes sexuels",
+    "sources": [
+     "securite-polEnfants"
+    ],
+    "passage": "une filière judiciaire dédiée aux crimes sexuels, dotée de moyens propres"
+   }
+  },
+  "riner": {
+   "police": null,
+   "peines": {
+    "texte": "Identifier et sanctionner les responsables des violences dans les lycées",
+    "sources": [
+     "lcpRiner"
+    ],
+    "passage": "Les responsables doivent être identifiés et sanctionnés"
+   },
+   "prisons": null,
+   "mineurs": null,
+   "drogues": null,
+   "justice": {
+    "texte": "Donner à la justice « les moyens de son efficacité », sans plus de détail",
+    "sources": [
+     "securite-riner"
+    ],
+    "passage": "donner à la justice les moyens de son efficacité"
+   }
+  },
+  "villepin": {
+   "police": {
+    "texte": "Rendre obligatoire le rattachement à un contrat local de sécurité",
+    "sources": [
+     "securite-vil7"
+    ],
+    "passage": "Rendre obligatoire le rattachement à un Contrat local de sécurité"
+   },
+   "peines": {
+    "texte": "Exécuter toutes les peines, systématiser les incarcérations courtes",
+    "sources": [
+     "securite-vil3"
+    ],
+    "passage": "en systématisant les incarcérations courtes"
+   },
+   "prisons": {
+    "texte": "Ouvrir des centres à sécurité réduite et des places de semi-liberté",
+    "sources": [
+     "securite-vil3"
+    ],
+    "passage": "en ouvrant des places en centres de semi-liberté"
+   },
+   "mineurs": {
+    "texte": "En faire une des priorités de la politique pénale",
+    "sources": [
+     "securite-vil3"
+    ],
+    "passage": "narcotrafic, délinquance des mineurs, corruption"
+   },
+   "drogues": {
+    "texte": "Créer une agence de renseignement contre le narcotrafic",
+    "sources": [
+     "securite-vil7"
+    ],
+    "passage": "Créer une agence de renseignement contre le narcotrafic"
+   },
+   "justice": {
+    "texte": "Atteindre en dix ans la moyenne européenne de magistrats par habitant",
+    "sources": [
+     "securite-vil3"
+    ],
+    "passage": "rattrapage de la moyenne européenne de magistrats"
+   }
+  },
+  "attal": {
+   "police": {
+    "texte": "Préserver les moyens de la police",
+    "sources": [
+     "securite-attBudget"
+    ],
+    "passage": "L'école, l'armée, la justice et la police voient leurs moyens"
+   },
+   "peines": {
+    "texte": "Supprimer le juge de l’application des peines",
+    "sources": [
+     "securite-attPeines"
+    ],
+    "passage": "Gabriel Attal veut supprimer le juge de l'application des peines"
+   },
+   "prisons": {
+    "texte": "Construire de nouvelles prisons par une loi d’exception",
+    "sources": [
+     "securite-attPrisons"
+    ],
+    "passage": "faire construire de nouvelles places de prison par une loi d'exception"
+   },
+   "mineurs": {
+    "texte": "Juger les mineurs récidivistes en comparution immédiate",
+    "sources": [
+     "securite-attMineurs"
+    ],
+    "passage": "instaurer la comparution immédiate pour les mineurs récidivistes"
+   },
+   "drogues": {
+    "texte": "Pas de légalisation du cannabis, selon son entourage (2025)",
+    "sources": [
+     "securite-attCannabis"
+    ],
+    "passage": "une légalisation du cannabis pour lutter contre le narcotrafic"
+   },
+   "justice": {
+    "texte": "Recruter 3 000 magistrats et greffiers",
+    "sources": [
+     "securite-attJustice"
+    ],
+    "passage": "Gabriel Attal veut recruter 3 000 magistrats et greffiers supplémentaires"
+   }
+  },
+  "philippe": {
+   "police": {
+    "texte": "Donner aux maires un pouvoir de sanction contre les incivilités",
+    "sources": [
+     "securite-phiSecurite"
+    ],
+    "passage": "Un pouvoir de sanction renforcé pour les maires"
+   },
+   "peines": {
+    "texte": "Rétablir les peines planchers pour les violences graves, des peines courtes dès le premier délit",
+    "sources": [
+     "securite-phiJustice"
+    ],
+    "passage": "des peines courtes dès le premier délit, des peines planchers"
+   },
+   "prisons": {
+    "texte": "Construire 30 000 places pour les peines courtes",
+    "sources": [
+     "securite-phiJustice"
+    ],
+    "passage": "Construire 30 000 places de prison pour les peines courtes"
+   },
+   "mineurs": {
+    "texte": "Pour le trafic de drogue, lever l’excuse de minorité et créer la comparution immédiate",
+    "sources": [
+     "securite-phiJustice"
+    ],
+    "passage": "lever l’excuse de minorité pour les faits liés au narcotrafic"
+   },
+   "drogues": {
+    "texte": "Ni dépénalisation ni légalisation du cannabis",
+    "sources": [
+     "securite-phiSante"
+    ],
+    "passage": "Non, ni dépénalisation ni légalisation"
+   },
+   "justice": {
+    "texte": "Simplifier la procédure pénale et déployer l’intelligence artificielle",
+    "sources": [
+     "securite-phiJustice"
+    ],
+    "passage": "Simplifier massivement la procédure pénale et déployer l’intelligence artificielle"
+   }
+  },
+  "retailleau": {
+   "police": {
+    "texte": "Renforcer les pouvoirs et les moyens technologiques des forces de l’ordre",
+    "sources": [
+     "securite-retConst"
+    ],
+    "passage": "renforcement des prérogatives et des moyens technologiques"
+   },
+   "peines": {
+    "texte": "Imposer aux juges des peines minimales pour les infractions les plus graves",
+    "sources": [
+     "securite-retConst"
+    ],
+    "passage": "les peines minimales que les juges devront obligatoirement prononcer"
+   },
+   "prisons": {
+    "texte": "Construire 40 000 places de prison",
+    "sources": [
+     "securite-retFi"
+    ],
+    "passage": "construire 40 000 places de prison supplémentaires"
+   },
+   "mineurs": {
+    "texte": "Abaisser la majorité pénale à 15 ans",
+    "sources": [
+     "securite-retConst"
+    ],
+    "passage": "l'abaissement de la majorité pénale à quinze ans"
+   },
+   "drogues": {
+    "texte": "Créer un état d’urgence anti-trafic dans une soixantaine de quartiers",
+    "sources": [
+     "securite-retE1"
+    ],
+    "passage": "créer un état d'urgence anti-trafic dans une soixantaine de quartiers"
+   },
+   "justice": {
+    "texte": "Consacrer un peu moins de 2 Md€ au recrutement de magistrats",
+    "sources": [
+     "securite-retFi"
+    ],
+    "passage": "au recrutement de magistrats"
+   }
+  },
+  "lisnard": {
+   "police": {
+    "texte": "50 % des forces de sécurité sur le terrain au minimum",
+    "sources": [
+     "securite-lisSecurite"
+    ],
+    "passage": "50 % de présence minimum, contre 37 % aujourd’hui"
+   },
+   "peines": {
+    "texte": "Rétablir les peines planchers pour les récidivistes",
+    "sources": [
+     "securite-lisSecurite"
+    ],
+    "passage": "rétablir les peines planchers pour les récidivistes"
+   },
+   "prisons": {
+    "texte": "Construire 20 000 places et faire payer les détenus",
+    "sources": [
+     "securite-lisPrisons"
+    ],
+    "passage": "par délégation de service public et en faisant payer les détenus"
+   },
+   "mineurs": {
+    "texte": "Abaisser la majorité pénale à 16 ans",
+    "sources": [
+     "securite-lisSecurite"
+    ],
+    "passage": "abaisser la majorité pénale à 16 ans"
+   },
+   "drogues": {
+    "texte": "Créer des cellules locales anti-stupéfiants dirigées par le préfet",
+    "sources": [
+     "securite-lisSecurite"
+    ],
+    "passage": "cellules locales anti-stups sous autorité du préfet"
+   },
+   "justice": {
+    "texte": "Doubler les effectifs des tribunaux correctionnels",
+    "sources": [
+     "securite-lisSecurite"
+    ],
+    "passage": "doubler les effectifs dans les juridictions correctionnelles"
+   }
+  },
+  "dupont-aignan": {
+   "police": {
+    "texte": "Recruter 10 000 policiers et gendarmes en cinq ans",
+    "sources": [
+     "securite-ndaSecurite"
+    ],
+    "passage": "10 000 policiers et gendarmes supplémentaires nets en 5 ans"
+   },
+   "peines": {
+    "texte": "Élargir les peines planchers pour les agressions de policiers, pompiers, enseignants, soignants",
+    "sources": [
+     "securite-ndaJustice"
+    ],
+    "passage": "Réinstaurer et élargir les peines plancher pour toute agression"
+   },
+   "prisons": {
+    "texte": "Créer 40 000 places de prison",
+    "sources": [
+     "securite-ndaSecurite"
+    ],
+    "passage": "Créer 40 000 places de prison nouvelles"
+   },
+   "mineurs": {
+    "texte": "Abaisser la majorité pénale à 16 ans",
+    "sources": [
+     "securite-ndaJustice"
+    ],
+    "passage": "Baisser la majorité pénale à 16 ans"
+   },
+   "drogues": {
+    "texte": "Permettre l’état d’urgence dans certaines zones contre les narcotrafiquants",
+    "sources": [
+     "securite-ndaSecurite"
+    ],
+    "passage": "l’état d’urgence pourra être mis en œuvre au cas par cas"
+   },
+   "justice": {
+    "texte": "Porter le budget de la justice à 15 Md€",
+    "sources": [
+     "securite-ndaJustice"
+    ],
+    "passage": "passer le budget de la justice de 10,1 milliards à 15 milliards"
+   }
+  },
+  "le-pen": {
+   "police": {
+    "texte": "Instaurer la présomption de légitime défense (discours de Jordan Bardella)",
+    "sources": [
+     "securite-lpBardella"
+    ],
+    "passage": "La présomption de légitime défense sera instaurée"
+   },
+   "peines": {
+    "texte": "Rétablir les peines planchers et exécuter les peines sans délai",
+    "sources": [
+     "securite-lpTract"
+    ]
+   },
+   "prisons": {
+    "texte": "Créer des places de prison (discours de Jordan Bardella)",
+    "sources": [
+     "securite-lpBardella"
+    ],
+    "passage": "des places de prison seront créées"
+   },
+   "mineurs": {
+    "texte": "Abaisser la majorité pénale à 16 ans, des peines courtes pour les mineurs violents",
+    "sources": [
+     "securite-lpTract"
+    ]
+   },
+   "drogues": {
+    "texte": "Traiter les cartels de la drogue comme des organisations terroristes",
+    "sources": [
+     "securite-lpOrleans"
+    ],
+    "passage": "organisations criminelles en les considérant comme terroristes"
+   },
+   "justice": {
+    "texte": "Donner plus de moyens pour une réponse judiciaire rapide",
+    "sources": [
+     "securite-lpTract"
+    ]
+   }
+  },
+  "zemmour": {
+   "police": {
+    "texte": "Instaurer la présomption de légitime défense pour les policiers",
+    "sources": [
+     "e1Direct"
+    ],
+    "passage": "présomption de légitime défense aux policiers"
+   },
+   "peines": {
+    "texte": "Rétablir les peines planchers et supprimer les aménagements de peine",
+    "sources": [
+     "securite-zem"
+    ],
+    "passage": "Fin des aménagements de peine et de l’excuse de minorité"
+   },
+   "prisons": {
+    "texte": "Construire 100 000 places de prison en 24 mois",
+    "sources": [
+     "securite-zem"
+    ],
+    "passage": "construction de 100 000 places de prison en 24 mois"
+   },
+   "mineurs": {
+    "texte": "Supprimer l’excuse de minorité",
+    "sources": [
+     "securite-zem"
+    ],
+    "passage": "Fin des aménagements de peine et de l’excuse de minorité"
+   },
+   "drogues": {
+    "texte": "Étendre la déchéance de nationalité aux trafiquants de drogue",
+    "sources": [
+     "securite-zemE1"
+    ],
+    "passage": "la déchéance de nationalité aux trafiquants de drogue"
+   },
+   "justice": {
+    "texte": "Augmenter le budget de la justice",
+    "sources": [
+     "e1Direct"
+    ],
+    "passage": "Il affirme qu'il augmentera le budget de la justice"
+   }
+  }
+ },
+ "debat": [
+  {
+   "titre": "Légaliser le cannabis",
+   "pour": "Punir l’usage mobilise beaucoup la police et la justice, sans réel effet sur le trafic ni la consommation, selon le Conseil économique, social et environnemental{{securite-cese}}.",
+   "contre": "Dans les États américains qui ont autorisé tous les usages, la consommation des adultes a augmenté, selon une note parlementaire de 2019{{securite-opecst}}."
+  },
+  {
+   "titre": "Construire plus de prisons",
+   "pour": "Accélérer la construction déjà engagée est impératif, selon la Cour des comptes{{securite-cc8}}.",
+   "contre": "En un an, les places ont augmenté de 1,6 % et les détenus de 6,3 %, selon la Cour des comptes{{securite-cc9}}. Le plan en cours coûterait 5,7 Md€{{securite-cc7}}."
+  },
+  {
+   "titre": "Rétablir les peines planchers",
+   "pour": "Les personnes condamnées à ces peines ont moins récidivé pour les délits concernés, selon un rapport de la commission des lois de l’Assemblée, présenté par une députée favorable à la mesure{{securite-an13}}.",
+   "contre": "Le nombre d’infractions en récidive n’a pas baissé, selon ce même rapport{{securite-an12}}. Un mois de plus par peine prononcée en 2023 aurait ajouté 7 144 détenus, selon une étude du ministère de la Justice citée par la Cour des comptes{{securite-cc19}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté la présomption de légitime défense ?",
+  "texte": [
+   "Le 7 juillet 2026, l’Assemblée a adopté en [[lecture|première lecture]] la loi sur l’usage des armes par les policiers et gendarmes : **313 pour, 199 contre, 5 abstentions**{{securite-scrutin|Synthèse du vote}}. Le Sénat l’a votée sans changement le 20 novembre{{securite-armes|Le Sénat a adopté le texte sans modification}}.",
+   "Les policiers et gendarmes seraient présumés avoir respecté la loi en tirant. Une preuve contraire pourrait renverser cette présomption{{securite-armes|elle pourrait être renversée, au cours de l’enquête}}. Le Conseil constitutionnel a été saisi{{securite-armes|le Conseil constitutionnel a informé le Sénat}}."
+  ],
+  "pour": 313,
+  "contre": 199,
+  "abst": 5,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    69,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    0,
+    17,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    0,
+    29,
+    0
+   ],
+   [
+    "Socialistes",
+    0,
+    62,
+    0
+   ],
+   [
+    "LIOT",
+    9,
+    8,
+    0
+   ],
+   [
+    "Les Démocrates",
+    28,
+    1,
+    5
+   ],
+   [
+    "Ensemble pour la République",
+    55,
+    12,
+    0
+   ],
+   [
+    "Horizons",
+    31,
+    0,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    48,
+    0,
+    0
+   ],
+   [
+    "Union des droites",
+    14,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    122,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    6,
+    1,
+    0
+   ]
+  ],
+  "source": "securite-scrutin"
+ },
+ "sources": {
+  "securite-cc8": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’exécution des sanctions pénales », p. 8",
+   "date": "décembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf#page=8",
+   "preuve": "L’accélération de la construction des nouveaux établissements d’ores et déjà engagée est impérative"
+  },
+  "securite-cc9": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’exécution des sanctions pénales », p. 9",
+   "date": "décembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf#page=9",
+   "preuve": "quand la population incarcérée elle-même croissait de 6,3 %"
+  },
+  "securite-cc12": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’exécution des sanctions pénales », p. 12",
+   "date": "décembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf#page=12",
+   "preuve": "L’aménagement de la peine est une modalité d’exécution d’une peine d’emprisonnement ferme"
+  },
+  "securite-cc19": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’exécution des sanctions pénales », p. 19",
+   "date": "décembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf#page=19",
+   "preuve": "le nombre de détenus supplémentaires aurait été de 1 905 et pour un mois de 7 144"
+  },
+  "securite-cc7": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’exécution des sanctions pénales », p. 7",
+   "date": "décembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261201-note-thematique-Execution-des-sanctions-penales.pdf#page=7",
+   "preuve": "le coût pluriannuel prévisionnel total a été porté à 5,7 Md€"
+  },
+  "securite-detenus": {
+   "type": "officiel",
+   "court": "Ministère de la Justice",
+   "nom": "Ministère de la Justice, « Mesure de l’incarcération », p. 1",
+   "date": "1er novembre 2026",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf#page=1",
+   "preuve": "Détenus 91 511 85 373"
+  },
+  "securite-ssmsi": {
+   "type": "officiel",
+   "court": "Ministère de l’Intérieur",
+   "nom": "Service statistique du ministère de l’Intérieur, « Chiffres clés 2026 », p. 4",
+   "date": "novembre 2026",
+   "url": "https://statistiques.interieur.gouv.fr/ssmsi/files/ssmsi/2026-11/SSMSI%20Chiffres%20cle%CC%81s%202026.pdf#page=4",
+   "preuve": "Homicides 975 en 2025"
+  },
+  "securite-senatJustice": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport sur le projet de loi de finances pour 2027, « Justice »",
+   "date": "19 novembre 2026",
+   "url": "https://www.senat.fr/rap/l26-156-318/l26-156-318_mono.html"
+  },
+  "securite-ripost": {
+   "type": "officiel",
+   "court": "Banque des Territoires",
+   "nom": "Banque des Territoires, « La loi Ripost est promulguée »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.banquedesterritoires.fr/rodeos-mortiers-protoxyde-dazote-rave-parties-la-loi-ripost-entre-en-vigueur"
+  },
+  "securite-armes": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « La loi en clair », présomption de légitime défense pour les forces de l’ordre",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-reconnaitre-une-presomption-de-legitime-defense-pour-les-forces-de-lordre-dans-lexercice-de-leurs-fonctions.html"
+  },
+  "securite-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin public n° 7987",
+   "date": "7 juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+   "preuve": "Synthèse du vote"
+  },
+  "securite-plainte": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Porter plainte »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1435"
+  },
+  "securite-drogue": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, usage de drogue",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33341"
+  },
+  "securite-mineurs": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Justice pénale des mineurs : mesures et peines encourues »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1837"
+  },
+  "securite-conseil": {
+   "type": "officiel",
+   "court": "Conseil constitutionnel",
+   "nom": "Conseil constitutionnel, communiqué sur la décision n° 2025-886 DC",
+   "date": "19 juin 2025",
+   "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2025-886-dc-du-19-juin-2025-communique-de-presse"
+  },
+  "securite-an9": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 1586 sur les peines planchers, p. 9",
+   "date": "17 juin 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1586_rapport-fond.pdf#page=9",
+   "preuve": "le législateur a introduit des peines planchers applicables aux crimes et aux délits"
+  },
+  "securite-an10": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 1586 sur les peines planchers, p. 10",
+   "date": "17 juin 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1586_rapport-fond.pdf#page=10",
+   "preuve": "Le mécanisme des peines planchers a été abrogé par la loi du 15 août 2014"
+  },
+  "securite-an12": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 1586 sur les peines planchers, p. 12",
+   "date": "17 juin 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1586_rapport-fond.pdf#page=12",
+   "preuve": "le nombre d’infractions commises en récidive légale n’a pas diminué"
+  },
+  "securite-an13": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 1586 sur les peines planchers, p. 13",
+   "date": "17 juin 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b1586_rapport-fond.pdf#page=13",
+   "preuve": "les personnes plus sévèrement condamnées en application d’une peine plancher ont moins récidivé"
+  },
+  "securite-cese": {
+   "type": "officiel",
+   "court": "CESE",
+   "nom": "Conseil économique, social et environnemental, « Cannabis : sortir du statu quo », p. 5",
+   "date": "janvier 2023",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/288001.pdf#page=5",
+   "preuve": "sans réel effet sur l’ampleur du trafic et du niveau de consommation"
+  },
+  "securite-opecst": {
+   "type": "officiel",
+   "court": "Parlement",
+   "nom": "Office parlementaire d’évaluation des choix scientifiques, note sur le cannabis, p. 4",
+   "date": "2019",
+   "url": "https://www.senat.fr/fileadmin/Fichiers/Images/opecst/quatre_pages/OPECST_2019_0092_note_cannabis.pdf#page=4",
+   "preuve": "celle des adultes a augmenté dans ceux qui ont autorisé tous les usages"
+  },
+  "securite-loArmes": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, « Loi “permis de tuer” : impunité policière renforcée »",
+   "date": "25 novembre 2026",
+   "url": "https://lutte-ouvriere.org/journal/article/loi-iiiiipermis-tuer-iiiii-impunitepoliciere-renforcee-210171.html"
+  },
+  "securite-loJustice": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Éditorial de Lutte ouvrière sur le meurtre de Lyhanna",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/lyhanna-meurtre-revoltant-demagogie-politicienne-insupportable-194864.html"
+  },
+  "securite-loDrogues": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, « Les drogues, fléaux et produits de la société capitaliste »",
+   "date": "octobre 2023",
+   "url": "https://www.lutte-ouvriere.org/mensuel/article/2023-10-29-les-drogues-fleaux-et-produits-de-la-societe-capitaliste_727331.html"
+  },
+  "securite-melPolice": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, « Libertés publiques et sûreté »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2"
+  },
+  "securite-melMineurs": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, « Mettre en sécurité sociale », chapitre 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2"
+  },
+  "securite-melDrogues": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, plan santé",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/"
+  },
+  "securite-rouPolice": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Programme de Fabien Roussel, « Rétablissement de la police de proximité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/3mvfujJBE0kBlgBlzjyTQ8/retablissement-de-la-police-de-proximite"
+  },
+  "securite-rouMeeting": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "Discours de Fabien Roussel à Marseille",
+   "date": "23 novembre 2025",
+   "url": "https://www.pcf.fr/meeting_marseille_231125_discours_fr"
+  },
+  "securite-eco164": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, « Pour une prospérité écologique », p. 164",
+   "date": "juillet 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=164",
+   "preuve": "Créer une police nationale de proximité visant à rétablir un lien quotidien et permanent avec la population"
+  },
+  "securite-eco167": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, « Pour une prospérité écologique », p. 167",
+   "date": "juillet 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=167",
+   "preuve": "Créer 9000 postes de magistrats sur dix ans ainsi que 10 000 postes de greffiers"
+  },
+  "securite-eco170": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, « Pour une prospérité écologique », p. 170",
+   "date": "juillet 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=170",
+   "preuve": "Adopter un moratoire sur la construction de nouvelles places de prison"
+  },
+  "securite-eco171": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, « Pour une prospérité écologique », p. 171",
+   "date": "juillet 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=171",
+   "preuve": "Développer la probation et les possibilités de placement extérieurs et de semi-liberté"
+  },
+  "securite-eco184": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, « Pour une prospérité écologique », p. 184",
+   "date": "juillet 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=184",
+   "preuve": "Légaliser et encadrer la production, la vente et la consommation de cannabis"
+  },
+  "securite-pp60": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, « Acte un », p. 60",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=60",
+   "preuve": "Faire renaître une police de proximité moderne"
+  },
+  "securite-pp61": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, « Acte un », p. 61",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=61",
+   "preuve": "Lutter contre la surpopulation carcérale en adaptant les peines aux profils des détenus"
+  },
+  "securite-polOutremer": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet de Natacha Polony, « Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "securite-polEnfants": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet de Natacha Polony, « Protéger les enfants »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/enfants"
+  },
+  "securite-vil3": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, « Réussir à nouveau », propositions 18 à 28",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
+  },
+  "securite-vil7": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, « Réussir à nouveau », chapitre 7",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+  },
+  "securite-attBudget": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Sanctuariser les budgets régaliens »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/sanctuariser-budgets-regaliens"
+  },
+  "securite-attPeines": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Supprimer le juge de l’application des peines »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/suppression-juge-application-peines"
+  },
+  "securite-attPrisons": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Construire des nouvelles prisons par une loi d’exception »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national"
+  },
+  "securite-attMineurs": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Instaurer la comparution immédiate pour les mineurs »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs"
+  },
+  "securite-attJustice": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Recruter 3 000 magistrats et greffiers »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers"
+  },
+  "securite-attCannabis": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Deux députés LFI et macroniste proposent une légalisation du cannabis »",
+   "date": "février 2025",
+   "url": "https://www.franceinfo.fr/sante/drogue-addictions/cannabis/deux-deputes-lfi-et-macroniste-proposent-une-legalisation-du-cannabis-pour-lutter-contre-les-trafics-de-stupefiants_7080609.html"
+  },
+  "securite-phiSecurite": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, « Sécurité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/securite"
+  },
+  "securite-phiJustice": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, « Justice »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/justice"
+  },
+  "securite-phiSante": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, « Santé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/sante"
+  },
+  "securite-retConst": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Programme de Bruno Retailleau, « Inscrire le droit à la sécurité dans la Constitution »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution"
+  },
+  "securite-retFi": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Bruno Retailleau veut “économiser 300 000 postes” dans la fonction publique »",
+   "date": "12 novembre 2026",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html"
+  },
+  "securite-retE1": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, « Bruno Retailleau appelle à un “état d’urgence anti-trafics” »",
+   "date": "23 avril 2026",
+   "url": "https://www.europe1.fr/politique/narcotrafic-bruno-retailleau-appelle-a-un-etat-durgence-anti-trafics-dans-une-soixantaine-de-quartiers-927449"
+  },
+  "securite-lisSecurite": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Programme de Nouvelle Énergie, « Sécurité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/"
+  },
+  "securite-lisPrisons": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, « Quel candidat propose de construire des places de prison ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-de-construire-des-places-de-prison/"
+  },
+  "securite-ndaSecurite": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France, « Sécurité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/securite/"
+  },
+  "securite-ndaJustice": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France, « Justice »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/justice/"
+  },
+  "securite-lpTract": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Tract de Marine Le Pen, « Défendons la République », p. 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger#page=2",
+   "preuve": "Rétablissement des peines plancher"
+  },
+  "securite-lpBardella": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Site de Marine Le Pen, discours de Jordan Bardella à Orléans",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans"
+  },
+  "securite-lpOrleans": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Site de Marine Le Pen, discours de Marine Le Pen à Orléans",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  "securite-zem": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Site d’Éric Zemmour, « Priorités »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "securite-zemE1": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, « Nous sommes dans une France mexicanisée, regrette Éric Zemmour »",
+   "date": "19 mai 2026",
+   "url": "https://www.europe1.fr/police-justice/la-france-en-face-nous-sommes-dans-une-france-mexicanisee-regrette-eric-zemmour-936437"
+  },
+  "securite-riner": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Teddy Riner, engagements prioritaires",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/"
+  }
+ },
+ "glossaire": {
+  "securite-peine-plancher": {
+   "titre": "Peine plancher",
+   "texte": [
+    {
+     "texte": "Une peine minimale que le juge doit en principe prononcer. La France en a eu à partir de 2007, pour certains crimes et délits.",
+     "sources": [
+      "securite-an9"
+     ]
+    },
+    {
+     "texte": "Elles ont été supprimées en 2014.",
+     "sources": [
+      "securite-an10"
+     ]
+    }
+   ]
+  },
+  "securite-excuse-minorite": {
+   "titre": "Excuse de minorité",
+   "texte": [
+    {
+     "texte": "Un mineur risque une peine moins lourde qu’un adulte : pour la prison, la moitié au maximum.",
+     "sources": [
+      "securite-mineurs"
+     ],
+     "passage": "inférieure ou égale à la moitié de celle que risquent les majeurs"
+    },
+    {
+     "texte": "Le tribunal peut l’écarter, de manière exceptionnelle.",
+     "sources": [
+      "securite-mineurs"
+     ],
+     "passage": "la juridiction pour mineurs peut décider de ne pas appliquer"
+    }
+   ]
+  },
+  "securite-amenagement": {
+   "titre": "Aménagement de peine",
+   "texte": [
+    {
+     "texte": "Une façon d’exécuter une peine de prison ferme autrement : bracelet électronique à domicile, semi-liberté, liberté conditionnelle.",
+     "sources": [
+      "securite-cc12"
+     ]
+    }
+   ]
+  }
+ }
+}

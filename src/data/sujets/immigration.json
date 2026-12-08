@@ -1,0 +1,1236 @@
+{
+ "id": "immigration",
+ "titre": "Immigration",
+ "question": "Qui peut venir, rester, devenir français ?",
+ "description": "Titres de séjour, asile, expulsions, soins, nationalité : l’essentiel sur l’immigration et les propositions des candidats à la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "En 2025, **8 millions d’[[immigre|immigrés]]** vivent en France, soit 11,6 % de la population{{immigration-insee|soit 11,6 % de la population totale}}. Un tiers d’entre eux sont devenus français{{immigration-insee|33 % d'entre eux sont devenus Français}}.",
+  "Les citoyens de l’Union européenne n’ont **pas besoin de titre de séjour** pour vivre en France{{immigration-insee|ils n’ont pas besoin de titre de séjour}}. Les autres adultes étrangers en obtiennent un pour étudier, rejoindre leur famille, être protégés, travailler ou pour d’autres motifs{{immigration-insee|dont 117 000 pour motif d’études}}.",
+  "**Ce qui change :** de nouvelles règles européennes sur l’[[asile|asile]] s’appliquent depuis juin 2026{{immigration-pacte|le pacte sur la migration et l'asile commencera à s'appliquer}}. D’autres, sur les retours forcés, s’appliquent en partie, puis pleinement en octobre 2027{{immigration-retour|others applying from 17 October 2027}}.",
+  "**Les désaccords :** certains candidats veulent la liberté de s’installer{{immigration-arthaud}} ou plus de régularisations{{immigration-melenchon|Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers}}{{immigration-glucksmann}}. D’autres veulent des quotas votés par le Parlement{{immigration-attal-quotas|votés par le Parlement et révisés tous les deux ans}}{{immigration-retailleau-quotas|Faire fixer par la loi des quotas de visas}}, ou l’arrêt de l’immigration{{immigration-zemmour|Arrêter l’immigration légale et illégale}}."
+ ],
+ "vous": [
+  "**Devenir français :** il faut en général 5 ans de résidence{{immigration-sp-natu|Une durée minimale de 5 ans de résidence en France est exigée}}, réussir un examen civique{{immigration-sp-natu|la réussite à l'examen civique et un entretien en préfecture}} et payer 255 €{{immigration-sp-natu|La démarche coûte 255 €}}.",
+  "**Né en France de parents étrangers :** vous devenez français à 18 ans si vous vivez en France et y avez passé au moins 5 ans depuis vos 11 ans{{immigration-sp-ne|vous obtenez la nationalité française à l'âge de 18 ans}}. Les règles sont différentes à Mayotte{{immigration-sp-ne|Des règles spécifiques s'appliquent à Mayotte}}.",
+  "**Faire venir sa famille :** il faut en général vivre en France depuis au moins 18 mois{{immigration-sp-famille|résider depuis 18 mois au moins en France}} et avoir des ressources suffisantes{{immigration-sp-famille|justifier de ressources stables et suffisantes}}.",
+  "**Se soigner sans papiers :** l’[[ame|aide médicale de l’État]] (AME) est ouverte après 3 mois en France{{immigration-sp-ame|Vous devez résider en France depuis plus de 3 mois}}, jusqu’à 10 421 € de ressources par an pour une personne seule en métropole{{immigration-sp-ame|Personne seule 10 421 €}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "8 millions",
+   "texte": "d’immigrés en 2025. Ce nombre compte ceux qui sont devenus français{{immigration-insee|une personne reste donc immigrée toute sa vie}}."
+  },
+  {
+   "valeur": "377 000",
+   "texte": "premiers titres de séjour en 2025 : 117 000 pour les études, 91 000 pour la famille, 88 000 pour motif humanitaire, 51 000 pour le travail{{immigration-insee|377 000 titres de séjour ont été délivrés}}."
+  },
+  {
+   "valeur": "152 904",
+   "texte": "demandes d’[[asile|asile]] en 2025, soit 3 % de moins qu’en 2024{{immigration-insee|soit une baisse de 3,0% par rapport à 2024}}. Une procédure sur deux aboutit à une protection{{immigration-insee|une procédure d'asile sur deux (52 %)}}."
+  },
+  {
+   "valeur": "11 %",
+   "texte": "des [[oqtf|OQTF]] (obligations de quitter la France) exécutées en 2025, selon la commission des finances du Sénat{{immigration-senat-plf|il stagne depuis à un niveau très faible}}."
+  }
+ ],
+ "explication": [
+  "**Titres de séjour et arrivées, est-ce pareil ?** Non. Un premier titre peut être donné à quelqu’un qui vit déjà en France{{immigration-insee|réside déjà sur le territoire et est arrivée précédemment}}. Et certains étrangers repartent : entre 2006 et 2022, pour dix entrées d’immigrés, on compte environ trois sorties et deux décès{{immigration-insee|on compte environ trois sorties et deux décès}}.",
+  "**Combien de personnes sans papiers ?** On ne peut pas les compter avec les fichiers de l’administration{{immigration-insee|il n’est pas possible de quantifier le nombre d’immigrés en situation irrégulière}}. La commission des lois du Sénat estime leur nombre entre 600 000 et 900 000{{immigration-senat-avis|allant de 600 000 à 900 000 personnes}}."
+ ],
+ "rubriques": [
+  [
+   "arrivees",
+   "Arrivées et visas"
+  ],
+  [
+   "asile",
+   "Droit d’asile",
+   "asile"
+  ],
+  [
+   "regul",
+   "Régularisation",
+   "regularisation"
+  ],
+  [
+   "expulsions",
+   "Expulsions",
+   "oqtf"
+  ],
+  [
+   "aides",
+   "Aides et soins",
+   "ame"
+  ],
+  [
+   "nationalite",
+   "Nationalité et vote",
+   "droit-du-sol"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "arrivees": {
+    "texte": "Liberté de circulation et d’installation pour tous",
+    "sources": [
+     "immigration-arthaud"
+    ]
+   },
+   "asile": null,
+   "regul": {
+    "texte": "Régulariser tous les sans-papiers",
+    "sources": [
+     "immigration-arthaud"
+    ]
+   },
+   "expulsions": {
+    "texte": "Mettre fin aux expulsions",
+    "sources": [
+     "immigration-arthaud"
+    ]
+   },
+   "aides": {
+    "texte": "S’oppose à la « préférence nationale » pour le logement et à la suppression des aides au logement aux immigrés",
+    "sources": [
+     "immigration-arthaud-edito"
+    ],
+    "passage": "C’est d’instituer « la préférence nationale »"
+   },
+   "nationalite": null
+  },
+  "melenchon": {
+   "arrivees": {
+    "texte": "Faciliter l’accès aux visas, faire de la carte de séjour de dix ans la référence",
+    "sources": [
+     "immigration-melenchon"
+    ],
+    "passage": "Faciliter l’accès aux visas et instituer la carte de séjour de dix ans"
+   },
+   "asile": {
+    "texte": "Garantir le droit d’asile, refuser d’appliquer le pacte européen, supprimer la liste des pays sûrs",
+    "sources": [
+     "immigration-melenchon"
+    ],
+    "passage": "garantissant sans concession le droit d’asile"
+   },
+   "regul": {
+    "texte": "Régulariser les travailleurs, étudiants et parents d’élèves sans papiers",
+    "sources": [
+     "immigration-melenchon"
+    ],
+    "passage": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers"
+   },
+   "expulsions": {
+    "texte": "Remplacer les centres de rétention par un accompagnement et un hébergement ouvert",
+    "sources": [
+     "immigration-melenchon"
+    ],
+    "passage": "Fermer les centres de rétention administrative (CRA) en les remplaçant"
+   },
+   "aides": {
+    "texte": "Intégrer l’AME à la Sécurité sociale, annuler les restrictions de 2026",
+    "sources": [
+     "immigration-melenchon-ame"
+    ],
+    "passage": "Intégrer l’aide médicale d’État (AME) au régime général de la Sécurité sociale"
+   },
+   "nationalite": {
+    "texte": "Droit du sol intégral, accès facilité à la nationalité, vote des étrangers aux élections locales",
+    "sources": [
+     "immigration-melenchon-nat"
+    ],
+    "passage": "Garantir le droit du sol intégral à tous les enfants nés en France"
+   }
+  },
+  "roussel": {
+   "arrivees": {
+    "texte": "Estime que les quotas existent déjà, avec des visas de travail par métier (déclaration de 2022)",
+    "sources": [
+     "immigration-roussel-ps"
+    ],
+    "passage": "Il y a des visas avec autorisation de travail"
+   },
+   "asile": null,
+   "regul": {
+    "texte": "Régulariser les travailleurs sans papiers (déclaration de 2024)",
+    "sources": [
+     "immigration-roussel-pcf"
+    ],
+    "passage": "pour la régularisation des travailleurs sans papiers"
+   },
+   "expulsions": null,
+   "aides": {
+    "texte": "Prestations sociales sans discrimination pour ceux qui vivent et travaillent en France (déclaration de 2024)",
+    "sources": [
+     "immigration-roussel-pcf"
+    ],
+    "passage": "l'accès aux prestations sociales sans discrimination"
+   },
+   "nationalite": null
+  },
+  "tondelier": {
+   "arrivees": {
+    "texte": "Créer des voies légales d’immigration, permettre les allers-retours avec le pays d’origine (programme des Écologistes)",
+    "sources": [
+     "immigration-tondelier-2"
+    ]
+   },
+   "asile": {
+    "texte": "Limiter les procédures accélérées, droit de travailler dès la demande, allocation augmentée (programme des Écologistes)",
+    "sources": [
+     "immigration-tondelier"
+    ]
+   },
+   "regul": {
+    "texte": "Régulariser travailleurs, étudiants et parents d’élèves selon des critères objectifs (programme des Écologistes)",
+    "sources": [
+     "immigration-tondelier"
+    ]
+   },
+   "expulsions": {
+    "texte": "Supprimer les OQTF automatiques ou inapplicables et la rétention administrative (programme des Écologistes)",
+    "sources": [
+     "immigration-tondelier"
+    ]
+   },
+   "aides": {
+    "texte": "Garantir l’AME, supprimer les délais d’attente pour les soins (programme des Écologistes)",
+    "sources": [
+     "immigration-tondelier"
+    ]
+   },
+   "nationalite": {
+    "texte": "Droit du sol pour tous les enfants nés en France, accès facilité à la nationalité (programme des Écologistes)",
+    "sources": [
+     "immigration-tondelier"
+    ]
+   }
+  },
+  "glucksmann": {
+   "arrivees": {
+    "texte": "Créer des voies légales d’immigration de travail, par des accords avec les pays d’origine (projet de Place publique)",
+    "sources": [
+     "immigration-glucksmann"
+    ]
+   },
+   "asile": {
+    "texte": "Répartir les demandeurs dans l’UE, les laisser travailler dès la demande (projet de Place publique)",
+    "sources": [
+     "immigration-glucksmann"
+    ]
+   },
+   "regul": {
+    "texte": "Faciliter la régularisation des travailleurs sans papiers (projet de Place publique)",
+    "sources": [
+     "immigration-glucksmann"
+    ]
+   },
+   "expulsions": {
+    "texte": "Ne plus viser un nombre d’OQTF, et appliquer celles délivrées (projet de Place publique)",
+    "sources": [
+     "immigration-glucksmann"
+    ]
+   },
+   "aides": {
+    "texte": "Un guichet unique pour les arrivants : séjour, emploi, santé, formation (projet de Place publique)",
+    "sources": [
+     "immigration-glucksmann"
+    ]
+   },
+   "nationalite": {
+    "texte": "Droit de vote des étrangers non européens aux élections locales (projet de Place publique)",
+    "sources": [
+     "immigration-glucksmann-vote"
+    ]
+   }
+  },
+  "lassalle": {
+   "arrivees": {
+    "texte": "Plus de douaniers et de forces aux frontières contre l’immigration illégale (projet de 2022)",
+    "sources": [
+     "immigration-lassalle"
+    ],
+    "passage": "Renforcer les effectifs des douanes et les forces frontière"
+   },
+   "asile": {
+    "texte": "Respecter le droit d’asile, « droit fondamental » (projet de 2022)",
+    "sources": [
+     "immigration-lassalle"
+    ],
+    "passage": "respecter le droit d’asile, droit fondamental"
+   },
+   "regul": null,
+   "expulsions": null,
+   "aides": null,
+   "nationalite": null
+  },
+  "polony": {
+   "arrivees": {
+    "texte": "Dans l’océan Indien, plus de surveillance en mer, aide aux Comores liée au contrôle des départs",
+    "sources": [
+     "immigration-polony"
+    ],
+    "passage": "Conditionner les près de 300 M€ d'aide au développement des Comores"
+   },
+   "asile": {
+    "texte": "Application stricte du droit d’asile (à propos de l’océan Indien)",
+    "sources": [
+     "immigration-polony"
+    ],
+    "passage": "une application stricte du droit d’asile et des reconduites"
+   },
+   "regul": {
+    "texte": "Fin des régularisations massives (à propos de l’océan Indien)",
+    "sources": [
+     "immigration-polony"
+    ],
+    "passage": "la fin des régularisations massives"
+   },
+   "expulsions": {
+    "texte": "Application stricte des reconduites (à propos de l’océan Indien)",
+    "sources": [
+     "immigration-polony"
+    ],
+    "passage": "une application stricte du droit d’asile et des reconduites"
+   },
+   "aides": null,
+   "nationalite": null
+  },
+  "riner": {
+   "arrivees": null,
+   "asile": null,
+   "regul": null,
+   "expulsions": null,
+   "aides": null,
+   "nationalite": null
+  },
+  "villepin": {
+   "arrivees": {
+    "texte": "Une loi sur plusieurs années, avec des objectifs par catégorie : travail, famille, études",
+    "sources": [
+     "immigration-villepin"
+    ],
+    "passage": "avec des objectifs annuels glissants par catégorie"
+   },
+   "asile": {
+    "texte": "Anticiper les besoins liés à l’asile dans une loi sur plusieurs années",
+    "sources": [
+     "immigration-villepin"
+    ],
+    "passage": "l’anticipation des besoins sur les demandes d’asile"
+   },
+   "regul": {
+    "texte": "Enregistrer obligatoirement les personnes sans titre de séjour, pour les connaître et les accompagner",
+    "sources": [
+     "immigration-villepin"
+    ],
+    "passage": "Créer un statut d’enregistrement biométrique obligatoire"
+   },
+   "expulsions": {
+    "texte": "Expulser d’abord les personnes considérées comme un trouble à l’ordre public, accords avec les pays d’origine",
+    "sources": [
+     "immigration-villepin"
+    ],
+    "passage": "en priorisant l’expulsion des personnes sous OQTF"
+   },
+   "aides": null,
+   "nationalite": {
+    "texte": "Présente le droit du sol comme un fondement de la nation",
+    "sources": [
+     "immigration-villepin"
+    ],
+    "passage": "notre nation, fondée sur le droit du sol"
+   }
+  },
+  "attal": {
+   "arrivees": {
+    "texte": "Quotas votés tous les deux ans par le Parlement, priorité à l’immigration de travail",
+    "sources": [
+     "immigration-attal-quotas"
+    ],
+    "passage": "votés par le Parlement et révisés tous les deux ans"
+   },
+   "asile": null,
+   "regul": {
+    "texte": "Aucun État ne pourrait décider seul de régularisations massives dans l’espace Schengen",
+    "sources": [
+     "immigration-attal-schengen"
+    ],
+    "passage": "pour qu'aucun État ne puisse décider seul de régularisations massives"
+   },
+   "expulsions": {
+    "texte": "Refuse les centres de renvoi installés hors d’Europe",
+    "sources": [
+     "immigration-attal-quotas"
+    ],
+    "passage": "écarte en revanche les centres de renvoi installés dans des pays tiers"
+   },
+   "aides": {
+    "texte": "Contre la suppression de l’AME (déclaration d’avant fin 2023)",
+    "sources": [
+     "immigration-attal-ame"
+    ],
+    "passage": "Gabriel Attal s’était positionné contre l’interdiction de l’AME"
+   },
+   "nationalite": null
+  },
+  "philippe": {
+   "arrivees": {
+    "texte": "Diviser l’immigration légale par deux, quotas pour le travail, suspendre le regroupement familial",
+    "sources": [
+     "immigration-philippe"
+    ],
+    "passage": "Diviser l’immigration légale par deux"
+   },
+   "asile": {
+    "texte": "Liste des pays sûrs votée chaque année, fin de l’asile à vie, suspension à Mayotte et en Guyane",
+    "sources": [
+     "immigration-philippe"
+    ],
+    "passage": "Le Parlement voterait chaque année la liste des pays considérés comme sûrs"
+   },
+   "regul": {
+    "texte": "Pas de régularisation massive, accord européen nécessaire au-delà d’un seuil",
+    "sources": [
+     "immigration-philippe"
+    ],
+    "passage": "aucun État européen ne pourrait engager seul une régularisation massive"
+   },
+   "expulsions": {
+    "texte": "Utiliser des centres de retour à l’étranger, expulser les étrangers qui commettent un délit",
+    "sources": [
+     "immigration-philippe"
+    ],
+    "passage": "un étranger qui commet un délit doit être expulsé immédiatement"
+   },
+   "aides": {
+    "texte": "Aligner les aides sociales aux étrangers sur la moyenne européenne",
+    "sources": [
+     "immigration-philippe"
+    ],
+    "passage": "aligner les aides sociales versées aux étrangers sur la moyenne européenne"
+   },
+   "nationalite": {
+    "texte": "Garder le droit du sol (suspendu à Mayotte), mais nationalité jamais automatique",
+    "sources": [
+     "immigration-philippe"
+    ],
+    "passage": "Sans revenir sur le droit du sol"
+   }
+  },
+  "retailleau": {
+   "arrivees": {
+    "texte": "Quotas de visas et de titres de séjour fixés par la loi",
+    "sources": [
+     "immigration-retailleau-quotas"
+    ],
+    "passage": "Faire fixer par la loi des quotas de visas"
+   },
+   "asile": {
+    "texte": "Accélérer les procédures, transférer les demandes vers des pays tiers sûrs",
+    "sources": [
+     "immigration-retailleau-asile"
+    ],
+    "passage": "transférer les demandes vers les pays tiers sûrs"
+   },
+   "regul": {
+    "texte": "Régularisation seulement par décision du ministre de l’Intérieur, dans des cas exceptionnels",
+    "sources": [
+     "immigration-retailleau-regul"
+    ],
+    "passage": "faire de la régularisation une décision du seul ministre de l'Intérieur"
+   },
+   "expulsions": {
+    "texte": "Rétention jusqu’à 24 mois pour certains, moyens portés à environ 4 Md€ par an",
+    "sources": [
+     "immigration-retailleau-depart"
+    ],
+    "passage": "maintenir en rétention jusqu'à 24 mois les sortants de prison"
+   },
+   "aides": {
+    "texte": "Cinq ans d’attente pour certaines prestations, suppression de l’AME",
+    "sources": [
+     "immigration-retailleau-aides"
+    ],
+    "passage": "Instaurer un délai de carence de cinq ans pour les prestations non contributives"
+   },
+   "nationalite": {
+    "texte": "Supprimer le droit du sol, dix ans de vie en France pour devenir français",
+    "sources": [
+     "immigration-retailleau-sol"
+    ],
+    "passage": "Supprimer le droit du sol sous toutes ses formes"
+   }
+  },
+  "lisnard": {
+   "arrivees": {
+    "texte": "Diviser par huit les titres de séjour, quotas de main-d’œuvre qualifiée (programme du parti)",
+    "sources": [
+     "immigration-lisnard"
+    ],
+    "passage": "Diviser par huit la délivrance de titres de séjour"
+   },
+   "asile": {
+    "texte": "Traiter les demandes d’asile dans les consulats à l’étranger (programme du parti)",
+    "sources": [
+     "immigration-lisnard"
+    ],
+    "passage": "Traiter les demandes d’asiles au sein de nos consulats"
+   },
+   "regul": {
+    "texte": "Aucune régularisation après une entrée illégale (programme du parti)",
+    "sources": [
+     "immigration-lisnard-regul"
+    ],
+    "passage": "supprimer toute possibilité d’être régularisé"
+   },
+   "expulsions": {
+    "texte": "Rétention jusqu’à 24 mois, expulser les étrangers condamnés pour délits graves (programme du parti)",
+    "sources": [
+     "immigration-lisnard"
+    ],
+    "passage": "Expulser systématiquement les étrangers condamnés pour délits graves"
+   },
+   "aides": {
+    "texte": "Remplacer l’AME par une aide d’urgence, cinq ans de séjour pour certaines prestations (programme du parti)",
+    "sources": [
+     "immigration-lisnard"
+    ],
+    "passage": "Supprimer l’Aide Médicale d’État (AME) et la remplacer"
+   },
+   "nationalite": {
+    "texte": "Mettre fin à l’automaticité du droit du sol (programme du parti)",
+    "sources": [
+     "immigration-lisnard"
+    ],
+    "passage": "Mettre fin à l’automaticité du droit du sol"
+   }
+  },
+  "dupont-aignan": {
+   "arrivees": {
+    "texte": "Mettre fin à l’immigration illégale, réduire fortement les entrées légales, armée aux frontières",
+    "sources": [
+     "immigration-nda-discours"
+    ]
+   },
+   "asile": {
+    "texte": "Réserver l’asile aux personnes menacées individuellement, retour des réfugiés de guerre une fois la paix rétablie (projet du parti)",
+    "sources": [
+     "immigration-nda"
+    ],
+    "passage": "le droit d’asile n’est accordé qu’en cas de menace individuelle"
+   },
+   "regul": {
+    "texte": "Supprimer la régularisation des étrangers en situation irrégulière (projet du parti)",
+    "sources": [
+     "immigration-nda"
+    ],
+    "passage": "supprimer la régularisation pour les étrangers en situation irrégulière"
+   },
+   "expulsions": {
+    "texte": "Expulser à la sortie de prison tout étranger condamné à de la prison ferme (projet du parti)",
+    "sources": [
+     "immigration-nda"
+    ],
+    "passage": "Tout étranger condamné à une prison ferme sera expulsé dès sa sortie"
+   },
+   "aides": {
+    "texte": "Supprimer l’AME (soins d’urgence seulement) et les aides non contributives aux étrangers (projet du parti)",
+    "sources": [
+     "immigration-nda"
+    ],
+    "passage": "Supprimer les aides sociales non contributives pour les étrangers"
+   },
+   "nationalite": {
+    "texte": "Supprimer le droit du sol par référendum, dix ans de résidence pour devenir français (projet du parti)",
+    "sources": [
+     "immigration-nda"
+    ],
+    "passage": "Supprimer le droit du sol via un référendum"
+   }
+  },
+  "le-pen": {
+   "arrivees": {
+    "texte": "Mettre fin aux « 500 000 entrées légales par an »",
+    "sources": [
+     "immigration-lepen-tract"
+    ]
+   },
+   "asile": {
+    "texte": "Permettre que l’asile se demande uniquement hors de France (proposition de loi de 2024)",
+    "sources": [
+     "immigration-lepen-ppl14"
+    ]
+   },
+   "regul": {
+    "texte": "Interdire la régularisation, sauf décision exceptionnelle du gouvernement (proposition de loi de 2024)",
+    "sources": [
+     "immigration-lepen-ppl7"
+    ]
+   },
+   "expulsions": {
+    "texte": "Expulsion automatique et définitive des étrangers délinquants",
+    "sources": [
+     "immigration-lepen-orleans"
+    ],
+    "passage": "l’expulsion automatique et définitive"
+   },
+   "aides": {
+    "texte": "Prestations de solidarité réservées aux Français ou sous conditions (proposition de loi de 2024)",
+    "sources": [
+     "immigration-lepen-ppl8"
+    ]
+   },
+   "nationalite": {
+    "texte": "Abroger le droit du sol",
+    "sources": [
+     "immigration-lepen-sol"
+    ],
+    "passage": "Le programme prévoit l'abrogation du droit du sol"
+   }
+  },
+  "zemmour": {
+   "arrivees": {
+    "texte": "Arrêter l’immigration légale et illégale",
+    "sources": [
+     "immigration-zemmour"
+    ],
+    "passage": "Arrêter l’immigration légale et illégale"
+   },
+   "asile": {
+    "texte": "Éloigner aux frontières de l’UE ceux qui n’ont pas demandé l’asile dans une ambassade (programme des européennes de 2024)",
+    "sources": [
+     "immigration-zemmour-asile"
+    ]
+   },
+   "regul": null,
+   "expulsions": {
+    "texte": "Renvoyer les étrangers sans papiers, délinquants ou chômeurs de longue durée",
+    "sources": [
+     "immigration-zemmour"
+    ],
+    "passage": "Remigrer les étrangers en situation irrégulière, délinquants"
+   },
+   "aides": {
+    "texte": "Supprimer l’AME, réserver certaines aides et le logement social aux Français",
+    "sources": [
+     "immigration-zemmour"
+    ],
+    "passage": "Réserver les aides sociales non-contributives"
+   },
+   "nationalite": {
+    "texte": "Supprimer le droit du sol (déclaration de 2024)",
+    "sources": [
+     "immigration-zemmour-sol"
+    ],
+    "passage": "Il faut le supprimer dans toute la France"
+   }
+  }
+ },
+ "debat": [
+  {
+   "titre": "Régulariser les travailleurs sans papiers",
+   "pour": "Le système actuel d’autorisations de travail crée un risque d’exploitation. Un contrat de travail validé devrait suffire pour avoir un titre, selon la CNCDH, qui conseille l’État sur les droits humains, en 2024{{immigration-cncdh}}.",
+   "contre": "Rester longtemps en France sans papiers ne doit pas donner un droit à un titre, selon la commission des lois du Sénat{{immigration-senat-tension|ne saurait être récompensé par l'acquisition d'un droit}}."
+  },
+  {
+   "titre": "Fixer des quotas",
+   "pour": "Pour l’immigration de travail, la Cour des comptes a recommandé en 2020 des objectifs chiffrés chaque année et une sélection sur critères, comme au Canada{{immigration-ccomptes|un système de cibles quantitatives annuelles}}.",
+   "contre": "Des quotas seraient sans utilité réelle pour le travail, inefficaces contre l’immigration irrégulière et contraires à la Constitution pour les autres cas, selon la commission Mazeaud, en 2008{{immigration-mazeaud}}."
+  },
+  {
+   "titre": "Supprimer ou réduire l’aide médicale de l’État",
+   "pour": "Les dépenses de l’[[ame|AME]] ont atteint 1,465 Md€ en 2025, soit 21 % de plus que prévu{{immigration-senat-ame|soit 21 % de plus que les crédits votés}}. Une réforme est « absolument nécessaire », selon le rapporteur du Sénat{{immigration-senat-ame|à la fois possible et absolument nécessaire}}.",
+   "contre": "La réduire aux soins urgents pousserait à renoncer aux soins, ce qui dégraderait la santé des malades et chargerait davantage les hôpitaux, selon la mission Evin-Stefanini, en 2023{{immigration-ame-mission}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté l’allongement de la rétention ?",
+  "texte": [
+   "La [[retention|rétention]] maintient un étranger dans un lieu fermé, en attendant son départ forcé{{immigration-sp-cra|La rétention administrative permet de maintenir dans un lieu fermé}}. Le 16 juin 2026, l’Assemblée a adopté le texte définitif d’une loi qui l’allonge : **345 pour, 177 contre, 11 abstentions**{{immigration-scrutin|Synthèse du vote}}.",
+   "Pour certains étrangers condamnés, elle peut durer **180 jours, voire 210**{{immigration-cc|être portée à cent quatre-vingt jours voire, dans certains cas}}. Le Conseil constitutionnel a validé la loi avec une réserve{{immigration-dossier|Conforme avec réserve}}. Elle date du 27 juillet 2026{{immigration-dossier|Loi n°2026-667 du lundi 27 juillet 2026}}.",
+   "**Attention :** le vote portait sur toute la loi. Elle permet aussi au préfet d’imposer un examen psychiatrique pour prévenir le terrorisme{{immigration-cc|le préfet peut décider d'une injonction d'examen psychiatrique}}."
+  ],
+  "pour": 345,
+  "contre": 177,
+  "abst": 11,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    67,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    0,
+    12,
+    1
+   ],
+   [
+    "Écologiste et Social",
+    0,
+    35,
+    0
+   ],
+   [
+    "Socialistes",
+    0,
+    62,
+    0
+   ],
+   [
+    "LIOT",
+    12,
+    0,
+    9
+   ],
+   [
+    "Les Démocrates",
+    26,
+    0,
+    1
+   ],
+   [
+    "Ensemble pour la République",
+    86,
+    0,
+    0
+   ],
+   [
+    "Horizons",
+    33,
+    0,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    47,
+    0,
+    0
+   ],
+   [
+    "Union des droites",
+    17,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    117,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    7,
+    1,
+    0
+   ]
+  ],
+  "source": "immigration-scrutin"
+ },
+ "sources": {
+  "immigration-insee": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, « Immigration, intégration et discriminations »",
+   "date": "publié le 15 octobre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/8996938?sommaire=8996963"
+  },
+  "immigration-sp-natu": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Naturalisation française »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213"
+  },
+  "immigration-sp-ne": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Nationalité française d’un enfant né en France de parents étrangers »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F295"
+  },
+  "immigration-sp-ame": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Aide médicale de l’État (AME) »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079"
+  },
+  "immigration-sp-famille": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Regroupement familial »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166"
+  },
+  "immigration-sp-oqtf": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Obligation de quitter le territoire français (OQTF) »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18362"
+  },
+  "immigration-sp-cra": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Centre de rétention administrative (CRA) »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2780"
+  },
+  "immigration-pacte": {
+   "type": "officiel",
+   "court": "Commission européenne",
+   "nom": "Commission européenne, « Le Pacte Asile et migration entre en vigueur le 12 juin »",
+   "date": "publié le 11 juin 2026",
+   "url": "https://france.representation.ec.europa.eu/informations/le-pacte-asile-et-migration-entre-en-vigueur-le-12-juin-2026-06-11_fr"
+  },
+  "immigration-retour": {
+   "type": "officiel",
+   "court": "Commission européenne",
+   "nom": "Commission européenne, « Common European System for Returns » (en anglais)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/return-and-readmission-irregular-migrants/common-european-system-returns_en"
+  },
+  "immigration-senat-plf": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, commission des finances, « Projet de loi de finances pour 2027 : Immigration, asile et intégration »",
+   "date": "publié en novembre 2026",
+   "url": "https://www.senat.fr/rap/l26-156-316/l26-156-316_mono.html"
+  },
+  "immigration-senat-avis": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, commission des lois, « Projet de loi de finances pour 2027 : Immigration, asile et intégration »",
+   "date": "publié en novembre 2026",
+   "url": "https://www.senat.fr/rap/a26-162-2/a26-162-25.html"
+  },
+  "immigration-senat-ame": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, commission des finances, « Projet de loi de finances pour 2027 : Santé »",
+   "date": "publié en novembre 2026",
+   "url": "https://www.senat.fr/rap/l26-156-328/l26-156-328_mono.html"
+  },
+  "immigration-senat-tension": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, commission des lois, rapport sur l’emploi des étrangers dans les secteurs en tension",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/rap/l26-117/l26-1173.html"
+  },
+  "immigration-ame-mission": {
+   "type": "officiel",
+   "court": "Mission Evin-Stefanini",
+   "nom": "Claude Evin et Patrick Stefanini, « Rapport sur l’aide médicale de l’État », page 21",
+   "date": "décembre 2023",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/292122.pdf#page=21",
+   "preuve": "Le renoncement aux soins aurait pour triple impact une dégradation de l’état de la santé des personnes concernées"
+  },
+  "immigration-ccomptes": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’entrée, le séjour et le premier accueil des personnes étrangères »",
+   "date": "publié en mai 2020",
+   "url": "https://www.ccomptes.fr/fr/publications/lentree-le-sejour-et-le-premier-accueil-des-personnes-etrangeres"
+  },
+  "immigration-mazeaud": {
+   "type": "officiel",
+   "court": "Commission Mazeaud",
+   "nom": "Commission présidée par Pierre Mazeaud, « Pour une politique des migrations transparente, simple et solidaire », page 9 du fichier",
+   "date": "2008",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/084000446.pdf#page=9",
+   "preuve": "Une politique de contingents migratoires limitatifs serait sans utilité réelle en matière d’immigration de travail, inefficace contre l’immigration irrégulière"
+  },
+  "immigration-cncdh": {
+   "type": "officiel",
+   "court": "CNCDH",
+   "nom": "CNCDH, « Avis sur la loi pour contrôler l’immigration, améliorer l’intégration », page 10",
+   "date": "septembre 2024",
+   "url": "https://www.cncdh.fr/sites/default/files/2024-10/A%20-%202024%20-%207%20-%20CNCDH%20-%20Avis%20Loi%20Immigration,%20sept%202024.pdf#page=10",
+   "preuve": "La CNCDH insiste sur l’urgence d’une réforme de la procédure de régularisation des travailleurs sans papiers en France"
+  },
+  "immigration-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, « Analyse du scrutin n° 7405 »",
+   "date": "16 juin 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7405",
+   "preuve": "L'Assemblée nationale a adopté"
+  },
+  "immigration-cc": {
+   "type": "officiel",
+   "court": "Conseil constitutionnel",
+   "nom": "Conseil constitutionnel, décision n° 2026-906 DC",
+   "date": "23 juillet 2026",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026906DC.htm"
+  },
+  "immigration-dossier": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, dossier de la loi sur la rétention administrative",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/retention_admin_prevention_attentats_17e"
+  },
+  "immigration-arthaud": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de l’été 2026, page 16 du fichier",
+   "date": "juin 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=16",
+   "preuve": "Régularisation de tous les sans-papiers, liberté de circulation et d’installation pour chaque être humain"
+  },
+  "immigration-arthaud-edito": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial « Non à la guerre entre travailleurs ! »",
+   "date": "publié le 14 septembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/non-guerre-entre-travailleurs-197063.html"
+  },
+  "immigration-melenchon": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Un monde ordonné », chapitre 3",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3"
+  },
+  "immigration-melenchon-nat": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Mettre en sécurité sociale », chapitre 4",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4"
+  },
+  "immigration-melenchon-ame": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Mettre en sécurité sociale », chapitre 1",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1"
+  },
+  "immigration-roussel-pcf": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, déclaration de Fabien Roussel contre la loi immigration",
+   "date": "18 janvier 2024",
+   "url": "https://www.pcf.fr/loi_immigration"
+  },
+  "immigration-roussel-ps": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Immigration : Fabien Roussel propose la régularisation de tous les travailleurs sans papiers »",
+   "date": "publié le 2 février 2022",
+   "url": "https://www.publicsenat.fr/actualites/non-classe/immigration-fabien-roussel-propose-la-regularisation-de-tous-les-travailleurs-sans"
+  },
+  "immigration-tondelier": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 178",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=178",
+   "preuve": "Garantir les droits fondamentaux des personnes exilées"
+  },
+  "immigration-tondelier-2": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 179",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=179",
+   "preuve": "Créer des voies"
+  },
+  "immigration-glucksmann": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 82",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=82",
+   "preuve": "Faciliter les démarches de régularisation des travailleurs sans papiers"
+  },
+  "immigration-glucksmann-vote": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 47",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=47",
+   "preuve": "Ouvrir le droit de vote à 16 ans et pour les étrangers extra-communautaires aux élections locales"
+  },
+  "immigration-lassalle": {
+   "type": "candidat",
+   "court": "Résistons",
+   "nom": "Résistons, projet de Jean Lassalle",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "immigration-polony": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, projet pour les Outre-mer",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "immigration-villepin": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, programme, chapitre 6",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+  },
+  "immigration-attal-quotas": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Définir des quotas migratoires révisés tous les deux ans »",
+   "date": "6 septembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises"
+  },
+  "immigration-attal-schengen": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Aucune régularisation massive décidée seul dans l’espace Schengen »",
+   "date": "25 août 2026",
+   "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul"
+  },
+  "immigration-attal-ame": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Gabriel Attal face à la loi immigration »",
+   "date": "janvier 2024",
+   "url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-face-a-la-loi-immigration-il-va-entrer-immediatement-dans-le-dur"
+  },
+  "immigration-philippe": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme, « Immigration »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/immigration"
+  },
+  "immigration-retailleau-quotas": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Faire fixer par la loi des quotas migratoires »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires"
+  },
+  "immigration-retailleau-asile": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Mettre fin au dévoiement du droit d’asile »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les"
+  },
+  "immigration-retailleau-regul": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Interdire les régularisations automatiques »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques"
+  },
+  "immigration-retailleau-depart": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Faire du départ forcé et immédiat la règle »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle"
+  },
+  "immigration-retailleau-aides": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Réduire les aides sociales accessibles aux étrangers »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers"
+  },
+  "immigration-retailleau-sol": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Supprimer le droit du sol »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol"
+  },
+  "immigration-lisnard": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, programme, « Immigration »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/"
+  },
+  "immigration-lisnard-regul": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, programme, « Réussir une nouvelle ambition française »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+  },
+  "immigration-nda": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, « Immigration et assimilation »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+  },
+  "immigration-nda-discours": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Nicolas Dupont-Aignan, livret du discours, page 8 du fichier",
+   "date": "juin 2026",
+   "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/06/livret-discours-dupont-aignan.pdf#page=8",
+   "preuve": "mettre fin à l’immigration illégale et réduire drastiquement les entrées légales"
+  },
+  "immigration-lepen-tract": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, tract « Défendons la République », page 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger#page=2",
+   "preuve": "Fin des 500 000 entrées légales par an et lutte contre la clandestinité"
+  },
+  "immigration-lepen-orleans": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, discours d’Orléans",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  "immigration-lepen-sol": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, « La France au grand large, une vision pour l’Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+  },
+  "immigration-lepen-ppl7": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, proposition de loi constitutionnelle n° 2120 de Marine Le Pen, page 7",
+   "date": "25 janvier 2024",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf#page=7",
+   "preuve": "la régularisation d’un étranger en situation illégale sera en principe interdite"
+  },
+  "immigration-lepen-ppl8": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, proposition de loi constitutionnelle n° 2120 de Marine Le Pen, page 8",
+   "date": "25 janvier 2024",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf#page=8",
+   "preuve": "être réservées aux nationaux ou soumises à des conditions fixées par loi"
+  },
+  "immigration-lepen-ppl14": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, proposition de loi constitutionnelle n° 2120 de Marine Le Pen, page 14",
+   "date": "25 janvier 2024",
+   "url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf#page=14",
+   "preuve": "La loi fixe les conditions de présentation des demandes d’asile. Elle peut prévoir qu’elles doivent être déposées exclusivement en dehors du territoire national"
+  },
+  "immigration-zemmour": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Éric Zemmour, « Nos priorités pour les Français »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "immigration-zemmour-asile": {
+   "type": "candidat",
+   "court": "Reconquête",
+   "nom": "Reconquête, programme des élections européennes de 2024, page 6 du fichier",
+   "date": "2024",
+   "url": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf#page=6",
+   "preuve": "des migrants qui n’ont pas demandé l’asile dans une ambassade"
+  },
+  "immigration-zemmour-sol": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Fin du droit du sol à Mayotte : \"Il faut le supprimer dans toute la France\", estime Éric Zemmour »",
+   "date": "publié le 12 février 2024",
+   "url": "https://www.franceinfo.fr/france/mayotte/fin-du-droit-du-sol-a-mayotte-il-faut-le-supprimer-dans-toute-la-france-estime-eric-zemmour-president-de-reconquete_6360988.html"
+  }
+ },
+ "glossaire": {
+  "immigre": {
+   "titre": "Immigré",
+   "texte": [
+    {
+     "texte": "Personne née étrangère, à l’étranger, et qui vit en France. Elle reste immigrée même si elle devient française.",
+     "sources": [
+      "immigration-insee"
+     ],
+     "passage": "une personne née étrangère à l’étranger et résidant en France"
+    }
+   ]
+  },
+  "asile": {
+   "titre": "Asile",
+   "texte": [
+    {
+     "texte": "Protection accordée par un pays à un étranger : statut de réfugié ou « protection subsidiaire ».",
+     "sources": [
+      "immigration-insee"
+     ],
+     "passage": "le statut de réfugié, la protection subsidiaire ou le statut d’apatride"
+    }
+   ]
+  },
+  "regularisation": {
+   "titre": "Régularisation",
+   "texte": [
+    {
+     "texte": "Donner un titre de séjour à un étranger entré ou resté en France sans en avoir le droit. C’est le préfet qui décide, au cas par cas.",
+     "sources": [
+      "immigration-senat-tension"
+     ],
+     "passage": "le préfet peut prononcer la régularisation d'un étranger"
+    }
+   ]
+  },
+  "oqtf": {
+   "titre": "OQTF",
+   "texte": [
+    {
+     "texte": "Obligation de quitter le territoire français. Décision du préfet, par exemple après un refus de titre de séjour. La personne a en général 30 jours pour partir et peut faire un recours.",
+     "sources": [
+      "immigration-sp-oqtf"
+     ],
+     "passage": "en cas de refus de délivrance de titre de séjour"
+    }
+   ]
+  },
+  "retention": {
+   "titre": "Rétention",
+   "texte": [
+    {
+     "texte": "Maintien d’un étranger dans un lieu fermé, en attendant son départ forcé.",
+     "sources": [
+      "immigration-sp-cra"
+     ],
+     "passage": "La rétention administrative permet de maintenir dans un lieu fermé"
+    }
+   ]
+  },
+  "ame": {
+   "titre": "Aide médicale de l’État (AME)",
+   "texte": [
+    {
+     "texte": "Elle paie les soins des étrangers sans papiers qui vivent en France depuis plus de 3 mois et ont peu de ressources.",
+     "sources": [
+      "immigration-sp-ame"
+     ],
+     "passage": "Vous devez résider en France depuis plus de 3 mois"
+    }
+   ]
+  },
+  "droit-du-sol": {
+   "titre": "Droit du sol",
+   "texte": [
+    {
+     "texte": "Règle qui permet à un enfant né en France de parents étrangers de devenir français, s’il y vit, au plus tard à 18 ans.",
+     "sources": [
+      "immigration-sp-ne"
+     ],
+     "passage": "vous obtenez la nationalité française à l'âge de 18 ans"
+    }
+   ]
+  }
+ }
+}

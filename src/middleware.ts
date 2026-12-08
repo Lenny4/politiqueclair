@@ -1,10 +1,10 @@
 import { defineMiddleware } from 'astro:middleware';
 import { ajouterLiens } from './logos';
-import sources from './data/sources.json';
+import { sources } from './contenu';
 
 // Espaces insécables du français : « % ? ! : ; » € » ne passent jamais seuls à la ligne. Seulement dans le texte, pas dans les balises ni les scripts.
 const espaces = (html: string) => html.replace(/<!--[\s\S]*?-->|<(script|style)\b[\s\S]*?<\/\1>|<[a-zA-Z/!](?:"[^"]*"|'[^']*'|[^>"'])*>|[^<]+/g, m => m[0] === '<' ? m
-  : m.replace(/« /g, '«\u00a0').replace(/ (?=[»%?!:;€])/g, '\u00a0').replace(/(\d) (?=(Md€|M€|ans?\b))/g, '$1\u00a0'));
+  : m.replace(/« /g, '«\u00a0').replace(/ (?=[»%?!:;€])/g, '\u00a0').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (?=(Md€|millions?\b|milliards?\b|M€|ans?\b))/g, '$1\u00a0'));
 
 // Numérote les appels de source dans l'ordre de la page et écrit la liste des références.
 export const onRequest = defineMiddleware(async (_, next) => {

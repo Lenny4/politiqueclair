@@ -3,11 +3,15 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'node-html-parser';
 
-const S = JSON.parse(readFileSync('src/data/sources.json', 'utf8'));
+const lire = f => JSON.parse(readFileSync(f, 'utf8'));
+const sujets = readdirSync('src/data/sujets').filter(f => f.endsWith('.json')).map(f => lire(`src/data/sujets/${f}`));
+const S = Object.assign({}, ...sujets.map(s => s.sources), lire('src/data/sources.json'));
 const parUrl = Object.fromEntries(Object.values(S).map(s => [s.url, s]));
 // Domaines autorisés. En ajouter un est une décision éditoriale : vérifier d'abord qui tient le site.
 const DOMAINES = {
-  officiel: ['cor-retraites.fr', 'ccomptes.fr', 'vie-publique.fr', 'service-public.gouv.fr', 'lassuranceretraite.fr', 'assemblee-nationale.fr', 'senat.fr', 'insee.fr', 'conseil-constitutionnel.fr', 'legifrance.gouv.fr', 'commission-des-sondages.fr'],
+  officiel: ['cor-retraites.fr', 'ccomptes.fr', 'vie-publique.fr', 'service-public.gouv.fr', 'lassuranceretraite.fr', 'assemblee-nationale.fr', 'senat.fr', 'insee.fr', 'conseil-constitutionnel.fr', 'legifrance.gouv.fr', 'commission-des-sondages.fr',
+    // gouv.fr est réservé à l'État ; les autres sont des institutions ou des établissements publics.
+    'gouv.fr', 'europa.eu', 'nato.int', 'elysee.fr', 'banque-france.fr', 'ameli.fr', 'caf.fr', 'has-sante.fr', 'ined.fr', 'cnsa.fr', 'hcfp.fr', 'defenseurdesdroits.fr', 'cncdh.fr', 'francetravail.org', 'unedic.org', 'hautconseilclimat.fr', 'rte-france.com', 'cre.fr', 'ademe.fr', 'anses.fr', 'franceagrimer.fr', 'arcom.fr', 'arcep.fr', 'autorite-transports.fr', 'conseil-etat.fr', 'lecese.fr', 'banquedesterritoires.fr', 'anah.gouv.fr', 'urssaf.fr'],
   candidat: ['attalpresident.fr', 'edouardphilippe.fr', 'melenchon2027.fr', 'fabienroussel2027.fr', 'place-publique.eu', 'dupontaignan.fr', 'nathalie-arthaud.info', 'avecretailleau.fr', 'glucks2027.fr', 'lisnard2027.fr', 'marinelepen.com', 'ericzemmour.fr', 'parti-socialiste.fr', 'mouvementdemocrate.fr', 'udr.fr', 'alliancecentriste.fr', 'federation-rps.org', 'lutte-ouvriere.org', 'lesecologistes.fr', 'parti-renaissance.fr', 'debout-la-france.fr', 'rassemblementnational.fr', 'lafranceinsoumise.fr', 'horizonsleparti.fr', 'republicains.fr', 'pcf.fr', 'parti-reconquete.fr', 'unenouvelleenergie.fr', 'lafrancehumaniste.fr', 'npolony.fr', 'riner2027.fr', 'resistons-france.fr'],
   media: ['lcp.fr', 'publicsenat.fr', 'franceinfo.fr', 'europe1.fr'],
 };
@@ -24,6 +28,12 @@ for (const [id, s] of Object.entries(S)) {
 for (const c of JSON.parse(readFileSync('src/data/candidats.json', 'utf8'))) for (const url of [c.programme?.url, c.site].filter(Boolean)) {
   const hote = new URL(url).hostname;
   if (!DOMAINES.candidat.some(d => hote === d || hote.endsWith('.' + d))) erreurs.push(`fiche de ${c.nom} : ${hote} n'est pas autorisé`);
+}
+// Égalité : chaque sujet a les 16 candidats et les mêmes rubriques pour tous.
+const ids = lire('src/data/candidats.json').map(c => images.candidats[c.nom].fichier.match(/([^/]+)\.\w+$/)[1]);
+for (const s of sujets) for (const id of ids) {
+  if (Object.keys(s.candidats).length !== ids.length || !s.candidats[id]) { erreurs.push(`${s.id} : candidat absent ou en trop (${id})`); continue; }
+  if (Object.keys(s.candidats[id]).sort().join() !== s.rubriques.map(r => r[0]).sort().join()) erreurs.push(`${s.id} : rubriques différentes pour ${id}`);
 }
 const exempte = e => { for (let x = e; x; x = x.parentNode) if (x.getAttribute?.('data-sans-source')) return true; return false; };
 

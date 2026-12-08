@@ -3,18 +3,18 @@ import Base from '../layouts/Base.astro';
 import Ref from '../components/Ref.astro';
 import Credit from '../components/Credit.astro';
 import retraites from '../data/retraites.json';
+import { menu } from '../contenu';
 import images from '../data/images.json';
 import { idCandidat } from '../logos';
 // Déjà rangés de la gauche vers la droite.
 const candidats = retraites.candidats.map(c => ({ nom: c.nom, photo: (images.candidats as any)[c.nom] }));
-const AVENIR = ['Logement', 'Santé', 'Immigration', 'Énergie', 'Pouvoir d’achat'];
 ---
 <Base titre="PolitiqueClair : comprendre la présidentielle 2027" description="Les grands sujets de la présidentielle 2027 expliqués en cinq minutes, sources à l’appui.">
   <div class="intro accueil">
     <div data-sans-source="présentation du site">
       <h1>Comprendre avant de voter</h1>
       <p class="chapo">Les sujets de la présidentielle 2027 expliqués en cinq minutes. Chaque information a sa source : cliquez sur les numéros entre crochets.</p>
-      <div class="actions"><a class="bouton" href="/sujets/retraites/">Comprendre les retraites</a><button type="button" class="bouton second mon-depute">Trouver mon député</button></div>
+      <div class="actions"><a class="bouton" href="#sujets">Choisir un sujet</a><button type="button" class="bouton second mon-depute">Trouver mon député</button></div>
     </div>
     <div class="dates">
       <h2>Dates à retenir</h2>
@@ -25,11 +25,10 @@ const AVENIR = ['Logement', 'Santé', 'Immigration', 'Énergie', 'Pouvoir d’ac
       </dl>
     </div>
   </div>
-  <section data-sans-source="navigation">
+  <section id="sujets" data-sans-source="navigation">
     <h2>Les sujets</h2>
     <div class="sujets">
-      <a class="sujet" href="/sujets/retraites/"><strong>Retraites</strong><span>À quel âge partir, et qui paie ?</span><span class="suite">Lire en 5 minutes</span></a>
-      <div class="sujet bientot"><strong>À venir</strong><ul>{AVENIR.map(s => <li>{s}</li>)}</ul></div>
+      {menu.map(s => <a class="sujet" href={`/sujets/${s.id}/`}><strong>{s.titre}</strong><span>{s.question}</span></a>)}
     </div>
   </section>
   <section data-sans-source="navigation">

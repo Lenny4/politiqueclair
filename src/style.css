@@ -125,3 +125,6 @@ dialog h2{font-size:1.6rem}
   .onglets label{padding-inline:.75rem;font-size:.95rem}.liste .carte{grid-template-columns:minmax(0,1fr)}.liste dl{grid-area:auto;padding-left:4.5rem}
   table{min-width:0}.barre{display:none}th,td{padding:.5rem .3rem}th .logo-mini{display:block;margin:0 0 .2rem;object-position:left}
 }
+.liens-sujets{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;list-style:none;margin:.5rem 0 1rem;padding:0}
+/* Dix-huit sujets sur l'accueil : cartes compactes. */
+.sujets{grid-template-columns:repeat(auto-fill,minmax(min(16rem,100%),1fr))}.sujet{padding:1rem 1.25rem}.sujet strong{font-size:1.3rem;line-height:1.2}

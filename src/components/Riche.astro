@@ -1,0 +1,9 @@
+---
+// Texte des fichiers de sujets : **gras**, [[terme|mot expliqué]], {{source}} ou {{source|passage exact}}.
+import Ref from './Ref.astro';
+import Terme from './Terme.astro';
+const { t } = Astro.props;
+const morceaux: string[] = t.split(/(\*\*.+?\*\*|\[\[.+?\]\]|\{\{.+?\}\})/).filter(Boolean);
+const deux = (m: string) => { const x = m.slice(2, -2), k = x.indexOf('|'); return k < 0 ? [x] : [x.slice(0, k), x.slice(k + 1)]; };
+---
+{morceaux.map(m => m.startsWith('**') ? <strong><Astro.self t={m.slice(2, -2)} /></strong> : m.startsWith('[[') ? <Terme id={deux(m)[0]}>{deux(m)[1]}</Terme> : m.startsWith('{{') ? <Ref s={deux(m)[0]} passage={deux(m)[1]} /> : m)}

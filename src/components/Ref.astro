@@ -1,7 +1,7 @@
 ---
 // Appel de source : ouvre directement la source. Le numéro et la liste des références sont ajoutés par src/middleware.ts.
 // `passage` : phrase recopiée à l'identique de la page source ; le navigateur s'y rend et la surligne. Pour un PDF, mettre #page=N dans l'adresse.
-import sources from '../data/sources.json';
+import { sources } from '../contenu';
 const { s, passage } = Astro.props;
 const ids: string[] = [s].flat().filter(Boolean);
 if (!ids.length) throw new Error(`Information sans source sur ${Astro.url.pathname}`);

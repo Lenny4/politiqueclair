@@ -1,25 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Ref from '../../components/Ref.astro';
+import Comparateur from '../../components/Comparateur.astro';
 import Terme from '../../components/Terme.astro';
-import Info from '../../components/Info.astro';
 import d from '../../data/retraites.json';
-import S from '../../data/sources.json';
-import images from '../../data/images.json';
-import Credit from '../../components/Credit.astro';
-import { idCandidat, idParti } from '../../logos';
-// Médias cités dans une carte, à nommer dans le texte (règle des sources).
 // Les mêmes rubriques pour tous : une information ajoutée pour un candidat l'est pour les autres, ou vaut « Non trouvé ».
 const rubriques: [cle: string, nom: string, terme?: string][] = [
   ['age', 'Âge de départ', 'age-legal'], ['duree', 'Durée de cotisation', 'trimestre'], ['capi', 'Capitalisation', 'capitalisation'], ['reforme', 'Réforme de 2023'],
   ['penible', 'Pénibilité et carrières longues'], ['pensions', 'Montant des pensions'], ['finance', 'Financement'],
 ];
-const infos = c => rubriques.map(([cle]) => c[cle]);
-const mediasDe = liste => [...new Set(liste.filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
-const medias = c => mediasDe(infos(c));
-const toutMedia = c => infos(c).filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
-// Un candidat sans parti n'a ni logo, ni fiche de parti.
-const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]]` });
 ---
 <Base titre="Retraites : comprendre en 5 minutes | PolitiqueClair" description="Âge de départ, déficit, propositions des candidats à la présidentielle 2027 : l’essentiel sur les retraites, avec les sources.">
   <div class="intro">
@@ -62,33 +51,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
 
   <section id="candidats">
     <h2>Ce que proposent les candidats</h2>
-    <p data-sans-source="consigne">Choisissez une question pour comparer les réponses. Cliquez sur un nom ou une photo pour voir la fiche. Pour partager votre comparaison, copiez l’adresse de la page. Les candidats sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
-    <div id="comparateur" hidden>
-      <fieldset class="onglets"><legend>Question à comparer</legend>
-        {rubriques.map(([cle, nom], k) => <label><input type="radio" name="rubrique" value={cle} checked={k === 0} autocomplete="off" />{nom}</label>)}
-        <label><input type="radio" name="rubrique" value="" autocomplete="off" />Toutes les questions</label>
-      </fieldset>
-      <details class="choix"><summary>Choisir les candidats <span id="compte" role="status"></span></summary>
-        <div class="puces" id="puces"></div>
-        <button type="button" class="bouton second" id="tous" hidden>Afficher tous les candidats</button>
-      </details>
-      {rubriques.map(([cle, nom, terme]) => <h3 class="question" data-r={cle} hidden>{terme ? <Terme id={terme}>{nom}</Terme> : nom}</h3>)}
-    </div>
-    <div class="cartes" id="cartes">
-      {d.candidats.map(c => (
-        <article class="carte" id={`carte-${idCandidat(c.nom)}`} data-nom={c.nom} data-candidat={idCandidat(c.nom)}>
-          <div class="identite">
-            <button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche"><img class="portrait" src={images.candidats[c.nom].fichier} alt={`Fiche de ${c.nom}`} width="96" height="112" /></button>
-            <div><h3><button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche">{c.nom}</button></h3><p class="meta" data-selon="LCP"><Info i={avecTerme(c.parti)} /></p>{images.partis[c.parti.texte] && <img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} />}</div>
-          </div>
-          <dl>
-            {rubriques.map(([cle, nom, terme]) => <div data-r={cle}><dt>{terme ? <Terme id={terme}>{nom}</Terme> : nom}</dt><dd class={cle}><Info i={c[cle]} />{mediasDe([c[cle]]).length > 0 && !mediasDe([c[cle]]).every(m => c[cle].texte.includes(m)) && <span class="selon">Selon {mediasDe([c[cle]]).join(' et ')}</span>}</dd></div>)}
-          </dl>
-          {medias(c).length > 0 && <p class="src" data-sans-source="attribution">Positions {toutMedia(c) ? '' : 'en partie '}rapportées par {medias(c).join(" et ")}.</p>}
-          <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={images.candidats[c.nom]} /> {images.partis[c.parti.texte] && <Credit type="Logo" i={images.partis[c.parti.texte]} />}</p>
-        </article>
-      ))}
-    </div>
+    <Comparateur rubriques={rubriques} candidats={d.candidats} />
     <p><strong><Terme id="repartition">Répartition</Terme> :</strong> les cotisations des actifs paient directement les pensions des retraités<Ref s="corCapi3" />. <strong><Terme id="capitalisation">Capitalisation</Terme> :</strong> les cotisations sont épargnées et investies sur les marchés financiers<Ref s="corCapi4" />.</p>
   </section>
 
@@ -135,77 +98,4 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
   };
   sel.addEventListener('change', majAge); majAge();
 
-  // Comparateur : une question à la fois pour tous les candidats, ou les cartes complètes. Sans JavaScript, les cartes complètes.
-  const boite = document.querySelector<HTMLElement>('#cartes')!;
-  const comparateur = document.querySelector<HTMLElement>('#comparateur')!;
-  const puces = document.querySelector<HTMLElement>('#puces')!, compte = document.querySelector('#compte')!, tous = document.querySelector<HTMLElement>('#tous')!;
-  const cartes = [...boite.querySelectorAll<HTMLElement>('.carte')];
-  const radios = [...comparateur.querySelectorAll<HTMLInputElement>('[name=rubrique]')];
-  const choix = new Set<string>();
-  const filtrer = () => {
-    cartes.forEach(c => c.hidden = choix.size > 0 && !choix.has(c.dataset.nom!));
-    compte.textContent = choix.size ? `(${choix.size} sur ${cartes.length})` : '(tous affichés)';
-    tous.hidden = !choix.size;
-  };
-  const poser = (r: string) => {
-    radios.forEach(x => x.checked = x.value === r);
-    boite.classList.toggle('liste', !!r);
-    document.querySelectorAll<HTMLElement>('.question').forEach(q => q.hidden = q.dataset.r !== r);
-    boite.querySelectorAll<HTMLElement>('[data-r]').forEach(x => x.classList.toggle('actif', x.dataset.r === r));
-  };
-  const toutDecocher = () => { choix.clear(); puces.querySelectorAll('input').forEach(i => i.checked = false); filtrer(); };
-  radios.forEach(x => x.addEventListener('change', () => { poser(x.value); noter(); }));
-  tous.addEventListener('click', () => { toutDecocher(); noter(); puces.querySelector('input')!.focus(); });
-  for (const c of cartes) {
-    const nom = c.dataset.nom!;
-    const puce = document.createElement('label'), case_ = document.createElement('input');
-    const photo = c.querySelector<HTMLImageElement>('.portrait')!.cloneNode() as HTMLImageElement;
-    photo.alt = ''; photo.width = photo.height = 32;
-    case_.type = 'checkbox'; case_.autocomplete = 'off';
-    case_.onchange = () => { case_.checked ? choix.add(nom) : choix.delete(nom); filtrer(); noter(); };
-    puce.className = 'puce'; puce.append(case_, photo, nom);
-    puces.append(puce);
-  }
-  // La comparaison est dans l'adresse, pour pouvoir la partager : ?question=finance&candidats=a,b
-  const noter = () => {
-    const u = new URL(location.href), r = radios.find(x => x.checked)!.value || 'toutes';
-    u.hash = 'candidats';
-    r === 'age' ? u.searchParams.delete('question') : u.searchParams.set('question', r);
-    // Toujours dans l'ordre de la page, de la gauche vers la droite.
-    const ids = cartes.filter(c => choix.has(c.dataset.nom!)).map(c => c.dataset.candidat);
-    ids.length ? u.searchParams.set('candidats', ids.join(',')) : u.searchParams.delete('candidats');
-    history.replaceState(null, '', u.href.replaceAll('%2C', ','));
-  };
-  const params = new URLSearchParams(location.search), q = params.get('question') ?? 'age', demandes = (params.get('candidats') ?? '').split(',');
-  cartes.forEach((c, k) => { if (demandes.includes(c.dataset.candidat!)) { choix.add(c.dataset.nom!); puces.querySelectorAll('input')[k].checked = true; } });
-  poser(q === 'toutes' ? '' : radios.some(x => x.value && x.value === q) ? q : 'age'); filtrer();
-  comparateur.hidden = false;
-  // Un lien vers une carte (« Ses propositions ») ou vers un appel de source dans une carte : la montrer en entier.
-  const reveler = (hash: string) => {
-    const cible = /^#(carte|appel)-/.test(hash) && document.getElementById(hash.slice(1));
-    if (!cible || !cible.closest('#cartes')) return false;
-    poser(''); toutDecocher();
-    return cible;
-  };
-  document.addEventListener('click', e => {
-    const a = (e.target as Element).closest<HTMLAnchorElement>('a[href*="#"]');
-    if (a && a.pathname === location.pathname && a.origin === location.origin) reveler(a.hash);
-  });
-  const arrivee = reveler(location.hash);
-  if (arrivee) arrivee.scrollIntoView();
-
-  // Sommaire : la partie en cours de lecture.
-  const liens = [...document.querySelectorAll<HTMLAnchorElement>('.sommaire a')];
-  const barre = document.querySelector<HTMLElement>('.sommaire')!;
-  const parties = liens.map(a => document.querySelector<HTMLElement>(a.hash)!);
-  let courant = -2;
-  const situer = () => {
-    const fin = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
-    const k = fin ? liens.length - 1 : parties.findLastIndex(p => p.getBoundingClientRect().top < 140);
-    if (k === courant) return;
-    courant = k;
-    liens.forEach((a, i) => i === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-    if (k >= 0) barre.scrollTo({ left: liens[k].offsetLeft - barre.clientWidth / 3 });
-  };
-  addEventListener('scroll', situer, { passive: true }); situer();
 </script>

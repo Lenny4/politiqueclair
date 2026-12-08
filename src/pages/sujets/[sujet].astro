@@ -1,0 +1,52 @@
+---
+// Page d'un sujet, entièrement décrite par src/data/sujets/<id>.json.
+import Base from '../../layouts/Base.astro';
+import Ref from '../../components/Ref.astro';
+import Riche from '../../components/Riche.astro';
+import Comparateur from '../../components/Comparateur.astro';
+import retraites from '../../data/retraites.json';
+import { sujets } from '../../contenu';
+import { idCandidat } from '../../logos';
+export const getStaticPaths = () => sujets.map(d => ({ params: { sujet: d.id }, props: { d } }));
+const { d } = Astro.props;
+// L'ordre et le parti des candidats sont ceux de la page retraites.
+const candidats = retraites.candidats.map(c => ({ nom: c.nom, parti: c.parti, ...d.candidats[idCandidat(c.nom)] }));
+const v = d.vote;
+---
+<Base titre={`${d.titre} : comprendre en 5 minutes | PolitiqueClair`} description={d.description}>
+  <div class="intro">
+    <h1>{d.titre} : {d.question[0].toLowerCase() + d.question.slice(1)}</h1>
+    <p class="meta" data-sans-source="date de la fiche">Mis à jour le {d.maj}. Lecture : 5 minutes.</p>
+    <div class="essentiel"><h2>L’essentiel</h2><ul>{d.essentiel.map(t => <li><Riche t={t} /></li>)}</ul></div>
+  </div>
+  <nav class="sommaire" aria-label="Dans cette page">{d.vous && <a href="#vous">Et pour vous ?</a>}<a href="#chiffres">Les chiffres</a><a href="#candidats">Les candidats</a><a href="#debat">Le débat</a>{v && <a href="#vote">Le vote</a>}<a href="#references">Les sources</a></nav>
+
+  {d.vous && <section id="vous"><h2>Et pour vous ?</h2><ul>{d.vous.map(t => <li><Riche t={t} /></li>)}</ul></section>}
+
+  <section id="chiffres">
+    <h2>Les chiffres</h2>
+    <dl class="chiffres">{d.chiffres.map(c => <div><dt>{c.valeur}</dt><dd><Riche t={c.texte} /></dd></div>)}</dl>
+    {(d.explication ?? []).map(t => <p><Riche t={t} /></p>)}
+  </section>
+
+  <section id="candidats">
+    <h2>Ce que proposent les candidats</h2>
+    <Comparateur rubriques={d.rubriques} candidats={candidats} />
+  </section>
+
+  <section id="debat">
+    <h2>Le débat</h2>
+    <div class="debats">{d.debat.map(x => <div class="debat"><h3>{x.titre}</h3><div><p><strong>Pour.</strong> <Riche t={x.pour} /></p><p><strong>Contre.</strong> <Riche t={x.contre} /></p></div></div>)}</div>
+  </section>
+
+  {v && <section id="vote">
+    <h2>{v.titre}</h2>
+    {v.texte.map(t => <p><Riche t={t} /></p>)}
+    <div class="total" aria-hidden="true"><span class="pour" style={`flex:${v.pour}`}>{v.pour} pour</span><span class="contre" style={`flex:${v.contre}`}>{v.contre} contre</span>{v.abst > 0 && <span class="abst" style={`flex:${v.abst}`}>{v.abst} abst.</span>}</div>
+    <p class="meta" data-sans-source="légende">Groupes rangés de la gauche vers la droite. <span class="barre">&nbsp; <span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</span></p>
+    <div class="defile" tabindex="0" role="region" aria-label="Votes par groupe"><table>
+      <thead><tr><th scope="col">Groupe</th><th scope="col">Pour</th><th scope="col">Contre</th><th scope="col">Abst.</th><td class="barre"></td></tr></thead>
+      <tbody>{v.groupes.map(([g, p, c, a]) => <tr><th scope="row">{g}<Ref s={v.source} /></th><td>{p}</td><td>{c}</td><td>{a}</td><td class="barre" aria-hidden="true"><div class="piste"><i class="pour" style={`flex:${p}`}></i><i class="contre" style={`flex:${c}`}></i><i class="abst" style={`flex:${a}`}></i></div></td></tr>)}</tbody>
+    </table></div>
+  </section>}
+</Base>

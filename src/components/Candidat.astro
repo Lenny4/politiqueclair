@@ -6,6 +6,7 @@ import Terme from './Terme.astro';
 import Credit from './Credit.astro';
 import candidats from '../data/candidats.json';
 import retraites from '../data/retraites.json';
+import { menu } from '../contenu';
 import images from '../data/images.json';
 import { idCandidat, idParti } from '../logos';
 const fiches = (candidats as any[]).map(c => {
@@ -32,8 +33,9 @@ const fiches = (candidats as any[]).map(c => {
       <div class="actions">
         {c.programme && <a class="bouton" href={c.programme.url} target="_blank" rel="noopener">{c.programme.texte}</a>}
         {c.site && <a class="bouton second" href={c.site} target="_blank" rel="noopener">Son site de campagne</a>}
-        <a class="bouton second" href={`/sujets/retraites/#carte-${c.id}`}>Ses propositions sur les retraites</a>
       </div>
+      <h3>Ses propositions par sujet</h3>
+      <ul class="liens-sujets" data-sans-source="navigation">{menu.map(s => <li><a href={`/sujets/${s.id}/#carte-${c.id}`}>{s.titre}</a></li>)}</ul>
       <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={c.photo} /> {c.logo && <Credit type="Logo" i={c.logo} />}</p>
     </article>
   ))}

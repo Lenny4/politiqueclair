@@ -1,0 +1,1464 @@
+{
+ "id": "pouvoir-achat",
+ "titre": "Pouvoir d’achat",
+ "question": "Salaires, prix, TVA : que changer ?",
+ "description": "Smic, salaire net, TVA, prix, carburant et aides : les chiffres officiels et les propositions des candidats à la présidentielle de 2027.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "Les prix augmentent à nouveau : **+2,9 % en un an** en novembre 2026, selon une première estimation{{pouvoir-achat-inflation|les prix à la consommation augmenteraient de 2,9 %}}.",
+  "Le [[smic|Smic]] a augmenté de 1,6 % le 1er décembre. Il est de **1 501,94 € net** par mois{{pouvoir-achat-smic|Smic mensuel net : 1 501,94 €}}.",
+  "**Sur les salaires**, certains candidats veulent augmenter le Smic, parfois jusqu’à 2 200 € net{{pouvoir-achat-lo078|il faut porter le Smic net à ce niveau-là}}. D’autres préfèrent baisser les cotisations{{pouvoir-achat-ret1|Baisser les cotisations de 30 milliards d'euros par an}} ou supprimer la [[csg|CSG]]{{pouvoir-achat-zem|10 % de hausse de revenus pour tous les actifs}}.",
+  "**Sur les prix**, certains veulent les bloquer{{pouvoir-achat-mel|Bloquer et encadrer les prix des produits de première nécessité}}, d’autres cibler les aides{{pouvoir-achat-att3|aux travailleurs concernés plutôt que par des baisses de taxes générales}} ou baisser la TVA{{pouvoir-achat-nda1|TVA à zéro sur une liste de 50 produits de première nécessité}}."
+ ],
+ "vous": [
+  "**Vous travaillez avec un petit salaire ?** Vous avez peut-être droit à la prime d’activité. Un simulateur permet de le vérifier{{pouvoir-achat-activite|Un simulateur vous permet d'estimer vos droits}}.",
+  "**Vous roulez beaucoup pour votre travail ?** Une aide de 100 € existe, sous conditions de revenus et de distance{{pouvoir-achat-rouleurs|l’aide passe à 100 € pour la période d’octobre à décembre}}. Il faut la demander avant la fin du 31 décembre 2026{{pouvoir-achat-rouleurs|Vous pouvez déposer votre demande jusqu’au 31 décembre 2026}}.",
+  "**Votre employeur vous aide pour vos trajets ?** Cette aide est exonérée de cotisations jusqu’à 1 000 €, si elle est versée avant fin décembre{{pouvoir-achat-transport|sont exonérées de cotisations et de contributions sociales dans la limite de}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "1 502 €",
+   "texte": "Smic net par mois, pour un temps plein, depuis le 1er décembre 2026{{pouvoir-achat-smic|Smic mensuel net : 1 501,94 €}}."
+  },
+  {
+   "valeur": "2 238 €",
+   "texte": "La moitié des salariés du privé gagne moins que ce salaire net par mois, calculé à temps plein, en 2025{{pouvoir-achat-salaires|La moitié des salariés du secteur privé perçoit moins de}}."
+  },
+  {
+   "valeur": "9,8 millions",
+   "texte": "Personnes sous le [[seuil-pauvrete|seuil de pauvreté]] en France métropolitaine en 2024, soit 15,4 %{{pouvoir-achat-pauvrete|9,8 millions de personnes occupant un logement ordinaire}}."
+  },
+  {
+   "valeur": "30 à 42 %",
+   "texte": "Écart de prix de l’alimentation entre les départements d’outre-mer et la métropole, en 2022{{pouvoir-achat-domtom|les prix payés par les ménages sont de 30 % à 42 %}}."
+  }
+ ],
+ "explication": [
+  "**Brut, net : où va la différence ?** Les cotisations du salarié sont retirées de son salaire brut. L’employeur verse aussi des cotisations en plus{{pouvoir-achat-cotis|les cotisations salariales sont déduites du salaire brut du salarié}}. Il reste le salaire net{{pouvoir-achat-cotis|les cotisations salariales sont déduites du salaire brut du salarié}}.",
+  "**Qui fixe les prix ?** En principe, les prix sont libres : c’est la concurrence qui les fixe{{pouvoir-achat-liberte|librement déterminés par le jeu de la concurrence}}. L’État agit aussi par la TVA. Sur l’alimentation et les boissons, elle est de 5,5 %, 10 % ou 20 %{{pouvoir-achat-taux|Il existe 3 taux de TVA sur ces produits}}. Pour l’outre-mer, une loi contre la vie chère a été promulguée le 27 novembre 2026{{pouvoir-achat-loidom|a promulgué cette loi le vendredi 27 novembre 2026}}."
+ ],
+ "rubriques": [
+  [
+   "salaires",
+   "Smic et salaires",
+   "smic"
+  ],
+  [
+   "net",
+   "Salaire net et cotisations"
+  ],
+  [
+   "tva",
+   "TVA"
+  ],
+  [
+   "prix",
+   "Prix des produits"
+  ],
+  [
+   "energie",
+   "Carburant et énergie"
+  ],
+  [
+   "aides",
+   "Aides et pauvreté"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "salaires": {
+    "texte": "Smic à 2 200 € net.",
+    "sources": [
+     "pouvoir-achat-lo078"
+    ],
+    "passage": "il faut porter le Smic net à ce niveau-là"
+   },
+   "net": {
+    "texte": "Contre une baisse des cotisations pour augmenter le salaire net : elle priverait la Sécurité sociale d’argent.",
+    "sources": [
+     "pouvoir-achat-lo077"
+    ],
+    "passage": "baisser les taxes ou les cotisations sociales pour augmenter le salaire net"
+   },
+   "tva": {
+    "texte": "Supprimer les taxes comme la TVA et faire payer la « grande bourgeoisie » à la place.",
+    "sources": [
+     "pouvoir-achat-lo108"
+    ],
+    "passage": "Il faudrait les supprimer et forcer la grande bourgeoisie à compenser"
+   },
+   "prix": {
+    "texte": "Contrôle des prix par les travailleurs eux-mêmes.",
+    "sources": [
+     "pouvoir-achat-lo092"
+    ],
+    "passage": "imposer le contrôle des prix par les travailleurs eux-mêmes"
+   },
+   "energie": {
+    "texte": "Faire payer les pétroliers et les multinationales.",
+    "sources": [
+     "pouvoir-achat-lo108"
+    ],
+    "passage": "Il faut faire payer les pétroliers et les multinationales"
+   },
+   "aides": {
+    "texte": "Augmenter les salaires, les pensions et les allocations.",
+    "sources": [
+     "pouvoir-achat-lo076"
+    ],
+    "passage": "revendiquons l’augmentation générale des salaires, des pensions et des allocations"
+   }
+  },
+  "melenchon": {
+   "salaires": {
+    "texte": "Smic à 1 700 € net et salaires qui suivent la hausse des prix.",
+    "sources": [
+     "pouvoir-achat-mel"
+    ],
+    "passage": "Porter immédiatement le SMIC mensuel à 1 700 euros net"
+   },
+   "net": {
+    "texte": "Une cotisation unique qui remplace les cotisations sociales et la [[csg|CSG]].",
+    "sources": [
+     "pouvoir-achat-mel2"
+    ],
+    "passage": "fusionnant les différentes cotisations sociales actuelles et la contribution sociale généralisée"
+   },
+   "tva": {
+    "texte": "Créer une TVA « grand luxe » (yachts, jets privés, palaces…).",
+    "sources": [
+     "pouvoir-achat-mel"
+    ],
+    "passage": "visant des produits de consommation ostentatoires"
+   },
+   "prix": {
+    "texte": "Bloquer les prix des produits de première nécessité.",
+    "sources": [
+     "pouvoir-achat-mel"
+    ],
+    "passage": "Bloquer et encadrer les prix des produits de première nécessité"
+   },
+   "energie": {
+    "texte": "Bloquer les prix de l’énergie et du carburant.",
+    "sources": [
+     "pouvoir-achat-mel"
+    ],
+    "passage": "encadrer les prix des produits de première nécessité (alimentation, énergie, carburant)"
+   },
+   "aides": {
+    "texte": "Garantir à chacun un revenu au [[seuil-pauvrete|seuil de pauvreté]] : 1 337 € par mois pour une personne seule.",
+    "sources": [
+     "pouvoir-achat-mel2"
+    ],
+    "passage": "le revenu mensuel de chaque personne atteindra le seuil de pauvreté"
+   }
+  },
+  "roussel": {
+   "salaires": {
+    "texte": "Smic à 2 200 € brut par mois.",
+    "sources": [
+     "pouvoir-achat-rou1"
+    ],
+    "passage": "Porter le SMIC à 2 200€ brut"
+   },
+   "net": {
+    "texte": "Défend le salaire brut et les cotisations, qui financent la protection sociale.",
+    "sources": [
+     "pouvoir-achat-rou2"
+    ],
+    "passage": "défendu le salaire brut et les cotisations qui financent la protection sociale"
+   },
+   "tva": {
+    "texte": "TVA à 5,5 % au lieu de 20 % sur le gaz et l’électricité.",
+    "sources": [
+     "pouvoir-achat-rou2"
+    ],
+    "passage": "ramener la TVA sur le gaz et l'électricité de 20% à 5,5%"
+   },
+   "prix": {
+    "texte": "Intervention de l’État sur les marges, notamment celles de la grande distribution.",
+    "sources": [
+     "pouvoir-achat-rou2"
+    ],
+    "passage": "L'État doit intervenir pour réguler les marges"
+   },
+   "energie": {
+    "texte": "Gazole et sans-plomb plafonnés à 1,60 € le litre.",
+    "sources": [
+     "pouvoir-achat-rou3"
+    ],
+    "passage": "plafonner le prix du gazole et du sans-plomb à 1,60€ le litre"
+   },
+   "aides": null
+  },
+  "tondelier": {
+   "salaires": {
+    "texte": "Salaire minimum à 2 000 € brut par mois dès 2027.",
+    "sources": [
+     "pouvoir-achat-eco55"
+    ]
+   },
+   "net": {
+    "texte": "Baisses de cotisations réservées aux employeurs qui augmentent, entre autres, les salaires sous 2 000 € net.",
+    "sources": [
+     "pouvoir-achat-eco55b"
+    ]
+   },
+   "tva": {
+    "texte": "Baisser la TVA sur les biens de première nécessité et écologiques, l’augmenter sur les produits de luxe ou nocifs.",
+    "sources": [
+     "pouvoir-achat-eco67"
+    ]
+   },
+   "prix": {
+    "texte": "Encadrer les prix d’un panier de biens essentiels.",
+    "sources": [
+     "pouvoir-achat-eco63"
+    ]
+   },
+   "energie": {
+    "texte": "Baisser les taxes sur l’électricité, dont la TVA sur l’abonnement.",
+    "sources": [
+     "pouvoir-achat-eco16"
+    ]
+   },
+   "aides": {
+    "texte": "Remplacer le [[rsa|RSA]] par une « garantie d’autonomie » égale à 50 % du Smic net.",
+    "sources": [
+     "pouvoir-achat-eco119"
+    ]
+   }
+  },
+  "glucksmann": {
+   "salaires": {
+    "texte": "Smic à 1 700 € net.",
+    "sources": [
+     "pouvoir-achat-ps"
+    ],
+    "passage": "Raphaël Glucksmann promet lui aussi une revalorisation du SMIC"
+   },
+   "net": {
+    "texte": "Baisser la [[csg|CSG]] pour augmenter le salaire net.",
+    "sources": [
+     "pouvoir-achat-ps"
+    ],
+    "passage": "une baisse de la CSG pour rehausser le net des salariés"
+   },
+   "tva": null,
+   "prix": {
+    "texte": "Outre-mer : plafonner les prix des produits essentiels (projet de Place publique).",
+    "sources": [
+     "pouvoir-achat-pp65"
+    ]
+   },
+   "energie": {
+    "texte": "Chèque énergie de 500 € pour 6 millions de familles et de 200 € pour 10 millions.",
+    "sources": [
+     "pouvoir-achat-glu"
+    ]
+   },
+   "aides": {
+    "texte": "Aller vers une aide minimale unique, aussi pour les moins de 25 ans (projet de Place publique).",
+    "sources": [
+     "pouvoir-achat-pp53"
+    ]
+   }
+  },
+  "lassalle": {
+   "salaires": {
+    "texte": "Smic à 1 400 € net (projet de 2022)",
+    "sources": [
+     "pouvoir-achat-las"
+    ],
+    "passage": "Revaloriser le SMIC à 1 400 euros net"
+   },
+   "net": null,
+   "tva": {
+    "texte": "TVA à 5,5 % au lieu de 20 % sur les carburants (projet de 2022)",
+    "sources": [
+     "pouvoir-achat-las"
+    ],
+    "passage": "Baisser la TVA sur les hydrocarbures de 20 %"
+   },
+   "prix": {
+    "texte": "Maîtriser le prix de l’eau et de l’électricité (projet de 2022)",
+    "sources": [
+     "pouvoir-achat-las"
+    ],
+    "passage": "Maîtriser le prix de l’eau et de l’électricité"
+   },
+   "energie": {
+    "texte": "TVA à 5,5 % au lieu de 20 % sur les carburants (projet de 2022)",
+    "sources": [
+     "pouvoir-achat-las"
+    ],
+    "passage": "Baisser la TVA sur les hydrocarbures de 20 %"
+   },
+   "aides": {
+    "texte": "Étendre le RSA jeunes sur critères de revenus et/ou sous condition de formation (projet de 2022)",
+    "sources": [
+     "pouvoir-achat-las"
+    ],
+    "passage": "étendre le dispositif actuel aux jeunes sur critères de revenus"
+   }
+  },
+  "polony": {
+   "salaires": {
+    "texte": "Augmenter les salaires de 20 à 30 %.",
+    "sources": [
+     "pouvoir-achat-lcppol"
+    ],
+    "passage": "augmenter les salaires de 20 à 30%"
+   },
+   "net": {
+    "texte": "Outre-mer : heures supplémentaires sans cotisations au-delà d’un quota.",
+    "sources": [
+     "pouvoir-achat-pol1"
+    ],
+    "passage": "heures supplémentaires exonérées de cotisations salariales et patronales"
+   },
+   "tva": null,
+   "prix": {
+    "texte": "Outre-mer : contrôler les centrales d’achat, les marges et les coûts de transport.",
+    "sources": [
+     "pouvoir-achat-pol1"
+    ],
+    "passage": "Contrôler les centrales d’achat, les exclusivités d’importation, les marges"
+   },
+   "energie": {
+    "texte": "Une taxe « flottante » : elle baisse quand le prix du carburant monte.",
+    "sources": [
+     "pouvoir-achat-pol2"
+    ],
+    "passage": "quand le prix hors taxe monte, la taxe baisse"
+   },
+   "aides": null
+  },
+  "riner": {
+   "salaires": null,
+   "net": {
+    "texte": "Baisser les charges sur les salaires.",
+    "sources": [
+     "pouvoir-achat-rin"
+    ],
+    "passage": "baisser les charges sur les salaires et protéger le pouvoir de vivre"
+   },
+   "tva": null,
+   "prix": null,
+   "energie": null,
+   "aides": null
+  },
+  "villepin": {
+   "salaires": {
+    "texte": "Pour 2 € de dividendes versés, 1 € de participation pour les salariés.",
+    "sources": [
+     "pouvoir-achat-vil1"
+    ],
+    "passage": "deux euros de versement de dividende doivent donner lieu à un euro"
+   },
+   "net": {
+    "texte": "Remplacer en dix ans plus de 200 Md€ de cotisations par de la [[csg|CSG]].",
+    "sources": [
+     "pouvoir-achat-vil1"
+    ],
+    "passage": "la bascule massive de plus de 200 milliards d’euros de cotisations sociales"
+   },
+   "tva": {
+    "texte": "Garder le taux réduit sur les produits essentiels.",
+    "sources": [
+     "pouvoir-achat-vil2"
+    ],
+    "passage": "en conservant le taux réduit de TVA sur les produits essentiels"
+   },
+   "prix": {
+    "texte": "Étendre les contrats écrits avec les agriculteurs aux céréales, fruits et légumes.",
+    "sources": [
+     "pouvoir-achat-vil1"
+    ],
+    "passage": "Étendre les contrats écrits d’EGalim aux céréales et aux fruits et légumes"
+   },
+   "energie": {
+    "texte": "Carburants : prix encadrés, 2,30 € au maximum.",
+    "sources": [
+     "pouvoir-achat-vil3"
+    ],
+    "passage": "l’encadrement des prix des carburants pour qu’ils ne dépassent pas"
+   },
+   "aides": {
+    "texte": "Les aides minimales peuvent être simplifiées et unifiées (décembre 2025).",
+    "sources": [
+     "pouvoir-achat-vil4"
+    ],
+    "passage": "Le maquis des minima sociaux peut être simplifié et unifié"
+   }
+  },
+  "attal": {
+   "salaires": {
+    "texte": "Juge la hausse du Smic positive mais insuffisante, et veut que tous les salaires progressent.",
+    "sources": [
+     "pouvoir-achat-att1"
+    ],
+    "passage": "a salué une mesure positive, tout en soulignant qu’elle ne suffirait pas"
+   },
+   "net": {
+    "texte": "250 € net de plus par mois au salaire médian, en supprimant des cotisations.",
+    "sources": [
+     "pouvoir-achat-att2"
+    ],
+    "passage": "propose une hausse de 250 € nets mensuels à ce niveau de rémunération"
+   },
+   "tva": {
+    "texte": "Refuse l’idée d’une « TVA sociale patronale ».",
+    "sources": [
+     "pouvoir-achat-att6"
+    ],
+    "passage": "il refuse la piste d'une TVA sociale patronale"
+   },
+   "prix": {
+    "texte": "Prix minimum payés aux agriculteurs pour le lait, la viande et les céréales.",
+    "sources": [
+     "pouvoir-achat-att4"
+    ],
+    "passage": "Des prix planchers indexés sur les coûts réels de production"
+   },
+   "energie": {
+    "texte": "Des aides aux travailleurs concernés plutôt que des baisses de taxes pour tous.",
+    "sources": [
+     "pouvoir-achat-att3"
+    ],
+    "passage": "aux travailleurs concernés plutôt que par des baisses de taxes générales"
+   },
+   "aides": {
+    "texte": "Une allocation sociale unique, limitée à 75 % du Smic.",
+    "sources": [
+     "pouvoir-achat-att5"
+    ],
+    "passage": "allocation sociale unique, plafonnée à 75 % du SMIC"
+   }
+  },
+  "philippe": {
+   "salaires": {
+    "texte": "Heures au-delà de 35 par semaine sans impôt ni cotisations salariales.",
+    "sources": [
+     "pouvoir-achat-phi1"
+    ],
+    "passage": "heures travaillées au-delà de 35 heures seront exonérées d’impôt"
+   },
+   "net": {
+    "texte": "Augmenter le salaire net en baissant la dépense sociale.",
+    "sources": [
+     "pouvoir-achat-phi1"
+    ],
+    "passage": "Augmenter le salaire net en baissant la dépense sociale"
+   },
+   "tva": null,
+   "prix": {
+    "texte": "Outre-mer : moderniser l’[[octroi-de-mer|octroi de mer]] et plus de concurrence dans les transports.",
+    "sources": [
+     "pouvoir-achat-phi2"
+    ],
+    "passage": "moderniser l’octroi de mer, une taxe dont personne ne connaît le coût réel"
+   },
+   "energie": {
+    "texte": "Doubler les aides ciblées sur le carburant, financées par des économies.",
+    "sources": [
+     "pouvoir-achat-fiphi"
+    ],
+    "passage": "a demandé mercredi sur X un \"doublement\" des aides ciblées"
+   },
+   "aides": {
+    "texte": "Le modèle social doit toujours donner plus à celui qui travaille.",
+    "sources": [
+     "pouvoir-achat-phi1"
+    ],
+    "passage": "il doit toujours donner plus à celui qui travaille"
+   }
+  },
+  "retailleau": {
+   "salaires": {
+    "texte": "Plus aucune cotisation sociale, sauf la [[csg|CSG]] et la CRDS, au-delà de 1 623 heures par an.",
+    "sources": [
+     "pouvoir-achat-ret2"
+    ],
+    "passage": "Instaurer un seuil « zéro cotisation » à partir de 1 623 heures"
+   },
+   "net": {
+    "texte": "Baisser les cotisations de 30 Md€ par an, dont la moitié pour les salariés.",
+    "sources": [
+     "pouvoir-achat-ret1"
+    ],
+    "passage": "Baisser les cotisations de 30 milliards d'euros par an"
+   },
+   "tva": {
+    "texte": "Critique la baisse de la TVA à 5,5 %.",
+    "sources": [
+     "pouvoir-achat-psret"
+    ],
+    "passage": "à savoir le blocage des prix pour le premier et la baisse de la TVA"
+   },
+   "prix": {
+    "texte": "Critique le blocage des prix.",
+    "sources": [
+     "pouvoir-achat-psret"
+    ],
+    "passage": "à savoir le blocage des prix pour le premier et la baisse de la TVA"
+   },
+   "energie": {
+    "texte": "Baisser le prix des carburants en supprimant les [[cee|certificats d’économies d’énergie]].",
+    "sources": [
+     "pouvoir-achat-psret"
+    ],
+    "passage": "Suppression des certificats d’économies d’énergie"
+   },
+   "aides": {
+    "texte": "Total des aides limité à 70 % du Smic net par adulte (hors handicap, dépendance, vieillesse).",
+    "sources": [
+     "pouvoir-achat-ret3"
+    ],
+    "passage": "le total ne pourra pas dépasser 70 % du SMIC net par adulte"
+   }
+  },
+  "lisnard": {
+   "salaires": {
+    "texte": "Un temps plein doit rapporter au moins 500 € de plus que de ne pas travailler.",
+    "sources": [
+     "pouvoir-achat-lis3"
+    ],
+    "passage": "gagne au moins 500 euros de plus que quelqu’un qui ne travaille pas"
+   },
+   "net": {
+    "texte": "Baisser les cotisations des employeurs et des salariés.",
+    "sources": [
+     "pouvoir-achat-lis1"
+    ],
+    "passage": "David Lisnard propose de baisser les cotisations patronales et salariales"
+   },
+   "tva": {
+    "texte": "Son parti évoque un taux unique, par exemple de 25 %, atteint en 12 ans, sans avoir tranché.",
+    "sources": [
+     "pouvoir-achat-lis4"
+    ],
+    "passage": "progressivement créée sur 12 ans pour arriver à un taux unique"
+   },
+   "prix": null,
+   "energie": {
+    "texte": "Suspendre six mois l’obligation des [[cee|certificats d’économies d’énergie]] sur les carburants.",
+    "sources": [
+     "pouvoir-achat-lis2"
+    ],
+    "passage": "suspendre pendant six mois l’obligation des certificats d’économies d’énergie"
+   },
+   "aides": {
+    "texte": "Une allocation unique, plafonnée à un pourcentage du Smic.",
+    "sources": [
+     "pouvoir-achat-lis3"
+    ],
+    "passage": "une allocation unique plafonnée à un pourcentage du SMIC"
+   }
+  },
+  "dupont-aignan": {
+   "salaires": {
+    "texte": "Smic à 1 600 € net, compensé par une baisse des cotisations salariales.",
+    "sources": [
+     "pouvoir-achat-nda1"
+    ],
+    "passage": "Augmenter le SMIC à 1600 euros net"
+   },
+   "net": {
+    "texte": "Heures supplémentaires sans cotisations salariales, dans la limite de 300 heures par an.",
+    "sources": [
+     "pouvoir-achat-nda1"
+    ],
+    "passage": "chaque heure effectuée sera défiscalisée dans la limite de 300 heures"
+   },
+   "tva": {
+    "texte": "TVA à zéro sur 50 produits de première nécessité.",
+    "sources": [
+     "pouvoir-achat-nda1"
+    ],
+    "passage": "TVA à zéro sur une liste de 50 produits de première nécessité"
+   },
+   "prix": {
+    "texte": "Outre-mer : plus de concurrence dans la distribution.",
+    "sources": [
+     "pouvoir-achat-nda2"
+    ],
+    "passage": "Favoriser la concurrence dans la distribution afin de lutter contre la vie chère"
+   },
+   "energie": {
+    "texte": "Carburants moins chers de 40 centimes.",
+    "sources": [
+     "pouvoir-achat-nda3"
+    ],
+    "passage": "Baisser de 40 centimes le prix des carburants"
+   },
+   "aides": {
+    "texte": "Supprimer le [[rsa|RSA]], les allocations familiales et les aides au logement pour les étrangers.",
+    "sources": [
+     "pouvoir-achat-nda4"
+    ],
+    "passage": "Supprimer les aides sociales non contributives pour les étrangers"
+   }
+  },
+  "le-pen": {
+   "salaires": {
+    "texte": "Opposée à une hausse du Smic imposée aux entreprises.",
+    "sources": [
+     "pouvoir-achat-e1smic"
+    ],
+    "passage": "s'oppose à toute hausse autoritaire du SMIC"
+   },
+   "net": {
+    "texte": "Plus de cotisations retraite et chômage pour ceux qui ont tous leurs droits à la retraite et travaillent encore.",
+    "sources": [
+     "pouvoir-achat-lep1"
+    ],
+    "passage": "sera exempté de cotisations retraite et chômage"
+   },
+   "tva": {
+    "texte": "TVA à 0 % sur les produits de première nécessité, 5,5 % sur l’énergie.",
+    "sources": [
+     "pouvoir-achat-e1vie"
+    ],
+    "passage": "une TVA à 0% sur les produits de première nécessité"
+   },
+   "prix": {
+    "texte": "Outre-mer : limiter l’[[octroi-de-mer|octroi de mer]] aux produits qui concurrencent ceux fabriqués sur place (annonce de Jordan Bardella).",
+    "sources": [
+     "pouvoir-achat-lep3"
+    ],
+    "passage": "ne visera plus que les produits qui concurrencent la production locale"
+   },
+   "energie": {
+    "texte": "TVA sur l’énergie à 5,5 %.",
+    "sources": [
+     "pouvoir-achat-lep2"
+    ],
+    "passage": "sera fixée au taux réduit de 5,5 %"
+   },
+   "aides": {
+    "texte": "[[rsa|RSA]] et aides au logement réservés à ceux qui travaillent en France depuis cinq ans.",
+    "sources": [
+     "pouvoir-achat-fi5"
+    ],
+    "passage": "cette fois-ci aux personnes qui travaillent depuis cinq ans sur le territoire"
+   }
+  },
+  "zemmour": {
+   "salaires": null,
+   "net": {
+    "texte": "Supprimer la [[csg|CSG]], soit 10 % de revenus en plus pour les actifs.",
+    "sources": [
+     "pouvoir-achat-zem"
+    ],
+    "passage": "10 % de hausse de revenus pour tous les actifs"
+   },
+   "tva": null,
+   "prix": null,
+   "energie": {
+    "texte": "Baisser les taxes sur les carburants de 40 centimes.",
+    "sources": [
+     "pouvoir-achat-zem"
+    ],
+    "passage": "40 centimes de baisse de taxes sur les carburants"
+   },
+   "aides": {
+    "texte": "Réserver aux Français les allocations familiales et les aides versées sans avoir cotisé.",
+    "sources": [
+     "pouvoir-achat-zem"
+    ],
+    "passage": "Réserver les aides sociales non-contributives, les allocations familiales"
+   }
+  }
+ },
+ "debat": [
+  {
+   "titre": "Augmenter fortement le Smic",
+   "pour": "En Allemagne, la création d’un salaire minimum a eu un effet légèrement négatif sur l’emploi, mais trop faible pour être certain, selon une étude citée par le groupe d’experts sur le Smic{{pouvoir-achat-experts208}}.",
+   "contre": "Selon ce même groupe, en 2025, il ne fallait pas aller au-delà de la hausse automatique : le marché du travail ralentissait et les écarts entre salaires s’étaient réduits{{pouvoir-achat-experts11}}."
+  },
+  {
+   "titre": "Baisser la TVA",
+   "pour": "Elle pèse plus sur les petits revenus. Elle prend 12,5 % du revenu des 10 % les plus modestes, contre 4,7 % pour les 10 % les plus aisés, selon une estimation de 2015 du Conseil des prélèvements obligatoires{{pouvoir-achat-cpo2}}.",
+   "contre": "Selon la même institution, une baisse profite davantage aux plus aisés, et les entreprises en gardent une large partie{{pouvoir-achat-cpo7}}."
+  },
+  {
+   "titre": "Baisser les cotisations pour augmenter le salaire net",
+   "pour": "Selon un rapport du Sénat, l’écart entre ce que paie l’employeur et ce que touche le salarié freine les promotions{{pouvoir-achat-senatcoin|constitue un frein aux promotions}}.",
+   "contre": "Les cotisations financent la Sécurité sociale. Selon la Cour des comptes, les baisses accordées aux employeurs depuis 2019, mal compensées, lui ont coûté 5,5 Md€ en 2024{{pouvoir-achat-ralfss}}."
+  }
+ ],
+ "vote": {
+  "titre": "Le vote sur le panier alimentaire à prix limité",
+  "texte": [
+   "Le 3 décembre 2026, les députés ont adopté en première [[lecture|lecture]] un texte sur les prix de l’alimentation{{pouvoir-achat-scrutin}}. Les magasins de plus de 400 m² appartenant à une enseigne d’au moins cinq magasins devraient vendre au moins 100 produits sains au plus à 10 % au-dessus de leur prix d’achat, dès juillet 2027{{pouvoir-achat-texte}}.",
+   "Ce n’est pas encore une loi : selon LCP, le Sénat doit l’examiner{{pouvoir-achat-lcpvote|vont cependant devoir poursuivre leur parcours législatif au Sénat}}. Le rapporteur défend le texte en disant que les Français « sacrifient leur alimentation »{{pouvoir-achat-seance|les Français sacrifient leur alimentation}}. Le ministre du Commerce craint que les prix des autres produits augmentent{{pouvoir-achat-seance|celui que la baisse sur le panier soit compensée par une hausse}}. Peu de députés étaient présents : 131 ont voté{{pouvoir-achat-scrutin}}."
+  ],
+  "pour": 84,
+  "contre": 21,
+  "abst": 26,
+  "groupes": [
+   [
+    "La France insoumise",
+    31,
+    0,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    5,
+    0,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    32,
+    0,
+    0
+   ],
+   [
+    "Socialistes",
+    16,
+    0,
+    0
+   ],
+   [
+    "LIOT",
+    0,
+    0,
+    0
+   ],
+   [
+    "Les Démocrates",
+    0,
+    5,
+    0
+   ],
+   [
+    "Ensemble pour la République",
+    0,
+    12,
+    1
+   ],
+   [
+    "Horizons",
+    0,
+    1,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    0,
+    2,
+    0
+   ],
+   [
+    "Union des droites",
+    0,
+    1,
+    0
+   ],
+   [
+    "Rassemblement National",
+    0,
+    0,
+    25
+   ],
+   [
+    "Non inscrits",
+    0,
+    0,
+    0
+   ]
+  ],
+  "source": "pouvoir-achat-scrutin"
+ },
+ "sources": {
+  "pouvoir-achat-smic": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Quelle revalorisation pour le Smic à compter du 1er décembre ? »",
+   "date": "publié le 26 novembre 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A17008"
+  },
+  "pouvoir-achat-inflation": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, « En novembre 2026, les prix à la consommation augmenteraient de 2,9 % sur un an »",
+   "date": "estimation provisoire, consulté le 9 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9161375"
+  },
+  "pouvoir-achat-salaires": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, « Les salaires dans le secteur privé en 2025 » (Insee Première n° 2132)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9087193"
+  },
+  "pouvoir-achat-pauvrete": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, niveaux de vie et pauvreté en 2024 (Insee Première n° 2117)",
+   "date": "publié le 9 juillet 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9019316"
+  },
+  "pouvoir-achat-domtom": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, écarts de prix entre les DOM et la France métropolitaine en 2022 (Insee Première n° 1958)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/7648939"
+  },
+  "pouvoir-achat-loidom": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « La loi en clair » : loi contre la vie chère outre-mer",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-lutter-contre-la-vie-chere-en-renforcant-le-droit-de-la-concurrence-et-de-la-regulation-economique-outre-mer.html"
+  },
+  "pouvoir-achat-taux": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Taux de TVA sur les produits alimentaires et les boissons »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F22399"
+  },
+  "pouvoir-achat-rouleurs": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, aide « grands rouleurs »",
+   "date": "mis à jour le 27 octobre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18903"
+  },
+  "pouvoir-achat-transport": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, prime carburant versée par l’employeur",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18926"
+  },
+  "pouvoir-achat-activite": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Prime d’activité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2882"
+  },
+  "pouvoir-achat-cotis": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Cotisations salariales »",
+   "date": "vérifié le 1er janvier 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2302"
+  },
+  "pouvoir-achat-liberte": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport sur le panier alimentaire à prix coûtant",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/rap/l26-049/l26-049_mono.html"
+  },
+  "pouvoir-achat-experts11": {
+   "type": "officiel",
+   "court": "Experts du Smic",
+   "nom": "Groupe d’experts sur le Smic, rapport 2025, p. 11",
+   "date": "novembre 2025",
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-12-12%20-%20Rapport%20SMIC/SMIC-RAPPORT-2025-12decembre15h30-complet.pdf#page=11",
+   "preuve": "le Groupe d’experts recommande de ne pas aller au-delà de la hausse prévue"
+  },
+  "pouvoir-achat-experts208": {
+   "type": "officiel",
+   "court": "Experts du Smic",
+   "nom": "Groupe d’experts sur le Smic, rapport 2025, p. 208",
+   "date": "novembre 2025",
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-12-12%20-%20Rapport%20SMIC/SMIC-RAPPORT-2025-12decembre15h30-complet.pdf#page=208",
+   "preuve": "les effets sur l’emploi n’étaient que modérément négatifs et statistiquement non-significatifs"
+  },
+  "pouvoir-achat-cpo2": {
+   "type": "officiel",
+   "court": "CPO",
+   "nom": "Conseil des prélèvements obligatoires (CPO), « La TVA est-elle un impôt juste ? », p. 2",
+   "date": "septembre 2023",
+   "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20230928-TVA-est-elle-impot-juste.pdf#page=2",
+   "preuve": "cet impôt représente 12,5 % du revenu disponible des ménages appartenant au premier décile"
+  },
+  "pouvoir-achat-cpo7": {
+   "type": "officiel",
+   "court": "CPO",
+   "nom": "Conseil des prélèvements obligatoires (CPO), « La TVA est-elle un impôt juste ? », p. 7",
+   "date": "septembre 2023",
+   "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20230928-TVA-est-elle-impot-juste.pdf#page=7",
+   "preuve": "une large partie de cette baisse est captée par les entreprises"
+  },
+  "pouvoir-achat-senatcoin": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport d’information n° 942 (2025-2026)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/rap/r25-942/r25-94224.html"
+  },
+  "pouvoir-achat-ralfss": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « Sécurité sociale 2025 », p. 22",
+   "date": "mai 2025",
+   "url": "https://www.ccomptes.fr/sites/default/files/2025-05/20250526-RALFSS-2025-Maitriser-dynamique-allegements-generaux-de-cotisations-sociales.pdf#page=22",
+   "preuve": "De 2019 à 2024, la perte annuelle estimée est passée de 2,4 Md€ à 5,5 Md€"
+  },
+  "pouvoir-achat-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 10315",
+   "date": "3 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10315",
+   "preuve": "panier diversifié de denrées alimentaires"
+  },
+  "pouvoir-achat-texte": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, texte adopté n° 389",
+   "date": "3 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0389_texte-adopte-provisoire#page=2",
+   "preuve": "dont la surface de vente est supérieure à 400 mètres carrés"
+  },
+  "pouvoir-achat-seance": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, compte rendu de la deuxième séance du 3 décembre 2026",
+   "date": "3 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-jeudi-03-decembre-2026"
+  },
+  "pouvoir-achat-dsmic": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Smic »",
+   "date": "vérifié le 1er décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300"
+  },
+  "pouvoir-achat-dcsg": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « CSG et CRDS »",
+   "date": "vérifié le 1er décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2971"
+  },
+  "pouvoir-achat-docm": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’octroi de mer, une taxe à la croisée des chemins »",
+   "date": "publié le 5 mars 2024",
+   "url": "https://www.ccomptes.fr/fr/publications/loctroi-de-mer-une-taxe-la-croisee-des-chemins"
+  },
+  "pouvoir-achat-dseuil": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, définition de la pauvreté monétaire",
+   "date": "mis à jour le 29 avril 2025",
+   "url": "https://www.insee.fr/fr/metadonnees/definition/c1653"
+  },
+  "pouvoir-achat-dcee": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, « Certificats d’économies d’énergie »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/dispositif-certificats-deconomies-denergie"
+  },
+  "pouvoir-achat-drsa": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « RSA »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19778"
+  },
+  "pouvoir-achat-lo078": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Éditorial de Nathalie Arthaud pour Lutte ouvrière",
+   "date": "2 novembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/greve-manifestation-jeudi-5-novembre-209457.html"
+  },
+  "pouvoir-achat-lo108": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Éditorial de Nathalie Arthaud pour Lutte ouvrière",
+   "date": "6 avril 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/sauvons-peau-monde-fous-quest-capitalisme-193311.html"
+  },
+  "pouvoir-achat-lo092": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Éditorial de Nathalie Arthaud pour Lutte ouvrière",
+   "date": "27 juillet 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/dirigent-societe-menent-catastrophe-196032.html"
+  },
+  "pouvoir-achat-lo076": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Éditorial de Nathalie Arthaud pour Lutte ouvrière",
+   "date": "16 novembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/dargent-salaires-209901.html"
+  },
+  "pouvoir-achat-mel": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, « Une économie au service des besoins »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+  },
+  "pouvoir-achat-mel2": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, « Mettre en sécurité sociale »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1"
+  },
+  "pouvoir-achat-rou1": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Programme de Fabien Roussel, « Smic à 2 200 € brut par mois »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois"
+  },
+  "pouvoir-achat-rou2": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Site de Fabien Roussel, actualités",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/posts"
+  },
+  "pouvoir-achat-rou3": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Programme de Fabien Roussel, « Plafonnement à 1,60 € du litre de carburant »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/29YrHrICZrr1AB76d5s0Bj/plafonnement-a-1-60-eur-du-litre-de-carburant"
+  },
+  "pouvoir-achat-eco16": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 16",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=16",
+   "preuve": "en diminuant la TVA sur l’abonnement"
+  },
+  "pouvoir-achat-eco63": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 63",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=63",
+   "preuve": "Encadrer les prix d’un panier de biens essentiels"
+  },
+  "pouvoir-achat-eco119": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 119",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=119",
+   "preuve": "Augmenter son montant à 50 % du Smic net"
+  },
+  "pouvoir-achat-eco55": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 55 (salaire minimum)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=55",
+   "preuve": "Passer le salaire minimum à 2000€ brut par mois"
+  },
+  "pouvoir-achat-eco55b": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 55 (cotisations)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=55",
+   "preuve": "conditionnant les exonérations de cotisations sociales à l’augmentation des salarié·es gagnant moins de 2000€ net/mois"
+  },
+  "pouvoir-achat-ps": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Présidentielle : que proposent les candidats pour augmenter les salaires ? »",
+   "date": "30 octobre 2026",
+   "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"
+  },
+  "pouvoir-achat-pp65": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, p. 65",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=65",
+   "preuve": "Plafonner les prix des biens de première nécessité et des produits essentiels"
+  },
+  "pouvoir-achat-pp53": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, p. 53",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=53",
+   "preuve": "pour aller vers un minimum social unique, accessible à toutes et tous, y compris pour les moins de 25 ans"
+  },
+  "pouvoir-achat-glu": {
+   "type": "candidat",
+   "court": "Raphaël Glucksmann",
+   "nom": "Livret de Raphaël Glucksmann sur l’écologie, p. 12",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=12",
+   "preuve": "nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes"
+  },
+  "pouvoir-achat-las": {
+   "type": "candidat",
+   "court": "Résistons",
+   "nom": "Site de Résistons, projet de Jean Lassalle pour 2022",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "pouvoir-achat-lcppol": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "LCP, « Natacha Polony annonce sa candidature à l’élection présidentielle »",
+   "date": "14 octobre 2026",
+   "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808"
+  },
+  "pouvoir-achat-pol1": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Site de Natacha Polony, « Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "pouvoir-achat-pol2": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Site de Natacha Polony, « Une taxe flottante sur les carburants »",
+   "date": "23 septembre 2026",
+   "url": "https://www.npolony.fr/projet/carburants"
+  },
+  "pouvoir-achat-rin": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Site de campagne de Teddy Riner",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/"
+  },
+  "pouvoir-achat-vil1": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, chapitre 12",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+  },
+  "pouvoir-achat-vil2": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "La France humaniste, « La règle républicaine »",
+   "date": "28 août 2026",
+   "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html"
+  },
+  "pouvoir-achat-vil3": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "La France humaniste, « Appel à la paix civile et sociale »",
+   "date": "21 octobre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/appel-paix-civile-sociale.html"
+  },
+  "pouvoir-achat-vil4": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, « Vers une protection sociale rénovée »",
+   "date": "4 décembre 2025",
+   "url": "https://lafrancehumaniste.fr/articles/protection-sociale.html"
+  },
+  "pouvoir-achat-att1": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal sur France Inter",
+   "date": "10 novembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-france-inter-smic-droit-au-brut-primaire-2027"
+  },
+  "pouvoir-achat-att2": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Droit au brut »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/droit-au-brut"
+  },
+  "pouvoir-achat-att3": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Des aides directes ciblées plutôt que des baisses de taxes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes"
+  },
+  "pouvoir-achat-att4": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Des prix planchers indexés sur les coûts de production »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles"
+  },
+  "pouvoir-achat-att5": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal sur LCI",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci"
+  },
+  "pouvoir-achat-phi1": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, « Travail »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/travail"
+  },
+  "pouvoir-achat-phi2": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, « Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/outre-mer"
+  },
+  "pouvoir-achat-fiphi": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Que proposent les candidats face à la flambée des carburants ? »",
+   "date": "18 septembre 2026",
+   "url": "https://www.franceinfo.fr/economie/automobile/essence/baisse-des-taxes-blocage-des-prix-hausse-des-aides-ciblees-face-a-la-nouvelle-flambee-des-carburants-que-proposent-les-candidats-a-la-presidentielle_8198603.html"
+  },
+  "pouvoir-achat-ret1": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Rendre 30 milliards d’euros »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises"
+  },
+  "pouvoir-achat-ret2": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Le seuil zéro cotisation »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation"
+  },
+  "pouvoir-achat-ret3": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Plafonner les aides sociales »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/plafonner-les-aides-sociales-a-70-du-smic"
+  },
+  "pouvoir-achat-psret": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Bruno Retailleau promet d’augmenter le pouvoir d’achat des Français »",
+   "date": "15 septembre 2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/essence-energie-logement-travail-bruno-retailleau-promet-daugmenter-le-pouvoir-dachat-des-francais-sans-un-euro-de-dette-en-plus"
+  },
+  "pouvoir-achat-lis1": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, les propositions de David Lisnard (pouvoir d’achat)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-pour-le-pouvoir-d-achat/"
+  },
+  "pouvoir-achat-lis2": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, les propositions de David Lisnard (carburant)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/"
+  },
+  "pouvoir-achat-lis3": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, les propositions de David Lisnard (allocation unique)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-regrouper-les-aides-sociales-en-une-allocation-unique/"
+  },
+  "pouvoir-achat-lis4": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, les propositions de David Lisnard (TVA)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-ameliorer-le-pouvoir-d-achat/"
+  },
+  "pouvoir-achat-nda1": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France, « Économie, travail »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+  },
+  "pouvoir-achat-nda2": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France, « Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/outre-mer/"
+  },
+  "pouvoir-achat-nda3": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France, « Produire en France »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/produire-en-france/"
+  },
+  "pouvoir-achat-nda4": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France, « Immigration et assimilation »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+  },
+  "pouvoir-achat-e1smic": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, « Hausse du Smic : Marine Le Pen rejette l’augmentation de 10 % prônée par la CGT »",
+   "date": "6 novembre 2026",
+   "url": "https://www.europe1.fr/politique/hausse-du-smic-marine-le-pen-rejette-laugmentation-de-10-pronee-par-la-cgt-1212713"
+  },
+  "pouvoir-achat-e1vie": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, « Présidentielle 2027 : face à la vie chère, des solutions opposées »",
+   "date": "17 novembre 2026",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-face-a-la-vie-chere-des-solutions-opposees-entre-les-principaux-candidats-1238430"
+  },
+  "pouvoir-achat-lep1": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Site de Marine Le Pen, réforme des retraites",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+  },
+  "pouvoir-achat-lep2": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Site de Marine Le Pen, déplacement à Bruxelles",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+  },
+  "pouvoir-achat-lep3": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Site de Marine Le Pen, « Une vision pour l’outre-mer »",
+   "date": "27 novembre 2026",
+   "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+  },
+  "pouvoir-achat-fi5": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « David Lisnard fait-il des appels du pied à l’extrême droite ? »",
+   "date": "23 novembre 2026",
+   "url": "https://www.franceinfo.fr/vrai-ou-fake/david-lisnard-fait-il-des-appels-du-pied-a-l-extreme-droite-comme-l-affirme-jean-francois-cope_8296674.html",
+   "preuve": "prestations sociales non contributives, comme le RSA ou les APL"
+  },
+  "pouvoir-achat-zem": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Site d’Éric Zemmour, « Priorités »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "pouvoir-achat-lcpvote": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "LCP, « Les quatre victoires des écologistes à l’Assemblée nationale »",
+   "date": "4 décembre 2026",
+   "url": "https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des"
+  },
+  "pouvoir-achat-lo077": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Éditorial de Nathalie Arthaud pour Lutte ouvrière",
+   "date": "9 novembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/pouvoir-dachat-faut-augmenter-salaires-209689.html"
+  },
+  "pouvoir-achat-eco67": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 67",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=67",
+   "preuve": "Diminuer les taux des biens de première nécessité et des produits respectant l’environnement"
+  },
+  "pouvoir-achat-att6": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal dans Les Échos",
+   "date": "juin 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos"
+  }
+ },
+ "glossaire": {
+  "smic": {
+   "titre": "Smic",
+   "texte": [
+    {
+     "texte": "Salaire minimum fixé par la loi. Aucun salarié majeur ne peut être payé moins.",
+     "sources": [
+      "pouvoir-achat-dsmic"
+     ],
+     "passage": "en dessous duquel le salarié ne peut pas être rémunéré"
+    }
+   ]
+  },
+  "csg": {
+   "titre": "CSG (contribution sociale généralisée)",
+   "texte": [
+    {
+     "texte": "Prélèvement sur les salaires, mais aussi sur les retraites et les allocations chômage.",
+     "sources": [
+      "pouvoir-achat-dcsg"
+     ],
+     "passage": "sont prélevées sur les revenus d'activité"
+    }
+   ]
+  },
+  "rsa": {
+   "titre": "RSA (revenu de solidarité active)",
+   "texte": [
+    {
+     "texte": "Aide qui assure un revenu minimum, sous conditions, avec un accompagnement vers l’emploi.",
+     "sources": [
+      "pouvoir-achat-drsa"
+     ],
+     "passage": "bénéficier d'un revenu minimum et d'un programme d’accompagnement"
+    }
+   ]
+  },
+  "seuil-pauvrete": {
+   "titre": "Seuil de pauvreté",
+   "texte": [
+    {
+     "texte": "Le plus souvent, 60 % du niveau de vie médian. En dessous, on est considéré comme pauvre.",
+     "sources": [
+      "pouvoir-achat-dseuil"
+     ],
+     "passage": "le seuil est le plus souvent fixé à 60 % du niveau de vie médian"
+    }
+   ]
+  },
+  "octroi-de-mer": {
+   "titre": "Octroi de mer",
+   "texte": [
+    {
+     "texte": "Taxe sur les produits importés ou fabriqués dans les départements d’outre-mer. Elle finance les collectivités locales.",
+     "sources": [
+      "pouvoir-achat-docm"
+     ],
+     "passage": "existe en Guadeloupe, Guyane, Martinique, à Mayotte et à La Réunion"
+    }
+   ]
+  },
+  "cee": {
+   "titre": "Certificats d’économies d’énergie",
+   "texte": [
+    {
+     "texte": "Les vendeurs d’énergie ont l’obligation de faire réaliser des économies d’énergie.",
+     "sources": [
+      "pouvoir-achat-dcee"
+     ],
+     "passage": "imposée par les pouvoirs publics aux fournisseurs d’énergie"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1414 @@
+{
+ "id": "dette-impots",
+ "titre": "Dette et impôts",
+ "question": "Qui doit payer, et où économiser ?",
+ "description": "Dette, déficit, impôts, héritages, dépenses publiques : les chiffres, le budget 2027 et les propositions des candidats à la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "La dette publique atteint **119 % du [[pib|PIB]]**{{dette-impots-insee|le ratio de dette publique s’établit à 119,0 %}}. Dans la zone euro, seules la Grèce et l’Italie sont plus endettées{{dette-impots-cour|troisième pays le plus endetté de la zone euro}}.",
+  "**Le budget 2027 n’est pas encore voté.** L’Assemblée a rejeté le projet le 4 novembre{{dette-impots-plf|le texte a été rejeté par l'Assemblée nationale}}. Le Sénat a adopté les recettes le 29 novembre{{dette-impots-plf|le Sénat a adopté la première partie}}.",
+  "Le gouvernement prévoit un [[dette-impots-deficit|déficit]] de **5 % du PIB en 2027**, après 5,4 % prévus en 2026{{dette-impots-plf|un déficit public passant à 5 %}}.",
+  "**Les candidats s’opposent.** Pour certains, les plus riches doivent payer plus : taxe de 2 % sur les très grandes fortunes{{dette-impots-eco66}}, retour de l’impôt sur la fortune{{dette-impots-vil1|En rétablissant l’Impôt sur la Fortune, suivant un barème proche}}. D’autres refusent toute hausse d’impôt{{dette-impots-attImp|n'augmenter aucun impôt pendant le quinquennat}} et veulent surtout réduire les dépenses{{dette-impots-lisDet|80 milliards d’euros d’économies dès la première année}} ou supprimer l’impôt sur la fortune{{dette-impots-zem|la fin des droits de succession et de l’impôt sur la fortune}}."
+ ],
+ "vous": [
+  "**Votre impôt sur le revenu.** Le taux va de 0 % à 45 %, par tranches{{dette-impots-ir|qui varie de 0 % à 45 %}}. Un célibataire avec 30 000 € de revenu imposable paie 2 104 €, soit 7 %, avec le barème de 2026{{dette-impots-ir|Son taux moyen d’imposition est de 7,01 %}}.",
+  "**Retraités.** 10 % de votre pension ne sont pas imposés, jusqu’à 4 439 €. Le gouvernement veut baisser ce plafond à 3 000 €{{dette-impots-plf|passant de 4 439 euros aujourd’hui à 3000 euros}}, le Sénat a voté 1 000 €{{dette-impots-plf|abaissement à 1 000 euros du plafond de l’abattement}}.",
+  "**Héritage.** Un enfant ne paie rien sur les premiers 100 000 €, moins certains dons déjà reçus{{dette-impots-succ|vous avez droit à un abattement de 100 000 €}}. Cette règle vaut pour chaque parent{{dette-impots-succ|au décès de chacun des 2 parents, pour chaque enfant}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "3 595,5 Md€",
+   "texte": "de dette publique fin juin 2026{{dette-impots-insee|3 595,5}}"
+  },
+  {
+   "valeur": "5,1 %",
+   "texte": "du PIB : le déficit public en 2025, soit 152,5 Md€{{dette-impots-cour|un déficit de 152,5 Md€, représentant 5,1 points de PIB}}"
+  },
+  {
+   "valeur": "65,7 Md€",
+   "texte": "d’intérêts de la dette payés en 2025{{dette-impots-cour9}}"
+  },
+  {
+   "valeur": "43,6 %",
+   "texte": "du PIB : impôts et cotisations en 2025, le taux le plus élevé de la zone euro{{dette-impots-cour8}}"
+  }
+ ],
+ "explication": [
+  "**D’où vient la dette ?** Quand les dépenses publiques dépassent les recettes, il y a un déficit, et il faut emprunter. La règle européenne est de rester sous 3 % du PIB de déficit{{dette-impots-maast|Interdiction d'avoir un déficit public annuel supérieur à 3 %}}.",
+  "**Combien coûtent les intérêts ?** Pour l’État seul, le gouvernement prévoit 91,2 Md€ en 2027, contre 79,2 Md€ en 2026{{dette-impots-plf|La charge de la dette passe de 91,2 Mds euros}}."
+ ],
+ "rubriques": [
+  [
+   "deficit",
+   "Dette et déficit",
+   "dette-impots-deficit"
+  ],
+  [
+   "fortune",
+   "Impôt sur la fortune",
+   "dette-impots-fortune"
+  ],
+  [
+   "heritage",
+   "Héritages et dons",
+   "dette-impots-succession"
+  ],
+  [
+   "entreprises",
+   "Impôts des entreprises",
+   "dette-impots-production"
+  ],
+  [
+   "menages",
+   "Impôts des ménages"
+  ],
+  [
+   "depenses",
+   "Dépenses publiques"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "deficit": {
+    "texte": "Faire rembourser toute la dette par la grande bourgeoisie (éditorial de 2024)",
+    "sources": [
+     "dette-impots-art"
+    ],
+    "passage": "c’est à elle de la rembourser jusqu’au dernier centime"
+   },
+   "fortune": {
+    "texte": "Prendre dans les 1 200 Md€ des 500 plus grandes fortunes (éditorial de 2024)",
+    "sources": [
+     "dette-impots-art"
+    ],
+    "passage": "en tapant dans les 1 200 milliards accumulés"
+   },
+   "heritage": null,
+   "entreprises": {
+    "texte": "Réquisitionner une bonne partie des profits du CAC 40 (éditorial de 2024)",
+    "sources": [
+     "dette-impots-art"
+    ],
+    "passage": "réquisitionnant une bonne partie des 180 milliards de profits"
+   },
+   "menages": {
+    "texte": "Supprimer la TVA, en faisant compenser par la grande bourgeoisie (éditorial de 2026)",
+    "sources": [
+     "dette-impots-artTva"
+    ],
+    "passage": "Il faudrait les supprimer et forcer la grande bourgeoisie à compenser"
+   },
+   "depenses": {
+    "texte": "Supprimer les aides publiques qui profitent aux grandes entreprises (éditorial de 2024)",
+    "sources": [
+     "dette-impots-art"
+    ],
+    "passage": "Rien qu’en supprimant les cadeaux aux capitalistes"
+   }
+  },
+  "melenchon": {
+   "deficit": {
+    "texte": "Emprunter hors des marchés financiers, 25 Md€ pour réduire la dette la première année",
+    "sources": [
+     "dette-impots-melDette",
+     "dette-impots-melDetteEco"
+    ]
+   },
+   "fortune": {
+    "texte": "Rétablir l’ISF et taxer à 2 % au moins les fortunes de plus de 100 M€",
+    "sources": [
+     "dette-impots-melImp"
+    ],
+    "passage": "Introduire une garantie d’impôt de 2 % sur le patrimoine"
+   },
+   "heritage": {
+    "texte": "Héritage maximal de 12 M€, aucun droit sous 150 000 €",
+    "sources": [
+     "dette-impots-melImp"
+    ],
+    "passage": "créer un héritage maximal de 12 millions d’euros"
+   },
+   "entreprises": {
+    "texte": "Impôt sur les sociétés progressif, modulé selon l’usage des bénéfices",
+    "sources": [
+     "dette-impots-melImp"
+    ],
+    "passage": "instaurer un barème progressif et moduler l’impôt selon"
+   },
+   "menages": {
+    "texte": "Impôt sur le revenu à 14 tranches, au lieu de 5",
+    "sources": [
+     "dette-impots-melImp"
+    ],
+    "passage": "plus progressif avec un barème à 14 tranches"
+   },
+   "depenses": {
+    "texte": "81,7 Md€ de dépenses nouvelles pour 2027",
+    "sources": [
+     "dette-impots-melPS"
+    ],
+    "passage": "81,7 milliards de dépenses nouvelles"
+   }
+  },
+  "roussel": {
+   "deficit": null,
+   "fortune": {
+    "texte": "Rétablir l’ISF",
+    "sources": [
+     "dette-impots-rouFI"
+    ],
+    "passage": "le rétablissement de l'impôt sur la fortune (ISF)"
+   },
+   "heritage": null,
+   "entreprises": {
+    "texte": "Baisse d’impôts pour les petites entreprises, hausse pour les multinationales",
+    "sources": [
+     "dette-impots-rouPme"
+    ]
+   },
+   "menages": {
+    "texte": "TVA sur le gaz et l’électricité ramenée de 20 % à 5,5 %",
+    "sources": [
+     "dette-impots-rou"
+    ],
+    "passage": "ramener la TVA sur le gaz et l'électricité"
+   },
+   "depenses": {
+    "texte": "Soutenir les dépenses publiques par un pôle bancaire public, refinancé à taux zéro par la BCE",
+    "sources": [
+     "dette-impots-rouSP"
+    ],
+    "passage": "Un pôle public bancaire, refinancé à taux zéro par la BCE"
+   }
+  },
+  "tondelier": {
+   "deficit": {
+    "texte": "Stabiliser la dette publique, en misant sur la justice fiscale (programme des Écologistes)",
+    "sources": [
+     "dette-impots-eco68b"
+    ]
+   },
+   "fortune": {
+    "texte": "Taxe de 2 % au-delà de 100 M€ de patrimoine et retour de l’ISF (programme des Écologistes)",
+    "sources": [
+     "dette-impots-eco66"
+    ]
+   },
+   "heritage": {
+    "texte": "Deux tranches de plus : au-delà de 4 M€ et de 13 M€ (programme des Écologistes)",
+    "sources": [
+     "dette-impots-eco66b"
+    ]
+   },
+   "entreprises": {
+    "texte": "Impôt minimal sur les bénéfices des sociétés de plus de 1 Md€ de ventes (programme des Écologistes)",
+    "sources": [
+     "dette-impots-eco66c"
+    ]
+   },
+   "menages": {
+    "texte": "Impôt sur le revenu : baisse pour les basses tranches, 60 % au-delà de 250 000 € (programme des Écologistes)",
+    "sources": [
+     "dette-impots-eco68"
+    ]
+   },
+   "depenses": {
+    "texte": "Moins de subventions à l’école privée, fin des niches nuisibles au climat (programme des Écologistes)",
+    "sources": [
+     "dette-impots-eco67"
+    ]
+   }
+  },
+  "glucksmann": {
+   "deficit": {
+    "texte": "Stabiliser la dette à l’horizon 2032",
+    "sources": [
+     "dette-impots-glu8"
+    ]
+   },
+   "fortune": {
+    "texte": "Contribution des plus hauts patrimoines pour le climat, une seule année : 50 Md€",
+    "sources": [
+     "dette-impots-glu9"
+    ]
+   },
+   "heritage": {
+    "texte": "Taxer davantage le 1 % des plus gros héritages",
+    "sources": [
+     "dette-impots-gluPS"
+    ],
+    "passage": "les 1% des plus gros héritages"
+   },
+   "entreprises": {
+    "texte": "Effort fiscal nouveau sur les grands groupes (projet de Place publique)",
+    "sources": [
+     "dette-impots-pp85"
+    ]
+   },
+   "menages": {
+    "texte": "Augmenter le salaire net de 15 Md€, financés par les gros héritages",
+    "sources": [
+     "dette-impots-gluPS"
+    ],
+    "passage": "transférer directement sur la fiche de paie"
+   },
+   "depenses": {
+    "texte": "Supprimer les dépenses inefficaces (projet de Place publique)",
+    "sources": [
+     "dette-impots-pp85b"
+    ]
+   }
+  },
+  "lassalle": {
+   "deficit": {
+    "texte": "Audit citoyen de la dette (projet de 2022)",
+    "sources": [
+     "dette-impots-las"
+    ],
+    "passage": "Réaliser un audit citoyen de la dette"
+   },
+   "fortune": {
+    "texte": "Rétablir l’ISF et supprimer l’IFI (projet de 2022)",
+    "sources": [
+     "dette-impots-las"
+    ],
+    "passage": "Rétablir l’ISF (Impôt sur la fortune) et supprimer l’IFI"
+   },
+   "heritage": {
+    "texte": "Aucune taxe sur les héritages agricoles (projet de 2022)",
+    "sources": [
+     "dette-impots-las"
+    ],
+    "passage": "Exonérer de taxes les héritages agricoles"
+   },
+   "entreprises": {
+    "texte": "Pas d’impôt sur les sociétés dans les communes de moins de 15 000 habitants (projet de 2022)",
+    "sources": [
+     "dette-impots-las"
+    ],
+    "passage": "sera dispensée de taxe foncière et d’impôts sur les sociétés"
+   },
+   "menages": {
+    "texte": "TVA sur les carburants de 20 % à 5,5 % (projet de 2022)",
+    "sources": [
+     "dette-impots-las"
+    ],
+    "passage": "Baisser la TVA sur les hydrocarbures de 20 % à 5,5 %"
+   },
+   "depenses": null
+  },
+  "polony": {
+   "deficit": null,
+   "fortune": null,
+   "heritage": null,
+   "entreprises": null,
+   "menages": {
+    "texte": "Taxe sur les carburants « flottante », qui baisse quand le prix monte",
+    "sources": [
+     "dette-impots-polC"
+    ],
+    "passage": "remettre en place une TICPE flottante"
+   },
+   "depenses": {
+    "texte": "Aides publiques aux entreprises seulement contre des engagements",
+    "sources": [
+     "dette-impots-polP"
+    ],
+    "passage": "imposer des contreparties aux milliards d’euros d’aides publiques"
+   }
+  },
+  "riner": {
+   "deficit": {
+    "texte": "Stabiliser puis réduire la dette",
+    "sources": [
+     "dette-impots-rin"
+    ],
+    "passage": "Stabiliser puis réduire la dette en dépensant moins"
+   },
+   "fortune": null,
+   "heritage": null,
+   "entreprises": {
+    "texte": "Alléger les charges des entreprises",
+    "sources": [
+     "dette-impots-rinLCP"
+    ],
+    "passage": "l'allègement des charges pesant sur les entreprises"
+   },
+   "menages": {
+    "texte": "Baisser les charges sur les salaires",
+    "sources": [
+     "dette-impots-rin"
+    ],
+    "passage": "baisser les charges sur les salaires"
+   },
+   "depenses": {
+    "texte": "Dépenser moins et investir mieux",
+    "sources": [
+     "dette-impots-rin"
+    ],
+    "passage": "en dépensant moins et en investissant mieux"
+   }
+  },
+  "villepin": {
+   "deficit": {
+    "texte": "Déficit sous 3 % du PIB en 2031",
+    "sources": [
+     "dette-impots-vil1"
+    ],
+    "passage": "trajectoire réaliste pour passer sous les 3 % de déficits en 2031"
+   },
+   "fortune": {
+    "texte": "Rétablir l’impôt sur la fortune, avec un barème proche de 2016",
+    "sources": [
+     "dette-impots-vil1"
+    ],
+    "passage": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche"
+   },
+   "heritage": {
+    "texte": "Aucun droit jusqu’à 1 M€ pour les enfants, puis forte hausse des taux, de 50 à 60 %",
+    "sources": [
+     "dette-impots-vil1"
+    ],
+    "passage": "En exonérant jusqu’à un million d’euros les successions en ligne directe"
+   },
+   "entreprises": {
+    "texte": "Fondre les impôts de production dans l’impôt sur les sociétés",
+    "sources": [
+     "dette-impots-vil5"
+    ],
+    "passage": "un impôt sur les sociétés absorbant l’ensemble des impôts de production"
+   },
+   "menages": {
+    "texte": "Passer de plus de 400 taxes à neuf impôts",
+    "sources": [
+     "dette-impots-vil5"
+    ],
+    "passage": "passer de plus de 400 taxes à seulement neuf impôts"
+   },
+   "depenses": {
+    "texte": "Stabiliser le nombre de fonctionnaires",
+    "sources": [
+     "dette-impots-vil6"
+    ],
+    "passage": "stabilisant strictement le nombre de fonctionnaires"
+   }
+  },
+  "attal": {
+   "deficit": {
+    "texte": "Déficit sous 3 % du PIB avant 2032",
+    "sources": [
+     "dette-impots-attDef"
+    ],
+    "passage": "Ramener le déficit public sous la barre des 3 %"
+   },
+   "fortune": {
+    "texte": "Défend la suppression de l’ancien ISF",
+    "sources": [
+     "dette-impots-attEnt"
+    ],
+    "passage": "la flat tax et la suppression de l'ISF"
+   },
+   "heritage": {
+    "texte": "Ne pas augmenter les impôts sur l’héritage",
+    "sources": [
+     "dette-impots-attHer"
+    ],
+    "passage": "Ne pas augmenter la fiscalité sur l'héritage"
+   },
+   "entreprises": {
+    "texte": "Impôt sur les sociétés maintenu à 25 %",
+    "sources": [
+     "dette-impots-attEnt"
+    ],
+    "passage": "Le taux de l'impôt sur les sociétés reste à 25 %"
+   },
+   "menages": {
+    "texte": "N’augmenter aucun impôt pendant cinq ans",
+    "sources": [
+     "dette-impots-attImp"
+    ],
+    "passage": "n'augmenter aucun impôt pendant le quinquennat"
+   },
+   "depenses": {
+    "texte": "150 Md€ d’économies, dont les deux tiers sur le social",
+    "sources": [
+     "dette-impots-attDef"
+    ],
+    "passage": "150 milliards d'euros d'économies, dont les deux tiers"
+   }
+  },
+  "philippe": {
+   "deficit": {
+    "texte": "Déficit sous 2,5 % du PIB et règle d’or votée par référendum",
+    "sources": [
+     "dette-impots-phi"
+    ],
+    "passage": "Déficit ramené sous 2,5 % de la richesse nationale"
+   },
+   "fortune": {
+    "texte": "Supprimer l’IFI sur les logements loués longtemps",
+    "sources": [
+     "dette-impots-phiLog"
+    ],
+    "passage": "supprimer l’impôt sur la fortune immobilière (IFI) sur ces logements"
+   },
+   "heritage": {
+    "texte": "Doubler pendant trois ans les plafonds de don aux enfants et petits-enfants",
+    "sources": [
+     "dette-impots-phiEnt"
+    ],
+    "passage": "doubler les plafonds de donation du vivant aux enfants"
+   },
+   "entreprises": {
+    "texte": "50 Md€ d’impôts de production en moins, contre 50 Md€ d’aides en moins",
+    "sources": [
+     "dette-impots-phiEnt"
+    ],
+    "passage": "baisser de 50 milliards d’euros les impôts de production"
+   },
+   "menages": {
+    "texte": "Aucun nouvel impôt pendant cinq ans",
+    "sources": [
+     "dette-impots-phi"
+    ],
+    "passage": "Aucun nouvel impôt pendant cinq ans"
+   },
+   "depenses": {
+    "texte": "250 000 postes de fonctionnaires en moins",
+    "sources": [
+     "dette-impots-phiPS"
+    ],
+    "passage": "réduire de 250.000 le nombre de postes de fonctionnaires"
+   }
+  },
+  "retailleau": {
+   "deficit": {
+    "texte": "Déficit sous 3 % du PIB dès 2031",
+    "sources": [
+     "dette-impots-retLCP"
+    ],
+    "passage": "de passer sous la barre des 3% dès 2031"
+   },
+   "fortune": null,
+   "heritage": {
+    "texte": "Don jusqu’à 150 000 € sans impôt pour un proche de moins de 30 ans, pendant trois ans",
+    "sources": [
+     "dette-impots-retDon"
+    ],
+    "passage": "Le don familial sera exonéré jusqu'à 150 000 euros"
+   },
+   "entreprises": {
+    "texte": "Près de 15 Md€ d’impôts de production en moins",
+    "sources": [
+     "dette-impots-retEnt"
+    ],
+    "passage": "près de 15 milliards sur la fiscalité de production"
+   },
+   "menages": {
+    "texte": "30 Md€ de cotisations en moins, dont la moitié pour les salariés",
+    "sources": [
+     "dette-impots-retSal"
+    ],
+    "passage": "Baisser les cotisations de 30 milliards d'euros par an"
+   },
+   "depenses": {
+    "texte": "197 Md€ d’économies cumulées d’ici 2032",
+    "sources": [
+     "dette-impots-retLCP"
+    ],
+    "passage": "économies cumulées de 197 milliards d'euros"
+   }
+  },
+  "lisnard": {
+   "deficit": {
+    "texte": "Règle d’or limitant les déficits, sauf pour investir (programme du parti)",
+    "sources": [
+     "dette-impots-lisDet"
+    ],
+    "passage": "de limitation des déficits publics, qui s’appliquerait"
+   },
+   "fortune": {
+    "texte": "Supprimer l’IFI",
+    "sources": [
+     "dette-impots-lisSuc"
+    ],
+    "passage": "de supprimer les droits de mutation, l’IFI"
+   },
+   "heritage": {
+    "texte": "Supprimer les droits de succession en ligne directe (parents, enfants)",
+    "sources": [
+     "dette-impots-lisSuc"
+    ],
+    "passage": "l’IFI et les droits de succession en ligne directe"
+   },
+   "entreprises": {
+    "texte": "40 Md€ d’impôts de production en moins",
+    "sources": [
+     "dette-impots-lisImp"
+    ],
+    "passage": "40 en baisse des impôts de production"
+   },
+   "menages": {
+    "texte": "Rendre 120 Md€ en pouvoir d’achat, après baisse des dépenses",
+    "sources": [
+     "dette-impots-lisImp"
+    ],
+    "passage": "il en rend 120 en pouvoir d’achat"
+   },
+   "depenses": {
+    "texte": "80 Md€ d’économies la première année, puis 200 Md€ par an en fin de mandat",
+    "sources": [
+     "dette-impots-lisDet"
+    ],
+    "passage": "80 milliards d’euros d’économies dès la première année"
+   }
+  },
+  "dupont-aignan": {
+   "deficit": {
+    "texte": "Réduire le déficit budgétaire de 50 Md€",
+    "sources": [
+     "dette-impots-nda5"
+    ]
+   },
+   "fortune": {
+    "texte": "Rétablir un impôt sur les très grandes fortunes, hors résidence principale (projet du parti)",
+    "sources": [
+     "dette-impots-ndaF"
+    ],
+    "passage": "que nous rétablirons en en excluant du calcul la résidence principale"
+   },
+   "heritage": {
+    "texte": "Supprimer les droits de succession sur la résidence principale",
+    "sources": [
+     "dette-impots-nda8b"
+    ]
+   },
+   "entreprises": {
+    "texte": "Baisser les impôts de production",
+    "sources": [
+     "dette-impots-nda7"
+    ]
+   },
+   "menages": {
+    "texte": "TVA à zéro sur 50 produits de première nécessité",
+    "sources": [
+     "dette-impots-nda8"
+    ]
+   },
+   "depenses": {
+    "texte": "100 Md€ d’économies par an à terme, dont 20 Md€ en supprimant des agences de l’État",
+    "sources": [
+     "dette-impots-nda5b",
+     "dette-impots-nda4"
+    ]
+   }
+  },
+  "le-pen": {
+   "deficit": {
+    "texte": "Règle d’or votée par référendum, dette ramenée à 112 % du PIB d’ici 2032",
+    "sources": [
+     "dette-impots-lep"
+    ],
+    "passage": "la ramener de 121 % à 112 % du PIB d’ici 2032"
+   },
+   "fortune": {
+    "texte": "Remplacer l’IFI par un impôt sur la fortune financière",
+    "sources": [
+     "dette-impots-lep"
+    ],
+    "passage": "remplacement de l’impôt sur la fortune immobilière par un impôt"
+   },
+   "heritage": {
+    "texte": "Renforcer la baisse d’impôt pour transmettre une entreprise (pacte Dutreil)",
+    "sources": [
+     "dette-impots-lep"
+    ],
+    "passage": "un Pacte Dutreil renforcé"
+   },
+   "entreprises": {
+    "texte": "20 Md€ d’impôts de production en moins",
+    "sources": [
+     "dette-impots-lep"
+    ],
+    "passage": "20 milliards de baisse des impôts de production"
+   },
+   "menages": {
+    "texte": "Baisser la TVA sur l’énergie et les produits de première nécessité",
+    "sources": [
+     "dette-impots-lep"
+    ],
+    "passage": "Baisse de la TVA sur les énergies"
+   },
+   "depenses": {
+    "texte": "140 Md€ d’économies en 2032 par rapport à 2026",
+    "sources": [
+     "dette-impots-lep"
+    ],
+    "passage": "140 milliards d’euros nets d’économies en 2032"
+   }
+  },
+  "zemmour": {
+   "deficit": {
+    "texte": "Combler le déficit en baissant les dépenses",
+    "sources": [
+     "dette-impots-zem0"
+    ],
+    "passage": "qui permette de combler le déficit public"
+   },
+   "fortune": {
+    "texte": "Supprimer l’impôt sur la fortune",
+    "sources": [
+     "dette-impots-zem"
+    ],
+    "passage": "la fin des droits de succession et de l’impôt sur la fortune"
+   },
+   "heritage": {
+    "texte": "Supprimer les droits de succession",
+    "sources": [
+     "dette-impots-zem"
+    ],
+    "passage": "la fin des droits de succession et de l’impôt sur la fortune"
+   },
+   "entreprises": null,
+   "menages": {
+    "texte": "Supprimer la [[dette-impots-csg|CSG]] pour les actifs",
+    "sources": [
+     "dette-impots-zem"
+    ],
+    "passage": "pour tous les actifs avec la suppression de la CSG"
+   },
+   "depenses": {
+    "texte": "« Dépenser moins pour taxer moins »",
+    "sources": [
+     "dette-impots-zem"
+    ],
+    "passage": "Dépenser moins pour taxer moins"
+   }
+  }
+ },
+ "debat": [
+  {
+   "titre": "Taxer davantage les très grandes fortunes",
+   "pour": "Le 1 % le plus riche détient **27 % de la richesse**, selon le Conseil des prélèvements obligatoires{{dette-impots-cpo|le 1 % le plus riche en détient 27 %}}. Il envisage un impôt à taux modéré sur les très hauts patrimoines, hors biens professionnels{{dette-impots-cpo|un impôt différentiel sur la fortune personnelle (hors biens professionnels)}}.",
+   "contre": "Le même Conseil rappelle les **risques d’un impôt trop fort** sur le patrimoine{{dette-impots-cpo|une imposition trop marquée de la détention du patrimoine}}. Il faut surveiller le risque de départs à l’étranger{{dette-impots-cpo|l’attention doit demeurer sur les possibilités de mobilité fiscale}}."
+  },
+  {
+   "titre": "Baisser les impôts de production",
+   "pour": "Ils peuvent freiner les ventes à l’étranger : un point de plus sur l’un d’eux, la C3S, va avec **6 % d’exportations en moins**, selon une étude de 2019 du Conseil d’analyse économique, résumée par la Cour des comptes{{dette-impots-prod|est associée à une diminution d’environ 6 % des exportations}}.",
+   "contre": "Une baisse sans financement **risque d’être annulée** plus tard, selon le Conseil des prélèvements obligatoires{{dette-impots-cpo8}}. Et un autre de ces impôts, la CFE, pèse peu sur les choix des entreprises, selon la même étude{{dette-impots-prod|la CFE ne semble pas créer de fortes distorsions}}."
+  },
+  {
+   "titre": "Supprimer des agences de l’État",
+   "pour": "Leur nombre **complique les démarches** des communes pour obtenir des aides, selon une commission d’enquête du Sénat{{dette-impots-ag4}}. La Cour des comptes demande de faire porter l’effort d’abord sur les dépenses{{dette-impots-cour15}}.",
+   "contre": "À missions égales, baisser de 20 % le coût des services administratifs rapporterait **environ 540 millions d’euros**, selon la même commission. C’est à comparer aux 40 Md€ d’économies visées par le gouvernement pour 2026{{dette-impots-ag7}}."
+  }
+ ],
+ "vote": {
+  "titre": "La taxe sur les très grandes fortunes",
+  "texte": [
+   "Le 31 octobre 2025, l’Assemblée a **rejeté** la « taxe Zucman » : un impôt d’au moins 2 % par an sur les patrimoines de plus de 100 millions d’euros{{dette-impots-amdt|un prélèvement annuel plancher de 2 %}}.",
+   "Une mesure semblable{{dette-impots-amdt26|une imposition minimale équivalente à 2 %}} a encore été rejetée le 16 octobre 2026, par 70 voix contre 35{{dette-impots-vote26}}."
+  ],
+  "pour": 172,
+  "contre": 228,
+  "abst": 6,
+  "groupes": [
+   [
+    "La France insoumise",
+    60,
+    0,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    12,
+    0,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    33,
+    0,
+    0
+   ],
+   [
+    "Socialistes",
+    61,
+    0,
+    0
+   ],
+   [
+    "LIOT",
+    5,
+    5,
+    0
+   ],
+   [
+    "Les Démocrates",
+    0,
+    18,
+    2
+   ],
+   [
+    "Ensemble pour la République",
+    0,
+    60,
+    3
+   ],
+   [
+    "Horizons",
+    0,
+    21,
+    1
+   ],
+   [
+    "Droite Républicaine",
+    0,
+    28,
+    0
+   ],
+   [
+    "Union des droites",
+    0,
+    5,
+    0
+   ],
+   [
+    "Rassemblement National",
+    0,
+    88,
+    0
+   ],
+   [
+    "Non inscrits",
+    1,
+    3,
+    0
+   ]
+  ],
+  "source": "dette-impots-vote"
+ },
+ "sources": {
+  "dette-impots-insee": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Dette publique à la fin du deuxième trimestre 2026",
+   "date": "septembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9053525"
+  },
+  "dette-impots-cour": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "La situation et les perspectives des finances publiques",
+   "date": "juin 2026",
+   "url": "https://www.ccomptes.fr/fr/publications/la-situation-et-les-perspectives-des-finances-publiques-17"
+  },
+  "dette-impots-cour8": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Finances publiques, synthèse, page 8",
+   "date": "juin 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-07/20260625_synthese-RSPFP-2026.pdf#page=8",
+   "preuve": "43,6 points de PIB"
+  },
+  "dette-impots-cour9": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Finances publiques, synthèse, page 9",
+   "date": "juin 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-07/20260625_synthese-RSPFP-2026.pdf#page=9",
+   "preuve": "65,7 Md€ (2,2 points de PIB)"
+  },
+  "dette-impots-cour15": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Contribution au rétablissement des finances publiques, page 15",
+   "date": "novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261109-Contribution-retablissement-finances-publiques.pdf#page=15",
+   "preuve": "prioritairement faire porter l’effort sur la dépense"
+  },
+  "dette-impots-plf": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Le projet de loi de finances pour 2027 en clair",
+   "date": "décembre 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
+  },
+  "dette-impots-ir": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Barème de l’impôt sur le revenu",
+   "date": "novembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1419"
+  },
+  "dette-impots-ifi": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Impôt sur la fortune immobilière",
+   "date": "2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F563"
+  },
+  "dette-impots-succ": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Droits de succession",
+   "date": "août 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35794"
+  },
+  "dette-impots-csg": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "CSG et CRDS",
+   "date": "2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2971"
+  },
+  "dette-impots-maast": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Définition : critères de convergence (traité de Maastricht)",
+   "date": "2026",
+   "url": "https://www.insee.fr/fr/metadonnees/definition/c1348"
+  },
+  "dette-impots-cpo": {
+   "type": "officiel",
+   "court": "Conseil des prélèvements obligatoires",
+   "nom": "Corriger les principales distorsions de l’imposition du patrimoine",
+   "date": "décembre 2025",
+   "url": "https://www.ccomptes.fr/fr/publications/corriger-les-principales-distorsions-de-limposition-du-patrimoine"
+  },
+  "dette-impots-prod": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Impôts sur la production : quel impact sur la compétitivité ?",
+   "date": "résumé d’un rapport d’évaluation",
+   "url": "https://www.ccomptes.fr/fr/plateformes-citoyennes/plateforme-evaluations-politique-publique/explorer-evaluations/impots-sur-la"
+  },
+  "dette-impots-cpo8": {
+   "type": "officiel",
+   "court": "Conseil des prélèvements obligatoires",
+   "nom": "Discours de présentation du rapport sur l’industrie, page 8",
+   "date": "22 septembre 2025",
+   "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-Discours-Premier-president-Tracer-cadre-fiscal-et-social-pluriannuel-pour-industrie-francaise.pdf#page=8",
+   "preuve": "baisses d’impôts non financées sont susceptibles d’être remises en cause"
+  },
+  "dette-impots-senprod": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Poids des prélèvements obligatoires en France, rapport d’information",
+   "date": "2026",
+   "url": "https://www.senat.fr/rap/r25-942/r25-942_mono.html"
+  },
+  "dette-impots-ag4": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Commission d’enquête sur les agences de l’État, page 4",
+   "date": "2025",
+   "url": "https://www.senat.fr/fileadmin/Illustrations/Controle/Structures_temporaires/2024-2025/CE-Agences_Etat/Essentiel-vf.pdf#page=4",
+   "preuve": "Cet éclatement de l’action publique"
+  },
+  "dette-impots-ag7": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Commission d’enquête sur les agences de l’État, page 7",
+   "date": "2025",
+   "url": "https://www.senat.fr/fileadmin/Illustrations/Controle/Structures_temporaires/2024-2025/CE-Agences_Etat/Essentiel-vf.pdf#page=7",
+   "preuve": "de 540 millions d’euros"
+  },
+  "dette-impots-vote": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Scrutin n° 3300 sur l’amendement n° 2359",
+   "date": "31 octobre 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3300",
+   "preuve": "sur l'amendement n° 2359"
+  },
+  "dette-impots-amdt": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Amendement n° 2359",
+   "date": "octobre 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/1906A/AN/2359"
+  },
+  "dette-impots-vote26": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Scrutin n° 8859 sur l’amendement n° 2566",
+   "date": "16 octobre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8859",
+   "preuve": "sur l'amendement n° 2566"
+  },
+  "dette-impots-amdt26": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Amendement n° 2566",
+   "date": "octobre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3210A/AN/2566"
+  },
+  "dette-impots-art": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Dette : ce n’est pas à nous de payer ! (éditorial de Nathalie Arthaud)",
+   "date": "14 octobre 2024",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/dette-nest-payer-178763.html"
+  },
+  "dette-impots-melImp": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme 2027, chapitre sur les impôts",
+   "date": "2026",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+  },
+  "dette-impots-melDette": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme 2027, chapitre sur la dette",
+   "date": "2026",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+   "preuve": "sortir la dette publique de la main des marchés financiers"
+  },
+  "dette-impots-melPS": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Jean-Luc Mélenchon table sur 106 milliards de recettes",
+   "date": "2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027"
+  },
+  "dette-impots-rouFI": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "Les propositions de Fabien Roussel",
+   "date": "12 novembre 2026",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html"
+  },
+  "dette-impots-rouPme": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Lettre aux PME",
+   "date": "2026",
+   "url": "https://www.fabienroussel2027.fr/document/2euxVhdlo9R66u6oxS7evF/2026-lettre-pme-1.pdf#page=1",
+   "preuve": "une hausse pour les multinationales"
+  },
+  "dette-impots-rou": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Site de campagne",
+   "date": "2026",
+   "url": "https://www.fabienroussel2027.fr/"
+  },
+  "dette-impots-rouSP": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Tract sur les services publics",
+   "date": "2026",
+   "url": "https://www.fabienroussel2027.fr/document/5zX77RBy3IXgDnzyrUW9Dy/tract-service-public.pdf"
+  },
+  "dette-impots-eco66": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme, page 66",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=66",
+   "preuve": "une taxe Zucman de 2 % au-delà de 100 millions d’euros"
+  },
+  "dette-impots-eco66b": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme, page 66",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=66",
+   "preuve": "en ajoutant deux tranches"
+  },
+  "dette-impots-eco66c": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme, page 66",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=66",
+   "preuve": "Adopter un impôt minimal sur les bénéfices des sociétés"
+  },
+  "dette-impots-eco68b": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme, page 68",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=68",
+   "preuve": "Assurer une trajectoire stable"
+  },
+  "dette-impots-eco67": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme, page 67",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=67",
+   "preuve": "Diminuer et conditionner les subventions à l’enseignement privé"
+  },
+  "dette-impots-eco68": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme, page 68",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=68",
+   "preuve": "Créer une nouvelle tranche à 60 % au-delà de 250"
+  },
+  "dette-impots-glu8": {
+   "type": "candidat",
+   "court": "Raphaël Glucksmann",
+   "nom": "Livret écologie, page 8",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=8",
+   "preuve": "la stabilisation de la dette à l’horizon 2032"
+  },
+  "dette-impots-glu9": {
+   "type": "candidat",
+   "court": "Raphaël Glucksmann",
+   "nom": "Livret écologie, page 9",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=9",
+   "preuve": "rapportera 50 milliards d’euros"
+  },
+  "dette-impots-gluPS": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Ce que propose Raphaël Glucksmann",
+   "date": "2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+  },
+  "dette-impots-pp85": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, page 85",
+   "date": "2025",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=85",
+   "preuve": "hauts patrimoines et les grands groupes"
+  },
+  "dette-impots-pp85b": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, page 85",
+   "date": "2025",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=85",
+   "preuve": "supprimant les dépenses inefficaces"
+  },
+  "dette-impots-las": {
+   "type": "candidat",
+   "court": "Résistons !",
+   "nom": "Projet de Jean Lassalle",
+   "date": "2022",
+   "url": "https://resistons-france.fr/"
+  },
+  "dette-impots-polC": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet : les carburants",
+   "date": "2026",
+   "url": "https://www.npolony.fr/projet/carburants"
+  },
+  "dette-impots-polP": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet : produire",
+   "date": "2026",
+   "url": "https://www.npolony.fr/projet/produire"
+  },
+  "dette-impots-rin": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Site de campagne",
+   "date": "2026",
+   "url": "https://www.riner2027.fr/"
+  },
+  "dette-impots-rinLCP": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "Teddy Riner s’explique",
+   "date": "2026",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-apres-un-debut-de-campagne-difficile-teddy-riner-s-explique-et-mise"
+  },
+  "dette-impots-vil1": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, chapitre 1",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html"
+  },
+  "dette-impots-vil5": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, chapitre 5",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html"
+  },
+  "dette-impots-vil6": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, chapitre 6",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+  },
+  "dette-impots-attDef": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Déficit sous 3 %",
+   "date": "2026",
+   "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent"
+  },
+  "dette-impots-attImp": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Aucune hausse d’impôts",
+   "date": "2026",
+   "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots"
+  },
+  "dette-impots-attHer": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Fiscalité de l’héritage",
+   "date": "2026",
+   "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage"
+  },
+  "dette-impots-attEnt": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Loi de stabilité fiscale",
+   "date": "2026",
+   "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale"
+  },
+  "dette-impots-phi": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme",
+   "date": "2026",
+   "url": "https://www.edouardphilippe.fr/programme"
+  },
+  "dette-impots-phiEnt": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Entreprises et industrie",
+   "date": "2026",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises"
+  },
+  "dette-impots-phiLog": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Logement",
+   "date": "2026",
+   "url": "https://www.edouardphilippe.fr/programme/logement"
+  },
+  "dette-impots-phiPS": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Édouard Philippe présente son projet",
+   "date": "2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et"
+  },
+  "dette-impots-retLCP": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "Bruno Retailleau présente un plan d’économies",
+   "date": "12 octobre 2026",
+   "url": "https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de"
+  },
+  "dette-impots-retEnt": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Fiscalité des entreprises",
+   "date": "2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par"
+  },
+  "dette-impots-retSal": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Cotisations",
+   "date": "2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises"
+  },
+  "dette-impots-retDon": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Donations",
+   "date": "2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/aider-les-grands-parents-a-aider-leurs-petits-enfants"
+  },
+  "dette-impots-lisDet": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Dette publique : les réponses de David Lisnard",
+   "date": "2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-face-a-la-dette-publique/"
+  },
+  "dette-impots-lisSuc": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Droits de succession : les réponses de David Lisnard",
+   "date": "2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/"
+  },
+  "dette-impots-lisImp": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Impôts : les réponses de David Lisnard",
+   "date": "2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/"
+  },
+  "dette-impots-nda4": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Cahier rouge, page 4",
+   "date": "novembre 2026",
+   "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf#page=4",
+   "preuve": "Supprimer les agences inutiles (20 milliards)"
+  },
+  "dette-impots-nda5": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Cahier rouge, page 5",
+   "date": "novembre 2026",
+   "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf#page=5",
+   "preuve": "réduire le déficit budgétaire de 50 milliards"
+  },
+  "dette-impots-nda7": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Cahier rouge, page 7",
+   "date": "novembre 2026",
+   "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf#page=7",
+   "preuve": "Réduire les impôts de production"
+  },
+  "dette-impots-nda8": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Cahier rouge, page 8",
+   "date": "novembre 2026",
+   "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf#page=8",
+   "preuve": "TVA à taux 0 sur une liste de 50 produits"
+  },
+  "dette-impots-ndaF": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet du parti : sport et associations",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/sport-associations/"
+  },
+  "dette-impots-lep": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Plan de redressement budgétaire",
+   "date": "6 octobre 2026",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+  },
+  "dette-impots-zem": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Priorités",
+   "date": "2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "dette-impots-zem0": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Site de campagne",
+   "date": "2026",
+   "url": "https://www.ericzemmour.fr/"
+  },
+  "dette-impots-nda8b": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Cahier rouge, page 8",
+   "date": "novembre 2026",
+   "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf#page=8",
+   "preuve": "supprimer les droits de succession sur la"
+  },
+  "dette-impots-artTva": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial « Sauvons notre peau dans ce monde de fous qu’est le capitalisme ! »",
+   "date": "publié le 6 avril 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/sauvons-peau-monde-fous-quest-capitalisme-193311.html"
+  },
+  "dette-impots-melDetteEco": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Jean-Luc Mélenchon table sur 106 milliards de recettes",
+   "date": "2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jean-luc-melenchon-table-sur-106-milliards-de-recettes-supplementaires-et-82-milliards-de-depenses-nouvelles-pour-2027",
+   "preuve": "25 milliards d’euros à la réduction de la dette la première année"
+  },
+  "dette-impots-nda5b": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Cahier rouge, page 5",
+   "date": "novembre 2026",
+   "url": "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Cahier-rouge-2026_11-12.pdf#page=5",
+   "preuve": "Ces 100 milliards d’euros d’économies"
+  }
+ },
+ "glossaire": {
+  "dette-impots-deficit": {
+   "titre": "Déficit public",
+   "texte": [
+    {
+     "texte": "Ce que l’État, la Sécurité sociale et les collectivités dépensent en plus de leurs recettes sur un an. Les règles européennes le limitent à 3 % du PIB.",
+     "sources": [
+      "dette-impots-maast"
+     ],
+     "passage": "Interdiction d'avoir un déficit public annuel supérieur à 3 %"
+    }
+   ]
+  },
+  "dette-impots-fortune": {
+   "titre": "ISF et IFI",
+   "texte": [
+    {
+     "texte": "L’IFI est l’impôt sur la fortune immobilière. Il est dû quand le patrimoine immobilier dépasse 1,3 million d’euros.",
+     "sources": [
+      "dette-impots-ifi"
+     ],
+     "passage": "si sa valeur nette"
+    },
+    {
+     "texte": "L’ISF est l’ancien impôt de solidarité sur la fortune.",
+     "sources": [
+      "dette-impots-cpo"
+     ],
+     "passage": "ancien impôt de solidarité sur la fortune (ISF)"
+    }
+   ]
+  },
+  "dette-impots-succession": {
+   "titre": "Droits de succession",
+   "texte": [
+    {
+     "texte": "Impôt payé sur ce que l’on hérite. Il se calcule après une somme non imposée, l’abattement.",
+     "sources": [
+      "dette-impots-succ"
+     ],
+     "passage": "le calcul des droits de succession se fait en 2 temps"
+    }
+   ]
+  },
+  "dette-impots-production": {
+   "titre": "Impôts de production",
+   "texte": [
+    {
+     "texte": "Impôts que les entreprises paient même sans bénéfice, contrairement à l’impôt sur les sociétés.",
+     "sources": [
+      "dette-impots-senprod"
+     ],
+     "passage": "dus indépendamment du résultat de l'entreprise"
+    }
+   ]
+  },
+  "dette-impots-csg": {
+   "titre": "CSG",
+   "texte": [
+    {
+     "texte": "Contribution prélevée sur les salaires, les retraites et les allocations chômage.",
+     "sources": [
+      "dette-impots-csg"
+     ],
+     "passage": "sont prélevées sur les revenus d'activité"
+    }
+   ]
+  }
+ }
+}

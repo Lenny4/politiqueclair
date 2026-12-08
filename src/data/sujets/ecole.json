@@ -1,0 +1,1309 @@
+{
+  "id": "ecole",
+  "titre": "École et université",
+  "question": "Comment mieux apprendre, avec quels professeurs ?",
+  "description": "Salaires des professeurs, taille des classes, Parcoursup, école privée : l’essentiel sur l’école et les propositions des candidats, avec les sources.",
+  "maj": "10 décembre 2026",
+  "essentiel": [
+    "Le téléphone est **interdit au lycée** depuis la rentrée 2026. Il l’était déjà à l’école et au collège{{ecole-telephone|Cette interdiction est étendue aux lycées à compter}}.",
+    "Le gouvernement a annoncé que [[parcoursup|Parcoursup]] serait **remplacé en 2028**{{ecole-remplace}}. Les classes de seconde générale et technologique seraient limitées à 28 élèves, dès 2027 dans la moitié des lycées{{ecole-seconde}}.",
+    "Il y aurait **1,7 million d’élèves de moins** en 2035{{ecole-projections}}. Les candidats ne sont pas d’accord sur l’usage des moyens libérés : des classes plus petites{{ecole-attal-classes|Utiliser les moyens libérés par la baisse démographique}}, ou d’abord de meilleurs salaires{{ecole-retailleau-profs|ces moyens iront aux rémunérations et aux conditions de travail}}.",
+    "Autres désaccords. À l’université : ouvrir la filière de son choix à tous les bacheliers{{ecole-roussel-sup|tout bachelier pourrait s'inscrire dans la filière}}, ou laisser chaque université sélectionner{{ecole-philippe|chaque université décidera de son mode de sélection}}. Pour le privé : moins d’argent public{{ecole-ecolo92}}, ou autant que le public{{ecole-lisnard|un financement public équivalent}}."
+  ],
+  "vous": [
+    "**Vous êtes en terminale :** inscrivez-vous et faites vos vœux sur [[parcoursup|Parcoursup]] à partir du 18 janvier 2027{{ecole-calendrier|18 janvier 2027 : Ouverture de la plateforme Parcoursup}}, et jusqu’au 11 mars{{ecole-calendrier|11 mars 2027 : Dernier jour pour formuler ses vœux}}. Les réponses arrivent à partir du 1er juin{{ecole-calendrier|1er juin 2027 : Début de la phase d'admission principale}}.",
+    "**Vous êtes étudiant :** le repas est à 1 € dans les restaurants des Crous{{ecole-repas|Le repas à 1 € est désormais disponible pour tous}}. La bourse va de 1 454 € à 6 335 € par an{{ecole-bourses|Le montant de la bourse lors de l’année universitaire}}. Elle dépend en général des revenus de vos parents{{ecole-bourses|fixé en règle générale en fonction des revenus}}.",
+    "**Votre enfant est au lycée :** le règlement intérieur dit où ranger le téléphone{{ecole-telephone|Chaque lycée doit désormais indiquer, dans son règlement intérieur}}. Il reste permis pour un motif médical{{ecole-telephone|par un élève pour un motif médical}}."
+  ],
+  "chiffres": [
+    {
+      "valeur": "3 090 €",
+      "texte": "nets par mois : salaire moyen d’un enseignant titulaire en 2024, primes comprises{{ecole-salaire}}"
+    },
+    {
+      "valeur": "21",
+      "texte": "élèves par classe en moyenne à l’école maternelle et élémentaire, selon la prévision pour la rentrée 2026{{ecole-classes}}"
+    },
+    {
+      "valeur": "458",
+      "texte": "points en mathématiques au test [[pisa|PISA]] 2025. C’est dans la moyenne de l’OCDE (463){{ecole-pisa}}."
+    },
+    {
+      "valeur": "17,6 %",
+      "texte": "des élèves étaient dans le [[prive-sous-contrat|privé sous contrat]] à la rentrée 2022{{ecole-prive|soit 17,6 % des effectifs scolarisés}}"
+    }
+  ],
+  "explication": [
+    "**Le niveau baisse-t-il ?** Au test [[pisa|PISA]] de 2025, les résultats de la France en lecture et en mathématiques reculent, mais restent dans la moyenne de l’OCDE. La baisse est proche de celle de l’OCDE en moyenne, et les inégalités sociales restent importantes{{ecole-pisa1}}.",
+    "**Qui paie l’école privée ?** Dans le [[prive-sous-contrat|privé sous contrat]], l’État apportait 55 % du financement au primaire et 68 % au collège et au lycée, selon un rapport de 2023{{ecole-prive|55 % pour le 1er degré et 68 % pour le 2nd}}."
+  ],
+  "rubriques": [
+    [
+      "profs",
+      "Professeurs"
+    ],
+    [
+      "classes",
+      "Taille des classes"
+    ],
+    [
+      "college",
+      "Collège, lycée et bac"
+    ],
+    [
+      "prive",
+      "École privée",
+      "prive-sous-contrat"
+    ],
+    [
+      "sup",
+      "Université et Parcoursup",
+      "parcoursup"
+    ],
+    [
+      "discipline",
+      "Discipline et vie à l’école"
+    ]
+  ],
+  "candidats": {
+    "arthaud": {
+      "profs": {
+        "texte": "Embaucher dans les écoles avec les bénéfices confisqués aux grands groupes",
+        "sources": [
+          "ecole-arthaud-embauches"
+        ],
+        "passage": "à embaucher dans les hôpitaux et dans les écoles"
+      },
+      "classes": {
+        "texte": "Profiter de la baisse du nombre d’élèves pour alléger les classes (journal de Lutte ouvrière)",
+        "sources": [
+          "ecole-lo-rentree"
+        ],
+        "passage": "en réduisant les effectifs des classes"
+      },
+      "college": null,
+      "prive": null,
+      "sup": {
+        "texte": "Soutient les lycéens mobilisés contre « la sélection dans le système éducatif »",
+        "sources": [
+          "ecole-arthaud-tract"
+        ]
+      },
+      "discipline": null
+    },
+    "melenchon": {
+      "profs": {
+        "texte": "Augmenter les grilles de salaire, recruter sur plusieurs années, titulariser les contractuels",
+        "sources": [
+          "ecole-melenchon"
+        ],
+        "passage": "Rattraper le gel du point d’indice depuis 2010"
+      },
+      "classes": {
+        "texte": "Moins de 19 élèves par classe en moyenne, d’abord en maternelle et en éducation prioritaire",
+        "sources": [
+          "ecole-melenchon"
+        ],
+        "passage": "faire mieux que la moyenne européenne de 19 élèves par classe"
+      },
+      "college": {
+        "texte": "Annuler les réformes du lycée et du collège, rétablir un bac national",
+        "sources": [
+          "ecole-melenchon"
+        ],
+        "passage": "abroger les contre-réformes du lycée, de la voie professionnelle"
+      },
+      "prive": {
+        "texte": "Moins d’argent public pour les établissements qui aggravent la ségrégation sociale",
+        "sources": [
+          "ecole-melenchon"
+        ],
+        "passage": "Appliquer un malus au financement public des établissements privés"
+      },
+      "sup": {
+        "texte": "Supprimer Parcoursup, créer 250 000 places dans le public",
+        "sources": [
+          "ecole-melenchon-sup"
+        ],
+        "passage": "Créer 250 000 places dans les formations"
+      },
+      "discipline": {
+        "texte": "Plus de surveillants et de soignants, fin de l’essai de l’uniforme",
+        "sources": [
+          "ecole-melenchon"
+        ],
+        "passage": "Mettre fin à l’expérimentation de l’uniforme"
+      }
+    },
+    "roussel": {
+      "profs": {
+        "texte": "Recruter 90 000 enseignants et augmenter les salaires",
+        "sources": [
+          "ecole-roussel-profs"
+        ],
+        "passage": "Il propose de recruter 90 000 enseignantes et enseignants"
+      },
+      "classes": {
+        "texte": "18 à 19 élèves au primaire, 22 à 23 au collège, 26 à 27 au lycée général",
+        "sources": [
+          "ecole-roussel6"
+        ]
+      },
+      "college": {
+        "texte": "Supprimer les spécialités du lycée et rétablir des filières",
+        "sources": [
+          "ecole-roussel8"
+        ]
+      },
+      "prive": {
+        "texte": "Demander plus de mixité sociale aux écoles privées",
+        "sources": [
+          "ecole-fi-roussel"
+        ],
+        "passage": "Concernant les écoles privées, il veut leur demander davantage"
+      },
+      "sup": {
+        "texte": "Supprimer Parcoursup : chaque bachelier s’inscrit dans la filière de son choix",
+        "sources": [
+          "ecole-roussel-sup"
+        ],
+        "passage": "tout bachelier pourrait s'inscrire dans la filière de son choix"
+      },
+      "discipline": {
+        "texte": "Un médecin scolaire pour 3 000 élèves du secondaire",
+        "sources": [
+          "ecole-roussel6b"
+        ]
+      }
+    },
+    "tondelier": {
+      "profs": {
+        "texte": "Augmenter les salaires de 15 % en cinq ans",
+        "sources": [
+          "ecole-ecolo90"
+        ]
+      },
+      "classes": {
+        "texte": "19 élèves par classe au primaire en 2032, et 12 en éducation prioritaire",
+        "sources": [
+          "ecole-ecolo90b"
+        ]
+      },
+      "college": {
+        "texte": "Garder le collège unique, corriger la réforme du lycée avec les syndicats",
+        "sources": [
+          "ecole-ecolo91"
+        ]
+      },
+      "prive": {
+        "texte": "Réduire la part d’argent public à 50 % et imposer des obligations de mixité sociale",
+        "sources": [
+          "ecole-ecolo92"
+        ]
+      },
+      "sup": {
+        "texte": "Remplacer Parcoursup par une plateforme sans lettre de motivation ni mention du lycée",
+        "sources": [
+          "ecole-ecolo93"
+        ]
+      },
+      "discipline": {
+        "texte": "Former élèves, parents et personnels contre le harcèlement",
+        "sources": [
+          "ecole-ecolo92b"
+        ]
+      }
+    },
+    "glucksmann": {
+      "profs": {
+        "texte": "Augmenter les salaires de 10 %, jusqu’à 25 % en milieu de carrière",
+        "sources": [
+          "ecole-oral"
+        ],
+        "passage": "Raphaël Glucksmann propose une hausse de 10 % des rémunérations"
+      },
+      "classes": {
+        "texte": "Moins d’élèves par enseignant en primaire, essai au collège et au lycée",
+        "sources": [
+          "ecole-pp68"
+        ]
+      },
+      "college": null,
+      "prive": {
+        "texte": "Réserver les subventions aux établissements qui font des efforts de mixité sociale",
+        "sources": [
+          "ecole-oral"
+        ],
+        "passage": "conditionner les subventions aux établissements privés à leurs efforts"
+      },
+      "sup": {
+        "texte": "Remplacer Parcoursup par un outil plus égalitaire",
+        "sources": [
+          "ecole-oral"
+        ],
+        "passage": "beaucoup plus égalitaire et beaucoup moins angoissant"
+      },
+      "discipline": {
+        "texte": "Prévention, médiation et débats entre élèves",
+        "sources": [
+          "ecole-pp69"
+        ]
+      }
+    },
+    "lassalle": {
+      "profs": {
+        "texte": "Augmenter les salaires : au moins 2 400 € pour un débutant (projet de 2022)",
+        "sources": [
+          "ecole-lassalle"
+        ],
+        "passage": "Il devrait donc toucher au moins 2 400 euros"
+      },
+      "classes": {
+        "texte": "Limiter le nombre d’élèves au primaire et en éducation prioritaire (projet de 2022)",
+        "sources": [
+          "ecole-lassalle"
+        ],
+        "passage": "Limiter le nombre d’élèves par classe dans toutes les écoles primaires"
+      },
+      "college": {
+        "texte": "Annuler la réforme du bac et en refaire un diplôme national (projet de 2022)",
+        "sources": [
+          "ecole-lassalle"
+        ],
+        "passage": "Revenir sur la réforme du bac"
+      },
+      "prive": null,
+      "sup": {
+        "texte": "Réserver un quart des places d’université et d’IUT aux bacs professionnels (projet de 2022)",
+        "sources": [
+          "ecole-lassalle"
+        ],
+        "passage": "Un quart des places en IUT et universités sera"
+      },
+      "discipline": {
+        "texte": "Suivi psychologique des élèves victimes de harcèlement (projet de 2022)",
+        "sources": [
+          "ecole-lassalle"
+        ],
+        "passage": "Mettre en place un suivi psychologique"
+      }
+    },
+    "polony": {
+      "profs": {
+        "texte": "Reconnaître tout le travail des professeurs, les former dans de nouvelles écoles normales",
+        "sources": [
+          "ecole-polony"
+        ],
+        "passage": "Nous reconnaîtrons enfin l’ensemble de leur travail"
+      },
+      "classes": null,
+      "college": {
+        "texte": "Collège et lycée plus souples, sans filière choisie trop tôt",
+        "sources": [
+          "ecole-polony-main"
+        ],
+        "passage": "sans être enfermé trop tôt dans une filière"
+      },
+      "prive": null,
+      "sup": null,
+      "discipline": {
+        "texte": "Plainte immédiate si un parent menace un professeur",
+        "sources": [
+          "ecole-polony-profs"
+        ],
+        "passage": "doit faire immédiatement l’objet d’un dépôt de plainte"
+      }
+    },
+    "riner": {
+      "profs": {
+        "texte": "« Valoriser les professeurs », sans plus de détail",
+        "sources": [
+          "ecole-riner"
+        ],
+        "passage": "valoriser les professeurs et préparer nos jeunes"
+      },
+      "classes": null,
+      "college": null,
+      "prive": null,
+      "sup": null,
+      "discipline": null
+    },
+    "villepin": {
+      "profs": {
+        "texte": "Repérer dès le bac de futurs enseignants parmi les boursiers, garder le concours à bac + 3",
+        "sources": [
+          "ecole-villepin"
+        ],
+        "passage": "cursus de présélection des enseignants au niveau du bac"
+      },
+      "classes": {
+        "texte": "Des classes plus petites là où les élèves sont les plus défavorisés",
+        "sources": [
+          "ecole-villepin"
+        ],
+        "passage": "garantissant des classes à plus faibles effectifs"
+      },
+      "college": {
+        "texte": "Valider les acquis par des certifications nationales, passées au rythme de l’élève",
+        "sources": [
+          "ecole-villepin-article"
+        ],
+        "passage": "validés par des certifications nationales"
+      },
+      "prive": {
+        "texte": "Moduler l’argent public selon le milieu social des élèves accueillis",
+        "sources": [
+          "ecole-villepin"
+        ],
+        "passage": "moduler la prise en charge publique en fonction de la condition sociale"
+      },
+      "sup": {
+        "texte": "Parcoursup réduit à une aide au choix ; frais d’inscription relevables, payés plus tard",
+        "sources": [
+          "ecole-villepin-parcoursup",
+          "ecole-villepin-sup"
+        ]
+      },
+      "discipline": {
+        "texte": "Interdire réellement le téléphone dans les établissements",
+        "sources": [
+          "ecole-villepin"
+        ],
+        "passage": "interdiction effective des téléphones portables"
+      }
+    },
+    "attal": {
+      "profs": {
+        "texte": "200 € nets de plus par mois, jusqu’à 500 € en milieu de carrière",
+        "sources": [
+          "ecole-attal-profs"
+        ],
+        "passage": "Une revalorisation de 200 euros nets par mois"
+      },
+      "classes": {
+        "texte": "Moins de 20 élèves par classe en moyenne au primaire d’ici cinq ans",
+        "sources": [
+          "ecole-attal-classes"
+        ],
+        "passage": "Moins de vingt élèves par classe en moyenne en primaire"
+      },
+      "college": {
+        "texte": "Groupes de niveau au collège, brevet obligatoire pour entrer au lycée",
+        "sources": [
+          "ecole-attal-college",
+          "ecole-attal-brevet"
+        ]
+      },
+      "prive": null,
+      "sup": {
+        "texte": "Garder Parcoursup, avec plus d’aide et plus tôt",
+        "sources": [
+          "ecole-attal-sup"
+        ],
+        "passage": "Faire évoluer Parcoursup pour qu'il accompagne davantage"
+      },
+      "discipline": {
+        "texte": "Conseil de discipline dès le primaire, barème national des sanctions",
+        "sources": [
+          "ecole-attal-discipline"
+        ],
+        "passage": "créer un conseil de discipline dès l'école primaire"
+      }
+    },
+    "philippe": {
+      "profs": {
+        "texte": "Augmenter les salaires de 20 % en moyenne sur cinq ans",
+        "sources": [
+          "ecole-philippe"
+        ],
+        "passage": "Augmenter de 20 % en moyenne le salaire des enseignants"
+      },
+      "classes": {
+        "texte": "Moins d’élèves par classe en maternelle et au primaire",
+        "sources": [
+          "ecole-philippe"
+        ],
+        "passage": "Diminuer la taille des classes en maternelle et en primaire"
+      },
+      "college": {
+        "texte": "Garder le contrôle continu au bac, avec plus d’examens sur table",
+        "sources": [
+          "ecole-oral"
+        ],
+        "passage": "Il défend par ailleurs le contrôle continu au bac"
+      },
+      "prive": null,
+      "sup": {
+        "texte": "Chaque université choisit comment sélectionner ses étudiants",
+        "sources": [
+          "ecole-philippe"
+        ],
+        "passage": "chaque université décidera de son mode de sélection"
+      },
+      "discipline": {
+        "texte": "Téléphone interdit et confisqué, uniforme au choix de chaque établissement",
+        "sources": [
+          "ecole-philippe"
+        ],
+        "passage": "interdire strictement le téléphone portable à l’école primaire"
+      }
+    },
+    "retailleau": {
+      "profs": {
+        "texte": "135 € nets de plus par mois en début de carrière, environ 300 € au milieu",
+        "sources": [
+          "ecole-retailleau-profs"
+        ],
+        "passage": "soit 135 euros nets de plus chaque mois"
+      },
+      "classes": null,
+      "college": {
+        "texte": "Examen d’entrée en sixième et groupes de niveau au collège",
+        "sources": [
+          "ecole-retailleau-college"
+        ],
+        "passage": "Instaurer un examen d'entrée en sixième"
+      },
+      "prive": {
+        "texte": "Supprimer la carte scolaire et la règle qui limite le privé à 20 % des moyens",
+        "sources": [
+          "ecole-retailleau-prive"
+        ],
+        "passage": "mettre fin à la règle non écrite du 80-20"
+      },
+      "sup": {
+        "texte": "Laisser les universités choisir leurs étudiants, refondre Parcoursup",
+        "sources": [
+          "ecole-retailleau-sup"
+        ],
+        "passage": "seront autorisées à choisir leurs étudiants"
+      },
+      "discipline": {
+        "texte": "Des internats disciplinaires après des exclusions répétées",
+        "sources": [
+          "ecole-retailleau-discipline"
+        ],
+        "passage": "Créer un réseau d'internats disciplinaires"
+      }
+    },
+    "lisnard": {
+      "profs": {
+        "texte": "20 % de salaire en plus en cinq ans, contre plus de présence ; nouveaux professeurs contractuels",
+        "sources": [
+          "ecole-lisnard"
+        ],
+        "passage": "Nous proposons une augmentation de 20 % des rémunérations"
+      },
+      "classes": null,
+      "college": {
+        "texte": "Un certificat de fin de primaire exigé pour entrer au collège",
+        "sources": [
+          "ecole-lisnard"
+        ],
+        "passage": "dont la validation conditionnera l’entrée au collège"
+      },
+      "prive": {
+        "texte": "Un chèque-éducation : le même financement public dans le public et le privé",
+        "sources": [
+          "ecole-lisnard"
+        ],
+        "passage": "l’instauration progressive d’un chèque-éducation"
+      },
+      "sup": {
+        "texte": "Supprimer Parcoursup (programme santé)",
+        "sources": [
+          "ecole-lisnard-sante"
+        ],
+        "passage": "supprimer Parcoursup, simplifier la LAS/PASS"
+      },
+      "discipline": {
+        "texte": "Les chefs d’établissement peuvent refuser des élèves perturbateurs",
+        "sources": [
+          "ecole-lisnard"
+        ],
+        "passage": "de refuser les élèves qui nuisent au collectif"
+      }
+    },
+    "dupont-aignan": {
+      "profs": {
+        "texte": "Augmenter les salaires nets de 15 % en quatre ans",
+        "sources": [
+          "ecole-dlf"
+        ],
+        "passage": "Augmenter de 15 % en 4 ans les salaires nets"
+      },
+      "classes": null,
+      "college": {
+        "texte": "Classes de niveau, brevet exigé pour le lycée, retour des filières S, ES et L",
+        "sources": [
+          "ecole-dlf-lycee"
+        ]
+      },
+      "prive": {
+        "texte": "Accepter les ouvertures de classes demandées par le privé, avec des inspections",
+        "sources": [
+          "ecole-dlf"
+        ],
+        "passage": "Accepter les créations de classes demandées par les établissements privés"
+      },
+      "sup": {
+        "texte": "Réformer Parcoursup pour le rendre équitable et transparent",
+        "sources": [
+          "ecole-dlf"
+        ],
+        "passage": "Réformer le système Parcoursup"
+      },
+      "discipline": {
+        "texte": "Uniforme obligatoire, objets connectés interdits",
+        "sources": [
+          "ecole-dlf"
+        ],
+        "passage": "Uniforme obligatoire, niveau de langage minimum"
+      }
+    },
+    "le-pen": {
+      "profs": {
+        "texte": "Augmenter les salaires (discours de Jordan Bardella)",
+        "sources": [
+          "ecole-bardella"
+        ],
+        "passage": "nous revaloriserons les salaires des professeurs"
+      },
+      "classes": null,
+      "college": {
+        "texte": "Revenir sur la réforme du lycée (discours de Jordan Bardella)",
+        "sources": [
+          "ecole-bardella"
+        ],
+        "passage": "nous reviendrons sur l’absurde réforme du lycée"
+      },
+      "prive": null,
+      "sup": {
+        "texte": "Supprimer ou réformer Parcoursup, avec des critères de sélection transparents",
+        "sources": [
+          "ecole-fi-lepen"
+        ],
+        "passage": "une transparence totale"
+      },
+      "discipline": {
+        "texte": "Tenue unique, vouvoiement obligatoire, téléphone interdit (discours de Jordan Bardella)",
+        "sources": [
+          "ecole-bardella"
+        ],
+        "passage": "le vouvoiement sera obligatoire"
+      }
+    },
+    "zemmour": {
+      "profs": {
+        "texte": "Ne pas supprimer de postes d’enseignants",
+        "sources": [
+          "ecole-oral"
+        ],
+        "passage": "tout en sanctuarisant les enseignants"
+      },
+      "classes": null,
+      "college": {
+        "texte": "Fin du collège unique, examens à chaque cycle",
+        "sources": [
+          "ecole-zemmour"
+        ],
+        "passage": "fin du collège unique, examens exigeants à chaque cycle"
+      },
+      "prive": {
+        "texte": "Accentuer la concurrence entre le privé et le public",
+        "sources": [
+          "e1Direct"
+        ],
+        "passage": "il souhaite accentuer la concurrence entre le privé et le public"
+      },
+      "sup": null,
+      "discipline": null
+    }
+  },
+  "debat": [
+    {
+      "titre": "Réduire la taille des classes",
+      "pour": "Diviser les classes par deux au primaire en [[education-prioritaire|éducation prioritaire]] finit par rapporter plus que cela ne coûte, mais au bout de 45 ans, selon le Conseil d’analyse économique, résumé par la Cour des comptes{{ecole-cae|la politique est autofinancée à long terme}}.",
+      "contre": "La mesure coûte près de 800 millions d’euros par an{{ecole-ep8}}, et les progrès des élèves semblent s’effacer à l’entrée au collège, selon la Cour des comptes{{ecole-ep9}}."
+    },
+    {
+      "titre": "Des groupes selon le niveau au collège",
+      "pour": "Dans les petits groupes testés en 2024, les élèves en difficulté osent s’exprimer et participent davantage, rapporte l’Inspection générale{{ecole-ig17}}.",
+      "contre": "Les effets sur les apprentissages pourraient être faibles, et les écarts entre élèves se creuser, selon la même Inspection générale{{ecole-ig19}}."
+    },
+    {
+      "titre": "Sélectionner à l’entrée de l’université",
+      "pour": "Aujourd’hui, près d’un étudiant sur deux entré en licence n’a aucun diplôme cinq ans après. Sans sélection, le recrutement perd sa cohérence et fragilise les parcours, selon un rapport du Sénat{{ecole-univ|près d'un sur deux n'obtenant aucun diplôme en cinq ans}}{{ecole-licence|une perte de cohérence dans le recrutement du premier cycle}}.",
+      "contre": "L’échec vient aussi du manque de moyens, selon un responsable d’université cité dans ce rapport{{ecole-licence|une politique d'ouverture sociale qui se voit privée des moyens}}. Et l’accès aux filières dépend déjà des résultats au bac et de l’origine sociale, selon une étude de 2021 résumée par la Cour des comptes{{ecole-segregation|influencées par des facteurs tels que les résultats au baccalauréat}}."
+    }
+  ],
+  "vote": {
+    "titre": "Qui a voté la loi sur les réseaux sociaux et le téléphone au lycée ?",
+    "texte": [
+      "Le 21 juillet 2026, l’Assemblée a adopté la loi sur les mineurs et les réseaux sociaux : **279 pour, 81 contre, 66 abstentions**{{ecole-scrutin}}. Cette loi interdit aussi le téléphone au lycée{{ecole-telephone|Cette interdiction est étendue aux lycées à compter}}.",
+      "**Attention :** le vote portait sur tout le texte. La loi interdisait aussi les réseaux sociaux avant 15 ans, ce que le Conseil constitutionnel a ensuite annulé{{ecole-conseil|le Conseil constitutionnel censure l’article 1er de la loi}}. Voter contre ne veut donc pas dire être pour le téléphone au lycée."
+    ],
+    "pour": 279,
+    "contre": 81,
+    "abst": 66,
+    "groupes": [
+      [
+        "La France insoumise",
+        0,
+        63,
+        0
+      ],
+      [
+        "Gauche démocrate et républicaine (dont PCF)",
+        6,
+        3,
+        5
+      ],
+      [
+        "Écologiste et Social",
+        19,
+        7,
+        7
+      ],
+      [
+        "Socialistes",
+        30,
+        0,
+        28
+      ],
+      [
+        "LIOT",
+        22,
+        0,
+        1
+      ],
+      [
+        "Les Démocrates",
+        32,
+        1,
+        2
+      ],
+      [
+        "Ensemble pour la République",
+        83,
+        0,
+        0
+      ],
+      [
+        "Horizons",
+        33,
+        0,
+        0
+      ],
+      [
+        "Droite Républicaine",
+        40,
+        0,
+        3
+      ],
+      [
+        "Union des droites",
+        8,
+        5,
+        4
+      ],
+      [
+        "Rassemblement National",
+        0,
+        2,
+        14
+      ],
+      [
+        "Non inscrits",
+        6,
+        0,
+        2
+      ]
+    ],
+    "source": "ecole-scrutin"
+  },
+  "sources": {
+    "ecole-salaire": {
+      "type": "officiel",
+      "court": "Éducation nationale",
+      "nom": "Ministère de l’Éducation nationale (Depp), « L’évolution du salaire des enseignants entre 2023 et 2024 », note 26.36",
+      "date": "publié en août 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-36pdf-519727.pdf#page=1",
+      "preuve": "moyenne 3 090 euros nets par mois"
+    },
+    "ecole-classes": {
+      "type": "officiel",
+      "court": "Éducation nationale",
+      "nom": "Ministère de l’Éducation nationale, dossier de rentrée 2026",
+      "date": "publié en août 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/rentree-scolaire-2026-2027-l-ecole-au-coeur-519805.pdf#page=17",
+      "preuve": "le nombre moyen par classe dans le 1er degré sera de 21 élèves"
+    },
+    "ecole-pisa": {
+      "type": "officiel",
+      "court": "Éducation nationale",
+      "nom": "Ministère de l’Éducation nationale (Depp), PISA 2025, note 26.40",
+      "date": "publié en septembre 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf#page=2",
+      "preuve": "la France obtient un score global de 458 points"
+    },
+    "ecole-pisa1": {
+      "type": "officiel",
+      "court": "Éducation nationale",
+      "nom": "Ministère de l’Éducation nationale (Depp), PISA 2025, note 26.40",
+      "date": "publié en septembre 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf#page=1",
+      "preuve": "suivant une évolution proche de celle observée"
+    },
+    "ecole-projections": {
+      "type": "officiel",
+      "court": "Éducation nationale",
+      "nom": "Ministère de l’Éducation nationale (Depp), projections d’effectifs d’élèves à l’horizon 2035",
+      "date": "publié en avril 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/projections-d-effectifs-d-l-ves-dans-les-premier-et-second-degr-s-horizon-2035-515642.pdf#page=7",
+      "preuve": "soit une baisse de 14,2 % de la population scolaire actuelle"
+    },
+    "ecole-seconde": {
+      "type": "officiel",
+      "court": "Éducation nationale",
+      "nom": "Gouvernement, « Lycéens, étudiants, ce qui change pour vous »",
+      "date": "publié le 26 octobre 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/lyc-ens-tudiants-ce-qui-change-pour-vous-521799.pdf#page=11",
+      "preuve": "seront plafonnées à 28 élèves par classe"
+    },
+    "ecole-remplace": {
+      "type": "officiel",
+      "court": "Éducation nationale",
+      "nom": "Gouvernement, « Lycéens, étudiants, ce qui change pour vous »",
+      "date": "publié le 26 octobre 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/lyc-ens-tudiants-ce-qui-change-pour-vous-521799.pdf#page=17",
+      "preuve": "Parcoursup sera remplacé, à la campagne 2028"
+    },
+    "ecole-telephone": {
+      "type": "officiel",
+      "court": "Service Public",
+      "nom": "Service Public, « Interdiction du téléphone portable au lycée dès la rentrée 2026 »",
+      "date": "publié le 25 août 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19051"
+    },
+    "ecole-calendrier": {
+      "type": "officiel",
+      "court": "Service Public",
+      "nom": "Service Public, calendrier Parcoursup 2026-2027",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/simulateur/calcul/CalendrierParcoursup"
+    },
+    "ecole-parcoursup": {
+      "type": "officiel",
+      "court": "Service Public",
+      "nom": "Service Public, « Parcoursup »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F23476"
+    },
+    "ecole-bourses": {
+      "type": "officiel",
+      "court": "Service Public",
+      "nom": "Service Public, montants des bourses étudiantes 2026-2027",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18239"
+    },
+    "ecole-repas": {
+      "type": "officiel",
+      "court": "Service Public",
+      "nom": "Service Public, repas à 1 € pour tous les étudiants",
+      "date": "mis à jour le 16 avril 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18811"
+    },
+    "ecole-prive": {
+      "type": "officiel",
+      "court": "Cour des comptes",
+      "nom": "Cour des comptes, « L’enseignement privé sous contrat »",
+      "date": "publié le 1er juin 2023",
+      "url": "https://www.ccomptes.fr/fr/publications/lenseignement-prive-sous-contrat"
+    },
+    "ecole-cae": {
+      "type": "officiel",
+      "court": "Cour des comptes",
+      "nom": "Cour des comptes, résumé de l’évaluation du Conseil d’analyse économique sur la taille des classes",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.ccomptes.fr/fr/plateformes-citoyennes/plateforme-evaluations-politique-publique/explorer-evaluations/efficacite-2"
+    },
+    "ecole-ep7": {
+      "type": "officiel",
+      "court": "Cour des comptes",
+      "nom": "Cour des comptes, « L’éducation prioritaire, une politique publique à repenser »",
+      "date": "publié le 6 mai 2025",
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-03/20250506-Leducation-prioritaire-une-politique-publique-a-repenser.pdf#page=7",
+      "preuve": "les réseaux d’éducation prioritaire (REP) composent un second cercle"
+    },
+    "ecole-ep8": {
+      "type": "officiel",
+      "court": "Cour des comptes",
+      "nom": "Cour des comptes, « L’éducation prioritaire, une politique publique à repenser »",
+      "date": "publié le 6 mai 2025",
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-03/20250506-Leducation-prioritaire-une-politique-publique-a-repenser.pdf#page=8",
+      "preuve": "près de 800 M€ par an"
+    },
+    "ecole-ep9": {
+      "type": "officiel",
+      "court": "Cour des comptes",
+      "nom": "Cour des comptes, « L’éducation prioritaire, une politique publique à repenser »",
+      "date": "publié le 6 mai 2025",
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-03/20250506-Leducation-prioritaire-une-politique-publique-a-repenser.pdf#page=9",
+      "preuve": "semblent s’estomper à l’entrée au collège"
+    },
+    "ecole-ig17": {
+      "type": "officiel",
+      "court": "Inspection générale",
+      "nom": "Inspection générale de l’éducation, « Mise en place des groupes de besoins en français et mathématiques au collège »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/299137.pdf#page=17",
+      "preuve": "ils osent s’exprimer et participent davantage"
+    },
+    "ecole-ig19": {
+      "type": "officiel",
+      "court": "Inspection générale",
+      "nom": "Inspection générale de l’éducation, « Mise en place des groupes de besoins en français et mathématiques au collège »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/299137.pdf#page=19",
+      "preuve": "que les écarts entre les élèves se creusent"
+    },
+    "ecole-univ": {
+      "type": "officiel",
+      "court": "Sénat",
+      "nom": "Sénat, rapport « Universités : assumer l’excellence »",
+      "date": "remis le 7 septembre 2026",
+      "url": "https://www.senat.fr/rap/r25-943-1/r25-943-1_mono.html"
+    },
+    "ecole-licence": {
+      "type": "officiel",
+      "court": "Sénat",
+      "nom": "Sénat, rapport « Universités : assumer l’excellence », le premier cycle",
+      "date": "remis le 7 septembre 2026",
+      "url": "https://www.senat.fr/rap/r25-943-1/r25-943-112.html"
+    },
+    "ecole-segregation": {
+      "type": "officiel",
+      "court": "Cour des comptes",
+      "nom": "Cour des comptes, résumé d’un rapport sur les effets de Parcoursup",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.ccomptes.fr/fr/plateformes-citoyennes/plateforme-evaluations-politique-publique/explorer-evaluations/dadmission"
+    },
+    "ecole-scrutin": {
+      "type": "officiel",
+      "court": "Assemblée nationale",
+      "nom": "Assemblée nationale, scrutin n° 8431",
+      "date": "21 juillet 2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431",
+      "preuve": "Répartition des votes par groupe"
+    },
+    "ecole-conseil": {
+      "type": "officiel",
+      "court": "Conseil constitutionnel",
+      "nom": "Conseil constitutionnel, décision n° 2026-911 DC, communiqué",
+      "date": "14 août 2026",
+      "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-911-dc-du-14-aout-2026-communique-de-presse-0"
+    },
+    "ecole-arthaud-embauches": {
+      "type": "candidat",
+      "court": "Lutte ouvrière",
+      "nom": "Nathalie Arthaud, éditorial de Lutte ouvrière",
+      "date": "publié le 14 juillet 2025",
+      "url": "https://www.lutte-ouvriere.org/portail/editoriaux/seules-attaques-repousser-celles-macron-bayrou-patronat-185752.html"
+    },
+    "ecole-lo-rentree": {
+      "type": "candidat",
+      "court": "Lutte ouvrière",
+      "nom": "Lutte ouvrière, « Rentrée scolaire : pénurie programmée »",
+      "date": "publié le 2 septembre 2026",
+      "url": "https://www.lutte-ouvriere.org/journal/article/rentree-scolaire-penurie-programmee-196749.html"
+    },
+    "ecole-arthaud-tract": {
+      "type": "candidat",
+      "court": "Nathalie Arthaud",
+      "nom": "Nathalie Arthaud, dépliant de campagne",
+      "date": "publié en novembre 2026",
+      "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf#page=3",
+      "preuve": "la sélection dans le système éducatif"
+    },
+    "ecole-melenchon": {
+      "type": "candidat",
+      "court": "Jean-Luc Mélenchon",
+      "nom": "Jean-Luc Mélenchon, programme, chapitre sur l’école",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2"
+    },
+    "ecole-melenchon-sup": {
+      "type": "candidat",
+      "court": "Jean-Luc Mélenchon",
+      "nom": "Jean-Luc Mélenchon, plan sur l’enseignement supérieur",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+    },
+    "ecole-roussel-profs": {
+      "type": "candidat",
+      "court": "Fabien Roussel",
+      "nom": "Fabien Roussel, « Recrutement de 90 000 enseignantes et enseignants »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.fabienroussel2027.fr/pages/1zNkJbvz1Oj3QOxqkUzTkJ/recrutement-de-90-000-enseignantes-et-enseignants"
+    },
+    "ecole-roussel-sup": {
+      "type": "candidat",
+      "court": "Fabien Roussel",
+      "nom": "Fabien Roussel, « Abrogation de Parcoursup et MonMaster »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.fabienroussel2027.fr/pages/2pJe9u20jEyCrikWgeCwF9/abrogation-de-parcoursup-et-monmaster"
+    },
+    "ecole-roussel6": {
+      "type": "candidat",
+      "court": "Fabien Roussel",
+      "nom": "Fabien Roussel, plan Jeunesse 2027-2032",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=6",
+      "preuve": "18 à 19 élèves au primaire, 22 à 23 au collège"
+    },
+    "ecole-roussel6b": {
+      "type": "candidat",
+      "court": "Fabien Roussel",
+      "nom": "Fabien Roussel, plan Jeunesse 2027-2032",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=6",
+      "preuve": "un médecin scolaire pour 3 000 élèves du secondaire"
+    },
+    "ecole-roussel8": {
+      "type": "candidat",
+      "court": "Fabien Roussel",
+      "nom": "Fabien Roussel, plan Jeunesse 2027-2032",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=8",
+      "preuve": "Les spécialités seront supprimées et le lycée retrouvera des filières"
+    },
+    "ecole-ecolo90": {
+      "type": "candidat",
+      "court": "Les Écologistes",
+      "nom": "Les Écologistes, programme",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=90",
+      "preuve": "les salaires des enseignant·es de 15 % en"
+    },
+    "ecole-ecolo90b": {
+      "type": "candidat",
+      "court": "Les Écologistes",
+      "nom": "Les Écologistes, programme",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=90",
+      "preuve": "réduisant la taille des classes à 19 élèves en 2032"
+    },
+    "ecole-ecolo91": {
+      "type": "candidat",
+      "court": "Les Écologistes",
+      "nom": "Les Écologistes, programme",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=91",
+      "preuve": "Défendre un collège unique"
+    },
+    "ecole-ecolo92": {
+      "type": "candidat",
+      "court": "Les Écologistes",
+      "nom": "Les Écologistes, programme",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=92",
+      "preuve": "la part de financement public à 50 %"
+    },
+    "ecole-ecolo92b": {
+      "type": "candidat",
+      "court": "Les Écologistes",
+      "nom": "Les Écologistes, programme",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=92",
+      "preuve": "doivent être formés au plan de prévention du harcèlement"
+    },
+    "ecole-ecolo93": {
+      "type": "candidat",
+      "court": "Les Écologistes",
+      "nom": "Les Écologistes, programme",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=93",
+      "preuve": "ParcourSup et MonMaster par une vraie plateforme d’orientation"
+    },
+    "ecole-pp68": {
+      "type": "candidat",
+      "court": "Place publique",
+      "nom": "Place publique, projet, acte I",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=68",
+      "preuve": "Réduire le nombre d’élèves par enseignant en primaire"
+    },
+    "ecole-pp69": {
+      "type": "candidat",
+      "court": "Place publique",
+      "nom": "Place publique, projet, acte I",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=69",
+      "preuve": "prévention, la médiation et la création d’espace de discussions"
+    },
+    "ecole-oral": {
+      "type": "media",
+      "court": "Public Sénat",
+      "nom": "Public Sénat, « Que retenir du grand oral des candidats sur les services publics »",
+      "date": "publié le 12 novembre 2026",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+    },
+    "ecole-fi-roussel": {
+      "type": "media",
+      "court": "franceinfo",
+      "nom": "franceinfo, entretien avec Fabien Roussel",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html"
+    },
+    "ecole-fi-lepen": {
+      "type": "media",
+      "court": "franceinfo",
+      "nom": "franceinfo, « Marine Le Pen veut la “transparence totale” dans la sélection sur Parcoursup »",
+      "date": "publié le 15 octobre 2026",
+      "url": "https://www.franceinfo.fr/societe/education/parcoursup/parcoursup/marine-le-pen-veut-la-transparence-totale-dans-la-selection-sur-parcoursup_8239534.html"
+    },
+    "ecole-lassalle": {
+      "type": "candidat",
+      "court": "Résistons",
+      "nom": "Résistons, programme de Jean Lassalle (2022)",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://resistons-france.fr/"
+    },
+    "ecole-polony": {
+      "type": "candidat",
+      "court": "Natacha Polony",
+      "nom": "Natacha Polony, « Ton avenir n’est pas écrit à ta naissance »",
+      "date": "publié le 4 septembre 2026",
+      "url": "https://www.npolony.fr/projet/ecoliers"
+    },
+    "ecole-polony-main": {
+      "type": "candidat",
+      "court": "Natacha Polony",
+      "nom": "Natacha Polony, « L’intelligence de la main et l’intelligence de l’esprit »",
+      "date": "publié le 4 septembre 2026",
+      "url": "https://www.npolony.fr/projet/main"
+    },
+    "ecole-polony-profs": {
+      "type": "candidat",
+      "court": "Natacha Polony",
+      "nom": "Natacha Polony, « Les professeurs doivent être pleinement protégés »",
+      "date": "propos du 16 octobre 2026",
+      "url": "https://www.npolony.fr/projet/professeurs"
+    },
+    "ecole-riner": {
+      "type": "candidat",
+      "court": "Teddy Riner",
+      "nom": "Teddy Riner, site de campagne",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.riner2027.fr/"
+    },
+    "ecole-villepin": {
+      "type": "candidat",
+      "court": "Dominique de Villepin",
+      "nom": "La France humaniste, programme, chapitre 20",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html"
+    },
+    "ecole-villepin-parcoursup": {
+      "type": "candidat",
+      "court": "Dominique de Villepin",
+      "nom": "La France humaniste, programme, chapitre 20",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "preuve": "la plateforme Parcoursup sera recalibrée en instrument d’aide à la décision"
+    },
+    "ecole-villepin-sup": {
+      "type": "candidat",
+      "court": "Dominique de Villepin",
+      "nom": "La France humaniste, programme, chapitre 21",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html",
+      "preuve": "les frais d’inscription universitaires pourront être relevés"
+    },
+    "ecole-villepin-article": {
+      "type": "candidat",
+      "court": "Dominique de Villepin",
+      "nom": "La France humaniste, « Refonder l’école pour refaire société »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html"
+    },
+    "ecole-attal-profs": {
+      "type": "candidat",
+      "court": "Gabriel Attal",
+      "nom": "Gabriel Attal, « Revalorisation des enseignants »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs"
+    },
+    "ecole-attal-classes": {
+      "type": "candidat",
+      "court": "Gabriel Attal",
+      "nom": "Gabriel Attal, « Moins de 20 élèves par classe en primaire »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://attalpresident.fr/programme/mesures/vingt-eleves-par-classe"
+    },
+    "ecole-attal-college": {
+      "type": "candidat",
+      "court": "Gabriel Attal",
+      "nom": "Gabriel Attal, « Groupes de niveau au collège »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://attalpresident.fr/programme/mesures/groupes-de-niveau-college",
+      "preuve": "Rétablir dès 2027 les groupes de niveau"
+    },
+    "ecole-attal-brevet": {
+      "type": "candidat",
+      "court": "Gabriel Attal",
+      "nom": "Gabriel Attal, « Le brevet obligatoire pour entrer au lycée »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://attalpresident.fr/programme/mesures/brevet-obligatoire-entree-lycee",
+      "preuve": "le brevet devient la condition d'entrée en seconde"
+    },
+    "ecole-attal-sup": {
+      "type": "candidat",
+      "court": "Gabriel Attal",
+      "nom": "Gabriel Attal, « Parcoursup »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement"
+    },
+    "ecole-attal-discipline": {
+      "type": "candidat",
+      "court": "Gabriel Attal",
+      "nom": "Gabriel Attal, « Conseil de discipline dès l’école primaire »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://attalpresident.fr/programme/mesures/conseil-discipline-primaire"
+    },
+    "ecole-philippe": {
+      "type": "candidat",
+      "court": "Édouard Philippe",
+      "nom": "Édouard Philippe, programme, « École »",
+      "date": "mis à jour le 18 novembre 2026",
+      "url": "https://www.edouardphilippe.fr/programme/ecole"
+    },
+    "ecole-retailleau-prive": {
+      "type": "candidat",
+      "court": "Bruno Retailleau",
+      "nom": "Bruno Retailleau, « Rendre aux familles la liberté de choisir l’école »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et"
+    },
+    "ecole-retailleau-profs": {
+      "type": "candidat",
+      "court": "Bruno Retailleau",
+      "nom": "Bruno Retailleau, « Mieux payer les professeurs »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.avecretailleau.fr/projet/mesure/concentrer-le-primaire-et-le-college-sur-les-savoirs"
+    },
+    "ecole-retailleau-college": {
+      "type": "candidat",
+      "court": "Bruno Retailleau",
+      "nom": "Bruno Retailleau, « Tourner la page du collège unique »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.avecretailleau.fr/projet/mesure/mettre-l-intelligence-artificielle-au-service-des"
+    },
+    "ecole-retailleau-sup": {
+      "type": "candidat",
+      "court": "Bruno Retailleau",
+      "nom": "Bruno Retailleau, « Rétablir les notes chiffrées »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et"
+    },
+    "ecole-retailleau-discipline": {
+      "type": "candidat",
+      "court": "Bruno Retailleau",
+      "nom": "Bruno Retailleau, « Créer des internats disciplinaires »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.avecretailleau.fr/projet/mesure/retablir-l-evaluation-qui-dit-la-verite-et-la-selection-au"
+    },
+    "ecole-lisnard": {
+      "type": "candidat",
+      "court": "Nouvelle Énergie",
+      "nom": "Nouvelle Énergie, programme, « Éducation »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/education/"
+    },
+    "ecole-lisnard-sante": {
+      "type": "candidat",
+      "court": "Nouvelle Énergie",
+      "nom": "Nouvelle Énergie, programme, « Santé »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/"
+    },
+    "ecole-dlf": {
+      "type": "candidat",
+      "court": "Debout la France",
+      "nom": "Debout la France, projet, « Instruction publique »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.debout-la-france.fr/projet/instruction-publique/"
+    },
+    "ecole-dlf-lycee": {
+      "type": "candidat",
+      "court": "Debout la France",
+      "nom": "Debout la France, projet, « Instruction publique »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+      "preuve": "Revenir aux filières générales précédentes (S, ES, L)."
+    },
+    "ecole-bardella": {
+      "type": "candidat",
+      "court": "Marine Le Pen",
+      "nom": "Site de Marine Le Pen, discours de Jordan Bardella à Orléans",
+      "date": "25 octobre 2026",
+      "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans"
+    },
+    "ecole-zemmour": {
+      "type": "candidat",
+      "court": "Éric Zemmour",
+      "nom": "Éric Zemmour, « Nos priorités pour les Français »",
+      "date": "consulté le 9 décembre 2026",
+      "url": "https://www.ericzemmour.fr/priorites"
+    }
+  },
+  "glossaire": {
+    "parcoursup": {
+      "titre": "Parcoursup",
+      "texte": [
+        {
+          "texte": "Le site obligatoire pour demander une place dans l’enseignement supérieur après le bac. Le lycéen y formule ses vœux, et chaque formation lui répond.",
+          "sources": [
+            "ecole-parcoursup"
+          ],
+          "passage": "vous devez utiliser la plateforme Parcoursup"
+        }
+      ]
+    },
+    "prive-sous-contrat": {
+      "titre": "École privée sous contrat",
+      "texte": [
+        {
+          "texte": "Une école privée liée à l’État par un contrat. Elle s’engage notamment à suivre les programmes officiels, et l’État paie ses professeurs.",
+          "sources": [
+            "ecole-prive"
+          ],
+          "passage": "passant avec l’État un contrat aux termes duquel"
+        }
+      ]
+    },
+    "pisa": {
+      "titre": "PISA",
+      "texte": [
+        {
+          "texte": "Un test international, mené par l’OCDE, qui compare les élèves de 15 ans en sciences, en lecture et en mathématiques.",
+          "sources": [
+            "ecole-pisa1"
+          ]
+        }
+      ]
+    },
+    "education-prioritaire": {
+      "titre": "Éducation prioritaire",
+      "texte": [
+        {
+          "texte": "Des écoles et des collèges qui reçoivent plus de moyens, car leurs élèves ont plus de difficultés sociales. On parle de « REP » et de « REP+ ».",
+          "sources": [
+            "ecole-ep7"
+          ]
+        }
+      ]
+    }
+  }
+}
