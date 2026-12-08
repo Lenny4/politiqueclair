@@ -8,7 +8,7 @@ const parUrl = Object.fromEntries(Object.values(S).map(s => [s.url, s]));
 // Domaines autorisés. En ajouter un est une décision éditoriale : vérifier d'abord qui tient le site.
 const DOMAINES = {
   officiel: ['cor-retraites.fr', 'ccomptes.fr', 'vie-publique.fr', 'service-public.gouv.fr', 'lassuranceretraite.fr', 'assemblee-nationale.fr', 'senat.fr', 'insee.fr', 'conseil-constitutionnel.fr', 'legifrance.gouv.fr', 'commission-des-sondages.fr'],
-  candidat: ['attalpresident.fr', 'edouardphilippe.fr', 'melenchon2027.fr', 'fabienroussel2027.fr', 'place-publique.eu', 'dupontaignan.fr', 'lutte-ouvriere.org', 'lesecologistes.fr', 'parti-renaissance.fr', 'debout-la-france.fr', 'rassemblementnational.fr', 'lafranceinsoumise.fr', 'horizonsleparti.fr', 'republicains.fr', 'pcf.fr', 'parti-reconquete.fr', 'unenouvelleenergie.fr'],
+  candidat: ['attalpresident.fr', 'edouardphilippe.fr', 'melenchon2027.fr', 'fabienroussel2027.fr', 'place-publique.eu', 'dupontaignan.fr', 'nathalie-arthaud.info', 'avecretailleau.fr', 'glucks2027.fr', 'lisnard2027.fr', 'marinelepen.com', 'ericzemmour.fr', 'parti-socialiste.fr', 'mouvementdemocrate.fr', 'udr.fr', 'alliancecentriste.fr', 'federation-rps.org', 'lutte-ouvriere.org', 'lesecologistes.fr', 'parti-renaissance.fr', 'debout-la-france.fr', 'rassemblementnational.fr', 'lafranceinsoumise.fr', 'horizonsleparti.fr', 'republicains.fr', 'pcf.fr', 'parti-reconquete.fr', 'unenouvelleenergie.fr'],
   media: ['lcp.fr', 'publicsenat.fr', 'franceinfo.fr', 'europe1.fr'],
 };
 const images = JSON.parse(readFileSync('src/data/images.json', 'utf8'));
@@ -19,6 +19,11 @@ const pages = readdirSync('dist', { recursive: true }).filter(f => f.endsWith('.
 for (const [id, s] of Object.entries(S)) {
   const hote = new URL(s.url).hostname;
   if (!DOMAINES[s.type]?.some(d => hote === d || hote.endsWith('.' + d))) erreurs.push(`source « ${id} » : ${hote} n'est pas autorisé comme « ${s.type} »`);
+}
+// Les liens des fiches de candidats suivent la même liste.
+for (const c of JSON.parse(readFileSync('src/data/candidats.json', 'utf8'))) for (const url of [c.programme?.url, c.site].filter(Boolean)) {
+  const hote = new URL(url).hostname;
+  if (!DOMAINES.candidat.some(d => hote === d || hote.endsWith('.' + d))) erreurs.push(`fiche de ${c.nom} : ${hote} n'est pas autorisé`);
 }
 const exempte = e => { for (let x = e; x; x = x.parentNode) if (x.getAttribute?.('data-sans-source')) return true; return false; };
 
@@ -39,11 +44,11 @@ for (const page of pages) {
     const bloc = a.closest('[data-selon]') ?? a.closest('.carte') ?? a.closest('p,li,dd');
     if (!(bloc.getAttribute('data-selon') ?? bloc.text).includes(s.court)) erreurs.push(`${page} : ${s.court} cité sans être nommé dans le texte`);
   }
-  // Une image doit avoir son crédit dans la même carte, et le fichier doit exister.
+  // Une image doit avoir son crédit dans la même carte ou fiche, et le fichier doit exister.
   for (const img of main.querySelectorAll('img')) {
     const src = img.getAttribute('src'), page_ = imagesParFichier[src]?.page;
     if (!existsSync(`dist${src}`)) erreurs.push(`${page} : image absente ${src}`);
-    if (!page_ || !(img.classList.contains('logo-mini') ? main.querySelector('.credits-logos') : img.closest('.carte'))?.querySelectorAll('.credit a').some(a => a.getAttribute('href') === page_)) erreurs.push(`${page} : image sans crédit ${src}`);
+    if (!page_ || !(img.classList.contains('logo-mini') ? main.querySelector('.credits-logos') : img.closest('article'))?.querySelectorAll('.credit a').some(a => a.getAttribute('href') === page_)) erreurs.push(`${page} : image sans crédit ${src}`);
   }
   for (const b of main.querySelectorAll(BLOCS)) {
     const texte = b.text.replace(/\s+/g, ' ').trim();

@@ -1,77 +1,532 @@
 {
-  "capitalisation": { "titre": "Capitalisation", "texte": [
-    { "texte": "Une façon de financer les retraites : les cotisations sont épargnées et investies sur les marchés financiers (actions, obligations, immobilier). À la retraite, la somme obtenue est en général versée sous forme de rente à vie.", "sources": ["corCapi4"] },
-    { "texte": "Chacun peut avoir son propre compte (capitalisation individuelle) ou participer à un fonds commun (capitalisation collective).", "sources": ["corCapi4"] },
-    { "texte": "Elle existe déjà en France, par exemple avec le plan d’épargne retraite (PER).", "sources": ["corCapi4"] },
-    { "texte": "L’autre façon de faire est la répartition, sur laquelle repose très largement le système obligatoire français.", "sources": ["corCapi3"] } ] },
-  "repartition": { "titre": "Répartition", "texte": [
-    { "texte": "Une façon de financer les retraites : les cotisations des personnes qui travaillent paient directement les pensions des retraités du moment.", "sources": ["corCapi3"] },
-    { "texte": "L’équilibre dépend notamment du nombre d’actifs par rapport au nombre de retraités.", "sources": ["corCapi3"] },
-    { "texte": "En France, presque tous les régimes obligatoires fonctionnent ainsi.", "sources": ["corCapi4"] } ] },
-  "age-legal": { "titre": "Âge légal", "texte": [
-    { "texte": "L’âge minimum pour partir à la retraite, sauf cas de départ anticipé.", "sources": ["spAge"], "passage": "Vous pouvez partir en retraite anticipée avant l'âge minimum de départ" },
-    { "texte": "L’atteindre ne suffit pas pour avoir une pension complète : il faut aussi assez de trimestres.", "sources": ["assurance"], "passage": "pour bénéficier d’une retraite entière, calculée au taux maximum" } ] },
-  "trimestre": { "titre": "Trimestres et durée de cotisation", "texte": [
-    { "texte": "La durée d’assurance retraite se compte en trimestres. Une année en compte quatre au maximum.", "sources": ["spMontant"], "passage": "Une année ne peut comporter que 4 trimestres" },
-    { "texte": "On en obtient en travaillant, mais aussi pendant certaines interruptions (maladie, maternité, chômage) ou pour ses enfants.", "sources": ["spMontant"], "passage": "Les périodes d'interruption d'activité qui sont assimilées à des trimestres d'assurance" } ] },
-  "taux-plein": { "titre": "Taux plein", "texte": [
-    { "texte": "Le taux maximum pour calculer la retraite de base. Pour un salarié du privé, c’est 50 % du revenu annuel moyen.", "sources": ["spMontant"], "passage": "Le taux appliqué à votre revenu annuel moyen est 50 %" },
-    { "texte": "On y a droit avec le nombre de trimestres exigé, ou à 67 ans quel que soit ce nombre.", "sources": ["spMontant"], "passage": "Ou vous partez à la retraite à 67 ans, quel que soit votre nombre de trimestres" } ] },
-  "decote": { "titre": "Décote", "texte": [
-    { "texte": "Une baisse de la pension quand on part avant 67 ans sans avoir tous ses trimestres.", "sources": ["spMontant"], "passage": "Cette réduction s'appelle la décote" },
-    { "texte": "Exemple pour un salarié du privé né en 1964, qui doit avoir 170 trimestres : s’il part à 65 ans avec 158 trimestres, sa retraite de base est calculée au taux de 45 % au lieu de 50 %.", "sources": ["spMontant"], "passage": "Vous partez à la retraite à 65 ans avec 158 trimestres tous validés" } ] },
-  "carriere-longue": { "titre": "Carrière longue", "texte": [
-    { "texte": "Un départ anticipé pour ceux qui ont commencé à travailler avant 16, 18, 20 ou 21 ans et qui ont cotisé un nombre suffisant de trimestres.", "sources": ["spCarriere"], "passage": "Avoir commencé à travailler avant 16, 18, 20 ou 21 ans" } ] },
-  "indexation": { "titre": "Indexation sur l’inflation", "texte": [
-    { "texte": "Les pensions augmentent au même rythme que les prix. C’est la règle actuelle pour les retraites de base, sauf exceptions.", "sources": ["inseeIndexation"], "passage": "Ainsi, les pensions des retraités" },
-    { "texte": "Exemple : elles ont augmenté de 0,9 % le 1er janvier 2026.", "sources": ["spRevalo"], "passage": "Les pensions de retraite de base ont augmenté de 0,9 %" } ] },
-  "pib": { "titre": "PIB (produit intérieur brut)", "texte": [
-    { "texte": "La richesse créée dans un pays pendant une période donnée, par exemple un an, par le public et le privé.", "sources": ["inseePib"], "passage": "mesurer la richesse créée par tous les agents, privés et publics" } ] },
-  "cor": { "titre": "COR (Conseil d’orientation des retraites)", "texte": [
-    { "texte": "Un organisme indépendant, créé en 2000, qui étudie l’avenir du système de retraite français.", "sources": ["corPresentation"], "passage": "est une instance indépendante et pluraliste d'expertise et de concertation" },
-    { "texte": "Il réunit des parlementaires, des représentants des syndicats, des organisations professionnelles, des retraités et des familles, des membres de l’administration et des experts.", "sources": ["corPresentation"], "passage": "Composé de parlementaires" } ] },
-  "budget-secu": { "titre": "Budget de la Sécurité sociale", "texte": [
-    { "texte": "Son vrai nom est la loi de financement de la Sécurité sociale. Elle prévoit les recettes et fixe les objectifs de dépenses.", "sources": ["senatSecu"], "passage": "Les lois de financement de la sécurité sociale (LFSS) déterminent" } ] },
-  "lecture": { "titre": "Première lecture, nouvelle lecture", "texte": [
-    { "texte": "Une « lecture » est l’examen d’un texte de loi par l’Assemblée ou par le Sénat. Le texte va de l’un à l’autre jusqu’à ce qu’ils votent la même version.", "sources": ["anProcedure"], "passage": "Chaque examen par une assemblée est appelé" },
-    { "texte": "La première lecture ouvre donc le parcours : le texte peut encore changer ensuite.", "sources": ["anProcedure"], "passage": "à chaque étape, seuls les articles sur lesquels demeure une divergence restent en discussion" },
-    { "texte": "La nouvelle lecture a lieu quand la recherche d’un compromis a échoué. Le gouvernement peut ensuite donner le dernier mot à l’Assemblée.", "sources": ["anProcedure"], "passage": "Cette procédure comporte trois étapes se déroulant dans l’ordre suivant" } ] },
-  "abrogation": { "titre": "Abrogation", "texte": [
-    { "texte": "Le fait de mettre fin à une règle, pour l’avenir seulement. Une annulation, elle, l’efface aussi pour le passé.", "sources": ["ccAbrogation"], "passage": "qui y met fin seulement pour" } ] },
-  "parti-lutte-ouvriere": { "titre": "Lutte ouvrière (LO)", "hemicycle": {"texte": "Aucun député ne s’est déclaré rattaché à ce parti.", "sources": ["anPartis"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : le renversement révolutionnaire du capitalisme, pour bâtir « un monde dirigé par la population elle-même ».", "sources": ["loPresentation"], "passage": "renversement révolutionnaire de la société capitaliste" },
-    { "texte": "Qui le dirige : un comité central élu chaque année par ses militants. Il n’a pas de président.", "sources": ["loFonctionnement"], "passage": "Le Comité central est élu par les militants" },
-    { "texte": "Nathalie Arthaud en est porte-parole.", "sources": ["loAccueil"], "passage": "porte-parole de Lutte ouvrière" } ] },
-  "parti-renaissance": { "titre": "Renaissance", "hemicycle": {"texte": "En couleur : les places du groupe Ensemble pour la République, présidé par Gabriel Attal.", "sources": ["anAttal", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : le travail, une écologie « réaliste et ambitieuse », la fermeté républicaine et l’égalité des chances.", "sources": ["renParti"], "passage": "le travail comme moteur de progrès" },
-    { "texte": "Qui le dirige : Gabriel Attal, secrétaire général. Emmanuel Macron en est président d’honneur.", "sources": ["renParti"] } ] },
-  "parti-debout-la-france": { "titre": "Debout la France (DLF)", "hemicycle": {"texte": "En couleur : la place du seul député qui s’est déclaré rattaché à ce parti, Daniel Grenon. Cette déclaration sert au financement public des partis. Il siège sans groupe.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : retrouver l’indépendance de la France et la liberté des Français.", "sources": ["dlfProjet"], "passage": "retrouver l'indépendance de la France et la liberté des Français" },
-    { "texte": "Qui le dirige : Nicolas Dupont-Aignan, président.", "sources": ["dlfBureau"], "passage": "Président de Debout la France" } ] },
-  "parti-place-publique": { "titre": "Place publique", "hemicycle": {"texte": "En couleur : les places de ses deux députés, Aurélien Rousseau et Sacha Houlié.", "sources": ["ppElus", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : une France motrice d’une « Europe souveraine », une démocratie régénérée, un modèle social refondé et la révolution écologique.", "sources": ["ppParti"], "passage": "elle doit s’affirmer comme la locomotive" },
-    { "texte": "Qui le dirige : Raphaël Glucksmann et Aurore Lalucq, coprésidents.", "sources": ["ppMembres"], "passage": "Co-présidence" } ] },
-  "parti-rassemblement-national": { "titre": "Rassemblement national (RN)", "hemicycle": {"texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : « la souveraineté, l’indépendance et l’identité de la nation ».", "sources": ["rnStatuts"] },
-    { "texte": "Qui le dirige : Jordan Bardella, président, réélu le 24 octobre 2026 selon LCP.", "sources": ["lcpBardella"], "passage": "Jordan Bardella a été réélu président du Rassemblement national" } ] },
-  "parti-la-france-insoumise": { "titre": "La France insoumise (LFI)", "hemicycle": {"texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : la souveraineté populaire, la justice sociale, la laïcité et l’écologie.", "sources": ["lfiPrincipes"], "passage": "la souveraineté populaire, la justice sociale, la laïcité" },
-    { "texte": "Qui le dirige : Manuel Bompard, coordinateur, avec une équipe de 24 membres dont fait partie Jean-Luc Mélenchon.", "sources": ["lfiOrganisation"], "passage": "est composée de 24 membres" } ] },
-  "parti-horizons": { "titre": "Horizons", "hemicycle": {"texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : notamment la liberté, l’ordre dans les comptes et dans la rue, la priorité à l’éducation et une ambition écologique.", "sources": ["horManifeste"], "passage": "L’ordre dans les comptes de la Nation" },
-    { "texte": "Qui le dirige : Édouard Philippe, président.", "sources": ["horOrganisation"] } ] },
-  "parti-les-republicains": { "titre": "Les Républicains (LR)", "hemicycle": {"texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : « la France des honnêtes gens », celle qui travaille et respecte les règles.", "sources": ["lrParti"], "passage": "Nous sommes la droite qui défend" },
-    { "texte": "Qui le dirige : Bruno Retailleau, président.", "sources": ["lrParti"], "passage": "Président des Républicains" } ] },
-  "parti-pcf": { "titre": "Parti communiste français (PCF)", "hemicycle": {"texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : sept d’entre eux siègent avec La France insoumise ou les Écologistes.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : un projet communiste et révolutionnaire, face à un capitalisme qui entraîne « l’humanité vers l’abîme ».", "sources": ["pcfHistoire"], "passage": "la question communiste n’a jamais été aussi brûlante" },
-    { "texte": "Qui le dirige : Fabien Roussel, secrétaire national, réélu le 5 juillet 2026 selon franceinfo.", "sources": ["fiRoussel"], "passage": "a été reconduit dans ses fonctions, dimanche 5 juillet" } ] },
-  "parti-les-ecologistes": { "titre": "Les Écologistes", "hemicycle": {"texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.", "sources": ["anPartis", "anHemicycle"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : une « nouvelle manière de produire, de vivre et d’organiser la solidarité », sans épuiser les ressources ni le vivant.", "sources": ["ecoAccueil"], "passage": "pour une nouvelle manière de produire" },
-    { "texte": "Qui le dirige : Marine Tondelier, secrétaire nationale, élue au congrès de 2025.", "sources": ["ecoCongres"], "passage": "La Secrétaire Nationale" } ] },
-  "parti-reconquete": { "titre": "Reconquête", "hemicycle": {"texte": "Aucun député ne s’est déclaré rattaché à ce parti.", "sources": ["anPartis"]}, "texte": [
-    { "texte": "Ce qu’il défend, selon lui : l’identité, les familles, les terroirs, la sécurité, les libertés et la souveraineté de la France.", "sources": ["recMouvement"], "passage": "il veut assurer la défense de notre identité" },
-    { "texte": "Qui le dirige : Éric Zemmour, président, selon franceinfo.", "sources": ["fiPortraits"], "passage": "Président du parti Reconquête" } ] },
+  "capitalisation": {
+    "titre": "Capitalisation",
+    "texte": [
+      {
+        "texte": "Une façon de financer les retraites : les cotisations sont épargnées et investies sur les marchés financiers (actions, obligations, immobilier). À la retraite, la somme obtenue est en général versée sous forme de rente à vie.",
+        "sources": [
+          "corCapi4"
+        ]
+      },
+      {
+        "texte": "Chacun peut avoir son propre compte (capitalisation individuelle) ou participer à un fonds commun (capitalisation collective).",
+        "sources": [
+          "corCapi4"
+        ]
+      },
+      {
+        "texte": "Elle existe déjà en France, par exemple avec le plan d’épargne retraite (PER).",
+        "sources": [
+          "corCapi4"
+        ]
+      },
+      {
+        "texte": "L’autre façon de faire est la répartition, sur laquelle repose très largement le système obligatoire français.",
+        "sources": [
+          "corCapi3"
+        ]
+      }
+    ]
+  },
+  "repartition": {
+    "titre": "Répartition",
+    "texte": [
+      {
+        "texte": "Une façon de financer les retraites : les cotisations des personnes qui travaillent paient directement les pensions des retraités du moment.",
+        "sources": [
+          "corCapi3"
+        ]
+      },
+      {
+        "texte": "L’équilibre dépend notamment du nombre d’actifs par rapport au nombre de retraités.",
+        "sources": [
+          "corCapi3"
+        ]
+      },
+      {
+        "texte": "En France, presque tous les régimes obligatoires fonctionnent ainsi.",
+        "sources": [
+          "corCapi4"
+        ]
+      }
+    ]
+  },
+  "age-legal": {
+    "titre": "Âge légal",
+    "texte": [
+      {
+        "texte": "L’âge minimum pour partir à la retraite, sauf cas de départ anticipé.",
+        "sources": [
+          "spAge"
+        ],
+        "passage": "Vous pouvez partir en retraite anticipée avant l'âge minimum de départ"
+      },
+      {
+        "texte": "L’atteindre ne suffit pas pour avoir une pension complète : il faut aussi assez de trimestres.",
+        "sources": [
+          "assurance"
+        ],
+        "passage": "pour bénéficier d’une retraite entière, calculée au taux maximum"
+      }
+    ]
+  },
+  "trimestre": {
+    "titre": "Trimestres et durée de cotisation",
+    "texte": [
+      {
+        "texte": "La durée d’assurance retraite se compte en trimestres. Une année en compte quatre au maximum.",
+        "sources": [
+          "spMontant"
+        ],
+        "passage": "Une année ne peut comporter que 4 trimestres"
+      },
+      {
+        "texte": "On en obtient en travaillant, mais aussi pendant certaines interruptions (maladie, maternité, chômage) ou pour ses enfants.",
+        "sources": [
+          "spMontant"
+        ],
+        "passage": "Les périodes d'interruption d'activité qui sont assimilées à des trimestres d'assurance"
+      }
+    ]
+  },
+  "taux-plein": {
+    "titre": "Taux plein",
+    "texte": [
+      {
+        "texte": "Le taux maximum pour calculer la retraite de base. Pour un salarié du privé, c’est 50 % du revenu annuel moyen.",
+        "sources": [
+          "spMontant"
+        ],
+        "passage": "Le taux appliqué à votre revenu annuel moyen est 50 %"
+      },
+      {
+        "texte": "On y a droit avec le nombre de trimestres exigé, ou à 67 ans quel que soit ce nombre.",
+        "sources": [
+          "spMontant"
+        ],
+        "passage": "Ou vous partez à la retraite à 67 ans, quel que soit votre nombre de trimestres"
+      }
+    ]
+  },
+  "decote": {
+    "titre": "Décote",
+    "texte": [
+      {
+        "texte": "Une baisse de la pension quand on part avant 67 ans sans avoir tous ses trimestres.",
+        "sources": [
+          "spMontant"
+        ],
+        "passage": "Cette réduction s'appelle la décote"
+      },
+      {
+        "texte": "Exemple pour un salarié du privé né en 1964, qui doit avoir 170 trimestres : s’il part à 65 ans avec 158 trimestres, sa retraite de base est calculée au taux de 45 % au lieu de 50 %.",
+        "sources": [
+          "spMontant"
+        ],
+        "passage": "Vous partez à la retraite à 65 ans avec 158 trimestres tous validés"
+      }
+    ]
+  },
+  "carriere-longue": {
+    "titre": "Carrière longue",
+    "texte": [
+      {
+        "texte": "Un départ anticipé pour ceux qui ont commencé à travailler avant 16, 18, 20 ou 21 ans et qui ont cotisé un nombre suffisant de trimestres.",
+        "sources": [
+          "spCarriere"
+        ],
+        "passage": "Avoir commencé à travailler avant 16, 18, 20 ou 21 ans"
+      }
+    ]
+  },
+  "indexation": {
+    "titre": "Indexation sur l’inflation",
+    "texte": [
+      {
+        "texte": "Les pensions augmentent au même rythme que les prix. C’est la règle actuelle pour les retraites de base, sauf exceptions.",
+        "sources": [
+          "inseeIndexation"
+        ],
+        "passage": "Ainsi, les pensions des retraités"
+      },
+      {
+        "texte": "Exemple : elles ont augmenté de 0,9 % le 1er janvier 2026.",
+        "sources": [
+          "spRevalo"
+        ],
+        "passage": "Les pensions de retraite de base ont augmenté de 0,9 %"
+      }
+    ]
+  },
+  "pib": {
+    "titre": "PIB (produit intérieur brut)",
+    "texte": [
+      {
+        "texte": "La richesse créée dans un pays pendant une période donnée, par exemple un an, par le public et le privé.",
+        "sources": [
+          "inseePib"
+        ],
+        "passage": "mesurer la richesse créée par tous les agents, privés et publics"
+      }
+    ]
+  },
+  "cor": {
+    "titre": "COR (Conseil d’orientation des retraites)",
+    "texte": [
+      {
+        "texte": "Un organisme indépendant, créé en 2000, qui étudie l’avenir du système de retraite français.",
+        "sources": [
+          "corPresentation"
+        ],
+        "passage": "est une instance indépendante et pluraliste d'expertise et de concertation"
+      },
+      {
+        "texte": "Il réunit des parlementaires, des représentants des syndicats, des organisations professionnelles, des retraités et des familles, des membres de l’administration et des experts.",
+        "sources": [
+          "corPresentation"
+        ],
+        "passage": "Composé de parlementaires"
+      }
+    ]
+  },
+  "budget-secu": {
+    "titre": "Budget de la Sécurité sociale",
+    "texte": [
+      {
+        "texte": "Son vrai nom est la loi de financement de la Sécurité sociale. Elle prévoit les recettes et fixe les objectifs de dépenses.",
+        "sources": [
+          "senatSecu"
+        ],
+        "passage": "Les lois de financement de la sécurité sociale (LFSS) déterminent"
+      }
+    ]
+  },
+  "lecture": {
+    "titre": "Première lecture, nouvelle lecture",
+    "texte": [
+      {
+        "texte": "Une « lecture » est l’examen d’un texte de loi par l’Assemblée ou par le Sénat. Le texte va de l’un à l’autre jusqu’à ce qu’ils votent la même version.",
+        "sources": [
+          "anProcedure"
+        ],
+        "passage": "Chaque examen par une assemblée est appelé"
+      },
+      {
+        "texte": "La première lecture ouvre donc le parcours : le texte peut encore changer ensuite.",
+        "sources": [
+          "anProcedure"
+        ],
+        "passage": "à chaque étape, seuls les articles sur lesquels demeure une divergence restent en discussion"
+      },
+      {
+        "texte": "La nouvelle lecture a lieu quand la recherche d’un compromis a échoué. Le gouvernement peut ensuite donner le dernier mot à l’Assemblée.",
+        "sources": [
+          "anProcedure"
+        ],
+        "passage": "Cette procédure comporte trois étapes se déroulant dans l’ordre suivant"
+      }
+    ]
+  },
+  "abrogation": {
+    "titre": "Abrogation",
+    "texte": [
+      {
+        "texte": "Le fait de mettre fin à une règle, pour l’avenir seulement. Une annulation, elle, l’efface aussi pour le passé.",
+        "sources": [
+          "ccAbrogation"
+        ],
+        "passage": "qui y met fin seulement pour"
+      }
+    ]
+  },
+  "parti-lutte-ouvriere": {
+    "titre": "Lutte ouvrière (LO)",
+    "hemicycle": {
+      "texte": "Aucun député ne s’est déclaré rattaché à ce parti.",
+      "sources": [
+        "anPartis"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : le renversement révolutionnaire du capitalisme, pour bâtir « un monde dirigé par la population elle-même ».",
+        "sources": [
+          "loPresentation"
+        ],
+        "passage": "renversement révolutionnaire de la société capitaliste"
+      },
+      {
+        "texte": "Qui le dirige : un comité central élu chaque année par ses militants. Il n’a pas de président.",
+        "sources": [
+          "loFonctionnement"
+        ],
+        "passage": "Le Comité central est élu par les militants"
+      },
+      {
+        "texte": "Nathalie Arthaud en est porte-parole.",
+        "sources": [
+          "loAccueil"
+        ],
+        "passage": "porte-parole de Lutte ouvrière"
+      }
+    ]
+  },
+  "parti-renaissance": {
+    "titre": "Renaissance",
+    "hemicycle": {
+      "texte": "En couleur : les places du groupe Ensemble pour la République, présidé par Gabriel Attal.",
+      "sources": [
+        "anAttal",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : le travail, une écologie « réaliste et ambitieuse », la fermeté républicaine et l’égalité des chances.",
+        "sources": [
+          "renParti"
+        ],
+        "passage": "le travail comme moteur de progrès"
+      },
+      {
+        "texte": "Qui le dirige : Gabriel Attal, secrétaire général. Emmanuel Macron en est président d’honneur.",
+        "sources": [
+          "renParti"
+        ]
+      }
+    ]
+  },
+  "parti-debout-la-france": {
+    "titre": "Debout la France (DLF)",
+    "hemicycle": {
+      "texte": "En couleur : la place du seul député qui s’est déclaré rattaché à ce parti, Daniel Grenon. Cette déclaration sert au financement public des partis. Il siège sans groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : retrouver l’indépendance de la France et la liberté des Français.",
+        "sources": [
+          "dlfProjet"
+        ],
+        "passage": "retrouver l'indépendance de la France et la liberté des Français"
+      },
+      {
+        "texte": "Qui le dirige : Nicolas Dupont-Aignan, président.",
+        "sources": [
+          "dlfBureau"
+        ],
+        "passage": "Président de Debout la France"
+      }
+    ]
+  },
+  "parti-place-publique": {
+    "titre": "Place publique",
+    "hemicycle": {
+      "texte": "En couleur : les places de ses deux députés, Aurélien Rousseau et Sacha Houlié.",
+      "sources": [
+        "ppElus",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : une France motrice d’une « Europe souveraine », une démocratie régénérée, un modèle social refondé et la révolution écologique.",
+        "sources": [
+          "ppParti"
+        ],
+        "passage": "elle doit s’affirmer comme la locomotive"
+      },
+      {
+        "texte": "Qui le dirige : Raphaël Glucksmann et Aurore Lalucq, coprésidents.",
+        "sources": [
+          "ppMembres"
+        ],
+        "passage": "Co-présidence"
+      }
+    ]
+  },
+  "parti-rassemblement-national": {
+    "titre": "Rassemblement national (RN)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : « la souveraineté, l’indépendance et l’identité de la nation ».",
+        "sources": [
+          "rnStatuts"
+        ]
+      },
+      {
+        "texte": "Qui le dirige : Jordan Bardella, président, réélu le 24 octobre 2026 selon LCP.",
+        "sources": [
+          "lcpBardella"
+        ],
+        "passage": "Jordan Bardella a été réélu président du Rassemblement national"
+      }
+    ]
+  },
+  "parti-la-france-insoumise": {
+    "titre": "La France insoumise (LFI)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : la souveraineté populaire, la justice sociale, la laïcité et l’écologie.",
+        "sources": [
+          "lfiPrincipes"
+        ],
+        "passage": "la souveraineté populaire, la justice sociale, la laïcité"
+      },
+      {
+        "texte": "Qui le dirige : Manuel Bompard, coordinateur, avec une équipe de 24 membres dont fait partie Jean-Luc Mélenchon.",
+        "sources": [
+          "lfiOrganisation"
+        ],
+        "passage": "est composée de 24 membres"
+      }
+    ]
+  },
+  "parti-horizons": {
+    "titre": "Horizons",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : notamment la liberté, l’ordre dans les comptes et dans la rue, la priorité à l’éducation et une ambition écologique.",
+        "sources": [
+          "horManifeste"
+        ],
+        "passage": "L’ordre dans les comptes de la Nation"
+      },
+      {
+        "texte": "Qui le dirige : Édouard Philippe, président.",
+        "sources": [
+          "horOrganisation"
+        ]
+      }
+    ]
+  },
+  "parti-les-republicains": {
+    "titre": "Les Républicains (LR)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : « la France des honnêtes gens », celle qui travaille et respecte les règles.",
+        "sources": [
+          "lrParti"
+        ],
+        "passage": "Nous sommes la droite qui défend"
+      },
+      {
+        "texte": "Qui le dirige : Bruno Retailleau, président.",
+        "sources": [
+          "lrParti"
+        ],
+        "passage": "Président des Républicains"
+      }
+    ]
+  },
+  "parti-pcf": {
+    "titre": "Parti communiste français (PCF)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : sept d’entre eux siègent avec La France insoumise ou les Écologistes.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : un projet communiste et révolutionnaire, face à un capitalisme qui entraîne « l’humanité vers l’abîme ».",
+        "sources": [
+          "pcfHistoire"
+        ],
+        "passage": "la question communiste n’a jamais été aussi brûlante"
+      },
+      {
+        "texte": "Qui le dirige : Fabien Roussel, secrétaire national, réélu le 5 juillet 2026 selon franceinfo.",
+        "sources": [
+          "fiRoussel"
+        ],
+        "passage": "a été reconduit dans ses fonctions, dimanche 5 juillet"
+      }
+    ]
+  },
+  "parti-les-ecologistes": {
+    "titre": "Les Écologistes",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : une « nouvelle manière de produire, de vivre et d’organiser la solidarité », sans épuiser les ressources ni le vivant.",
+        "sources": [
+          "ecoAccueil"
+        ],
+        "passage": "pour une nouvelle manière de produire"
+      },
+      {
+        "texte": "Qui le dirige : Marine Tondelier, secrétaire nationale, élue au congrès de 2025.",
+        "sources": [
+          "ecoCongres"
+        ],
+        "passage": "La Secrétaire Nationale"
+      }
+    ]
+  },
+  "parti-reconquete": {
+    "titre": "Reconquête",
+    "hemicycle": {
+      "texte": "Aucun député ne s’est déclaré rattaché à ce parti.",
+      "sources": [
+        "anPartis"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : l’identité, les familles, les terroirs, la sécurité, les libertés et la souveraineté de la France.",
+        "sources": [
+          "recMouvement"
+        ],
+        "passage": "il veut assurer la défense de notre identité"
+      },
+      {
+        "texte": "Qui le dirige : Éric Zemmour, président, selon franceinfo.",
+        "sources": [
+          "fiPortraits"
+        ],
+        "passage": "Président du parti Reconquête"
+      }
+    ]
+  },
   "parti-nouvelle-energie": {
     "titre": "Nouvelle Énergie",
     "hemicycle": {
@@ -96,5 +551,305 @@
         "passage": "Président de Nouvelle Énergie"
       }
     ]
+  },
+  "parti-parti-socialiste": {
+    "titre": "Parti socialiste (PS)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : notamment la démocratie, la justice, la liberté, l’égalité, la solidarité et l’environnement.",
+        "sources": [
+          "psValeurs"
+        ]
+      },
+      {
+        "texte": "Qui le dirige : Olivier Faure, premier secrétaire depuis 2018.",
+        "sources": [
+          "psSecretaire"
+        ],
+        "passage": "devenir premier secrétaire du Parti socialiste en 2018"
+      }
+    ]
+  },
+  "parti-modem": {
+    "titre": "Mouvement démocrate (MoDem)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places du groupe Les Démocrates.",
+      "sources": [
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : l’Europe, la démocratie, les territoires, la fraternité et la justice sociale. Il se dit du « centre indépendant ».",
+        "sources": [
+          "modemParti"
+        ],
+        "passage": "l'esprit européen et la grandeur de la France"
+      },
+      {
+        "texte": "Qui le dirige : François Bayrou, président.",
+        "sources": [
+          "modemEquipe"
+        ],
+        "passage": "Président du Mouvement Démocrate"
+      }
+    ]
+  },
+  "parti-udr": {
+    "titre": "Union des droites pour la République (UDR)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : « l’autorité, la liberté et l’identité », et l’union des partis de droite.",
+        "sources": [
+          "udrAccueil"
+        ],
+        "passage": "unir toutes les forces de droite"
+      },
+      {
+        "texte": "Son site appelle à le rejoindre « avec Éric Ciotti ».",
+        "sources": [
+          "udrAccueil"
+        ],
+        "passage": "rejoignez le parti qui rassemble les droites"
+      }
+    ]
+  },
+  "parti-alliance-centriste": {
+    "titre": "Alliance centriste",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : la confiance, la responsabilité et des décisions prises au plus près des habitants.",
+        "sources": [
+          "acProjet"
+        ],
+        "passage": "la confiance et la responsabilité comme principes socles"
+      },
+      {
+        "texte": "Qui le dirige : Philippe Folliot et Jean-Christophe Fromantin, coprésidents.",
+        "sources": [
+          "acBureau"
+        ]
+      }
+    ]
+  },
+  "parti-regions-et-peuples-solidaires": {
+    "titre": "Régions et peuples solidaires",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : une République fédérale. Il réunit des mouvements régionalistes de l’Hexagone et d’outre-mer.",
+        "sources": [
+          "rpsAccueil"
+        ],
+        "passage": "le parti qui fédère les mouvements régionalistes"
+      },
+      {
+        "texte": "Qui le dirige : Roccu Garoby, président.",
+        "sources": [
+          "rpsBureau"
+        ]
+      }
+    ]
+  },
+  "parti-ensemble": {
+    "titre": "Ensemble ! (majorité présidentielle)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui ont déclaré cette étiquette.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Une étiquette commune. Des députés des groupes Ensemble pour la République et Les Démocrates la déclarent pour le financement public des partis.",
+        "sources": [
+          "anPartis"
+        ]
+      }
+    ]
+  },
+  "parti-liot": {
+    "titre": "LIOT (Libertés, Indépendants, Outre-mer et Territoires)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places de ce groupe.",
+      "sources": [
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Un groupe de députés à l’Assemblée. Ses membres se sont déclarés rattachés à plusieurs partis.",
+        "sources": [
+          "anPartis"
+        ]
+      }
+    ]
+  },
+  "parti-gdr": {
+    "titre": "Gauche démocrate et républicaine (GDR)",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places de ce groupe.",
+      "sources": [
+        "anHemicycle"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Un groupe de députés à l’Assemblée. Ses membres se sont déclarés rattachés à plusieurs partis, dont le Parti communiste français pour 10 d’entre eux sur 17.",
+        "sources": [
+          "anPartis",
+          "anHemicycle"
+        ]
+      }
+    ]
+  },
+  "parti-udeci": {
+    "titre": "Union des démocrates européens, centristes et indépendants",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-peyi-a": {
+    "titre": "Péyi-A",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-rezistans-egalite-974": {
+    "titre": "Rézistan's Égalité 974",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-pour-la-reunion": {
+    "titre": "Pour la Réunion",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-ppdg": {
+    "titre": "Parti progressiste démocratique guadeloupéen",
+    "hemicycle": {
+      "texte": "En couleur : les {n} places des députés qui se sont déclarés rattachés à ce parti. Cette déclaration sert au financement public des partis : certains peuvent siéger dans un autre groupe.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-progres-974": {
+    "titre": "Progrès-974",
+    "hemicycle": {
+      "texte": "En couleur : la place de la seule personne de l’Assemblée qui s’est déclarée rattachée à ce parti. Cette déclaration sert au financement public des partis.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-a-here-ia-porinetia": {
+    "titre": "A here ia Porinetia",
+    "hemicycle": {
+      "texte": "En couleur : la place de la seule personne de l’Assemblée qui s’est déclarée rattachée à ce parti. Cette déclaration sert au financement public des partis.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-archipel-demain": {
+    "titre": "Archipel demain",
+    "hemicycle": {
+      "texte": "En couleur : la place de la seule personne de l’Assemblée qui s’est déclarée rattachée à ce parti. Cette déclaration sert au financement public des partis.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-ambition-reunion": {
+    "titre": "Association ambition Réunion",
+    "hemicycle": {
+      "texte": "En couleur : la place de la seule personne de l’Assemblée qui s’est déclarée rattachée à ce parti. Cette déclaration sert au financement public des partis.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-tapura-huiraatira": {
+    "titre": "Tapura Huiraatira",
+    "hemicycle": {
+      "texte": "En couleur : la place de la seule personne de l’Assemblée qui s’est déclarée rattachée à ce parti. Cette déclaration sert au financement public des partis.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
+  },
+  "parti-generations-nc": {
+    "titre": "Générations NC",
+    "hemicycle": {
+      "texte": "En couleur : la place de la seule personne de l’Assemblée qui s’est déclarée rattachée à ce parti. Cette déclaration sert au financement public des partis.",
+      "sources": [
+        "anPartis",
+        "anHemicycle"
+      ]
+    },
+    "texte": []
   }
 }

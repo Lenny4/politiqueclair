@@ -1,5 +1,5 @@
 // Fiche de député et circonscription du visiteur. Le choix reste dans son navigateur : rien n'est envoyé.
-import { logoDe } from '../logos';
+import { avecLiens } from '../logos';
 export type Place = [number, number, string, string, string, string, string];
 type Elu = [id: string, nom: string, civilite: string, groupe: string, parti: string];
 export type Departement = [code: string, nom: string, elus: (Elu | null)[]];
@@ -62,7 +62,9 @@ const mentionner = () => {
 // Contenu : public/deputes/, refait par scripts/maj-deputes.py. Chaque ligne renvoie à la page officielle qui contient l'information.
 const el = (nom: string, texte = '', props: object = {}) => Object.assign(document.createElement(nom), { textContent: texte }, props);
 const lien = (url: string, texte: string) => el('a', texte, { href: url, target: '_blank', rel: 'noopener' });
-const logo = (avant: Node, nom: string) => { const src = logoDe(nom); if (src) avant.parentNode!.insertBefore(el('img', '', { className: 'logo-mini', src, alt: '' }), avant); };
+// Remplace le texte de la dernière ligne par le même, avec logos et noms cliquables.
+const echappe = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const lier = (boite: Element) => { const t = boite.firstChild as Text, m = el('template') as HTMLTemplateElement; m.innerHTML = avecLiens(echappe(t.data)); t.replaceWith(m.content); };
 let ouverte = '';
 export const ouvrirFiche = async (p: Place) => {
   const page = `https://www.assemblee-nationale.fr/dyn/deputes/${ouverte = p[2]}`;
@@ -74,7 +76,10 @@ export const ouvrirFiche = async (p: Place) => {
     if (source) { const sup = el('sup', '', { className: 'ref' }); const a = lien(source, '[source]'); a.setAttribute('aria-label', `Source : ${titre}, site de l’Assemblée nationale (nouvel onglet)`); sup.append(a); dd.lastElementChild!.append(sup); }
     div.append(el('dt', titre), dd); dl.append(div);
   };
-  fiche.querySelector('h2')!.replaceChildren(p[3], ...(estMien(p[2]) ? [' ', mention()] : []));
+  const h2 = fiche.querySelector('h2')!;
+  h2.textContent = p[3];
+  lier(h2); // le nom d'un candidat ouvre aussi sa fiche de candidat
+  h2.append(...(estMien(p[2]) ? [' ', mention()] : []));
   fiche.querySelector<HTMLElement>('.changer')!.hidden = !estMien(p[2]);
   fiche.querySelector<HTMLAnchorElement>('.bouton')!.href = page;
   dl.replaceChildren();
@@ -82,10 +87,10 @@ export const ouvrirFiche = async (p: Place) => {
   photo.hidden = true; photo.replaceChildren();
   ligne('Lieu d’élection', p[4]);
   ligne('Groupe à l’Assemblée', p[5]);
-  const groupe = dl.lastElementChild!.querySelector('dd span')!.firstChild!;
-  logo(groupe, p[5]);
+  const groupe = dl.lastElementChild!.querySelector('dd span')!;
+  lier(groupe);
   ligne('Parti déclaré pour le financement public', p[6] || 'Non indiqué');
-  logo(dl.lastElementChild!.querySelector('dd span')!.firstChild!, p[6]);
+  if (p[6]) lier(dl.lastElementChild!.querySelector('dd span')!);
   etat.hidden = false; etat.textContent = 'Chargement…';
   if (!fiche.open) fiche.showModal();
   fiche.scrollTop = 0;
@@ -100,7 +105,7 @@ export const ouvrirFiche = async (p: Place) => {
     photo.append(el('img', '', { src: `/images/deputes/${p[2]}.jpg`, alt: `Photo de ${p[3]}` }), legende);
     photo.hidden = false;
   }
-  if (d.roleGroupe) groupe.textContent += ` (${d.roleGroupe.toLowerCase()})`;
+  if (d.roleGroupe) groupe.lastElementChild!.before(` (${d.roleGroupe.toLowerCase()})`);
   ligne('Mandat en cours', d.depuis && `Depuis le ${d.depuis}`, `${page}/fonctions`);
   ligne('Commission', d.commission);
   ligne('Naissance', d.naissance);

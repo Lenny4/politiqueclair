@@ -5,18 +5,33 @@ import glossaire from '../data/glossaire.json';
 import sources from '../data/sources.json';
 import Hemicycle from './Hemicycle.astro';
 import hemicycle from '../data/hemicycle.json';
-const termes = Object.entries(glossaire) as [string, any][];
+import Credit from './Credit.astro';
+import retraites from '../data/retraites.json';
+import images from '../data/images.json';
+import { idCandidat, idParti } from '../logos';
+// Le candidat de chaque parti. Le Parti socialiste a désigné le sien par une primaire ouverte à Place publique.
+const PRIMAIRE = { texte: 'Il a remporté la primaire organisée sous l’égide du Parti socialiste, selon franceinfo', sources: ['fiPortraits'], passage: 'la primaire organisée en octobre sous l\'égide du Parti socialiste' };
+const candidatDe = (id: string) => {
+  const c = retraites.candidats.find(c => idParti(c.parti.texte) === (id === 'parti-parti-socialiste' ? 'parti-place-publique' : id));
+  return c && { nom: c.nom, photo: (images.candidats as any)[c.nom], statut: c.autre.filter(a => a.texte.startsWith('Candidature')), info: id === 'parti-parti-socialiste' ? PRIMAIRE : { texte: 'Selon la liste de LCP', sources: c.parti.sources, passage: c.parti.passage } };
+};
+const termes = (Object.entries(glossaire) as [string, any][]).map(([id, t]) => [id, t, id.startsWith('parti-') ? candidatDe(id) : undefined] as const);
 ---
 <dialog id="glossaire" aria-labelledby="glossaire-titre">
   <div class="entete"><h2 id="glossaire-titre"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="sieges" d={hemicycle.toutes} /></defs></svg>
-  {termes.map(([id, t]) => (
+  {termes.map(([id, t, c]) => (
     <article class="definition" id={`def-${id}`} data-titre={t.titre} hidden>
       {t.texte.map((i: any) => <p>{i.texte}<Ref s={i.sources} passage={i.passage} /></p>)}
+      {!t.texte.length && <p data-sans-source="absence">Nous n’avons pas encore de présentation de ce parti.</p>}
+      {c && <><h3>Candidature à la présidentielle de 2027</h3>
+        <button type="button" class="lien-candidat bloc" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog"><img class="portrait" src={c.photo.fichier} alt="" width="64" height="75" loading="lazy" /><span><strong>{c.nom}</strong><br />Voir sa fiche</span></button>
+        <p class="meta">{c.info.texte}<Ref s={c.info.sources} passage={c.info.passage} />.{c.statut.map(s => <> {s.texte.replace(/\.$/, '')}, selon LCP<Ref s={s.sources} passage={s.passage} />.</>)}</p></>}
       {t.hemicycle && <Hemicycle id={id} i={t.hemicycle} titre={t.titre} />}
       <div class="lire" data-sans-source="references"><h3>Sources</h3><ul>
-        {[...new Set<string>([...t.texte, ...(t.hemicycle ? [t.hemicycle, ...((hemicycle.partis as any)[id] ? [{ sources: ['anGaucheDroite', 'anListe'] }] : [])] : [])].flatMap(i => i.sources))].map((s: string) => <li><a href={(sources as any)[s].url} target="_blank" rel="noopener">{(sources as any)[s].nom}</a>, {(sources as any)[s].date}.</li>)}
+        {[...new Set<string>([...t.texte, ...(c ? [c.info, ...c.statut] : []), ...(t.hemicycle ? [t.hemicycle, ...((hemicycle.partis as any)[id] ? [{ sources: ['anGaucheDroite', 'anListe'] }] : [])] : [])].flatMap(i => i.sources))].map((s: string) => <li><a href={(sources as any)[s].url} target="_blank" rel="noopener">{(sources as any)[s].nom}</a>, {(sources as any)[s].date}.</li>)}
       </ul></div>
+      {c && <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={c.photo} /></p>}
     </article>
   ))}
 </dialog>
@@ -30,6 +45,8 @@ const termes = Object.entries(glossaire) as [string, any][];
     const h2 = panneau.querySelector('h2')!, src = logoDe(def.dataset.titre!);
     h2.textContent = def.dataset.titre!;
     if (src) h2.prepend(Object.assign(document.createElement('img'), { className: 'logo-mini', src, alt: '' }));
+    // Les autres fenêtres passeraient devant le panneau.
+    document.querySelectorAll<HTMLDialogElement>('#candidat, #depute, #circo').forEach(d => d.close());
     if (!panneau.open) panneau.showModal();
     panneau.scrollTop = 0;
   };

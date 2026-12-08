@@ -1,6 +1,7 @@
 ---
 import '../style.css';
 import Glossaire from '../components/Glossaire.astro';
+import Candidat from '../components/Candidat.astro';
 import Depute from '../components/Depute.astro';
 import Credit from '../components/Credit.astro';
 import images from '../data/images.json';
@@ -23,7 +24,7 @@ const { titre, description } = Astro.props;
     <nav aria-label="Principale"><a href="/sujets/retraites/">Retraites</a><a href="/methode/">Méthode</a><button type="button" class="mon-depute">Trouver mon député</button></nav>
   </div></header>
   <p class="bandeau">Prototype : contenus en attente de relecture.</p>
-  <main id="contenu"><slot /><Glossaire /><Depute /><div id="references"></div>
+  <main id="contenu"><slot /><Glossaire /><Candidat /><Depute /><div id="references"></div>
     <section class="credits-logos" data-sans-source="crédit des images"><details><summary>Crédits des logos</summary><ul>{cles.map(nom => [nom, (images.partis as any)[nom]]).map(([nom, i]) => <li class="credit">{nom}. <Credit type="Logo" i={i} /></li>)}</ul></details></section></main>
   <footer class="site"><div class="large">Site indépendant, sans publicité ni cookie. <a href="/methode/">Comment nous travaillons</a></div></footer>
 </body>

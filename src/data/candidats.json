@@ -1,0 +1,362 @@
+[
+  {
+    "nom": "Nathalie Arthaud",
+    "qui": [
+      {
+        "texte": "Porte-parole de Lutte ouvrière, enseignante dans un lycée d’Aubervilliers.",
+        "sources": [
+          "arthaudSite"
+        ],
+        "passage": "Je ne suis pas une politicienne professionnelle"
+      }
+    ],
+    "avant": {
+      "texte": "2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Ses positions",
+      "url": "https://www.nathalie-arthaud.info/presidentielle/qui-sommes-nous.html"
+    },
+    "site": "https://www.nathalie-arthaud.info/"
+  },
+  {
+    "nom": "Jean-Luc Mélenchon",
+    "qui": [
+      {
+        "texte": "Membre de l’équipe qui dirige La France insoumise.",
+        "sources": [
+          "lfiOrganisation"
+        ]
+      },
+      {
+        "texte": "Ancien député des Bouches-du-Rhône, jusqu’en juin 2022.",
+        "sources": [
+          "anMelenchon"
+        ]
+      }
+    ],
+    "avant": {
+      "texte": "2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Son programme",
+      "url": "https://melenchon2027.fr/programme/livre"
+    },
+    "site": "https://melenchon2027.fr/"
+  },
+  {
+    "nom": "Fabien Roussel",
+    "qui": [
+      {
+        "texte": "Secrétaire national du Parti communiste français, selon franceinfo.",
+        "sources": [
+          "fiRoussel"
+        ],
+        "passage": "a été reconduit dans ses fonctions, dimanche 5 juillet"
+      },
+      {
+        "texte": "Ancien député du Nord, jusqu’en juin 2024.",
+        "sources": [
+          "anRoussel"
+        ]
+      }
+    ],
+    "avant": {
+      "texte": "2022",
+      "sources": [
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Ses propositions",
+      "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+    },
+    "site": "https://www.fabienroussel2027.fr/"
+  },
+  {
+    "nom": "Marine Tondelier",
+    "qui": [
+      {
+        "texte": "Secrétaire nationale des Écologistes.",
+        "sources": [
+          "ecoCongres"
+        ],
+        "passage": "La Secrétaire Nationale"
+      },
+      {
+        "texte": "Conseillère régionale des Hauts-de-France, selon franceinfo.",
+        "sources": [
+          "fiPortraits"
+        ],
+        "passage": "Conseillère régionale des Hauts-de-France"
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Le programme de son parti",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+    }
+  },
+  {
+    "nom": "Raphaël Glucksmann",
+    "qui": [
+      {
+        "texte": "Coprésident de Place publique.",
+        "sources": [
+          "ppMembres"
+        ],
+        "passage": "Co-présidence"
+      },
+      {
+        "texte": "Député européen.",
+        "sources": [
+          "ppElus"
+        ]
+      },
+      {
+        "texte": "A remporté la primaire de la gauche en octobre 2026, selon franceinfo.",
+        "sources": [
+          "fiPortraits"
+        ],
+        "passage": "il remporte la primaire de la gauche en octobre 2026"
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Le projet de son parti",
+      "url": "https://place-publique.eu/pages/69jA2SKIG5udlNX7wI3dmc/le-projet"
+    },
+    "site": "https://glucks2027.fr/"
+  },
+  {
+    "nom": "Gabriel Attal",
+    "qui": [
+      {
+        "texte": "Secrétaire général de Renaissance.",
+        "sources": [
+          "renParti"
+        ]
+      },
+      {
+        "texte": "Député des Hauts-de-Seine, ancien Premier ministre.",
+        "sources": [
+          "attalBio"
+        ],
+        "passage": "député des Hauts-de-Seine et ancien Premier ministre"
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Son programme",
+      "url": "https://attalpresident.fr/programme"
+    },
+    "site": "https://attalpresident.fr/"
+  },
+  {
+    "nom": "Édouard Philippe",
+    "qui": [
+      {
+        "texte": "Président d’Horizons.",
+        "sources": [
+          "horOrganisation"
+        ]
+      },
+      {
+        "texte": "Maire du Havre, ancien Premier ministre.",
+        "sources": [
+          "philippeBio"
+        ]
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Son programme",
+      "url": "https://www.edouardphilippe.fr/programme"
+    },
+    "site": "https://www.edouardphilippe.fr/"
+  },
+  {
+    "nom": "Bruno Retailleau",
+    "qui": [
+      {
+        "texte": "Président des Républicains.",
+        "sources": [
+          "lrParti"
+        ],
+        "passage": "Président des Républicains"
+      },
+      {
+        "texte": "Sénateur de la Vendée, ancien ministre d’État.",
+        "sources": [
+          "senatRetailleau"
+        ]
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Son programme",
+      "url": "https://www.avecretailleau.fr/projet"
+    },
+    "site": "https://www.avecretailleau.fr/"
+  },
+  {
+    "nom": "David Lisnard",
+    "qui": [
+      {
+        "texte": "Président de Nouvelle Énergie.",
+        "sources": [
+          "neEquipe"
+        ],
+        "passage": "Président de Nouvelle Énergie"
+      },
+      {
+        "texte": "Maire de Cannes depuis 2014, président de l’Association des maires de France.",
+        "sources": [
+          "lisnardSite"
+        ],
+        "passage": "maire de Cannes depuis 2014"
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Le programme de son parti",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    "site": "https://www.lisnard2027.fr/"
+  },
+  {
+    "nom": "Nicolas Dupont-Aignan",
+    "qui": [
+      {
+        "texte": "Président de Debout la France.",
+        "sources": [
+          "dlfBureau"
+        ],
+        "passage": "Président de Debout la France"
+      },
+      {
+        "texte": "Ancien député de l’Essonne, jusqu’en juin 2024.",
+        "sources": [
+          "anNda"
+        ]
+      }
+    ],
+    "avant": {
+      "texte": "2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Le projet de son parti",
+      "url": "https://www.debout-la-france.fr/notre-projet/"
+    },
+    "site": "https://www.dupontaignan.fr/"
+  },
+  {
+    "nom": "Marine Le Pen",
+    "qui": [
+      {
+        "texte": "Députée du Pas-de-Calais depuis 2017.",
+        "sources": [
+          "lePenBio"
+        ],
+        "passage": "Élue députée du Pas-de-Calais en 2017"
+      },
+      {
+        "texte": "Élue à la tête du Front national, devenu Rassemblement national, en 2011.",
+        "sources": [
+          "lePenBio"
+        ],
+        "passage": "elle est élue à la tête du Front National en 2011"
+      }
+    ],
+    "avant": {
+      "texte": "2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": null,
+    "site": "https://marinelepen.com/"
+  },
+  {
+    "nom": "Éric Zemmour",
+    "qui": [
+      {
+        "texte": "Président de Reconquête, selon franceinfo.",
+        "sources": [
+          "fiPortraits"
+        ],
+        "passage": "Président du parti Reconquête"
+      }
+    ],
+    "avant": {
+      "texte": "2022",
+      "sources": [
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Ses priorités",
+      "url": "https://www.ericzemmour.fr/priorites"
+    },
+    "site": "https://www.ericzemmour.fr/"
+  }
+]

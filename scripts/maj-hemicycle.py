@@ -5,9 +5,27 @@ import html, json, math, re, subprocess
 from collections import Counter, defaultdict
 
 ANNEE = 2027  # année des déclarations de rattachement
-# Rattachement déclaré. Deux exceptions : Renaissance (étiquette commune avec le MoDem) et Place publique (liste de son site).
+# Rattachement déclaré. Exceptions : Renaissance et le MoDem (étiquette commune), Place publique (liste de son site), et les groupes qui ne sont pas des partis.
+# Un nouveau parti s'ajoute aussi dans src/data/glossaire.json et src/logos.ts.
 PARTIS = {'rassemblement-national': 'Rassemblement national', 'la-france-insoumise': 'La France Insoumise', 'les-republicains': 'Les Républicains',
-          'horizons': 'Horizons', 'les-ecologistes': 'Les Écologistes', 'pcf': 'Parti communiste français', 'debout-la-france': 'Debout la France'}
+          'horizons': 'Horizons', 'les-ecologistes': 'Les Écologistes', 'pcf': 'Parti communiste français', 'debout-la-france': 'Debout la France',
+          'parti-socialiste': 'Parti socialiste',
+          'udr': 'UDR - Union des Droites pour la République',
+          'alliance-centriste': 'Alliance centriste',
+          'ensemble': 'Ensemble ! (majorité présidentielle)',
+          'regions-et-peuples-solidaires': 'Régions et peuples solidaires',
+          'udeci': 'Union des démocrates européens, centristes et indépendants',
+          'peyi-a': 'Péyi-A',
+          'rezistans-egalite-974': "Rézistan's Égalité 974",
+          'pour-la-reunion': 'Pour la Réunion',
+          'ppdg': 'Parti progressiste démocratique guadeloupéen',
+          'progres-974': 'Progrès-974',
+          'a-here-ia-porinetia': 'A here ia Porinetia',
+          'archipel-demain': 'Archipel demain',
+          'ambition-reunion': 'Association ambition Réunion',
+          'tapura-huiraatira': 'Tapura Huiraatira',
+          'generations-nc': 'Générations NC'}
+GROUPES = {'renaissance': 'Ensemble pour la République', 'modem': 'Les Démocrates', 'liot': 'Libertés, Indépendants, Outre-mer et Territoires', 'gdr': 'Gauche Démocrate et Républicaine'}
 PLACE_PUBLIQUE = {'PA826635', 'PA722150'}  # Aurélien Rousseau, Sacha Houlié
 
 def lire(url):
@@ -57,7 +75,8 @@ for k, (x, y) in sorted(pos.items(), key=lambda p: -math.atan2(455 - p[1][1], p[
     places.append([x, y, a, nom, f'{dep}, {circ}{"re" if circ == "1" else "e"} circonscription', groupe[coul], parti])
     for p, n in PARTIS.items():
         if parti == n: partis[p].append((x, y))
-    if groupe[coul] == 'Ensemble pour la République': partis['renaissance'].append((x, y))
+    for p, n in GROUPES.items():
+        if groupe[coul] == n: partis[p].append((x, y))
     if a in PLACE_PUBLIQUE: partis['place-publique'].append((x, y))
 
 trace = lambda l: ''.join(f'M{x} {y}h0' for x, y in sorted(l))

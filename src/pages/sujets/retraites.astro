@@ -7,11 +7,11 @@ import d from '../../data/retraites.json';
 import S from '../../data/sources.json';
 import images from '../../data/images.json';
 import Credit from '../../components/Credit.astro';
+import { idCandidat, idParti } from '../../logos';
 // Médias cités dans une carte, à nommer dans le texte (règle des sources).
 const medias = c => [...new Set([c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
 const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
-// « ? » du parti : l'explication porte le nom du fichier de son logo (« parti-renaissance » dans glossaire.json).
-const avecTerme = (p: any) => ({ ...p, texte: `[[parti-${images.partis[p.texte].fichier.match(/([^/]+)\.\w+$/)![1]}|${p.texte}]]` });
+const avecTerme = (p: any) => ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]]` });
 ---
 <Base titre="Retraites : comprendre en 5 minutes | PolitiqueClair" description="Âge de départ, déficit, propositions des candidats à la présidentielle 2027 : l’essentiel sur les retraites, avec les sources.">
   <div class="intro">
@@ -54,14 +54,14 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[parti-${images.partis[p.texte].
 
   <section id="candidats">
     <h2>Ce que proposent les candidats</h2>
-    <p data-sans-source="consigne">Choisissez ceux que vous voulez comparer. Ils sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
+    <p data-sans-source="consigne">Cochez ceux que vous voulez comparer. Cliquez sur un nom ou une photo pour voir la fiche. Ils sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
     <div class="puces" id="puces" hidden></div>
     <div class="cartes" id="cartes">
       {d.candidats.map(c => (
-        <article class="carte" data-nom={c.nom}>
+        <article class="carte" id={`carte-${idCandidat(c.nom)}`} data-nom={c.nom} data-candidat={idCandidat(c.nom)}>
           <div class="identite">
-            <img class="portrait" src={images.candidats[c.nom].fichier} alt={`Portrait de ${c.nom}`} width="96" height="112" />
-            <div><h3>{c.nom}</h3><p class="meta" data-selon="LCP"><Info i={avecTerme(c.parti)} /></p><img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} /></div>
+            <button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche"><img class="portrait" src={images.candidats[c.nom].fichier} alt={`Fiche de ${c.nom}`} width="96" height="112" /></button>
+            <div><h3><button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche">{c.nom}</button></h3><p class="meta" data-selon="LCP"><Info i={avecTerme(c.parti)} /></p><img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} /></div>
           </div>
           <dl>
             <div><dt><Terme id="age-legal">Âge de départ</Terme></dt><dd class="age"><Info i={c.age} /></dd></div>
@@ -124,15 +124,22 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[parti-${images.partis[p.texte].
   const filtrer = () => cartes.forEach(c => c.hidden = choix.size > 0 && !choix.has(c.dataset.nom!));
   for (const c of cartes) {
     const nom = c.dataset.nom!;
-    const b = document.createElement('button');
+    const puce = document.createElement('span'), case_ = document.createElement('input'), b = document.createElement('button');
     const photo = c.querySelector<HTMLImageElement>('.portrait')!.cloneNode() as HTMLImageElement;
     photo.alt = ''; photo.width = photo.height = 32;
-    b.type = 'button'; b.append(photo, nom); b.setAttribute('aria-pressed', 'false');
-    b.onclick = () => {
-      choix.has(nom) ? choix.delete(nom) : choix.add(nom);
-      b.setAttribute('aria-pressed', String(choix.has(nom))); filtrer();
-    };
-    puces.append(b);
+    case_.type = 'checkbox'; case_.autocomplete = 'off'; case_.setAttribute('aria-label', `Comparer ${nom}`);
+    case_.onchange = () => { case_.checked ? choix.add(nom) : choix.delete(nom); filtrer(); };
+    const zone = document.createElement('label');
+    zone.append(case_);
+    b.type = 'button'; b.className = 'lien-candidat'; b.dataset.candidat = c.dataset.candidat; b.title = 'Voir la fiche'; b.setAttribute('aria-haspopup', 'dialog'); b.append(photo, nom);
+    puce.className = 'puce'; puce.append(zone, b);
+    puces.append(puce);
   }
   puces.hidden = false;
+  // « Ses propositions » depuis une fiche : la carte peut être cachée par le choix en cours.
+  document.addEventListener('click', e => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('a[href*="#carte-"]');
+    if (!a || !document.querySelector(`${a.hash}[hidden]`)) return;
+    choix.clear(); puces.querySelectorAll('input').forEach(i => i.checked = false); filtrer();
+  });
 </script>

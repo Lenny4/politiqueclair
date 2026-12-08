@@ -558,5 +558,145 @@
     "nom": "Commission des sondages, notice de l’enquête électorale Ipsos bva, p. 31 du PDF",
     "date": "6 décembre 2026",
     "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf#page=31"
+  },
+  "cc2017": {
+    "type": "officiel",
+    "court": "Conseil constitutionnel",
+    "nom": "Conseil constitutionnel, résultats du premier tour de 2017",
+    "date": "26 avril 2017",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2017/2017169PDR.htm"
+  },
+  "cc2012": {
+    "type": "officiel",
+    "court": "Conseil constitutionnel",
+    "nom": "Conseil constitutionnel, liste des candidats de 2012",
+    "date": "19 mars 2012",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2012/2012145PDR.htm"
+  },
+  "anMelenchon": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, fiche de Jean-Luc Mélenchon",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA2150"
+  },
+  "anRoussel": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, fiche de Fabien Roussel",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA720692"
+  },
+  "anNda": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, fiche de Nicolas Dupont-Aignan",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA1206"
+  },
+  "senatRetailleau": {
+    "type": "officiel",
+    "court": "Sénat",
+    "nom": "Sénat, fiche de Bruno Retailleau",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.senat.fr/senateur/retailleau_bruno04033b.html"
+  },
+  "arthaudSite": {
+    "type": "candidat",
+    "court": "Nathalie Arthaud",
+    "nom": "Site de campagne de Nathalie Arthaud",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.nathalie-arthaud.info/"
+  },
+  "attalBio": {
+    "type": "candidat",
+    "court": "Gabriel Attal",
+    "nom": "Site de campagne de Gabriel Attal, biographie",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://attalpresident.fr/gabriel-attal"
+  },
+  "philippeBio": {
+    "type": "candidat",
+    "court": "Édouard Philippe",
+    "nom": "Site de campagne d’Édouard Philippe, biographie",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.edouardphilippe.fr/edouard-philippe"
+  },
+  "lisnardSite": {
+    "type": "candidat",
+    "court": "David Lisnard",
+    "nom": "Site de campagne de David Lisnard",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.lisnard2027.fr/"
+  },
+  "lePenBio": {
+    "type": "candidat",
+    "court": "Marine Le Pen",
+    "nom": "Site de campagne de Marine Le Pen, « Connaître Marine »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://marinelepen.com/biographie"
+  },
+  "psValeurs": {
+    "type": "candidat",
+    "court": "Parti socialiste",
+    "nom": "Parti socialiste, « Nos valeurs »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://parti-socialiste.fr/nos-valeurs/"
+  },
+  "psSecretaire": {
+    "type": "candidat",
+    "court": "Parti socialiste",
+    "nom": "Parti socialiste, « Le Premier Secrétaire »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://parti-socialiste.fr/le-premier-secretaire/"
+  },
+  "modemParti": {
+    "type": "candidat",
+    "court": "MoDem",
+    "nom": "Mouvement démocrate, « Qui sommes-nous ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.mouvementdemocrate.fr/qui-sommes-nous-7915"
+  },
+  "modemEquipe": {
+    "type": "candidat",
+    "court": "MoDem",
+    "nom": "Mouvement démocrate, « Notre équipe et nos élus »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.mouvementdemocrate.fr/notre-equipe-et-nos-elus"
+  },
+  "udrAccueil": {
+    "type": "candidat",
+    "court": "UDR",
+    "nom": "Union des droites pour la République, page d’accueil",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.udr.fr/"
+  },
+  "acProjet": {
+    "type": "candidat",
+    "court": "Alliance centriste",
+    "nom": "Alliance centriste, « Notre projet »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://alliancecentriste.fr/notre-projet/"
+  },
+  "acBureau": {
+    "type": "candidat",
+    "court": "Alliance centriste",
+    "nom": "Alliance centriste, « Les membres du bureau national »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://alliancecentriste.fr/membres-du-bureau/"
+  },
+  "rpsAccueil": {
+    "type": "candidat",
+    "court": "Régions et peuples solidaires",
+    "nom": "Régions et peuples solidaires, page d’accueil",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.federation-rps.org/"
+  },
+  "rpsBureau": {
+    "type": "candidat",
+    "court": "Régions et peuples solidaires",
+    "nom": "Régions et peuples solidaires, « Bureau fédéral »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.federation-rps.org/la-federation/bureau-federal"
   }
 }

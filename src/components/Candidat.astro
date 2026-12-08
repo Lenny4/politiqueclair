@@ -1,0 +1,64 @@
+---
+// Fiche d'un candidat, ouverte par un clic sur son nom ou sa photo (class="lien-candidat"). Données : src/data/candidats.json.
+import Ref from './Ref.astro';
+import Info from './Info.astro';
+import Terme from './Terme.astro';
+import Credit from './Credit.astro';
+import candidats from '../data/candidats.json';
+import retraites from '../data/retraites.json';
+import images from '../data/images.json';
+import { idCandidat, idParti } from '../logos';
+const fiches = (candidats as any[]).map(c => {
+  const r = retraites.candidats.find(x => x.nom === c.nom)!;
+  return { ...c, id: idCandidat(c.nom), parti: r.parti, statut: r.autre.filter(a => a.texte.startsWith('Candidature')), photo: (images.candidats as any)[c.nom], logo: (images.partis as any)[r.parti.texte] };
+});
+---
+<dialog id="candidat" aria-labelledby="candidat-nom">
+  <div class="entete"><h2 id="candidat-nom"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
+  {fiches.map(c => (
+    <article id={`candidat-${c.id}`} data-titre={c.nom} hidden>
+      <div class="identite">
+        <img class="portrait" src={c.photo.fichier} alt={`Portrait de ${c.nom}`} width="96" height="112" loading="lazy" />
+        <div><p class="meta"><Terme id={idParti(c.parti.texte)}>{c.parti.texte}</Terme>, selon LCP<Ref s={c.parti.sources} passage={c.parti.passage} /></p><img class="logo-parti" src={c.logo.fichier} alt="" loading="lazy" /></div>
+      </div>
+      <dl>
+        <div><dt>Qui est-ce ?</dt>{c.qui.map((i: any) => <dd><Info i={i} /></dd>)}</div>
+        <div><dt>Présidentielles précédentes</dt><dd><Info i={c.avant} /></dd></div>
+        {c.statut.length > 0 && <div><dt>Sa candidature</dt>{c.statut.map((i: any) => <dd>{i.texte.replace(/\.$/, '')}, selon LCP<Ref s={i.sources} passage={i.passage} />.</dd>)}</div>}
+        {!c.programme && <div><dt>Programme</dt><dd data-sans-source="absence">Non trouvé sur son site de campagne au {retraites.maj}</dd></div>}
+      </dl>
+      <div class="actions">
+        {c.programme && <a class="bouton" href={c.programme.url} target="_blank" rel="noopener">{c.programme.texte}</a>}
+        {c.site && <a class="bouton second" href={c.site} target="_blank" rel="noopener">Son site de campagne</a>}
+        <a class="bouton second" href={`/sujets/retraites/#carte-${c.id}`}>Ses propositions sur les retraites</a>
+      </div>
+      <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={c.photo} /> <Credit type="Logo" i={c.logo} /></p>
+    </article>
+  ))}
+</dialog>
+<script>
+  const boite = document.querySelector<HTMLDialogElement>('#candidat')!;
+  const fermer = (ids: string) => document.querySelectorAll<HTMLDialogElement>(ids).forEach(d => d.close());
+  const ouvrir = (fiche: HTMLElement) => {
+    boite.querySelectorAll('article').forEach(a => a.hidden = a !== fiche);
+    boite.querySelector('h2')!.textContent = fiche.dataset.titre!;
+    fermer('#depute, #circo');
+    if (!boite.open) boite.showModal();
+    boite.scrollTop = 0;
+  };
+  document.addEventListener('click', e => {
+    const cible = e.target as Element, nom = cible.closest<HTMLElement>('.lien-candidat');
+    if (nom) return ouvrir(document.getElementById(`candidat-${nom.dataset.candidat}`)!);
+    // « ↑ » d'une source citée seulement dans une fiche.
+    const retour = cible.closest('a[href^="#appel-"]');
+    const fiche = retour && document.querySelector(retour.getAttribute('href')!)?.closest<HTMLElement>('#candidat article');
+    if (fiche) { e.preventDefault(); return ouvrir(fiche); }
+    // Lien vers une carte de la page : elle est derrière les fenêtres.
+    if (cible.closest('#candidat a[href*="#carte-"]')) fermer('#candidat, #glossaire');
+  });
+  boite.querySelector('.fermer')!.addEventListener('click', () => boite.close());
+  boite.addEventListener('pointerdown', e => {
+    const r = boite.getBoundingClientRect();
+    if (e.target === boite && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) boite.close();
+  });
+</script>
