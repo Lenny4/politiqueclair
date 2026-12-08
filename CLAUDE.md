@@ -25,5 +25,5 @@ Candidats, partis, groupes, bords politiques : toujours affichés de la gauche v
 
 Ordre des blocs : circulaire du ministère de l'Intérieur du 2 février 2026 (annexe 3). Dans un bloc : places dans l'hémicycle, sinon ordre de la grille. Non-inscrits en dernier.
 
-- Candidats : Arthaud, Mélenchon, Roussel, Tondelier, Glucksmann, Attal, Philippe, Retailleau, Dupont-Aignan, Le Pen, Zemmour.
+- Candidats : Arthaud, Mélenchon, Roussel, Tondelier, Glucksmann, Attal, Philippe, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour.
 - Groupes : LFI, GDR, Écologiste et Social, Socialistes, LIOT, Démocrates, EPR, Horizons, Droite Républicaine, UDR, RN, non-inscrits.

@@ -21,6 +21,13 @@
       "auteur": "Debout la France",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
+    "David Lisnard": {
+      "fichier": "/images/candidats/lisnard.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Grégor Sauvagère",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     "Raphaël Glucksmann": {
       "fichier": "/images/candidats/glucksmann.jpg",
       "page": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
@@ -129,6 +136,11 @@
     "Les Écologistes": {
       "fichier": "/images/partis/les-ecologistes.png",
       "page": "https://commons.wikimedia.org/wiki/File:Logo_Les_%C3%89cologistes_(France).png",
+      "licence": "domaine public"
+    },
+    "Nouvelle Énergie": {
+      "fichier": "/images/partis/nouvelle-energie.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nouvelle_%C3%89nergie.svg",
       "licence": "domaine public"
     },
     "Reconquête": {

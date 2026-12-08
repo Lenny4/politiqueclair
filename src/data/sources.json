@@ -509,5 +509,47 @@
     "nom": "Ministère de l’Intérieur, circulaire sur les nuances politiques, annexe 3",
     "date": "2 février 2026",
     "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45645/CIRC#page=11"
+  },
+  "neProgramme": {
+    "type": "candidat",
+    "court": "Nouvelle Énergie",
+    "nom": "Programme de Nouvelle Énergie, « Réussir une nouvelle ambition française »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+  },
+  "neAge": {
+    "type": "candidat",
+    "court": "Nouvelle Énergie",
+    "nom": "Nouvelle Énergie, « Quel âge de départ à la retraite David Lisnard défend-il ? »",
+    "date": "27 novembre 2026",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/"
+  },
+  "neCapi": {
+    "type": "candidat",
+    "court": "Nouvelle Énergie",
+    "nom": "Nouvelle Énergie, « Quel candidat à la présidentielle 2027 propose la retraite par capitalisation ? »",
+    "date": "27 novembre 2026",
+    "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-la-retraite-par-capitalisation/"
+  },
+  "neCredo": {
+    "type": "candidat",
+    "court": "Nouvelle Énergie",
+    "nom": "Nouvelle Énergie, « Notre credo »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.unenouvelleenergie.fr/decouvrir-notre-parti/notre-credo/"
+  },
+  "neEquipe": {
+    "type": "candidat",
+    "court": "Nouvelle Énergie",
+    "nom": "Nouvelle Énergie, « L’équipe »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.unenouvelleenergie.fr/decouvrir-notre-parti/lequipe/"
+  },
+  "sondageIpsos": {
+    "type": "officiel",
+    "court": "Commission des sondages",
+    "nom": "Commission des sondages, notice de l’enquête électorale Ipsos bva, p. 31 du PDF",
+    "date": "6 décembre 2026",
+    "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf#page=31"
   }
 }

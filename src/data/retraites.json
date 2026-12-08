@@ -245,6 +245,54 @@
       ]
     },
     {
+      "nom": "David Lisnard",
+      "parti": {
+        "texte": "Nouvelle Énergie",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "David Lisnard (Nouvelle Énergie)"
+      },
+      "age": {
+        "texte": "65 ans",
+        "sources": [
+          "neProgramme"
+        ],
+        "passage": "la norme de l’âge légal de 65 ans"
+      },
+      "duree": null,
+      "capi": {
+        "texte": "Oui, obligatoire, en plus de la [[repartition|répartition]]",
+        "sources": [
+          "neCapi"
+        ],
+        "passage": "introduire une part de capitalisation obligatoire"
+      },
+      "autre": [
+        {
+          "texte": "3 points de cotisation iraient à la capitalisation, sur les 27 ou 28 actuels.",
+          "sources": [
+            "neAge"
+          ],
+          "passage": "24 iraient à la répartition et 3 à la capitalisation"
+        },
+        {
+          "texte": "Pension minimale pour tous dès 65 ans, et minimum vieillesse à 1 000 € par mois.",
+          "sources": [
+            "neProgramme"
+          ],
+          "passage": "conserver un socle de pension minimale"
+        },
+        {
+          "texte": "Réforme détaillée annoncée pour décembre ou janvier.",
+          "sources": [
+            "neAge"
+          ],
+          "passage": "il présentera sa réforme en décembre ou en janvier"
+        }
+      ]
+    },
+    {
       "nom": "Nicolas Dupont-Aignan",
       "parti": {
         "texte": "Debout la France",
