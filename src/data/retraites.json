@@ -46,11 +46,11 @@
         "passage": "40 annuités de cotisations"
       },
       "capi": {
-        "texte": "Opposition",
+        "texte": "Opposition : fin de ses avantages fiscaux",
         "sources": [
-          "fiCapi"
+          "melenchon"
         ],
-        "passage": "y sont opposés"
+        "passage": "Supprimer les avantages fiscaux de la retraite par capitalisation"
       },
       "autre": [
         {
@@ -87,11 +87,11 @@
       },
       "duree": null,
       "capi": {
-        "texte": "Opposition",
+        "texte": "Opposition si elle est obligatoire ; épargne au choix de chacun",
         "sources": [
-          "fiCapi"
+          "pcfCapi"
         ],
-        "passage": "y sont opposés"
+        "passage": "refuse une capitalisation obligatoire"
       },
       "autre": [
         {
@@ -433,26 +433,33 @@
         "passage": "cotisé 40 annuités"
       },
       "capi": {
-        "texte": "Oui, obligatoire",
+        "texte": "Oui, obligatoire, en plus de la [[repartition|répartition]]",
         "sources": [
-          "senatLePen"
+          "lepenRetraites"
         ],
-        "passage": "ce dispositif serait obligatoire et universel"
+        "passage": "obligatoire, conçu avec l’UDR d’Éric Ciotti"
       },
       "autre": [
         {
-          "texte": "[[decote|Décote]] plus forte et validation des trimestres durcie.",
+          "texte": "[[abrogation|Abrogation]] de la réforme de 2023 au 1er janvier 2028.",
           "sources": [
-            "senatLePen"
+            "lepenRetraites"
           ],
-          "passage": "la décote, appliquée aux pensions"
+          "passage": "l’abrogation de la réforme d’Emmanuel Macron au 1er janvier 2028"
+        },
+        {
+          "texte": "[[decote|Décote]] de 2,5 % par trimestre manquant, et validation des trimestres durcie.",
+          "sources": [
+            "lepenRetraites"
+          ],
+          "passage": "La décote est de 2,5% par trimestre manquant"
         },
         {
           "texte": "[[taux-plein|Taux plein]] à 67 ans conservé.",
           "sources": [
-            "senatLePen"
+            "lepenRetraites"
           ],
-          "passage": "partir à taux plein à 67 ans"
+          "passage": "Elle maintient le taux plein automatique à 67 ans"
         },
         {
           "texte": "Candidature en attente d’une décision de justice, sur son pourvoi en cassation.",

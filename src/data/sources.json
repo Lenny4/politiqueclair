@@ -796,5 +796,33 @@
     "nom": "franceinfo (La 1ère), « Le PPDG s’ancre dans sa revendication autonomiste »",
     "date": "consulté le 8 décembre 2026",
     "url": "https://la1ere.franceinfo.fr/guadeloupe/le-ppdg-s-ancre-dans-sa-revendication-autonomiste-1444496.html"
+  },
+  "anSecuTexte": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, projet de budget de la Sécurité sociale modifié par le Sénat, texte n° 3488",
+    "date": "20 novembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3488_projet-loi"
+  },
+  "constitution": {
+    "type": "officiel",
+    "court": "Conseil constitutionnel",
+    "nom": "Conseil constitutionnel, texte de la Constitution, article 49",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+  },
+  "lepenRetraites": {
+    "type": "candidat",
+    "court": "Marine Le Pen",
+    "nom": "Site de campagne de Marine Le Pen, « Marine Le Pen présente sa réforme pour réparer le système de retraites »",
+    "date": "19 novembre 2026",
+    "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites"
+  },
+  "pcfCapi": {
+    "type": "candidat",
+    "court": "PCF",
+    "nom": "Parti communiste français, « Un pied dans l’escalade militaire », propos de Fabien Roussel",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.pcf.fr/un_pied_dans_escalade_militaire"
   }
 }

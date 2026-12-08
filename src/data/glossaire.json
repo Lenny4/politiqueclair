@@ -227,6 +227,32 @@
       }
     ]
   },
+  "49-3": {
+    "titre": "49.3",
+    "texte": [
+      {
+        "texte": "Un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés.",
+        "sources": [
+          "constitution"
+        ],
+        "passage": "Dans ce cas, ce projet est considéré comme adopté"
+      },
+      {
+        "texte": "Les députés peuvent s’y opposer en votant une motion de censure, à la majorité de tous les membres de l’Assemblée. Le texte est alors rejeté.",
+        "sources": [
+          "constitution"
+        ],
+        "passage": "qui ne peut être adoptée qu'à la majorité des membres composant l'Assemblée"
+      },
+      {
+        "texte": "Le Premier ministre doit alors remettre la démission du gouvernement.",
+        "sources": [
+          "constitution"
+        ],
+        "passage": "le Premier ministre doit remettre au Président de la République la démission du Gouvernement"
+      }
+    ]
+  },
   "abrogation": {
     "titre": "Abrogation",
     "texte": [
