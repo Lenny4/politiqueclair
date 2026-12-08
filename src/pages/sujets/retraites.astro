@@ -10,6 +10,8 @@ import Credit from '../../components/Credit.astro';
 // Médias cités dans une carte, à nommer dans le texte (règle des sources).
 const medias = c => [...new Set([c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
 const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
+// « ? » du parti : l'explication porte le nom du fichier de son logo (« parti-renaissance » dans glossaire.json).
+const avecTerme = (p: any) => ({ ...p, texte: `[[parti-${images.partis[p.texte].fichier.match(/([^/]+)\.\w+$/)![1]}|${p.texte}]]` });
 ---
 <Base titre="Retraites : comprendre en 5 minutes | PolitiqueClair" description="Âge de départ, déficit, propositions des candidats à la présidentielle 2027 : l’essentiel sur les retraites, avec les sources.">
   <div class="intro">
@@ -59,7 +61,7 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
         <article class="carte" data-nom={c.nom}>
           <div class="identite">
             <img class="portrait" src={images.candidats[c.nom].fichier} alt={`Portrait de ${c.nom}`} width="96" height="112" />
-            <div><h3>{c.nom}</h3><p class="meta" data-selon="LCP"><Info i={c.parti} /></p><img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} /></div>
+            <div><h3>{c.nom}</h3><p class="meta" data-selon="LCP"><Info i={avecTerme(c.parti)} /></p><img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} /></div>
           </div>
           <dl>
             <div><dt><Terme id="age-legal">Âge de départ</Terme></dt><dd class="age"><Info i={c.age} /></dd></div>

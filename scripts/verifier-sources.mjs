@@ -8,7 +8,7 @@ const parUrl = Object.fromEntries(Object.values(S).map(s => [s.url, s]));
 // Domaines autorisés. En ajouter un est une décision éditoriale : vérifier d'abord qui tient le site.
 const DOMAINES = {
   officiel: ['cor-retraites.fr', 'ccomptes.fr', 'vie-publique.fr', 'service-public.gouv.fr', 'lassuranceretraite.fr', 'assemblee-nationale.fr', 'senat.fr', 'insee.fr', 'conseil-constitutionnel.fr'],
-  candidat: ['attalpresident.fr', 'edouardphilippe.fr', 'melenchon2027.fr', 'fabienroussel2027.fr', 'place-publique.eu', 'dupontaignan.fr', 'lutte-ouvriere.org', 'lesecologistes.fr'],
+  candidat: ['attalpresident.fr', 'edouardphilippe.fr', 'melenchon2027.fr', 'fabienroussel2027.fr', 'place-publique.eu', 'dupontaignan.fr', 'lutte-ouvriere.org', 'lesecologistes.fr', 'parti-renaissance.fr', 'debout-la-france.fr', 'rassemblementnational.fr', 'lafranceinsoumise.fr', 'horizonsleparti.fr', 'republicains.fr', 'pcf.fr', 'parti-reconquete.fr'],
   media: ['lcp.fr', 'publicsenat.fr', 'franceinfo.fr', 'europe1.fr'],
 };
 const images = JSON.parse(readFileSync('src/data/images.json', 'utf8'));

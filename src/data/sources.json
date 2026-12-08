@@ -313,5 +313,152 @@
     "nom": "Conseil constitutionnel, « Les effets dans le temps des décisions QPC », article de Pascale Deumier",
     "date": "consulté le 8 décembre 2026",
     "url": "https://www.conseil-constitutionnel.fr/nouveaux-cahiers-du-conseil-constitutionnel/les-effets-dans-le-temps-des-decisions-qpc-un-droit-des-consequences-des-decisions"
+  },
+  "loPresentation": {
+    "type": "candidat",
+    "court": "Lutte ouvrière",
+    "nom": "Lutte ouvrière, « Qui sommes-nous ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/"
+  },
+  "loFonctionnement": {
+    "type": "candidat",
+    "court": "Lutte ouvrière",
+    "nom": "Lutte ouvrière, « Comment fonctionne Lutte Ouvrière ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-fonctionnement"
+  },
+  "loAccueil": {
+    "type": "candidat",
+    "court": "Lutte ouvrière",
+    "nom": "Lutte ouvrière, page d’accueil",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.lutte-ouvriere.org/"
+  },
+  "renParti": {
+    "type": "candidat",
+    "court": "Renaissance",
+    "nom": "Renaissance, « Qui sommes-nous ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://parti-renaissance.fr/le-parti"
+  },
+  "dlfProjet": {
+    "type": "candidat",
+    "court": "Debout la France",
+    "nom": "Debout la France, « Notre projet »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.debout-la-france.fr/notre-projet/"
+  },
+  "dlfBureau": {
+    "type": "candidat",
+    "court": "Debout la France",
+    "nom": "Debout la France, « Le Bureau national »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.debout-la-france.fr/membres/"
+  },
+  "ppParti": {
+    "type": "candidat",
+    "court": "Place publique",
+    "nom": "Place publique, « Le parti »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://place-publique.eu/pages/73JdS8sbLKotY7BBp1fXdZ/le-parti"
+  },
+  "ppMembres": {
+    "type": "candidat",
+    "court": "Place publique",
+    "nom": "Place publique, « Nos membres »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://place-publique.eu/trombinoscope"
+  },
+  "rnStatuts": {
+    "type": "candidat",
+    "court": "Rassemblement national",
+    "nom": "Rassemblement national, statuts, p. 1",
+    "date": "24 octobre 2026",
+    "url": "https://rassemblementnational.fr/documents/20261024_STATUTS_RN.pdf#page=1"
+  },
+  "lcpBardella": {
+    "type": "media",
+    "court": "LCP",
+    "nom": "LCP, « Jordan Bardella réélu à la tête du Rassemblement national »",
+    "date": "24 octobre 2026",
+    "url": "https://lcp.fr/actualites/jordan-bardella-reelu-a-la-tete-du-rassemblement-national-444251"
+  },
+  "lfiPrincipes": {
+    "type": "candidat",
+    "court": "La France insoumise",
+    "nom": "La France insoumise, « Les principes »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://lafranceinsoumise.fr/principes/"
+  },
+  "lfiOrganisation": {
+    "type": "candidat",
+    "court": "La France insoumise",
+    "nom": "La France insoumise, « Comment ça marche ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://lafranceinsoumise.fr/lfi-comment-ca-marche/"
+  },
+  "horManifeste": {
+    "type": "candidat",
+    "court": "Horizons",
+    "nom": "Horizons, « Le Manifeste »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://horizonsleparti.fr/le-manifeste/"
+  },
+  "horOrganisation": {
+    "type": "candidat",
+    "court": "Horizons",
+    "nom": "Horizons, équipe dirigeante",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://horizonsleparti.fr/organisation/"
+  },
+  "lrParti": {
+    "type": "candidat",
+    "court": "Les Républicains",
+    "nom": "Les Républicains, « Qui sommes-nous ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://republicains.fr/qui-sommes-nous/"
+  },
+  "pcfHistoire": {
+    "type": "candidat",
+    "court": "PCF",
+    "nom": "Parti communiste français, « L’histoire du PCF »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.pcf.fr/histoire_pcf"
+  },
+  "fiRoussel": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo, « Réélu à la tête du Parti communiste, Fabien Roussel fait un pas de plus vers sa candidature »",
+    "date": "5 juillet 2026",
+    "url": "https://www.franceinfo.fr/politique/fabien-roussel/reelu-a-la-tete-du-pcf-fabien-roussel-fait-un-pas-de-plus-vers-sa-candidature-a-la-presidentielle_8094911.html"
+  },
+  "ecoAccueil": {
+    "type": "candidat",
+    "court": "Les Écologistes",
+    "nom": "Les Écologistes, page d’accueil",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://lesecologistes.fr/"
+  },
+  "ecoCongres": {
+    "type": "candidat",
+    "court": "Les Écologistes",
+    "nom": "Les Écologistes, « Congrès 2025 : tous les résultats »",
+    "date": "26 avril 2025",
+    "url": "https://lesecologistes.fr/posts/5nbYj591TiFofYUDETOxlB/congres-2025-tous-les-resultats"
+  },
+  "recMouvement": {
+    "type": "candidat",
+    "court": "Reconquête",
+    "nom": "Reconquête, « Notre mouvement »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.parti-reconquete.fr/le-mouvement"
+  },
+  "fiPortraits": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo, « Qui sont les candidats déclarés ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
   }
 }
