@@ -243,5 +243,19 @@
     "nom": "Europe 1, « Éric Zemmour veut mettre fin à la retraite par répartition au profit de la capitalisation »",
     "date": "26 novembre 2026",
     "url": "https://www.europe1.fr/economie/objectif-elysee-2027-eric-zemmour-veut-mettre-fin-a-la-retraite-par-repartition-au-profit-de-la-capitalisation-1245697"
+  },
+  "senatSecu": {
+    "type": "officiel",
+    "court": "Sénat",
+    "nom": "Sénat, « Projet de loi de financement de la sécurité sociale pour 2027 »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-financement-de-la-securite-sociale-pour-2027.html"
+  },
+  "anSecu": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, dossier législatif du budget de la Sécurité sociale pour 2027",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
   }
 }
