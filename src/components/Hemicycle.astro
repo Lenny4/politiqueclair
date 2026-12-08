@@ -1,15 +1,20 @@
 ---
-// Places des députés d'un parti à l'Assemblée. Les places (src/data/hemicycle.json) viennent du plan officiel ; le dessin est le nôtre.
+// Places des députés d'un parti à l'Assemblée. Données : scripts/maj-hemicycle.py ; le dessin est le nôtre. Survol et clic : Glossaire.astro.
 // Une seule couleur pour tous les partis : c'est la place qui parle. Perchoir en bas, donc la gauche du président est à gauche du dessin.
 import Ref from './Ref.astro';
 import hemicycle from '../data/hemicycle.json';
 const { id, i, titre } = Astro.props;
-const places = (hemicycle.partis as Record<string, string>)[id];
+const places = (hemicycle.partis as Record<string, { n: number; trace: string }>)[id];
 ---
 <h3>À l’Assemblée nationale</h3>
-{places && <svg class="hemicycle" viewBox="0 10 846 495" role="img" aria-label={`Places des députés dans l’hémicycle : ${titre}`}>
-  <use href="#sieges" /><path class:list={["occupees", { rares: places.length < 30 }]} d={places} />
-  <text x="95" y="495">Gauche</text><text x="423" y="420">Président</text><text x="751" y="495">Droite</text>
-</svg>}
-<p>{i.texte}<Ref s={i.sources} /></p>
+{places && <div class="hemicycle">
+  <svg viewBox="0 10 846 495" tabindex="0" role="application" aria-label={`Places des députés dans l’hémicycle : ${titre}. Flèches gauche et droite pour parcourir les députés, Entrée pour ouvrir une fiche.`}>
+    <use href="#sieges" /><path class:list={["occupees", { rares: places.n < 3 }]} d={places.trace} />
+    <text x="95" y="495">Gauche</text><text x="423" y="420">Président</text><text x="751" y="495">Droite</text>
+    <circle class="vise" r="11" visibility="hidden" />
+  </svg>
+  <div class="bulle" role="status" hidden></div>
+</div>}
+{places && <p class="meta">Survolez un point pour voir le nom du député. Cliquez pour ouvrir sa fiche<Ref s="anListe" />.</p>}
+<p>{i.texte.replace('{n}', String(places?.n))}<Ref s={i.sources} /></p>
 {places && <p>Les députés des partis de gauche sont assis à la gauche du président de séance, ceux des partis de droite à sa droite<Ref s="anGaucheDroite" passage="à la gauche du Président de séance" />.</p>}

@@ -135,6 +135,11 @@
           "texte": "[[taux-plein|Taux plein]] à 67 ans conservé.",
           "sources": ["senatLePen"],
           "passage": "partir à taux plein à 67 ans"
+        },
+        {
+          "texte": "Candidature en attente d’une décision de justice, sur son pourvoi en cassation.",
+          "sources": ["lcpListe"],
+          "passage": "dans l'attente de la décision sur son pourvoi en cassation"
         }
       ]
     },

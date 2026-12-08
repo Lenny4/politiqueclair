@@ -56,9 +56,14 @@ td.barre{width:34%}.piste{display:flex;height:.9rem;gap:2px}.piste i{display:blo
 #glossaire{position:fixed;inset:0 0 0 auto;margin:0;width:min(27rem,100%);height:100dvh;max-width:none;max-height:none;border:0;padding:1.5rem;background:#fff;color:inherit;overflow-y:auto;overscroll-behavior:contain;box-shadow:-.5rem 0 2rem #1d1a2633}
 #glossaire::backdrop{background:#1d1a2666}
 html:has(#glossaire[open]){overflow:hidden;scrollbar-gutter:stable}
-#glossaire .entete{display:flex;justify-content:space-between;align-items:start;gap:1rem}
-#glossaire .fermer{flex:none;width:2.75rem;height:2.75rem;margin:-.4rem -.4rem 0 0;font-size:1.7rem;line-height:1;border:0;border-radius:.5rem;background:var(--pale);color:var(--accent);cursor:pointer}
+#glossaire .entete,#depute .entete{display:flex;justify-content:space-between;align-items:start;gap:1rem}
+#glossaire .fermer,#depute .fermer{flex:none;width:2.75rem;height:2.75rem;margin:-.4rem -.4rem 0 0;font-size:1.7rem;line-height:1;border:0;border-radius:.5rem;background:var(--pale);color:var(--accent);cursor:pointer}
 .lire{border-top:1px solid var(--trait);margin-top:1.5rem;padding-top:1rem;font-size:.95rem}.lire ul{margin:.25rem 0 0;padding-left:1.1rem}
 @media (prefers-reduced-motion:no-preference){#glossaire[open]{animation:glisse .2s ease-out}@keyframes glisse{from{transform:translateX(100%)}}}
-.hemicycle{display:block;width:100%;height:auto;fill:none;stroke:#d5d2dd;stroke-width:13;stroke-linecap:round}
-.hemicycle .occupees{stroke:var(--accent)}.hemicycle .rares{stroke-width:26}.hemicycle text{fill:currentColor;stroke:none;font-size:30px;text-anchor:middle}
+#glossaire:has(.definition:not([hidden]) .hemicycle){width:min(40rem,100%)}
+.hemicycle{position:relative}.hemicycle svg{display:block;width:100%;height:auto;fill:none;stroke:#d5d2dd;stroke-width:13;stroke-linecap:round;touch-action:manipulation}
+.hemicycle .occupees{stroke:var(--accent)}.hemicycle .rares{stroke-width:26}.hemicycle text{fill:currentColor;stroke:none;font-size:26px;text-anchor:middle;pointer-events:none}
+.hemicycle .vise{stroke:var(--contre);stroke-width:5}
+.bulle{position:absolute;transform:translate(-50%,calc(-100% - .8rem));background:var(--encre);color:#fff;font-size:.9rem;line-height:1.3;padding:.3rem .6rem;border-radius:.35rem;white-space:nowrap;pointer-events:none}
+#depute{width:min(28rem,calc(100% - 2rem));border:0;border-radius:.75rem;padding:1.5rem;color:inherit;box-shadow:0 .5rem 2rem #1d1a2655}#depute::backdrop{background:#1d1a2688}
+#depute dl{display:grid;gap:.75rem;margin:0 0 1.25rem}#depute dt{font-size:.9rem;color:var(--doux)}#depute dd{margin:0}

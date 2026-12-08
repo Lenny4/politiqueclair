@@ -495,5 +495,12 @@
     "nom": "Place publique, « Nos élus »",
     "date": "consulté le 8 décembre 2026",
     "url": "https://place-publique.eu/pages/3jXB7eODOrjUl2x99Q7azY/nos-elus"
+  },
+  "anListe": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, liste des députés",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www2.assemblee-nationale.fr/deputes/liste/tableau"
   }
 }
