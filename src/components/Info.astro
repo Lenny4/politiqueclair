@@ -1,0 +1,5 @@
+---
+import Ref from './Ref.astro';
+const { i } = Astro.props;
+---
+{i ? <>{i.texte}<Ref s={i.sources} /></> : <span data-sans-source="absence">Non trouvé</span>}

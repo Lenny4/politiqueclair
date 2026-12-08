@@ -1,0 +1,9 @@
+---
+// Appel de source. Le numéro et la liste des références sont ajoutés par src/middleware.ts.
+import sources from '../data/sources.json';
+const { s } = Astro.props;
+const ids: string[] = [s].flat().filter(Boolean);
+if (!ids.length) throw new Error(`Information sans source sur ${Astro.url.pathname}`);
+for (const id of ids) if (!(id in sources)) throw new Error(`Source inconnue : « ${id} » (${Astro.url.pathname})`);
+---
+{ids.map(id => <sup class="ref" data-ref={id}></sup>)}

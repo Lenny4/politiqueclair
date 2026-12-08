@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Ref from '../components/Ref.astro';
+---
+<Base titre="Notre méthode | PolitiqueClair" description="Comment PolitiqueClair choisit, vérifie et corrige ses contenus.">
+  <div class="intro" data-sans-source="règle du site"><h1>Notre méthode</h1><p class="chapo">Nous expliquons les positions. Nous ne disons pas pour qui voter.</p></div>
+  <section data-sans-source="règle du site"><h2>Pas d’information sans source</h2>
+    <p>Chaque information renvoie à sa source par un numéro entre crochets. Sans source, nous ne l’affichons pas. Un contrôle automatique bloque la mise à jour du site si un texte n’a pas de source.</p>
+    <ul>
+      <li>Chiffres, lois, votes et dates : uniquement des sites officiels.</li>
+      <li>Positions des candidats : leur programme, leur site ou leurs déclarations.</li>
+      <li>Si la source d’origine est introuvable : un média reconnu, nommé dans le texte.</li>
+      <li>Jamais de site rédigé par une IA, de comparateur ni de blog.</li>
+    </ul></section>
+  <section><h2>Quels candidats ?</h2>
+    <p>En attendant la liste officielle du Conseil constitutionnel, nous retenons les candidats déclarés ou désignés dont le parti était présent à la présidentielle de 2022<Ref s="cc2022" />, qui sont soutenus par un groupe parlementaire, ou qui sont issus d’une primaire ouverte par un parti qui en a un.</p>
+    <p>Cette règle écarte des candidats recensés par LCP, dont Dominique de Villepin, David Lisnard, Anasse Kazib et Selma Labib<Ref s="lcpListe" />.</p></section>
+  <section data-sans-source="règle du site"><h2>Même traitement pour tous</h2>
+    <p>Les candidats ont les mêmes rubriques, dans un ordre tiré au sort à chaque visite. Si nous ne trouvons pas de position, nous l’écrivons.</p></section>
+  <section data-sans-source="règle du site"><h2>L’usage de l’IA</h2>
+    <p>Une IA aide à chercher et à rédiger. Chaque fiche doit être relue par une personne avant sa publication. Celles de ce prototype ne l’ont pas encore été.</p></section>
+  <section data-sans-source="règle du site"><h2>Votre vie privée</h2><p>Le site n’a ni compte, ni cookie, ni outil de suivi. Vos choix restent dans votre navigateur.</p></section>
+</Base>

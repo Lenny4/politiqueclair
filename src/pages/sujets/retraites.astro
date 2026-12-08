@@ -1,0 +1,131 @@
+---
+import Base from '../../layouts/Base.astro';
+import Ref from '../../components/Ref.astro';
+import Info from '../../components/Info.astro';
+import d from '../../data/retraites.json';
+import S from '../../data/sources.json';
+// Médias cités dans une carte, à nommer dans le texte (règle des sources).
+const medias = c => [...new Set([c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
+const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
+---
+<Base titre="Retraites : comprendre en 5 minutes | PolitiqueClair" description="Âge de départ, déficit, propositions des candidats à la présidentielle 2027 : l’essentiel sur les retraites, avec les sources.">
+  <div class="intro">
+    <h1>Retraites : à quel âge partir, et qui paie ?</h1>
+    <p class="meta" data-sans-source="date de la fiche">Mis à jour le {d.maj}. Lecture : 5 minutes.</p>
+    <div class="essentiel">
+      <h2>L’essentiel</h2>
+      <ul>
+        <li>La réforme de 2023 porte peu à peu l’âge légal de 62 à 64 ans<Ref s="cc70" />. Elle est <strong>suspendue jusqu’en 2028</strong><Ref s="spSuspension" />.</li>
+        <li>Sans nouvelle loi, <strong>elle reprendra</strong> en 2028<Ref s="csr" />.</li>
+        <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="roussel" /> <strong>à 65 ans</strong><Ref s="philippe" />. L’un d’eux veut supprimer l’âge légal<Ref s="attalAge" />.</li>
+      </ul>
+    </div>
+    <nav class="sommaire" aria-label="Dans cette page"><a href="#vous">Et pour vous ?</a><a href="#chiffres">Les chiffres</a><a href="#candidats">Les candidats</a><a href="#debat">Le débat</a><a href="#vote">Le vote</a><a href="#references">Les sources</a></nav>
+  </div>
+
+  <section id="vous">
+    <h2>Et pour vous ?</h2>
+    <p>Voici la règle actuelle pour le cas général. On peut partir plus tôt dans certains cas : carrière longue, incapacité permanente après un accident du travail ou une maladie professionnelle, exposition à l’amiante<Ref s="spAge" />.</p>
+    <div class="outil">
+      <label>Votre année de naissance
+        <select id="naissance" data-sans-source="saisie">{d.ages.map(a => <option value={a.cle} data-age={a.age} data-trim={a.trim}>{a.label}</option>)}</select>
+      </label>
+      <output for="naissance">Départ possible dès <strong id="r-age">{d.ages[0].age}</strong>, avec <span id="r-trim">{d.ages[0].trim}</span> trimestres pour une pension sans décote<Ref s="assurance" /></output>
+    </div>
+    <p>À 67 ans, la décote disparaît même s’il vous manque des trimestres<Ref s="assurance" />.</p>
+  </section>
+
+  <section id="chiffres">
+    <h2>Les chiffres</h2>
+    <dl class="chiffres">
+      <div><dt>422 Md€</dt><dd>de dépenses de retraite en 2025, soit 14,1 % de la richesse produite (PIB)<Ref s="cor3" /></dd></div>
+      <div><dt>5,1 Md€</dt><dd>de déficit estimé en 2025, soit 0,2 % du PIB<Ref s="cor1" /></dd></div>
+      <div><dt>2,4 %</dt><dd>du PIB : déficit projeté en 2070 si les règles ne changent pas<Ref s="cor1" /></dd></div>
+      <div><dt>2,5</dt><dd>personnes de 20 à 64 ans pour une de 65 ans ou plus en 2025. Ce serait 1,6 en 2070<Ref s="cor4" />.</dd></div>
+    </dl>
+    <p><strong>Pourquoi le déficit augmenterait-il ?</strong> D’ici 2070, les dépenses passeraient de 14,1 % à 15,3 % du PIB, et les ressources de 13,9 % à 12,9 %<Ref s="cor1" />. Ces projections dépendent étroitement des hypothèses retenues, comme le nombre de naissances<Ref s="cor1" />.</p>
+  </section>
+
+  <section id="candidats">
+    <h2>Ce que proposent les candidats</h2>
+    <p data-sans-source="consigne">Choisissez ceux que vous voulez comparer. L’ordre est tiré au sort. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste est établie</a></p>
+    <div class="puces" id="puces" hidden></div>
+    <div class="cartes" id="cartes">
+      {d.candidats.map(c => (
+        <article class="carte" data-nom={c.nom}>
+          <div><h3>{c.nom}</h3><p class="meta" data-selon="LCP"><Info i={c.parti} /></p></div>
+          <dl>
+            <div><dt>Âge de départ</dt><dd class="age"><Info i={c.age} /></dd></div>
+            <div><dt>Durée de cotisation</dt><dd><Info i={c.duree} /></dd></div>
+            <div><dt>Capitalisation</dt><dd><Info i={c.capi} /></dd></div>
+            {c.autre.length > 0 && <div><dt>À savoir</dt><dd><ul>{c.autre.map(i => <li><Info i={i} /></li>)}</ul></dd></div>}
+          </dl>
+          {medias(c).length > 0 && <p class="src" data-sans-source="attribution">Positions {toutMedia(c) ? '' : 'en partie '}rapportées par {medias(c).join(" et ")}.</p>}
+        </article>
+      ))}
+    </div>
+    <p><strong>Répartition :</strong> les cotisations des actifs paient directement les pensions des retraités. <strong>Capitalisation :</strong> les cotisations sont épargnées et investies sur les marchés financiers<Ref s="corCapi" />.</p>
+  </section>
+
+  <section id="debat">
+    <h2>Le débat</h2>
+    <div class="debats">
+      <div class="debat"><h3>Partir plus tard</h3><div>
+        <p><strong>Pour.</strong> Le recul de l’âge de départ contient la hausse des dépenses, selon le COR<Ref s="cor5" />.</p>
+        <p><strong>Contre.</strong> Il faut garantir des années de retraite en bonne santé, surtout aux ouvriers et aux métiers pénibles, dit Fabien Roussel<Ref s="roussel" />.</p>
+      </div></div>
+      <div class="debat"><h3>Partir plus tôt</h3><div>
+        <p><strong>Pour.</strong> La retraite est une conquête sociale qui permet le droit au repos, dit le programme de Jean-Luc Mélenchon<Ref s="melenchon" />.</p>
+        <p><strong>Contre.</strong> Bloquer l’âge légal à 63 ans coûterait 13 Md€ aux finances publiques en 2035, dont 5,8 Md€ pour les retraites, selon la Cour des comptes<Ref s="cc72" />.</p>
+      </div></div>
+      <div class="debat"><h3>Ajouter de la capitalisation</h3><div>
+        <p><strong>Pour.</strong> Cela coûte moins cher aux comptes publics et finance l’économie, dit Gabriel Attal<Ref s="attalCapi" />.</p>
+        <p><strong>Contre.</strong> Le rendement dépend des risques financiers et des variations des marchés, rappelle le COR<Ref s="corCapi" />.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="vote">
+    <h2>Qui a voté la suspension ?</h2>
+    <p>Le 12 novembre 2025, l’Assemblée a approuvé en première lecture la suspension de la réforme : <strong>255 pour, 146 contre, 104 abstentions</strong><Ref s="scrutin" />.</p>
+    <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. La France insoumise a voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans », a dit Mathilde Panot<Ref s="seance" />. La Droite républicaine a annoncé voter contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" />.</p>
+    <p class="meta" data-sans-source="légende"><span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</p>
+    <div class="defile" tabindex="0" role="region" aria-label="Votes par groupe"><table>
+      <thead><tr><th scope="col">Groupe</th><th scope="col">Pour</th><th scope="col">Contre</th><th scope="col">Abst.</th><td class="barre"></td></tr></thead>
+      <tbody>{d.votes.map(([g, p, c, a]) => (
+        <tr><th scope="row">{g}<Ref s="scrutin" /></th><td>{p}</td><td>{c}</td><td>{a}</td><td class="barre" aria-hidden="true"><div class="piste"><i class="pour" style={`flex:${p}`}></i><i class="contre" style={`flex:${c}`}></i><i class="abst" style={`flex:${a}`}></i></div></td></tr>
+      ))}</tbody>
+    </table></div>
+  </section>
+</Base>
+<script>
+  const sel = document.querySelector<HTMLSelectElement>('#naissance')!;
+  const majAge = () => {
+    const o = sel.selectedOptions[0];
+    document.querySelector('#r-age')!.textContent = o.dataset.age!;
+    document.querySelector('#r-trim')!.textContent = o.dataset.trim!;
+  };
+  sel.addEventListener('change', majAge); majAge();
+
+  const boite = document.querySelector('#cartes')!;
+  const puces = document.querySelector<HTMLElement>('#puces')!;
+  const cartes = [...boite.querySelectorAll<HTMLElement>('.carte')];
+  for (let i = cartes.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [cartes[i], cartes[j]] = [cartes[j], cartes[i]];
+  }
+  boite.append(...cartes);
+  const choix = new Set<string>();
+  const filtrer = () => cartes.forEach(c => c.hidden = choix.size > 0 && !choix.has(c.dataset.nom!));
+  for (const c of cartes) {
+    const nom = c.dataset.nom!;
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = nom; b.setAttribute('aria-pressed', 'false');
+    b.onclick = () => {
+      choix.has(nom) ? choix.delete(nom) : choix.add(nom);
+      b.setAttribute('aria-pressed', String(choix.has(nom))); filtrer();
+    };
+    puces.append(b);
+  }
+  puces.hidden = false;
+</script>

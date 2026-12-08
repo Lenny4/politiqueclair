@@ -1,0 +1,233 @@
+{
+  "cor1": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "Conseil d’orientation des retraites (COR), synthèse du rapport annuel, p. 1",
+    "date": "juin 2026",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf#page=1"
+  },
+  "cor3": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "Conseil d’orientation des retraites (COR), synthèse du rapport annuel, p. 3",
+    "date": "juin 2026",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf#page=3"
+  },
+  "cor4": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "Conseil d’orientation des retraites (COR), synthèse du rapport annuel, p. 4",
+    "date": "juin 2026",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf#page=4"
+  },
+  "cor5": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "Conseil d’orientation des retraites (COR), synthèse du rapport annuel, p. 5",
+    "date": "juin 2026",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf#page=5"
+  },
+  "corCapi": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "COR, « Répartition et capitalisation », parties 1.1 et 1.2",
+    "date": "18 décembre 2025",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Doc_06_R%C3%A9partition%20%C3%A0%20Capitalisation.pdf"
+  },
+  "cc70": {
+    "type": "officiel",
+    "court": "Cour des comptes",
+    "nom": "Cour des comptes, « Situation financière et perspectives du système de retraites », p. 70 du PDF",
+    "date": "février 2025",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-02/20250220-Situation-financiere-et-perspectives-du-systeme-de%20retraites_0.pdf#page=70"
+  },
+  "cc72": {
+    "type": "officiel",
+    "court": "Cour des comptes",
+    "nom": "Cour des comptes, « Situation financière et perspectives du système de retraites », p. 72 du PDF",
+    "date": "février 2025",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-02/20250220-Situation-financiere-et-perspectives-du-systeme-de%20retraites_0.pdf#page=72"
+  },
+  "csr": {
+    "type": "officiel",
+    "court": "Comité de suivi des retraites",
+    "nom": "Comité de suivi des retraites, avis 2026, p. 10 du PDF",
+    "date": "9 juillet 2026",
+    "url": "https://www.vie-publique.fr/files/rapport/pdf/304047.pdf#page=10"
+  },
+  "spSuspension": {
+    "type": "officiel",
+    "court": "Service Public",
+    "nom": "Service Public, « Suspension de la réforme des retraites : qui est concerné ? »",
+    "date": "27 février 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18825"
+  },
+  "spDates": {
+    "type": "officiel",
+    "court": "Service Public",
+    "nom": "Service Public, « Quelles sont les dates des prochaines élections ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1939"
+  },
+  "spInscription": {
+    "type": "officiel",
+    "court": "Service Public",
+    "nom": "Service Public, inscription sur les listes électorales pour la présidentielle de 2027",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240"
+  },
+  "assurance": {
+    "type": "officiel",
+    "court": "L’Assurance retraite",
+    "nom": "L’Assurance retraite, « À quel âge vais-je partir ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/actif/age-depart/age-depart-retraite.html"
+  },
+  "spAge": {
+    "type": "officiel",
+    "court": "Service Public",
+    "nom": "Service Public, « À partir de quel âge un salarié peut-il partir en retraite ? »",
+    "date": "14 août 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14043"
+  },
+  "scrutin": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, scrutin public n° 3684",
+    "date": "12 novembre 2025",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3684"
+  },
+  "cc2022": {
+    "type": "officiel",
+    "court": "Conseil constitutionnel",
+    "nom": "Conseil constitutionnel, liste des candidats de 2022",
+    "date": "7 mars 2022",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2022/2022187PDR.htm"
+  },
+  "seance": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, compte rendu de la première séance du 12 novembre 2025",
+    "date": "12 novembre 2025",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/premiere-seance-du-mercredi-12-novembre-2025"
+  },
+  "attalAge": {
+    "type": "candidat",
+    "court": "Gabriel Attal",
+    "nom": "Programme de Gabriel Attal, « Supprimer l’âge légal au profit de la durée de cotisation »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation"
+  },
+  "attalCapi": {
+    "type": "candidat",
+    "court": "Gabriel Attal",
+    "nom": "Programme de Gabriel Attal, « Une part de capitalisation fléchée vers l’innovation »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups"
+  },
+  "philippe": {
+    "type": "candidat",
+    "court": "Édouard Philippe",
+    "nom": "Programme d’Édouard Philippe, « Retraites »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.edouardphilippe.fr/programme/retraites"
+  },
+  "melenchon": {
+    "type": "candidat",
+    "court": "Jean-Luc Mélenchon",
+    "nom": "Programme de Jean-Luc Mélenchon, « À chacun selon ses besoins »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/"
+  },
+  "roussel": {
+    "type": "candidat",
+    "court": "Fabien Roussel",
+    "nom": "Programme de Fabien Roussel, « Retraite à 60 ans »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
+  },
+  "placePublique": {
+    "type": "candidat",
+    "court": "Place publique",
+    "nom": "Projet de Place publique, « Acte un », p. 43",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=43"
+  },
+  "nda": {
+    "type": "candidat",
+    "court": "Nicolas Dupont-Aignan",
+    "nom": "Site de Nicolas Dupont-Aignan, discours de rentrée",
+    "date": "19 septembre 2026",
+    "url": "https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/"
+  },
+  "arthaud": {
+    "type": "candidat",
+    "court": "Lutte ouvrière",
+    "nom": "Dépliant de campagne de Nathalie Arthaud",
+    "date": "novembre 2026",
+    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf"
+  },
+  "lcpRetailleau": {
+    "type": "media",
+    "court": "LCP",
+    "nom": "LCP, « Bruno Retailleau veut un âge minimal de départ à 63 ans »",
+    "date": "23 septembre 2026",
+    "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
+  },
+  "lcpListe": {
+    "type": "media",
+    "court": "LCP",
+    "nom": "LCP, « La liste des candidats déclarés et potentiels »",
+    "date": "3 décembre 2026",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+  },
+  "senatLePen": {
+    "type": "media",
+    "court": "Public Sénat",
+    "nom": "Public Sénat, « Que contient la réforme des retraites présentée par Marine Le Pen ? »",
+    "date": "17 novembre 2026",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+  },
+  "fiRetraites": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo, « Que proposent les principaux candidats pour les retraites ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
+  },
+  "fiCapi": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo, « Les débats autour de la retraite par capitalisation »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/on-vous-explique-les-debats-autour-de-la-retraite-par-capitalisation-que-plusieurs-candidats-a-la-presidentielle-proposent-d-introduire-pour-financer-les-pensions_8288555.html"
+  },
+  "ecolo116": {
+    "type": "candidat",
+    "court": "Les Écologistes",
+    "nom": "Programme des Écologistes, « Pour une prospérité écologique », p. 116",
+    "date": "juillet 2026",
+    "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=116"
+  },
+  "ecolo117": {
+    "type": "candidat",
+    "court": "Les Écologistes",
+    "nom": "Programme des Écologistes, « Pour une prospérité écologique », p. 117",
+    "date": "juillet 2026",
+    "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=117"
+  },
+  "e1Direct": {
+    "type": "media",
+    "court": "Europe 1",
+    "nom": "Europe 1, « Objectif Élysée 2027 » avec Éric Zemmour, compte rendu en direct",
+    "date": "26 novembre 2026",
+    "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655"
+  },
+  "e1Capi": {
+    "type": "media",
+    "court": "Europe 1",
+    "nom": "Europe 1, « Éric Zemmour veut mettre fin à la retraite par répartition au profit de la capitalisation »",
+    "date": "26 novembre 2026",
+    "url": "https://www.europe1.fr/economie/objectif-elysee-2027-eric-zemmour-veut-mettre-fin-a-la-retraite-par-repartition-au-profit-de-la-capitalisation-1245697"
+  }
+}

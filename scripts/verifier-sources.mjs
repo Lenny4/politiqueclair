@@ -1,0 +1,45 @@
+// Règle d'or : bloque la génération si un texte affiché n'a pas de source.
+// Un texte qui n'affirme rien (titre de page, consigne, règle du site) porte data-sans-source="raison".
+import { readFileSync, readdirSync } from 'node:fs';
+import { parse } from 'node-html-parser';
+
+const S = JSON.parse(readFileSync('src/data/sources.json', 'utf8'));
+const parUrl = Object.fromEntries(Object.values(S).map(s => [s.url, s]));
+// Domaines autorisés. En ajouter un est une décision éditoriale : vérifier d'abord qui tient le site.
+const DOMAINES = {
+  officiel: ['cor-retraites.fr', 'ccomptes.fr', 'vie-publique.fr', 'service-public.gouv.fr', 'lassuranceretraite.fr', 'assemblee-nationale.fr', 'conseil-constitutionnel.fr'],
+  candidat: ['attalpresident.fr', 'edouardphilippe.fr', 'melenchon2027.fr', 'fabienroussel2027.fr', 'place-publique.eu', 'dupontaignan.fr', 'lutte-ouvriere.org', 'lesecologistes.fr'],
+  media: ['lcp.fr', 'publicsenat.fr', 'franceinfo.fr', 'europe1.fr'],
+};
+const BLOCS = 'p,li,dd,td,blockquote,output,tbody tr,option';
+const erreurs = [];
+const pages = readdirSync('dist', { recursive: true }).filter(f => f.endsWith('.html'));
+for (const [id, s] of Object.entries(S)) {
+  const hote = new URL(s.url).hostname;
+  if (!DOMAINES[s.type]?.some(d => hote === d || hote.endsWith('.' + d))) erreurs.push(`source « ${id} » : ${hote} n'est pas autorisé comme « ${s.type} »`);
+}
+const exempte = e => { for (let x = e; x; x = x.parentNode) if (x.getAttribute?.('data-sans-source')) return true; return false; };
+
+for (const page of pages) {
+  const main = parse(readFileSync(`dist/${page}`, 'utf8')).querySelector('main');
+  if (!main) { erreurs.push(`${page} : pas de <main>`); continue; }
+  for (const s of main.querySelectorAll('sup.ref')) if (!s.querySelector('a')) erreurs.push(`${page} : appel de source non numéroté`);
+  for (const a of main.querySelectorAll('sup.ref a')) if (!main.querySelector(a.getAttribute('href'))) erreurs.push(`${page} : référence absente ${a.getAttribute('href')}`);
+  // Un média doit être nommé dans le texte qui le cite.
+  for (const a of main.querySelectorAll('sup.ref a')) {
+    const li = main.querySelector(a.getAttribute('href'));
+    const s = parUrl[li?.querySelectorAll('a')[1]?.getAttribute('href')];
+    if (s?.type !== 'media') continue;
+    const bloc = a.closest('[data-selon]') ?? a.closest('.carte') ?? a.closest('p,li,dd');
+    if (!(bloc.getAttribute('data-selon') ?? bloc.text).includes(s.court)) erreurs.push(`${page} : ${s.court} cité sans être nommé dans le texte`);
+  }
+  for (const b of main.querySelectorAll(BLOCS)) {
+    const texte = b.text.replace(/\s+/g, ' ').trim();
+    if (!texte || exempte(b)) continue;
+    if (b.tagName === 'TD' && b.closest('tr').querySelector('.ref')) continue;
+    if (b.childNodes.length && b.querySelector('[data-sans-source]')?.text.trim() === texte) continue;
+    if (!b.querySelector('.ref')) erreurs.push(`${page} : <${b.tagName.toLowerCase()}> sans source : « ${texte.slice(0, 80)} »`);
+  }
+}
+if (erreurs.length) { console.error(`\n✗ Sources : ${erreurs.length} problème(s)\n` + erreurs.map(e => '  - ' + e).join('\n')); process.exit(1); }
+console.log(`✓ Sources : ${pages.length} pages vérifiées`);

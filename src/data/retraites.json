@@ -1,0 +1,517 @@
+{
+  "maj": "8 décembre 2026",
+  "candidats": [
+    {
+      "nom": "Nathalie Arthaud",
+      "parti": {
+        "texte": "Lutte ouvrière",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": null,
+      "duree": null,
+      "capi": null,
+      "autre": [
+        {
+          "texte": "Hausse des pensions et indexation sur l’inflation.",
+          "sources": [
+            "arthaud"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Gabriel Attal",
+      "parti": {
+        "texte": "Renaissance",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "Plus d’âge légal",
+        "sources": [
+          "attalAge"
+        ]
+      },
+      "duree": {
+        "texte": "Devient le seul critère",
+        "sources": [
+          "attalAge"
+        ]
+      },
+      "capi": {
+        "texte": "Oui, à côté de la répartition",
+        "sources": [
+          "attalCapi"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Pension plus basse si on part tôt, plus élevée si on part tard.",
+          "sources": [
+            "attalAge"
+          ]
+        },
+        {
+          "texte": "1 000 € d’épargne retraite versés à la naissance.",
+          "sources": [
+            "attalCapi"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Nicolas Dupont-Aignan",
+      "parti": {
+        "texte": "Debout la France",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": null,
+      "duree": null,
+      "capi": {
+        "texte": "Oui, 10 000 € versés à la naissance",
+        "sources": [
+          "nda"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Pensions indexées sur l’inflation.",
+          "sources": [
+            "nda"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Raphaël Glucksmann",
+      "parti": {
+        "texte": "Place publique",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "60 ans pour certains, plus tard pour d’autres",
+        "sources": [
+          "placePublique"
+        ]
+      },
+      "duree": null,
+      "capi": {
+        "texte": "Opposition",
+        "sources": [
+          "fiCapi"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Abrogation de la réforme de 2023.",
+          "sources": [
+            "placePublique"
+          ]
+        },
+        {
+          "texte": "Meilleure prise en compte des carrières pénibles ou hachées.",
+          "sources": [
+            "placePublique"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Marine Le Pen",
+      "parti": {
+        "texte": "Rassemblement national",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "De 60 à 62 ans, selon l’âge d’entrée dans la vie active",
+        "sources": [
+          "senatLePen"
+        ]
+      },
+      "duree": {
+        "texte": "De 40 à 42 ans",
+        "sources": [
+          "senatLePen"
+        ]
+      },
+      "capi": {
+        "texte": "Oui, obligatoire",
+        "sources": [
+          "senatLePen"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Décote plus forte et validation des trimestres durcie.",
+          "sources": [
+            "senatLePen"
+          ]
+        },
+        {
+          "texte": "Taux plein à 67 ans conservé.",
+          "sources": [
+            "senatLePen"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Jean-Luc Mélenchon",
+      "parti": {
+        "texte": "La France insoumise",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "60 ans, par étapes",
+        "sources": [
+          "melenchon"
+        ]
+      },
+      "duree": {
+        "texte": "40 ans",
+        "sources": [
+          "melenchon"
+        ]
+      },
+      "capi": {
+        "texte": "Opposition",
+        "sources": [
+          "fiCapi"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Abrogation de la réforme de 2023.",
+          "sources": [
+            "melenchon"
+          ]
+        },
+        {
+          "texte": "Suppression de la décote.",
+          "sources": [
+            "melenchon"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Édouard Philippe",
+      "parti": {
+        "texte": "Horizons",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "65 ans, en moins de dix ans",
+        "sources": [
+          "philippe"
+        ]
+      },
+      "duree": {
+        "texte": "45 ans",
+        "sources": [
+          "philippe"
+        ]
+      },
+      "capi": {
+        "texte": "Oui, en plus de la répartition",
+        "sources": [
+          "philippe"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Départs avant 65 ans maintenus pour les carrières longues et les personnes en mauvaise santé.",
+          "sources": [
+            "philippe"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Bruno Retailleau",
+      "parti": {
+        "texte": "Les Républicains",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "63 ans minimum ; taux plein automatique à 65 ans",
+        "sources": [
+          "lcpRetailleau"
+        ]
+      },
+      "duree": {
+        "texte": "43 ans",
+        "sources": [
+          "fiRetraites"
+        ]
+      },
+      "capi": {
+        "texte": "Oui, pour les jeunes",
+        "sources": [
+          "lcpRetailleau"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Décote de 7 % par an.",
+          "sources": [
+            "lcpRetailleau"
+          ]
+        },
+        {
+          "texte": "L’âge du taux plein suivrait l’espérance de vie.",
+          "sources": [
+            "lcpRetailleau"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Fabien Roussel",
+      "parti": {
+        "texte": "Parti communiste français",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "60 ans",
+        "sources": [
+          "roussel"
+        ]
+      },
+      "duree": null,
+      "capi": {
+        "texte": "Opposition",
+        "sources": [
+          "fiCapi"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Abrogation de la réforme de 2023.",
+          "sources": [
+            "roussel"
+          ]
+        },
+        {
+          "texte": "Contribution des revenus financiers des entreprises.",
+          "sources": [
+            "roussel"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Marine Tondelier",
+      "parti": {
+        "texte": "Les Écologistes",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "62 ans, avec un objectif de 60 ans",
+        "sources": [
+          "ecolo116"
+        ]
+      },
+      "duree": null,
+      "capi": {
+        "texte": "Opposition",
+        "sources": [
+          "ecolo117"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Abrogation de l’âge légal à 64 ans.",
+          "sources": [
+            "ecolo116"
+          ]
+        },
+        {
+          "texte": "Hausse des cotisations vieillesse de 0,2 point pendant le quinquennat.",
+          "sources": [
+            "ecolo117"
+          ]
+        },
+        {
+          "texte": "Candidature en attente d’un vote de son parti, le 13 décembre.",
+          "sources": [
+            "lcpListe"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Éric Zemmour",
+      "parti": {
+        "texte": "Reconquête",
+        "sources": [
+          "lcpListe"
+        ]
+      },
+      "age": {
+        "texte": "64 ans, puis 65 ans à partir de 2032",
+        "sources": [
+          "e1Direct"
+        ]
+      },
+      "duree": null,
+      "capi": {
+        "texte": "Oui, pour remplacer la répartition en 20 à 30 ans",
+        "sources": [
+          "e1Capi"
+        ]
+      },
+      "autre": [
+        {
+          "texte": "Les personnes nées avant 1980 resteraient entièrement dans la répartition.",
+          "sources": [
+            "e1Capi"
+          ]
+        }
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "cle": "1963",
+      "label": "1963",
+      "age": "62 ans et 9 mois",
+      "trim": 170
+    },
+    {
+      "cle": "1964",
+      "label": "1964",
+      "age": "62 ans et 9 mois",
+      "trim": 170
+    },
+    {
+      "cle": "1965a",
+      "label": "1965, de janvier à mars",
+      "age": "62 ans et 9 mois",
+      "trim": 170
+    },
+    {
+      "cle": "1965b",
+      "label": "1965, d’avril à décembre",
+      "age": "63 ans",
+      "trim": 171
+    },
+    {
+      "cle": "1966",
+      "label": "1966",
+      "age": "63 ans et 3 mois",
+      "trim": 172
+    },
+    {
+      "cle": "1967",
+      "label": "1967",
+      "age": "63 ans et 6 mois",
+      "trim": 172
+    },
+    {
+      "cle": "1968",
+      "label": "1968",
+      "age": "63 ans et 9 mois",
+      "trim": 172
+    },
+    {
+      "cle": "1969",
+      "label": "1969 ou après",
+      "age": "64 ans",
+      "trim": 172
+    }
+  ],
+  "votes": [
+    [
+      "Rassemblement National",
+      112,
+      0,
+      0
+    ],
+    [
+      "Ensemble pour la République",
+      3,
+      5,
+      67
+    ],
+    [
+      "La France insoumise",
+      0,
+      60,
+      0
+    ],
+    [
+      "Socialistes",
+      67,
+      0,
+      0
+    ],
+    [
+      "Droite Républicaine",
+      8,
+      25,
+      9
+    ],
+    [
+      "Écologiste et Social",
+      30,
+      0,
+      4
+    ],
+    [
+      "Les Démocrates",
+      11,
+      1,
+      18
+    ],
+    [
+      "Horizons",
+      0,
+      29,
+      1
+    ],
+    [
+      "LIOT",
+      17,
+      0,
+      3
+    ],
+    [
+      "Gauche démocrate et républicaine (dont PCF)",
+      1,
+      11,
+      0
+    ],
+    [
+      "Union des droites",
+      0,
+      14,
+      0
+    ],
+    [
+      "Non inscrits",
+      6,
+      1,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+# PolitiqueClair
+
+## Règle d'or : tout est sourcé, comme sur Wikipédia
+
+Toute information affichée sur le site doit avoir sa source. Un visiteur ne doit jamais voir une information et se demander d'où elle vient.
+
+- La source est rattachée à l'information précise (chiffre, date, position, citation, vote, définition), pas seulement à la section.
+- Elle est cliquable et mène à la page qui contient réellement l'information. Lire cette page avant de la citer.
+- Pas de source trouvée : ne pas afficher l'information, ou écrire qu'elle n'a pas été trouvée.
+
+### Quelles sources
+
+1. Chiffres, lois, votes, dates : uniquement des sites officiels.
+2. Positions des candidats : leur programme, leur site ou leur déclaration complète.
+3. Média reconnu : seulement si la source d'origine est introuvable, et nommé dans le texte (« selon LCP »).
+4. Jamais : sites rédigés par IA, comparateurs, blogs.
+
+Ne jamais deviner l'adresse d'un site de candidat : glucksmann2027.fr est une parodie, marinelepen.fr appartient à un tiers. Vérifier qui le tient.
+
+`npm run build` vérifie ces règles (`scripts/verifier-sources.mjs`, avec la liste des domaines autorisés), mais pas que la source dit bien ce qui est écrit : lire la page.

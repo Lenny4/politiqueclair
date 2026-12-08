@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Ref from '../components/Ref.astro';
+---
+<Base titre="PolitiqueClair : comprendre la présidentielle 2027" description="Les grands sujets de la présidentielle 2027 expliqués en cinq minutes, sources à l’appui.">
+  <div class="intro" data-sans-source="présentation du site">
+    <h1>Comprendre avant de voter</h1>
+    <p class="chapo">Les sujets de la présidentielle 2027 expliqués en cinq minutes. Chaque information a sa source : cliquez sur les numéros entre crochets.</p>
+    <a class="bouton" href="/sujets/retraites/">Comprendre les retraites</a>
+  </div>
+  <section>
+    <h2>Dates à retenir</h2>
+    <dl class="chiffres">
+      <div><dt>12 mars 2027</dt><dd>Date limite pour s’inscrire sur les listes électorales (cas général)<Ref s="spInscription" /></dd></div>
+      <div><dt>18 avril 2027</dt><dd>Premier tour<Ref s="spDates" /></dd></div>
+      <div><dt>2 mai 2027</dt><dd>Second tour<Ref s="spDates" /></dd></div>
+    </dl>
+  </section>
+  <section data-sans-source="navigation">
+    <h2>Sujets</h2>
+    <p><a href="/sujets/retraites/"><strong>Retraites</strong></a> : à quel âge partir, et qui paie ?</p>
+    <p class="vide">À venir : logement, santé, immigration, énergie, pouvoir d’achat.</p>
+  </section>
+</Base>
