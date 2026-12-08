@@ -503,6 +503,13 @@
     "date": "consulté le 8 décembre 2026",
     "url": "https://www2.assemblee-nationale.fr/deputes/liste/tableau"
   },
+  "inseeCirco": {
+    "type": "officiel",
+    "court": "Insee",
+    "nom": "Insee, table de correspondance entre les communes et les circonscriptions législatives",
+    "date": "8 juin 2026",
+    "url": "https://www.insee.fr/fr/statistiques/6436476"
+  },
   "circulaireNuances": {
     "type": "officiel",
     "court": "Ministère de l’Intérieur",

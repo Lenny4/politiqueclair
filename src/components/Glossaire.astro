@@ -20,19 +20,16 @@ const termes = Object.entries(glossaire) as [string, any][];
     </article>
   ))}
 </dialog>
-<dialog id="depute" aria-labelledby="depute-nom">
-  <div class="entete"><h2 id="depute-nom"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
-  <figure class="photo" hidden></figure>
-  <dl></dl>
-  <p class="etat" role="status" data-sans-source="état du chargement" hidden></p>
-  <a class="bouton" target="_blank" rel="noopener">Sa fiche sur le site de l’Assemblée</a>
-</dialog>
 <script>
+  import { charger, estMien, mention, nomMien, ouvrirFiche, type Place } from '../scripts/depute';
+  import { logoDe } from '../logos';
   const panneau = document.querySelector<HTMLDialogElement>('#glossaire')!;
   const definitions = [...panneau.querySelectorAll<HTMLElement>('.definition')];
   const ouvrir = (def: HTMLElement) => {
     definitions.forEach(d => d.hidden = d !== def);
-    panneau.querySelector('h2')!.textContent = def.dataset.titre!;
+    const h2 = panneau.querySelector('h2')!, src = logoDe(def.dataset.titre!);
+    h2.textContent = def.dataset.titre!;
+    if (src) h2.prepend(Object.assign(document.createElement('img'), { className: 'logo-mini', src, alt: '' }));
     if (!panneau.open) panneau.showModal();
     panneau.scrollTop = 0;
   };
@@ -50,80 +47,6 @@ const termes = Object.entries(glossaire) as [string, any][];
   panneau.addEventListener('pointerdown', e => { if (e.target === panneau && e.clientX < panneau.getBoundingClientRect().left) panneau.close(); });
 
   // Hémicycle : le point le plus proche de la souris donne le nom, un clic ouvre la fiche. Une place vide n'a que ses coordonnées.
-  type Place = [number, number, string, string, string, string, string];
-  const fiche = document.querySelector<HTMLDialogElement>('#depute');
-  let chargement: Promise<Place[]> | undefined;
-  const charger = () => chargement ??= fetch('/hemicycle.json').then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).catch(e => { chargement = undefined; throw e; });
-  // Contenu : public/deputes/, refait par scripts/maj-deputes.py. Chaque ligne renvoie à la page officielle qui contient l'information.
-  const el = (nom: string, texte = '', props: object = {}) => Object.assign(document.createElement(nom), { textContent: texte }, props);
-  const lien = (url: string, texte: string) => el('a', texte, { href: url, target: '_blank', rel: 'noopener' });
-  let ouverte = '';
-  const ouvrirFiche = async (p: Place) => {
-    const page = `https://www.assemblee-nationale.fr/dyn/deputes/${ouverte = p[2]}`;
-    const dl = fiche!.querySelector('dl')!, etat = fiche!.querySelector<HTMLElement>('.etat')!;
-    const ligne = (titre: string, contenu?: string | string[] | HTMLElement, source: string | null = page) => {
-      if (!contenu || (Array.isArray(contenu) && !contenu.length)) return;
-      const dd = el('dd'), div = el('div');
-      dd.append(...(contenu instanceof HTMLElement ? [contenu] : [contenu].flat().map(x => el('span', x))));
-      if (source) { const sup = el('sup', '', { className: 'ref' }); const a = lien(source, '[source]'); a.setAttribute('aria-label', `Source : ${titre}, site de l’Assemblée nationale (nouvel onglet)`); sup.append(a); dd.lastElementChild!.append(sup); }
-      div.append(el('dt', titre), dd); dl.append(div);
-    };
-    fiche!.querySelector('h2')!.textContent = p[3];
-    fiche!.querySelector<HTMLAnchorElement>('.bouton')!.href = page;
-    dl.replaceChildren();
-    const photo = fiche!.querySelector<HTMLElement>('.photo')!;
-    photo.hidden = true; photo.replaceChildren();
-    ligne('Lieu d’élection', p[4]);
-    ligne('Groupe à l’Assemblée', p[5]);
-    const groupe = dl.lastElementChild!.querySelector('dd span')!;
-    ligne('Parti déclaré pour le financement public', p[6] || 'Non indiqué');
-    etat.hidden = false; etat.textContent = 'Chargement…';
-    if (!fiche!.open) fiche!.showModal();
-    fiche!.scrollTop = 0;
-    let d: any;
-    try { const r = await fetch(`/deputes/${p[2]}.json`); if (!r.ok) throw r; d = await r.json(); }
-    catch { if (ouverte === p[2]) etat.textContent = 'Le reste de la fiche n’a pas pu être chargé.'; return; }
-    if (ouverte !== p[2]) return; // une autre fiche a été ouverte entre-temps
-    etat.hidden = true;
-    if (d.photo) {
-      const legende = el('figcaption');
-      legende.append(lien(d.photo.page, 'Photo'), ` : ${d.photo.auteur ?? 'Wikimedia Commons'}, `, d.photo.licenceUrl ? lien(d.photo.licenceUrl, d.photo.licence) : d.photo.licence, '.');
-      photo.append(el('img', '', { src: `/images/deputes/${p[2]}.jpg`, alt: `Photo de ${p[3]}` }), legende);
-      photo.hidden = false;
-    }
-    if (d.roleGroupe) groupe.firstChild!.textContent += ` (${d.roleGroupe.toLowerCase()})`;
-    ligne('Mandat en cours', d.depuis && `Depuis le ${d.depuis}`, `${page}/fonctions`);
-    ligne('Commission', d.commission);
-    ligne('Naissance', d.naissance);
-    ligne('Profession', d.profession);
-    ligne('Suppléance', d.suppleant);
-    ligne('Permanence', d.adresses);
-    if (d.fonctions) {
-      const det = el('details');
-      det.append(el('summary', 'Voir la liste'));
-      for (const [type, liste] of Object.entries(d.fonctions) as [string, string[][]][]) {
-        const ul = el('ul');
-        ul.append(...liste.map(([nom, role]) => el('li', role ? `${nom} (${role.toLowerCase()})` : nom)));
-        det.append(el('h3', type), ul);
-      }
-      ligne('Autres fonctions à l’Assemblée', det, null);
-      const sup = el('sup', '', { className: 'ref' }); sup.append(lien(`${page}/fonctions`, '[source]')); det.parentElement!.append(sup);
-    }
-    const liens = Object.entries(d.liens ?? {}) as [string, string][];
-    if (d.hatvp) liens.unshift(['Déclaration d’intérêts et d’activités', d.hatvp]);
-    if (liens.length) {
-      const div = el('div', '', { className: 'liens' });
-      div.append(...liens.map(([nom, url]) => lien(url, nom)));
-      ligne('Liens', div, page);
-    }
-  };
-  if (fiche) {
-    fiche.querySelector('.fermer')!.addEventListener('click', () => fiche.close());
-    fiche.addEventListener('pointerdown', e => {
-      const r = fiche.getBoundingClientRect();
-      if (e.target === fiche && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) fiche.close();
-    });
-  }
   panneau.querySelectorAll<HTMLElement>('.hemicycle').forEach(boite => {
     const svg = boite.querySelector('svg')!, vise = boite.querySelector<SVGElement>('.vise')!, bulle = boite.querySelector<HTMLElement>('.bulle')!;
     let places: Place[] = [], n = -1;
@@ -142,11 +65,22 @@ const termes = Object.entries(glossaire) as [string, any][];
       if (k < 0) return;
       const p = places[k], r = boite.getBoundingClientRect();
       vise.setAttribute('cx', String(p[0])); vise.setAttribute('cy', String(p[1]));
-      bulle.textContent = p[3];
+      bulle.textContent = estMien(p[2]) ? nomMien() : p[3];
       const pt = new DOMPoint(p[0], p[1]).matrixTransform(svg.getScreenCTM()!), demi = bulle.offsetWidth / 2;
       bulle.style.left = `${Math.max(demi, Math.min(r.width - demi, pt.x - r.left))}px`;
       bulle.style.top = `${pt.y - r.top}px`;
     };
+    // Le siège du député du visiteur, entouré.
+    const cercle = boite.querySelector<SVGElement>('.siege-mien')!, legende = boite.nextElementSibling as HTMLElement;
+    const situer = async () => {
+      const p = await charger().then(l => l.find(x => x.length > 2 && estMien(x[2])), () => undefined);
+      cercle.setAttribute('visibility', p ? 'visible' : 'hidden');
+      legende.hidden = !p;
+      if (!p) return;
+      cercle.setAttribute('cx', String(p[0])); cercle.setAttribute('cy', String(p[1]));
+      legende.textContent = `Le point entouré : ${nomMien()}.`;
+    };
+    document.addEventListener('mon-depute', situer);
     svg.addEventListener('pointerenter', () => { pret().catch(() => {}); });
     svg.addEventListener('pointermove', e => montrer(proche(e, 14)));
     svg.addEventListener('pointerleave', () => montrer(-1));
@@ -173,8 +107,10 @@ const termes = Object.entries(glossaire) as [string, any][];
     const siens = places.filter(p => p.length > 2 && liste.dataset.trace!.includes(`M${p[0]} ${p[1]}h0`)).sort((a, b) => a[3].localeCompare(b[3], 'fr'));
     ul.replaceChildren(...siens.map(p => {
       const li = document.createElement('li'), b = document.createElement('button');
-      b.type = 'button'; b.textContent = p[3]; b.addEventListener('click', () => ouvrirFiche(p));
+      b.type = 'button'; b.append(p[3], ...(estMien(p[2]) ? [' ', mention()] : [])); b.addEventListener('click', () => ouvrirFiche(p));
       li.append(b); return li;
     }));
   }));
+  // Au changement de député, les listes déjà ouvertes sont à refaire.
+  document.addEventListener('mon-depute', () => panneau.querySelectorAll<HTMLDetailsElement>('.noms').forEach(l => { l.open = false; l.querySelector('ul')!.replaceChildren(); }));
 </script>

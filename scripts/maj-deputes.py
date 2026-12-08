@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refait public/deputes/*.json (contenu des fiches de députés), après scripts/maj-hemicycle.py : python3 scripts/maj-deputes.py [dossier de cache]
+"""Refait public/deputes/*.json (contenu des fiches de députés), après scripts/maj-hemicycle.py et scripts/maj-circonscriptions.py : python3 scripts/maj-deputes.py [dossier de cache]
 Lit la fiche officielle de chaque député (environ 4 minutes) et les données ouvertes de l'Assemblée pour ses fonctions.
 Volontairement absents : adresses électroniques (l'Assemblée interdit d'en faire une base) et collaborateurs (personnes privées)."""
 import html, io, json, os, re, shutil, subprocess, sys, zipfile
@@ -29,7 +29,7 @@ z = zipfile.ZipFile(io.BytesIO(telecharger(ZIP, 'amo.zip')))
 acteurs = {n[12:-5]: json.loads(z.read(n))['acteur'] for n in z.namelist() if '/acteur/' in n}
 organes = {n[12:-5]: json.loads(z.read(n))['organe'] for n in z.namelist() if '/organe/' in n}
 photos = json.load(open('src/data/photos-deputes.json'))  # scripts/maj-photos.py
-ids = [p[2] for p in json.load(open('public/hemicycle.json')) if len(p) > 2]
+ids = [c[0] for _, _, l in json.load(open('public/circonscriptions.json')) for c in l if c]  # scripts/maj-circonscriptions.py
 
 def fiche(a):
     h = telecharger(f'https://www.assemblee-nationale.fr/dyn/deputes/{a}', f'{a}.html').decode()

@@ -147,6 +147,38 @@
       "fichier": "/images/partis/reconquete.svg",
       "page": "https://commons.wikimedia.org/wiki/File:Logo_du_parti_Reconqu%C3%AAte.svg",
       "licence": "domaine public"
+    },
+    "Parti socialiste": {
+      "fichier": "/images/partis/parti-socialiste.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Parti_socialiste_wordmark.svg",
+      "licence": "domaine public"
+    },
+    "LIOT": {
+      "fichier": "/images/partis/liot.png",
+      "page": "https://commons.wikimedia.org/wiki/File:LIOT_Group.png",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Groupe LIOT",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "Mouvement démocrate": {
+      "fichier": "/images/partis/modem.png",
+      "page": "https://commons.wikimedia.org/wiki/File:MoDem_logo_2019.svg",
+      "licence": "domaine public"
+    },
+    "Union des droites pour la République": {
+      "fichier": "/images/partis/udr.png",
+      "page": "https://commons.wikimedia.org/wiki/File:UDR_logo.svg",
+      "licence": "domaine public"
+    },
+    "Ensemble !": {
+      "fichier": "/images/partis/ensemble.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Ensemble_Citoyens.svg",
+      "licence": "domaine public"
+    },
+    "Alliance centriste": {
+      "fichier": "/images/partis/alliance-centriste.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Alliance_Centriste_Logo_2018.png",
+      "licence": "domaine public"
     }
   }
 }

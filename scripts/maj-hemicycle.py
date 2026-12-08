@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Refait src/data/hemicycle.json et public/hemicycle.json depuis le site de l'Assemblée : python3 scripts/maj-hemicycle.py
-À relancer quand des députés changent. Ensuite : mettre à jour les dates dans sources.json et relire les légendes « hemicycle » de glossaire.json."""
+À relancer quand des députés changent. Ensuite : lancer maj-circonscriptions.py et maj-deputes.py, mettre à jour les dates dans sources.json et relire les légendes « hemicycle » de glossaire.json."""
 import html, json, math, re, subprocess
 from collections import Counter, defaultdict
 

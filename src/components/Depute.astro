@@ -1,0 +1,99 @@
+---
+// Fiche de député et choix de sa circonscription, sur toutes les pages. Données : scripts/maj-circonscriptions.py.
+import Ref from './Ref.astro';
+---
+<dialog id="depute" aria-labelledby="depute-nom">
+  <div class="entete"><h2 id="depute-nom"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
+  <figure class="photo" hidden></figure>
+  <dl></dl>
+  <p class="etat" role="status" data-sans-source="état du chargement" hidden></p>
+  <div class="actions"><a class="bouton" target="_blank" rel="noopener">Sa fiche sur le site de l’Assemblée</a><button type="button" class="bouton second changer" hidden>Changer de circonscription</button></div>
+</dialog>
+<dialog id="circo" aria-labelledby="circo-titre">
+  <div class="entete"><h2 id="circo-titre">Trouver votre député</h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
+  <form>
+    <label>Département ou territoire<select name="dep" required></select></label>
+    <label hidden>Commune, si vous ne connaissez pas votre circonscription<select name="commune"></select></label>
+    <label hidden>Circonscription<select name="circ" required></select></label>
+    <p class="etat" role="status" data-sans-source="aide à la saisie" hidden></p>
+    <div class="actions"><button class="bouton">Choisir</button><button type="button" class="bouton second oublier" hidden>Oublier mon choix</button></div>
+  </form>
+  <p class="meta">Députés : liste de l’Assemblée nationale<Ref s="anListe" />. Communes : table de l’Insee, selon la carte des communes de 2021<Ref s="inseeCirco" />. Votre choix reste dans votre navigateur.</p>
+</dialog>
+<script>
+  import { appliquer, circonscriptions, enregistrer, lireChoix, ouvrirMien, rang, type Departement } from '../scripts/depute';
+  const boite = document.querySelector<HTMLDialogElement>('#circo')!, form = boite.querySelector('form')!;
+  const [dep, commune, circ] = ['dep', 'commune', 'circ'].map(n => form.querySelector<HTMLSelectElement>(`[name=${n}]`)!);
+  const etat = form.querySelector<HTMLElement>('.etat')!, oublier = form.querySelector<HTMLElement>('.oublier')!;
+  let deps: Departement[] = [], communes: [string, ...(number | string)[]][] = [], choix = lireChoix();
+  const dire = (t: string) => { etat.textContent = t; etat.hidden = !t; };
+  const montrer = (s: HTMLSelectElement, oui: boolean) => { s.closest('label')!.hidden = !oui; };
+  const remplir = (s: HTMLSelectElement, vide: string, options: [string, string][]) => s.replaceChildren(new Option(vide, ''), ...options.map(([v, t]) => new Option(t, v)));
+
+  // Les circonscriptions proposées : toutes celles du département, ou seulement celles de la commune choisie.
+  const proposer = (cles: string[]) => {
+    remplir(circ, 'Choisissez', cles.map(c => {
+      const [code, n] = c.split('-'), d = deps.find(x => x[0] === code)!, elu = d[2][+n - 1];
+      return [c, `${code === dep.value ? '' : `${d[1]}, `}${rang(+n)} circonscription : ${elu ? elu[1] : 'pas de député en ce moment'}`];
+    }));
+    if (cles.length === 1) circ.value = cles[0];
+    montrer(circ, cles.length > 0);
+  };
+  const toutes = () => { const d = deps.find(x => x[0] === dep.value); proposer(d ? d[2].map((_, i) => `${d[0]}-${i + 1}`) : []); };
+  const changerDep = async () => {
+    dire(''); montrer(commune, false); commune.replaceChildren(); toutes();
+    const code = dep.value, d = deps.find(x => x[0] === code);
+    if (!d || d[2].length === 1 || code === 'hors') return;
+    try {
+      const r = await fetch(`/communes/${code}.json`);
+      if (!r.ok) throw r;
+      const l = await r.json();
+      if (dep.value !== code) return; // le département a changé entre-temps
+      communes = l;
+      remplir(commune, 'Toutes les communes', l.map((c: any[], i: number) => [String(i), c[0]]));
+      montrer(commune, true);
+    } catch { if (dep.value === code) dire('Les communes n’ont pas pu être chargées. Choisissez votre circonscription.'); }
+  };
+  dep.addEventListener('change', changerDep);
+  commune.addEventListener('change', () => {
+    dire('');
+    if (!commune.value) return toutes();
+    const [nom, ...nums] = communes[+commune.value];
+    proposer(nums.map(n => typeof n === 'string' ? n : `${dep.value}-${n}`));
+    if (nums.length > 1) dire(`${nom} est partagée entre plusieurs circonscriptions : choisissez la vôtre.`);
+  });
+  const ouvrir = async () => {
+    document.querySelector<HTMLDialogElement>('#depute')!.close();
+    if (!boite.open) boite.showModal();
+    oublier.hidden = !choix;
+    if (!deps.length) {
+      dire('Chargement…');
+      try { deps = await circonscriptions(); } catch { return dire('La liste n’a pas pu être chargée. Fermez et réessayez.'); }
+      remplir(dep, 'Choisissez', deps.map(d => [d[0], d[0] === 'hors' ? d[1] : `${d[0]} ${d[1]}`]));
+    }
+    dep.value = choix?.split('-')[0] ?? '';
+    if (dep.selectedIndex < 0) dep.value = '';
+    changerDep();
+    if (choix) { circ.value = choix; if (circ.selectedIndex < 0) circ.value = ''; }
+    if (choix && circ.value && !ouvrable()) dire(sansDepute);
+  };
+  const sansDepute = 'La liste de l’Assemblée n’indique pas de député pour cette circonscription en ce moment. Votre choix est gardé.';
+  const ouvrable = () => { const [c, n] = choix!.split('-'); return !!deps.find(d => d[0] === c)?.[2][+n - 1]; };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    choix = circ.value;
+    await enregistrer(choix);
+    oublier.hidden = false;
+    if (ouvrable()) { boite.close(); ouvrirMien(); } else dire(sansDepute);
+  });
+  oublier.addEventListener('click', async () => { choix = null; await enregistrer(null); boite.close(); });
+  boite.querySelector('.fermer')!.addEventListener('click', () => boite.close());
+  document.querySelectorAll('button.mon-depute').forEach(b => b.addEventListener('click', () => { if (!ouvrirMien()) ouvrir(); }));
+  document.querySelector('#depute .changer')!.addEventListener('click', ouvrir);
+  // « ↑ » d'une source citée seulement ici : le texte est dans cette fenêtre.
+  document.addEventListener('click', e => {
+    const a = (e.target as Element).closest('a[href^="#appel-"]');
+    if (a && boite.contains(document.querySelector(a.getAttribute('href')!))) { e.preventDefault(); ouvrir(); }
+  });
+  if (choix) appliquer(choix).catch(() => {});
+</script>

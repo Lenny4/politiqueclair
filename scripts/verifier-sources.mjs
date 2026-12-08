@@ -43,7 +43,7 @@ for (const page of pages) {
   for (const img of main.querySelectorAll('img')) {
     const src = img.getAttribute('src'), page_ = imagesParFichier[src]?.page;
     if (!existsSync(`dist${src}`)) erreurs.push(`${page} : image absente ${src}`);
-    if (!page_ || !img.closest('.carte')?.querySelectorAll('.credit a').some(a => a.getAttribute('href') === page_)) erreurs.push(`${page} : image sans crédit ${src}`);
+    if (!page_ || !(img.classList.contains('logo-mini') ? main.querySelector('.credits-logos') : img.closest('.carte'))?.querySelectorAll('.credit a').some(a => a.getAttribute('href') === page_)) erreurs.push(`${page} : image sans crédit ${src}`);
   }
   for (const b of main.querySelectorAll(BLOCS)) {
     const texte = b.text.replace(/\s+/g, ' ').trim();

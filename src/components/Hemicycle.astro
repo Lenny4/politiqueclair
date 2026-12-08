@@ -11,10 +11,11 @@ const places = (hemicycle.partis as Record<string, { n: number; trace: string }>
   <svg viewBox="0 10 846 495" tabindex="0" role="application" aria-label={`Places des députés dans l’hémicycle : ${titre}. Flèches gauche et droite pour parcourir les députés, Entrée pour ouvrir une fiche.`}>
     <use href="#sieges" /><path class:list={["occupees", { rares: places.n < 3 }]} d={places.trace} />
     <text x="95" y="495">Gauche</text><text x="423" y="420">Président</text><text x="751" y="495">Droite</text>
-    <circle class="vise" r="11" visibility="hidden" />
+    <circle class="siege-mien" r="12" visibility="hidden" /><circle class="vise" r="11" visibility="hidden" />
   </svg>
   <div class="bulle" role="status" hidden></div>
 </div>}
+{places && <p class="meta rep-mien" data-sans-source="repère" hidden></p>}
 {places && <p class="meta"><span class="souris">Survolez un point pour voir un nom, cliquez</span><span class="doigt">Touchez un point</span> pour ouvrir la fiche du député<Ref s="anListe" />.</p>}
 {places && <details class="noms" data-trace={places.trace}><summary>Liste des députés en couleur</summary><ul></ul></details>}
 <p>{i.texte.replace('{n}', String(places?.n))}<Ref s={i.sources} /></p>
