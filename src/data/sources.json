@@ -824,5 +824,61 @@
     "nom": "Parti communiste français, « Un pied dans l’escalade militaire », propos de Fabien Roussel",
     "date": "consulté le 8 décembre 2026",
     "url": "https://www.pcf.fr/un_pied_dans_escalade_militaire"
+  },
+  "villepinRetraites": {
+    "type": "candidat",
+    "court": "Dominique de Villepin",
+    "nom": "Programme de Dominique de Villepin, « Réussir à nouveau », chapitre 16",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+  },
+  "villepinBio": {
+    "type": "candidat",
+    "court": "La France humaniste",
+    "nom": "La France humaniste, biographie de Dominique de Villepin",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://lafrancehumaniste.fr/dominique-de-villepin.html"
+  },
+  "lfhSite": {
+    "type": "candidat",
+    "court": "La France humaniste",
+    "nom": "Site de La France humaniste",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://lafrancehumaniste.fr/"
+  },
+  "polonyBio": {
+    "type": "candidat",
+    "court": "Natacha Polony",
+    "nom": "Site de campagne de Natacha Polony, biographie",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.npolony.fr/natacha-polony"
+  },
+  "fiPolony": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo, page consacrée à Natacha Polony",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.franceinfo.fr/politique/natacha-polony/"
+  },
+  "psPolony": {
+    "type": "media",
+    "court": "Public Sénat",
+    "nom": "Public Sénat, « Le Grand Jury » avec Natacha Polony (vidéo, seconde partie)",
+    "date": "1er novembre 2026",
+    "url": "https://www.publicsenat.fr/emission/le-grand-jury-rtl-public-senat-ouest-france-m6/natacha-polony-invitee-du-grand-jury-e9"
+  },
+  "psRiner": {
+    "type": "media",
+    "court": "Public Sénat",
+    "nom": "Public Sénat, « Le judoka Teddy Riner se lance dans la course à l’Élysée »",
+    "date": "novembre 2026",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats"
+  },
+  "lcpRiner": {
+    "type": "media",
+    "court": "LCP",
+    "nom": "LCP, « Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ? »",
+    "date": "9 novembre 2026",
+    "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
   }
 }

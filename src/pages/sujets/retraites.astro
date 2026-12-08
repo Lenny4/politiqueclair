@@ -11,7 +11,8 @@ import { idCandidat, idParti } from '../../logos';
 // Médias cités dans une carte, à nommer dans le texte (règle des sources).
 const medias = c => [...new Set([c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
 const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
-const avecTerme = (p: any) => ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]]` });
+// Un candidat sans parti n'a ni logo, ni fiche de parti.
+const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]]` });
 ---
 <Base titre="Retraites : comprendre en 5 minutes | PolitiqueClair" description="Âge de départ, déficit, propositions des candidats à la présidentielle 2027 : l’essentiel sur les retraites, avec les sources.">
   <div class="intro">
@@ -23,7 +24,7 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]
         <li>La réforme de 2023 porte peu à peu l’<Terme id="age-legal">âge légal</Terme> de 62 à 64 ans<Ref s="cc70" />. Elle est <strong>suspendue jusqu’en 2028</strong><Ref s="spSuspension" passage="sont suspendus jusqu’en 2028" />.</li>
         <li>Sans nouvelle loi, <strong>elle reprendra</strong> en 2028<Ref s="csr" />.</li>
         <li><strong>Cela peut changer dès cette année :</strong> dans le <Terme id="budget-secu">budget de la Sécurité sociale</Terme> pour 2027, le Sénat a voté l’annulation de la suspension<Ref s="senatSecu" passage="annulé la suspension de la réforme des retraites de 2023" />. Au 8 décembre, ce budget est en <Terme id="lecture">nouvelle lecture</Terme> à l’Assemblée<Ref s="anSecu" passage="Nouvelle lecture à l'Assemblée nationale" />. Le gouvernement y a utilisé le <Terme id="49-3">49.3</Terme>, et deux motions de censure ont été déposées<Ref s="anSecu" passage="Engagement de responsabilité du Gouvernement" />. Mais il ne l’a fait que sur la première partie du texte : l’annulation est dans la troisième, rien n’est donc encore décidé<Ref s="anSecuTexte" />.</li>
-        <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="roussel" passage="retour de la retraite à 60 ans à taux plein" /> <strong>à 65 ans</strong><Ref s="philippe" passage="Porter progressivement l’âge de départ à 65 ans" />. L’un d’eux veut supprimer l’âge légal<Ref s="attalAge" passage="supprimer l'âge légal de départ et de ne conserver que la durée de cotisation" />.</li>
+        <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="roussel" passage="retour de la retraite à 60 ans à taux plein" /> <strong>à 65 ans</strong><Ref s="philippe" passage="Porter progressivement l’âge de départ à 65 ans" />. Dominique de Villepin veut que chacun choisisse son âge de départ<Ref s="villepinRetraites" passage="Chacun part à l’âge qu’il souhaite" />, et Gabriel Attal veut supprimer l’âge légal<Ref s="attalAge" passage="supprimer l'âge légal de départ et de ne conserver que la durée de cotisation" />.</li>
       </ul>
     </div>
     <nav class="sommaire" aria-label="Dans cette page"><a href="#vous">Et pour vous ?</a><a href="#chiffres">Les chiffres</a><a href="#candidats">Les candidats</a><a href="#debat">Le débat</a><a href="#vote">Le vote</a><a href="#references">Les sources</a></nav>
@@ -61,7 +62,7 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]
         <article class="carte" id={`carte-${idCandidat(c.nom)}`} data-nom={c.nom} data-candidat={idCandidat(c.nom)}>
           <div class="identite">
             <button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche"><img class="portrait" src={images.candidats[c.nom].fichier} alt={`Fiche de ${c.nom}`} width="96" height="112" /></button>
-            <div><h3><button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche">{c.nom}</button></h3><p class="meta" data-selon="LCP"><Info i={avecTerme(c.parti)} /></p><img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} /></div>
+            <div><h3><button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche">{c.nom}</button></h3><p class="meta" data-selon="LCP"><Info i={avecTerme(c.parti)} /></p>{images.partis[c.parti.texte] && <img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} />}</div>
           </div>
           <dl>
             <div><dt><Terme id="age-legal">Âge de départ</Terme></dt><dd class="age"><Info i={c.age} /></dd></div>
@@ -70,7 +71,7 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]
             {c.autre.length > 0 && <div><dt>À savoir</dt><dd><ul>{c.autre.map(i => <li><Info i={i} /></li>)}</ul></dd></div>}
           </dl>
           {medias(c).length > 0 && <p class="src" data-sans-source="attribution">Positions {toutMedia(c) ? '' : 'en partie '}rapportées par {medias(c).join(" et ")}.</p>}
-          <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={images.candidats[c.nom]} /> <Credit type="Logo" i={images.partis[c.parti.texte]} /></p>
+          <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={images.candidats[c.nom]} /> {images.partis[c.parti.texte] && <Credit type="Logo" i={images.partis[c.parti.texte]} />}</p>
         </article>
       ))}
     </div>

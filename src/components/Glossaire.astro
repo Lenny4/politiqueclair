@@ -12,7 +12,7 @@ import { idCandidat, idParti } from '../logos';
 // Le candidat de chaque parti. Le Parti socialiste a désigné le sien par une primaire ouverte à Place publique.
 const PRIMAIRE = { texte: 'Il a remporté la primaire organisée sous l’égide du Parti socialiste, selon franceinfo', sources: ['fiPortraits'], passage: 'la primaire organisée en octobre sous l\'égide du Parti socialiste' };
 const candidatDe = (id: string) => {
-  const c = retraites.candidats.find(c => idParti(c.parti.texte) === (id === 'parti-parti-socialiste' ? 'parti-place-publique' : id));
+  const c = retraites.candidats.find(c => c.parti.texte in images.partis && idParti(c.parti.texte) === (id === 'parti-parti-socialiste' ? 'parti-place-publique' : id));
   return c && { nom: c.nom, photo: (images.candidats as any)[c.nom], statut: c.autre.filter(a => a.texte.startsWith('Candidature')), info: id === 'parti-parti-socialiste' ? PRIMAIRE : { texte: 'Selon la liste de LCP', sources: c.parti.sources, passage: c.parti.passage } };
 };
 const termes = (Object.entries(glossaire) as [string, any][]).map(([id, t]) => [id, t, id.startsWith('parti-') ? candidatDe(id) : undefined] as const);

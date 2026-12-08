@@ -969,5 +969,30 @@
         "passage": "de son président Nicolas Metzdorf"
       }
     ]
+  },
+  "parti-la-france-humaniste": {
+    "titre": "La France humaniste",
+    "hemicycle": {
+      "texte": "Aucun député ne s’est déclaré rattaché à ce parti.",
+      "sources": [
+        "anPartis"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : remettre l’humain au cœur de l’action publique.",
+        "sources": [
+          "lfhSite"
+        ],
+        "passage": "rassemble celles et ceux qui veulent remettre l’humain"
+      },
+      {
+        "texte": "Qui l’a fondé : Dominique de Villepin.",
+        "sources": [
+          "lfhSite"
+        ],
+        "passage": "Fondée le 17 juin 2025"
+      }
+    ]
   }
 }

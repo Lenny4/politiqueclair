@@ -19,7 +19,7 @@ const fiches = (candidats as any[]).map(c => {
     <article id={`candidat-${c.id}`} data-titre={c.nom} hidden>
       <div class="identite">
         <img class="portrait" src={c.photo.fichier} alt={`Portrait de ${c.nom}`} width="96" height="112" loading="lazy" />
-        <div><p class="meta"><Terme id={idParti(c.parti.texte)}>{c.parti.texte}</Terme>, selon LCP<Ref s={c.parti.sources} passage={c.parti.passage} /></p><img class="logo-parti" src={c.logo.fichier} alt="" loading="lazy" /></div>
+        <div><p class="meta">{c.logo ? <Terme id={idParti(c.parti.texte)}>{c.parti.texte}</Terme> : c.parti.texte}, selon LCP<Ref s={c.parti.sources} passage={c.parti.passage} /></p>{c.logo && <img class="logo-parti" src={c.logo.fichier} alt="" loading="lazy" />}</div>
       </div>
       <dl>
         <div><dt>Qui est-ce ?</dt>{c.qui.map((i: any) => <dd><Info i={i} /></dd>)}</div>
@@ -32,7 +32,7 @@ const fiches = (candidats as any[]).map(c => {
         {c.site && <a class="bouton second" href={c.site} target="_blank" rel="noopener">Son site de campagne</a>}
         <a class="bouton second" href={`/sujets/retraites/#carte-${c.id}`}>Ses propositions sur les retraites</a>
       </div>
-      <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={c.photo} /> <Credit type="Logo" i={c.logo} /></p>
+      <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={c.photo} /> {c.logo && <Credit type="Logo" i={c.logo} />}</p>
     </article>
   ))}
 </dialog>

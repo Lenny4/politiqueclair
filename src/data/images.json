@@ -83,6 +83,27 @@
       "licence": "CC0",
       "auteur": "Anh De France",
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "Natacha Polony": {
+      "fichier": "/images/candidats/polony.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Georges Biard",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "Teddy Riner": {
+      "fichier": "/images/candidats/riner.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Georges Biard",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "Dominique de Villepin": {
+      "fichier": "/images/candidats/villepin.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
+      "licence": "CC BY-SA 3.0",
+      "auteur": "Georges Seguin (Okki)",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     }
   },
   "partis": {
@@ -179,6 +200,13 @@
       "fichier": "/images/partis/alliance-centriste.png",
       "page": "https://commons.wikimedia.org/wiki/File:Alliance_Centriste_Logo_2018.png",
       "licence": "domaine public"
+    },
+    "La France humaniste": {
+      "fichier": "/images/partis/la-france-humaniste.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:La_France_Humaniste.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "La France Humaniste",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   }
 }

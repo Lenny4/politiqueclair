@@ -193,6 +193,120 @@
       ]
     },
     {
+      "nom": "Natacha Polony",
+      "parti": {
+        "texte": "Société civile",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "deux personnalités issues de la société civile"
+      },
+      "age": {
+        "texte": "Variable selon la carrière, avec un système à points",
+        "sources": [
+          "psPolony"
+        ]
+      },
+      "duree": null,
+      "capi": null,
+      "autre": [
+        {
+          "texte": "[[carriere-longue|Carrières longues]] et pénibilité prises en compte.",
+          "sources": [
+            "psPolony"
+          ]
+        },
+        {
+          "texte": "Les retraités les plus aisés participeraient : pensions les plus hautes moins revalorisées, fin de l’abattement fiscal de 10 %.",
+          "sources": [
+            "psPolony"
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Teddy Riner",
+      "parti": {
+        "texte": "Société civile",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "deux personnalités issues de la société civile"
+      },
+      "age": null,
+      "duree": null,
+      "capi": {
+        "texte": "Pas exclue, en plus de la [[repartition|répartition]]",
+        "sources": [
+          "lcpRiner"
+        ],
+        "passage": "une part de capitalisation"
+      },
+      "autre": [
+        {
+          "texte": "Une réforme qui tienne compte de la démographie et de la pénibilité.",
+          "sources": [
+            "psRiner"
+          ],
+          "passage": "il plaide pour une réforme qui tienne compte de la démographie"
+        }
+      ]
+    },
+    {
+      "nom": "Dominique de Villepin",
+      "parti": {
+        "texte": "La France humaniste",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "Dominique de Villepin (La France humaniste)"
+      },
+      "age": {
+        "texte": "Choisi par chacun, la pension en dépend",
+        "sources": [
+          "villepinRetraites"
+        ],
+        "passage": "Chacun part à l’âge qu’il souhaite"
+      },
+      "duree": {
+        "texte": "Remplacée par des points",
+        "sources": [
+          "villepinRetraites"
+        ],
+        "passage": "intégrant le nombre de points acquis"
+      },
+      "capi": {
+        "texte": "Oui, publique et obligatoire, en plus de la [[repartition|répartition]]",
+        "sources": [
+          "villepinRetraites"
+        ],
+        "passage": "une retraite par capitalisation publique à rendement fixe"
+      },
+      "autre": [
+        {
+          "texte": "Retraite minimum garantie par l’État.",
+          "sources": [
+            "villepinRetraites"
+          ],
+          "passage": "un étage de solidarité d’État garantissant une retraite minimum"
+        },
+        {
+          "texte": "Points en plus pour les métiers pénibles.",
+          "sources": [
+            "villepinRetraites"
+          ],
+          "passage": "par des points additionnels"
+        },
+        {
+          "texte": "Un an de débats, puis un référendum en avril 2028.",
+          "sources": [
+            "villepinRetraites"
+          ],
+          "passage": "débat parlementaire jusqu’en avril 2028"
+        }
+      ]
+    },
+    {
       "nom": "Gabriel Attal",
       "parti": {
         "texte": "Renaissance",

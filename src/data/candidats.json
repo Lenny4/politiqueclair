@@ -153,6 +153,94 @@
     "site": "https://glucks2027.fr/"
   },
   {
+    "nom": "Natacha Polony",
+    "qui": [
+      {
+        "texte": "Journaliste, ancienne directrice de la rédaction de Marianne et ancienne enseignante.",
+        "sources": [
+          "polonyBio"
+        ],
+        "passage": "je suis revenue à Marianne pour diriger la rédaction"
+      },
+      {
+        "texte": "Elle s’appuie sur son mouvement, Nous sommes la France, selon franceinfo.",
+        "sources": [
+          "fiPolony"
+        ],
+        "passage": "son mouvement politique baptisé Nous sommes la France"
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Son projet, en cours d’écriture",
+      "url": "https://www.npolony.fr/projet"
+    },
+    "site": "https://www.npolony.fr/"
+  },
+  {
+    "nom": "Teddy Riner",
+    "qui": [
+      {
+        "texte": "Judoka, cinq médailles d’or olympiques et onze titres mondiaux, selon franceinfo.",
+        "sources": [
+          "fiPortraits"
+        ],
+        "passage": "Le plus titré des judokas français"
+      }
+    ],
+    "avant": {
+      "texte": "Pas de candidature en 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Ses engagements, sur son site de campagne",
+      "url": "https://www.riner2027.fr/"
+    }
+  },
+  {
+    "nom": "Dominique de Villepin",
+    "qui": [
+      {
+        "texte": "Fondateur de La France humaniste.",
+        "sources": [
+          "villepinBio"
+        ],
+        "passage": "fondateur de La France Humaniste"
+      },
+      {
+        "texte": "Ancien Premier ministre, ancien ministre des Affaires étrangères et de l’Intérieur.",
+        "sources": [
+          "villepinBio"
+        ],
+        "passage": "Ancien Premier ministre"
+      }
+    ],
+    "avant": {
+      "texte": "Absent des listes officielles de 2012, 2017 et 2022",
+      "sources": [
+        "cc2012",
+        "cc2017",
+        "cc2022"
+      ]
+    },
+    "programme": {
+      "texte": "Son programme",
+      "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    "site": "https://lafrancehumaniste.fr/"
+  },
+  {
     "nom": "Gabriel Attal",
     "qui": [
       {
