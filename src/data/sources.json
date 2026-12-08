@@ -880,5 +880,54 @@
     "nom": "LCP, « Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ? »",
     "date": "9 novembre 2026",
     "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+  },
+  "rousselProp": {
+    "type": "candidat",
+    "court": "Fabien Roussel",
+    "nom": "Programme de Fabien Roussel, « Nos propositions »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+  },
+  "dlfRetraites": {
+    "type": "candidat",
+    "court": "Debout la France",
+    "nom": "Projet de Debout la France, « Retraites »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.debout-la-france.fr/projet/retraites/"
+  },
+  "resistons": {
+    "type": "candidat",
+    "court": "Debout la France",
+    "nom": "Résistons, projet présenté à la présidentielle de 2022",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://resistons-france.fr/"
+  },
+  "fiRetraites": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo, « Que proposent les principaux candidats pour les retraites ? »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
+  },
+  "cc67": {
+    "type": "officiel",
+    "court": "Cour des comptes",
+    "nom": "Cour des comptes, « Situation financière et perspectives du système de retraites », p. 67 du PDF",
+    "date": "février 2025",
+    "url": "https://www.ccomptes.fr/sites/default/files/2025-02/20250220-Situation-financiere-et-perspectives-du-systeme-de%20retraites_0.pdf#page=67"
+  },
+  "corCapi10": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "COR, « Répartition et capitalisation », p. 10 du PDF",
+    "date": "18 décembre 2025",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Doc_06_R%C3%A9partition%20%C3%A0%20Capitalisation.pdf#page=10"
+  },
+  "inseeVie": {
+    "type": "officiel",
+    "court": "Insee",
+    "nom": "Insee, « Les écarts d’espérance de vie entre cadres et ouvriers »",
+    "date": "juillet 2024",
+    "url": "https://www.insee.fr/fr/statistiques/8220688?sommaire=8208818"
   }
 }

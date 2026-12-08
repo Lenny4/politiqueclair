@@ -13,14 +13,22 @@
       "age": null,
       "duree": null,
       "capi": null,
-      "autre": [
-        {
-          "texte": "Hausse des pensions et [[indexation|indexation]] sur l’inflation.",
-          "sources": [
-            "arthaud"
-          ]
-        }
-      ]
+      "reforme": null,
+      "penible": null,
+      "pensions": {
+        "texte": "Hausse des pensions et [[indexation|indexation]] sur l’inflation.",
+        "sources": [
+          "arthaud"
+        ]
+      },
+      "finance": null,
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "Nathalie Arthaud (Lutte ouvrière)"
+      }
     },
     {
       "nom": "Jean-Luc Mélenchon",
@@ -52,22 +60,35 @@
         ],
         "passage": "Supprimer les avantages fiscaux de la retraite par capitalisation"
       },
-      "autre": [
-        {
-          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": [
-            "melenchon"
-          ],
-          "passage": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans"
-        },
-        {
-          "texte": "Suppression de la [[decote|décote]].",
-          "sources": [
-            "melenchon"
-          ],
-          "passage": "Supprimer la décote"
-        }
-      ]
+      "reforme": {
+        "texte": "[[abrogation|Abrogation]]",
+        "sources": [
+          "melenchon"
+        ],
+        "passage": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans"
+      },
+      "penible": null,
+      "pensions": {
+        "texte": "Au moins le Smic revalorisé pour une carrière complète",
+        "sources": [
+          "melenchon"
+        ],
+        "passage": "Porter, a minima, toutes les pensions"
+      },
+      "finance": {
+        "texte": "Retour sur les exonérations de cotisations non compensées",
+        "sources": [
+          "melenchon"
+        ],
+        "passage": "Revenir sur la non-compensation des exonérations"
+      },
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "Jean-Luc Mélenchon (La France insoumise)"
+      }
     },
     {
       "nom": "Fabien Roussel",
@@ -93,22 +114,35 @@
         ],
         "passage": "refuse une capitalisation obligatoire"
       },
-      "autre": [
-        {
-          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": [
-            "roussel"
-          ],
-          "passage": "l'abrogation totale de la réforme de 2023"
-        },
-        {
-          "texte": "Contribution des revenus financiers des entreprises.",
-          "sources": [
-            "roussel"
-          ],
-          "passage": "contribution des revenus financiers des entreprises"
-        }
-      ]
+      "reforme": {
+        "texte": "[[abrogation|Abrogation]]",
+        "sources": [
+          "roussel"
+        ],
+        "passage": "l'abrogation totale de la réforme de 2023"
+      },
+      "penible": null,
+      "pensions": {
+        "texte": "[[indexation|Indexées]] sur l’inflation",
+        "sources": [
+          "rousselProp"
+        ],
+        "passage": "refuse tout gel des pensions"
+      },
+      "finance": {
+        "texte": "Contribution des revenus financiers des entreprises, fin des exonérations de cotisations",
+        "sources": [
+          "roussel"
+        ],
+        "passage": "contribution des revenus financiers des entreprises"
+      },
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "Fabien Roussel (Parti communiste français)"
+      }
     },
     {
       "nom": "Marine Tondelier",
@@ -132,27 +166,33 @@
           "ecolo117"
         ]
       },
-      "autre": [
-        {
-          "texte": "[[abrogation|Abrogation]] de l’âge légal à 64 ans.",
-          "sources": [
-            "ecolo116"
-          ]
-        },
-        {
-          "texte": "Hausse des cotisations vieillesse de 0,2 point par an pendant le quinquennat.",
-          "sources": [
-            "ecolo117"
-          ]
-        },
-        {
-          "texte": "Candidature en attente d’un vote de son parti, le 13 décembre.",
-          "sources": [
-            "lcpListe"
-          ],
-          "passage": "un vote des militants de son parti"
-        }
-      ]
+      "reforme": {
+        "texte": "[[abrogation|Abrogation]] de l’âge légal à 64 ans",
+        "sources": [
+          "ecolo116"
+        ]
+      },
+      "penible": {
+        "texte": "60 ans en priorité pour ceux qui ont commencé tôt ou exercé un métier pénible",
+        "sources": [
+          "fiRetraites"
+        ],
+        "passage": "ayant commencé à travailler tôt ou ayant exercé un métier pénible"
+      },
+      "pensions": null,
+      "finance": {
+        "texte": "Hausse des cotisations vieillesse de 0,2 point par an pendant le quinquennat",
+        "sources": [
+          "ecolo117"
+        ]
+      },
+      "candidature": {
+        "texte": "Déclarée, en attente d’un vote de son parti le 13 décembre",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "un vote des militants de son parti"
+      }
     },
     {
       "nom": "Raphaël Glucksmann",
@@ -177,20 +217,79 @@
         ],
         "passage": "y sont opposés"
       },
-      "autre": [
-        {
-          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": [
-            "placePublique"
-          ]
-        },
-        {
-          "texte": "Meilleure prise en compte des carrières pénibles ou hachées.",
-          "sources": [
-            "placePublique"
-          ]
-        }
-      ]
+      "reforme": {
+        "texte": "[[abrogation|Abrogation]]",
+        "sources": [
+          "placePublique"
+        ]
+      },
+      "penible": {
+        "texte": "Meilleure prise en compte des carrières pénibles ou hachées",
+        "sources": [
+          "placePublique"
+        ]
+      },
+      "pensions": {
+        "texte": "Des pensions « décentes »",
+        "sources": [
+          "placePublique"
+        ]
+      },
+      "finance": {
+        "texte": "Plus de cotisants : seniors, jeunes, immigration de travail",
+        "sources": [
+          "placePublique"
+        ]
+      },
+      "candidature": {
+        "texte": "Déclarée, après une primaire",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "a remporté en octobre la primaire"
+      }
+    },
+    {
+      "nom": "Jean Lassalle",
+      "parti": {
+        "texte": "Résistons",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "(Résistons)"
+      },
+      "age": {
+        "texte": "Selon les années de cotisation (projet de 2022)",
+        "sources": [
+          "resistons"
+        ],
+        "passage": "Établir l’âge de la retraite en fonction des annuités"
+      },
+      "duree": null,
+      "capi": {
+        "texte": "Maintien de la [[repartition|répartition]] (projet de 2022)",
+        "sources": [
+          "resistons"
+        ],
+        "passage": "Maintenir la retraite par répartition"
+      },
+      "reforme": null,
+      "penible": null,
+      "pensions": {
+        "texte": "Pouvoir d’achat des retraités garanti par la Constitution (projet de 2022)",
+        "sources": [
+          "resistons"
+        ],
+        "passage": "le maintien absolu du pouvoir d’achat des retraités"
+      },
+      "finance": null,
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "(Résistons)"
+      }
     },
     {
       "nom": "Natacha Polony",
@@ -209,20 +308,32 @@
       },
       "duree": null,
       "capi": null,
-      "autre": [
-        {
-          "texte": "[[carriere-longue|Carrières longues]] et pénibilité prises en compte.",
-          "sources": [
-            "psPolony"
-          ]
-        },
-        {
-          "texte": "Les retraités les plus aisés participeraient : pensions les plus hautes moins revalorisées, fin de l’abattement fiscal de 10 %.",
-          "sources": [
-            "psPolony"
-          ]
-        }
-      ]
+      "reforme": null,
+      "penible": {
+        "texte": "[[carriere-longue|Carrières longues]] et pénibilité prises en compte",
+        "sources": [
+          "psPolony"
+        ]
+      },
+      "pensions": {
+        "texte": "Les plus hautes seraient moins revalorisées",
+        "sources": [
+          "psPolony"
+        ]
+      },
+      "finance": {
+        "texte": "Fin de l’abattement fiscal de 10 % des retraités",
+        "sources": [
+          "psPolony"
+        ]
+      },
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "deux personnalités issues de la société civile"
+      }
     },
     {
       "nom": "Teddy Riner",
@@ -242,15 +353,23 @@
         ],
         "passage": "une part de capitalisation"
       },
-      "autre": [
-        {
-          "texte": "Une réforme qui tienne compte de la démographie et de la pénibilité.",
-          "sources": [
-            "psRiner"
-          ],
-          "passage": "il plaide pour une réforme qui tienne compte de la démographie"
-        }
-      ]
+      "reforme": null,
+      "penible": {
+        "texte": "Pénibilité prise en compte",
+        "sources": [
+          "psRiner"
+        ],
+        "passage": "critères de pénibilité"
+      },
+      "pensions": null,
+      "finance": null,
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "deux personnalités issues de la société civile"
+      }
     },
     {
       "nom": "Dominique de Villepin",
@@ -282,29 +401,35 @@
         ],
         "passage": "une retraite par capitalisation publique à rendement fixe"
       },
-      "autre": [
-        {
-          "texte": "Retraite minimum garantie par l’État.",
-          "sources": [
-            "villepinRetraites"
-          ],
-          "passage": "un étage de solidarité d’État garantissant une retraite minimum"
-        },
-        {
-          "texte": "Points en plus pour les métiers pénibles.",
-          "sources": [
-            "villepinRetraites"
-          ],
-          "passage": "par des points additionnels"
-        },
-        {
-          "texte": "Un an de débats, puis un référendum en avril 2028.",
-          "sources": [
-            "villepinRetraites"
-          ],
-          "passage": "débat parlementaire jusqu’en avril 2028"
-        }
-      ]
+      "reforme": null,
+      "penible": {
+        "texte": "Points en plus pour les métiers pénibles",
+        "sources": [
+          "villepinRetraites"
+        ],
+        "passage": "par des points additionnels"
+      },
+      "pensions": {
+        "texte": "Retraite minimum garantie par l’État",
+        "sources": [
+          "villepinRetraites"
+        ],
+        "passage": "un étage de solidarité d’État garantissant une retraite minimum"
+      },
+      "finance": {
+        "texte": "Valeur du point fixée chaque année pour garder l’équilibre",
+        "sources": [
+          "villepinRetraites"
+        ],
+        "passage": "pour maintenir l’équilibre entre contributions et prestations"
+      },
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "Dominique de Villepin (La France humaniste)"
+      }
     },
     {
       "nom": "Gabriel Attal",
@@ -336,22 +461,29 @@
         ],
         "passage": "introduire un véritable pilier de capitalisation"
       },
-      "autre": [
-        {
-          "texte": "Pension plus basse si on part tôt, plus élevée si on part tard.",
-          "sources": [
-            "attalAge"
-          ],
-          "passage": "partir tôt avec une pension moins élevée"
-        },
-        {
-          "texte": "1 000 € d’épargne retraite versés à la naissance.",
-          "sources": [
-            "attalCapi"
-          ],
-          "passage": "plan d’épargne retraite de 1 000 euros"
-        }
-      ]
+      "reforme": null,
+      "penible": {
+        "texte": "Son système profiterait d’abord aux carrières hachées et à ceux qui ont commencé tôt, dit-il",
+        "sources": [
+          "attalAge"
+        ],
+        "passage": "Le changement profite d'abord aux carrières hachées"
+      },
+      "pensions": {
+        "texte": "Plus basses si on part tôt, plus élevées si on part tard",
+        "sources": [
+          "attalAge"
+        ],
+        "passage": "partir tôt avec une pension moins élevée"
+      },
+      "finance": null,
+      "candidature": {
+        "texte": "Déclarée, une primaire est en débat dans son camp",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "la nécessité d'une primaire comme système de départage"
+      }
     },
     {
       "nom": "Édouard Philippe",
@@ -383,15 +515,41 @@
         ],
         "passage": "retraite par capitalisation collective et individuelle"
       },
-      "autre": [
-        {
-          "texte": "Départs avant 65 ans maintenus pour les [[carriere-longue|carrières longues]] et les personnes en mauvaise santé.",
-          "sources": [
-            "philippe"
-          ],
-          "passage": "Les personnes dont la santé est fragile"
-        }
-      ]
+      "reforme": {
+        "texte": "Reprise, puis prolongée",
+        "sources": [
+          "fiRetraites"
+        ],
+        "passage": "reprendre la réforme de 2023"
+      },
+      "penible": {
+        "texte": "Départs anticipés gardés pour les [[carriere-longue|carrières longues]], pénibilité négociée avec les partenaires sociaux",
+        "sources": [
+          "philippe"
+        ],
+        "passage": "la pénibilité sera négociée avec les partenaires sociaux"
+      },
+      "pensions": {
+        "texte": "Pas de baisse",
+        "sources": [
+          "philippe"
+        ],
+        "passage": "exclut toute baisse des pensions"
+      },
+      "finance": {
+        "texte": "Travailler plus longtemps, sans hausse des cotisations",
+        "sources": [
+          "philippe"
+        ],
+        "passage": "sauver nos retraites sans hausse des cotisations"
+      },
+      "candidature": {
+        "texte": "Déclarée, une primaire est en débat dans son camp",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "la nécessité d'une primaire comme système de départage"
+      }
     },
     {
       "nom": "Bruno Retailleau",
@@ -423,29 +581,35 @@
         ],
         "passage": "Le compte est alimenté par une cotisation de 1 % du salaire"
       },
-      "autre": [
-        {
-          "texte": "[[decote|Décote]] d’environ 7 % par année de départ avant 65 ans.",
-          "sources": [
-            "retailleauAge"
-          ],
-          "passage": "Chaque année de départ avant 65 ans"
-        },
-        {
-          "texte": "Les deux âges suivraient l’espérance de vie.",
-          "sources": [
-            "retailleauAge"
-          ],
-          "passage": "Ils évolueront ensuite avec l'espérance de vie"
-        },
-        {
-          "texte": "Les moyens des [[carriere-longue|carrières longues]] iraient aux branches, pour traiter la pénibilité métier par métier.",
-          "sources": [
-            "retailleauPenible"
-          ],
-          "passage": "consacrée aux carrières longues sera confiée aux partenaires sociaux"
-        }
-      ]
+      "reforme": null,
+      "penible": {
+        "texte": "Les moyens des [[carriere-longue|carrières longues]] iraient aux branches, pour traiter la pénibilité métier par métier",
+        "sources": [
+          "retailleauPenible"
+        ],
+        "passage": "consacrée aux carrières longues sera confiée aux partenaires sociaux"
+      },
+      "pensions": {
+        "texte": "Environ 7 % de moins par année de départ avant 65 ans",
+        "sources": [
+          "retailleauAge"
+        ],
+        "passage": "Chaque année de départ avant 65 ans"
+      },
+      "finance": {
+        "texte": "9 Md€ attendus des nouveaux âges en 2032, sans hausse des cotisations",
+        "sources": [
+          "retailleauAge"
+        ],
+        "passage": "La réforme des âges rapportera près de 9 milliards"
+      },
+      "candidature": {
+        "texte": "Déclarée, une primaire est en débat dans son camp",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "la nécessité d'une primaire comme système de départage"
+      }
     },
     {
       "nom": "David Lisnard",
@@ -471,29 +635,35 @@
         ],
         "passage": "introduire une part de capitalisation obligatoire"
       },
-      "autre": [
-        {
-          "texte": "3 points de cotisation iraient à la capitalisation, sur les 27 ou 28 actuels.",
-          "sources": [
-            "neAge"
-          ],
-          "passage": "24 iraient à la répartition et 3 à la capitalisation"
-        },
-        {
-          "texte": "Pension minimale pour tous dès 65 ans, et minimum vieillesse à 1 000 € par mois.",
-          "sources": [
-            "neProgramme"
-          ],
-          "passage": "conserver un socle de pension minimale"
-        },
-        {
-          "texte": "Réforme détaillée annoncée pour décembre ou janvier.",
-          "sources": [
-            "neAge"
-          ],
-          "passage": "il présentera sa réforme en décembre ou en janvier"
-        }
-      ]
+      "reforme": {
+        "texte": "Regrette son abandon",
+        "sources": [
+          "neAge"
+        ],
+        "passage": "regrette qu’on abandonne la réforme des retraites"
+      },
+      "penible": null,
+      "pensions": {
+        "texte": "Pension minimale pour tous dès 65 ans, et minimum vieillesse à 1 000 € par mois",
+        "sources": [
+          "neProgramme"
+        ],
+        "passage": "conserver un socle de pension minimale"
+      },
+      "finance": {
+        "texte": "3 points de cotisation iraient à la capitalisation, sur les 27 ou 28 actuels",
+        "sources": [
+          "neAge"
+        ],
+        "passage": "24 iraient à la répartition et 3 à la capitalisation"
+      },
+      "candidature": {
+        "texte": "Déclarée, une primaire est en débat dans son camp",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "la nécessité d'une primaire comme système de départage"
+      }
     },
     {
       "nom": "Nicolas Dupont-Aignan",
@@ -504,8 +674,20 @@
         ],
         "passage": "Nicolas Dupont-Aignan (Debout la France)"
       },
-      "age": null,
-      "duree": null,
+      "age": {
+        "texte": "Pas de recul (projet de son parti, écrit avant 2023)",
+        "sources": [
+          "dlfRetraites"
+        ],
+        "passage": "Maintenir l’âge minimum de départ"
+      },
+      "duree": {
+        "texte": "Pas d’allongement (projet de son parti, écrit avant 2023)",
+        "sources": [
+          "dlfRetraites"
+        ],
+        "passage": "Maintenir l’âge minimum de départ"
+      },
       "capi": {
         "texte": "Oui, 10 000 € versés à la naissance",
         "sources": [
@@ -513,15 +695,35 @@
         ],
         "passage": "capital de 10 000 euros"
       },
-      "autre": [
-        {
-          "texte": "Pensions [[indexation|indexées]] sur l’inflation.",
-          "sources": [
-            "nda"
-          ],
-          "passage": "maintenant l’indexation de leur pension sur l’inflation"
-        }
-      ]
+      "reforme": null,
+      "penible": {
+        "texte": "Pénibilité mieux prise en compte (projet de son parti, écrit avant 2023)",
+        "sources": [
+          "dlfRetraites"
+        ],
+        "passage": "Mieux prendre en compte la pénibilité du travail"
+      },
+      "pensions": {
+        "texte": "[[indexation|Indexées]] sur l’inflation",
+        "sources": [
+          "nda"
+        ],
+        "passage": "maintenant l’indexation de leur pension sur l’inflation"
+      },
+      "finance": {
+        "texte": "Plus de cotisants : emploi et natalité (projet de son parti, écrit avant 2023)",
+        "sources": [
+          "dlfRetraites"
+        ],
+        "passage": "Financer le système en augmentant le nombre de cotisants"
+      },
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "Nicolas Dupont-Aignan (Debout la France)"
+      }
     },
     {
       "nom": "Marine Le Pen",
@@ -553,36 +755,41 @@
         ],
         "passage": "obligatoire, conçu avec l’UDR d’Éric Ciotti"
       },
-      "autre": [
-        {
-          "texte": "[[abrogation|Abrogation]] de la réforme de 2023 au 1er janvier 2028.",
-          "sources": [
-            "lepenRetraites"
-          ],
-          "passage": "l’abrogation de la réforme d’Emmanuel Macron au 1er janvier 2028"
-        },
-        {
-          "texte": "[[decote|Décote]] de 2,5 % par trimestre manquant, et validation des trimestres durcie.",
-          "sources": [
-            "lepenRetraites"
-          ],
-          "passage": "La décote est de 2,5% par trimestre manquant"
-        },
-        {
-          "texte": "[[taux-plein|Taux plein]] à 67 ans conservé.",
-          "sources": [
-            "lepenRetraites"
-          ],
-          "passage": "Elle maintient le taux plein automatique à 67 ans"
-        },
-        {
-          "texte": "Candidature en attente d’une décision de justice, sur son pourvoi en cassation.",
-          "sources": [
-            "lcpListe"
-          ],
-          "passage": "dans l'attente de la décision sur son pourvoi en cassation"
-        }
-      ]
+      "reforme": {
+        "texte": "[[abrogation|Abrogation]] au 1er janvier 2028",
+        "sources": [
+          "lepenRetraites"
+        ],
+        "passage": "l’abrogation de la réforme d’Emmanuel Macron au 1er janvier 2028"
+      },
+      "penible": {
+        "texte": "Départ plus tôt pour ceux qui ont commencé tôt, [[carriere-longue|carrières longues]] gardées si plus favorables",
+        "sources": [
+          "lepenRetraites"
+        ],
+        "passage": "il est maintenu lorsqu’il est plus favorable"
+      },
+      "pensions": {
+        "texte": "[[indexation|Indexées]] pendant cinq ans",
+        "sources": [
+          "lepenRetraites"
+        ],
+        "passage": "garantit l’indexation"
+      },
+      "finance": {
+        "texte": "[[decote|Décote]] de 2,5 % par trimestre manquant, validation des trimestres durcie",
+        "sources": [
+          "lepenRetraites"
+        ],
+        "passage": "La décote est de 2,5% par trimestre manquant"
+      },
+      "candidature": {
+        "texte": "Déclarée, en attente d’une décision de justice sur son pourvoi en cassation",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "dans l'attente de la décision sur son pourvoi en cassation"
+      }
     },
     {
       "nom": "Éric Zemmour",
@@ -602,21 +809,23 @@
       },
       "duree": null,
       "capi": {
-        "texte": "Oui, pour remplacer la [[repartition|répartition]] en 20 à 30 ans",
+        "texte": "Oui, pour remplacer la [[repartition|répartition]] en 20 à 30 ans, sauf pour les personnes nées avant 1980",
         "sources": [
           "e1Capi"
         ],
-        "passage": "transition vers un système fondé sur la capitalisation"
+        "passage": "Les personnes nées avant 1980 resteraient intégralement"
       },
-      "autre": [
-        {
-          "texte": "Les personnes nées avant 1980 resteraient entièrement dans la [[repartition|répartition]].",
-          "sources": [
-            "e1Capi"
-          ],
-          "passage": "Les personnes nées avant 1980 resteraient intégralement"
-        }
-      ]
+      "reforme": null,
+      "penible": null,
+      "pensions": null,
+      "finance": null,
+      "candidature": {
+        "texte": "Déclarée",
+        "sources": [
+          "lcpListe"
+        ],
+        "passage": "Zemmour (Reconquête)"
+      }
     }
   ],
   "ages": [

@@ -104,6 +104,13 @@
       "licence": "CC BY-SA 3.0",
       "auteur": "Georges Seguin (Okki)",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "Jean Lassalle": {
+      "fichier": "/images/candidats/lassalle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean_Lassalle_05_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Antoine Lamielle",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     }
   },
   "partis": {
@@ -207,6 +214,11 @@
       "licence": "CC BY-SA 4.0",
       "auteur": "La France Humaniste",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "Résistons": {
+      "fichier": "/images/partis/resistons.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_de_R%C3%A9sistons.png",
+      "licence": "domaine public"
     }
   }
 }

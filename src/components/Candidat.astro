@@ -10,7 +10,7 @@ import images from '../data/images.json';
 import { idCandidat, idParti } from '../logos';
 const fiches = (candidats as any[]).map(c => {
   const r = retraites.candidats.find(x => x.nom === c.nom)!;
-  return { ...c, id: idCandidat(c.nom), parti: r.parti, statut: r.autre.filter(a => a.texte.startsWith('Candidature')), photo: (images.candidats as any)[c.nom], logo: (images.partis as any)[r.parti.texte] };
+  return { ...c, id: idCandidat(c.nom), parti: r.parti, candidature: r.candidature, role: c.parti, photo: (images.candidats as any)[c.nom], logo: (images.partis as any)[r.parti.texte] };
 });
 ---
 <dialog id="candidat" aria-labelledby="candidat-nom">
@@ -22,10 +22,12 @@ const fiches = (candidats as any[]).map(c => {
         <div><p class="meta">{c.logo ? <Terme id={idParti(c.parti.texte)}>{c.parti.texte}</Terme> : c.parti.texte}, selon LCP<Ref s={c.parti.sources} passage={c.parti.passage} /></p>{c.logo && <img class="logo-parti" src={c.logo.fichier} alt="" loading="lazy" />}</div>
       </div>
       <dl>
-        <div><dt>Qui est-ce ?</dt>{c.qui.map((i: any) => <dd><Info i={i} /></dd>)}</div>
+        <div><dt>Parti ou mouvement</dt><dd><Info i={c.role} /></dd></div>
+        <div><dt>Mandat ou métier</dt><dd><Info i={c.metier} /></dd></div>
         <div><dt>Présidentielles précédentes</dt><dd><Info i={c.avant} /></dd></div>
-        {c.statut.length > 0 && <div><dt>Sa candidature</dt>{c.statut.map((i: any) => <dd>{i.texte.replace(/\.$/, '')}, selon LCP<Ref s={i.sources} passage={i.passage} />.</dd>)}</div>}
-        {!c.programme && <div><dt>Programme</dt><dd data-sans-source="absence">Non trouvé sur son site de campagne au {retraites.maj}</dd></div>}
+        <div><dt>Candidature</dt><dd>{c.candidature.texte}, selon LCP<Ref s={c.candidature.sources} passage={c.candidature.passage} /></dd></div>
+        {!c.programme && <div><dt>Programme</dt><dd data-sans-source="absence">Non trouvé au {retraites.maj}</dd></div>}
+        {!c.site && <div><dt>Site de campagne</dt><dd data-sans-source="absence">Non trouvé au {retraites.maj}</dd></div>}
       </dl>
       <div class="actions">
         {c.programme && <a class="bouton" href={c.programme.url} target="_blank" rel="noopener">{c.programme.texte}</a>}

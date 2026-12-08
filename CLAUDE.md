@@ -19,11 +19,15 @@ Ne jamais deviner l'adresse d'un site de candidat : glucksmann2027.fr est une pa
 
 `npm run build` vérifie ces règles (`scripts/verifier-sources.mjs`, avec la liste des domaines autorisés), mais pas que la source dit bien ce qui est écrit : lire la page.
 
+## Égalité entre les candidats
+
+Aucun candidat n'est mis plus en avant qu'un autre, même si c'est demandé. Une information ajoutée pour un candidat l'est pour tous, dans la même rubrique ; sinon, « Non trouvé ». Hors des cartes et des fiches, ne pas citer seulement certains candidats, sauf pour expliquer une règle de la méthode.
+
 ## Ordre : toujours de la gauche vers la droite
 
 Candidats, partis, groupes, bords politiques : toujours affichés de la gauche vers la droite (listes, cartes, tableaux, énumérations dans une phrase).
 
 Ordre des blocs : circulaire du ministère de l'Intérieur du 2 février 2026 (annexe 3). Dans un bloc : places dans l'hémicycle, sinon ordre de la grille. Non-inscrits en dernier.
 
-- Candidats : Arthaud, Mélenchon, Roussel, Tondelier, Glucksmann, Polony, Riner, de Villepin, Attal, Philippe, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour.
+- Candidats : Arthaud, Mélenchon, Roussel, Tondelier, Glucksmann, Lassalle, Polony, Riner, de Villepin, Attal, Philippe, Retailleau, Lisnard, Dupont-Aignan, Le Pen, Zemmour.
 - Groupes : LFI, GDR, Écologiste et Social, Socialistes, LIOT, Démocrates, EPR, Horizons, Droite Républicaine, UDR, RN, non-inscrits.

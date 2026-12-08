@@ -16,6 +16,7 @@ const AVEC_LOGO: [string, string][] = [
   ['Les Écologistes', '(?:[Ll]es )?Écologistes|Écologiste et Social'],
   ['Parti socialiste', 'Parti socialiste|Socialistes'],
   ['Place publique', 'Place publique'],
+  ['Résistons', 'Résistons'],
   ['La France humaniste', 'La France [Hh]umaniste'],
   ['LIOT', 'LIOT|Libertés, Indépendants, Outre-mer et Territoires'],
   ['Mouvement démocrate', 'Mouvement démocrate|MoDem|Les Démocrates'],

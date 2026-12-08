@@ -994,5 +994,30 @@
         "passage": "Fondée le 17 juin 2025"
       }
     ]
+  },
+  "parti-resistons": {
+    "titre": "Résistons",
+    "hemicycle": {
+      "texte": "Aucun député ne s’est déclaré rattaché à ce parti.",
+      "sources": [
+        "anPartis"
+      ]
+    },
+    "texte": [
+      {
+        "texte": "Ce qu’il défend, selon lui : engager les Français à « reprendre la parole ».",
+        "sources": [
+          "resistons"
+        ],
+        "passage": "qui engage les Français à reprendre la parole"
+      },
+      {
+        "texte": "Qui l’a créé : Jean Lassalle, selon franceinfo.",
+        "sources": [
+          "fiPortraits"
+        ],
+        "passage": "avant de créer son parti, Résistons"
+      }
+    ]
   }
 }

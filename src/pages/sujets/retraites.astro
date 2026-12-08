@@ -9,8 +9,10 @@ import images from '../../data/images.json';
 import Credit from '../../components/Credit.astro';
 import { idCandidat, idParti } from '../../logos';
 // Médias cités dans une carte, à nommer dans le texte (règle des sources).
-const medias = c => [...new Set([c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
-const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
+// Les mêmes rubriques pour tous : une information ajoutée pour un candidat l'est pour les autres, ou vaut « Non trouvé ».
+const infos = c => [c.age, c.duree, c.capi, c.reforme, c.penible, c.pensions, c.finance];
+const medias = c => [...new Set(infos(c).filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
+const toutMedia = c => infos(c).filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
 // Un candidat sans parti n'a ni logo, ni fiche de parti.
 const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]]` });
 ---
@@ -24,7 +26,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
         <li>La réforme de 2023 porte peu à peu l’<Terme id="age-legal">âge légal</Terme> de 62 à 64 ans<Ref s="cc70" />. Elle est <strong>suspendue jusqu’en 2028</strong><Ref s="spSuspension" passage="sont suspendus jusqu’en 2028" />.</li>
         <li>Sans nouvelle loi, <strong>elle reprendra</strong> en 2028<Ref s="csr" />.</li>
         <li><strong>Cela peut changer dès cette année :</strong> dans le <Terme id="budget-secu">budget de la Sécurité sociale</Terme> pour 2027, le Sénat a voté l’annulation de la suspension<Ref s="senatSecu" passage="annulé la suspension de la réforme des retraites de 2023" />. Au 8 décembre, ce budget est en <Terme id="lecture">nouvelle lecture</Terme> à l’Assemblée<Ref s="anSecu" passage="Nouvelle lecture à l'Assemblée nationale" />. Le gouvernement y a utilisé le <Terme id="49-3">49.3</Terme>, et deux motions de censure ont été déposées<Ref s="anSecu" passage="Engagement de responsabilité du Gouvernement" />. Mais il ne l’a fait que sur la première partie du texte : l’annulation est dans la troisième, rien n’est donc encore décidé<Ref s="anSecuTexte" />.</li>
-        <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="roussel" passage="retour de la retraite à 60 ans à taux plein" /> <strong>à 65 ans</strong><Ref s="philippe" passage="Porter progressivement l’âge de départ à 65 ans" />. Dominique de Villepin veut que chacun choisisse son âge de départ<Ref s="villepinRetraites" passage="Chacun part à l’âge qu’il souhaite" />, et Gabriel Attal veut supprimer l’âge légal<Ref s="attalAge" passage="supprimer l'âge légal de départ et de ne conserver que la durée de cotisation" />.</li>
+        <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="melenchon" passage="restaurer le droit à la retraite à 60 ans à taux plein" /><Ref s="roussel" passage="retour de la retraite à 60 ans à taux plein" /> <strong>à 65 ans</strong><Ref s="philippe" passage="Porter progressivement l’âge de départ à 65 ans" /><Ref s="neProgramme" passage="la norme de l’âge légal de 65 ans" />. Certains veulent que chacun choisisse son âge de départ<Ref s="villepinRetraites" passage="Chacun part à l’âge qu’il souhaite" /> ou supprimer l’âge légal<Ref s="attalAge" passage="supprimer l'âge légal de départ et de ne conserver que la durée de cotisation" />.</li>
       </ul>
     </div>
     <nav class="sommaire" aria-label="Dans cette page"><a href="#vous">Et pour vous ?</a><a href="#chiffres">Les chiffres</a><a href="#candidats">Les candidats</a><a href="#debat">Le débat</a><a href="#vote">Le vote</a><a href="#references">Les sources</a></nav>
@@ -68,7 +70,10 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
             <div><dt><Terme id="age-legal">Âge de départ</Terme></dt><dd class="age"><Info i={c.age} /></dd></div>
             <div><dt><Terme id="trimestre">Durée de cotisation</Terme></dt><dd><Info i={c.duree} /></dd></div>
             <div><dt><Terme id="capitalisation">Capitalisation</Terme></dt><dd><Info i={c.capi} /></dd></div>
-            {c.autre.length > 0 && <div><dt>À savoir</dt><dd><ul>{c.autre.map(i => <li><Info i={i} /></li>)}</ul></dd></div>}
+            <div><dt>Réforme de 2023</dt><dd><Info i={c.reforme} /></dd></div>
+            <div><dt>Pénibilité et carrières longues</dt><dd><Info i={c.penible} /></dd></div>
+            <div><dt>Montant des pensions</dt><dd><Info i={c.pensions} /></dd></div>
+            <div><dt>Financement</dt><dd><Info i={c.finance} /></dd></div>
           </dl>
           {medias(c).length > 0 && <p class="src" data-sans-source="attribution">Positions {toutMedia(c) ? '' : 'en partie '}rapportées par {medias(c).join(" et ")}.</p>}
           <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={images.candidats[c.nom]} /> {images.partis[c.parti.texte] && <Credit type="Logo" i={images.partis[c.parti.texte]} />}</p>
@@ -83,14 +88,14 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
     <div class="debats">
       <div class="debat"><h3>Partir plus tard</h3><div>
         <p><strong>Pour.</strong> Le recul de l’âge de départ contient la hausse des dépenses, selon le <Terme id="cor">COR</Terme><Ref s="cor5" />.</p>
-        <p><strong>Contre.</strong> Il faut garantir des années de retraite en bonne santé, surtout aux ouvriers et aux métiers pénibles, dit Fabien Roussel<Ref s="roussel" passage="garantir des années de retraite en bonne santé" />.</p>
+        <p><strong>Contre.</strong> Après la réforme de 2010, les personnes sans emploi ni retraite ont dû attendre leur retraite plus longtemps, selon des travaux cités par la Cour des comptes<Ref s="cc67" />.</p>
       </div></div>
       <div class="debat"><h3>Partir plus tôt</h3><div>
-        <p><strong>Pour.</strong> La retraite est une conquête sociale qui permet le droit au repos, dit le programme de Jean-Luc Mélenchon<Ref s="melenchon" passage="La retraite est une conquête sociale essentielle" />.</p>
+        <p><strong>Pour.</strong> Tous n’ont pas la même durée de vie : à 35 ans, un ouvrier peut espérer vivre 5,3 ans de moins qu’un cadre, et une ouvrière 3,4 ans de moins qu’une femme cadre, selon l’Insee<Ref s="inseeVie" />.</p>
         <p><strong>Contre.</strong> Bloquer l’âge légal à 63 ans coûterait 13 Md€ aux finances publiques en 2035, dont 5,8 Md€ pour les retraites, selon la Cour des comptes<Ref s="cc72" />.</p>
       </div></div>
       <div class="debat"><h3>Ajouter de la <Terme id="capitalisation">capitalisation</Terme></h3><div>
-        <p><strong>Pour.</strong> Cela coûte moins cher aux comptes publics et finance l’économie, dit Gabriel Attal<Ref s="attalCapi" passage="coûte moins cher aux comptes publics" />.</p>
+        <p><strong>Pour.</strong> Si son rendement reste plus élevé que celui de la répartition, la pension peut être plus élevée pour un même euro cotisé, selon le COR<Ref s="corCapi10" />.</p>
         <p><strong>Contre.</strong> Le rendement dépend des risques financiers et des variations des marchés, rappelle le COR<Ref s="corCapi6" />.</p>
       </div></div>
     </div>
@@ -99,7 +104,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
   <section id="vote">
     <h2>Qui a voté la suspension ?</h2>
     <p>Le 12 novembre 2025, l’Assemblée a approuvé en <Terme id="lecture">première lecture</Terme> la suspension de la réforme : <strong>255 pour, 146 contre, 104 abstentions</strong><Ref s="scrutin" passage="Synthèse du vote" />.</p>
-    <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. La France insoumise a voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans », a dit Mathilde Panot<Ref s="seance" passage="Voter pour le décalage de la réforme des retraites" />. La Droite républicaine a annoncé voter contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" passage="dans un pays ruiné" />.</p>
+    <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. Des opposants à la réforme ont voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans »<Ref s="seance" passage="Voter pour le décalage de la réforme des retraites" />. D’autres députés ont voté contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" passage="dans un pays ruiné" />.</p>
     <p class="meta" data-sans-source="légende">Groupes rangés de la gauche vers la droite. <span class="barre">&nbsp; <span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</span></p>
     <div class="defile" tabindex="0" role="region" aria-label="Votes par groupe"><table>
       <thead><tr><th scope="col">Groupe</th><th scope="col">Pour</th><th scope="col">Contre</th><th scope="col">Abst.</th><td class="barre"></td></tr></thead>
