@@ -1,0 +1,140 @@
+{
+  "candidats": {
+    "Nathalie Arthaud": {
+      "fichier": "/images/candidats/arthaud.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Kokluts",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "Gabriel Attal": {
+      "fichier": "/images/candidats/attal.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Ismail Aissoub",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "Nicolas Dupont-Aignan": {
+      "fichier": "/images/candidats/dupont-aignan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Debout la France",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "Raphaël Glucksmann": {
+      "fichier": "/images/candidats/glucksmann.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
+      "licence": "conditions du Parlement européen",
+      "auteur": "© Union européenne 2024 - Source : EP",
+      "licenceUrl": "https://www.europarl.europa.eu/legal-notice/"
+    },
+    "Marine Le Pen": {
+      "fichier": "/images/candidats/le-pen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg",
+      "licence": "CC0",
+      "auteur": "Vox España",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "Jean-Luc Mélenchon": {
+      "fichier": "/images/candidats/melenchon.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "jlm2017.fr",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "Édouard Philippe": {
+      "fichier": "/images/candidats/philippe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
+      "licence": "CC0",
+      "auteur": "Wasasaq8",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "Bruno Retailleau": {
+      "fichier": "/images/candidats/retailleau.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Anthonymontardyfr",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "Fabien Roussel": {
+      "fichier": "/images/candidats/roussel.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Zouhair Nakara",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "Marine Tondelier": {
+      "fichier": "/images/candidats/tondelier.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "auteur": "Selbymay",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "Éric Zemmour": {
+      "fichier": "/images/candidats/zemmour.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg",
+      "licence": "CC0",
+      "auteur": "Anh De France",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "partis": {
+    "Lutte ouvrière": {
+      "fichier": "/images/partis/lutte-ouvriere.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_de_Lutte_Ouvri%C3%A8re.png",
+      "licence": "domaine public"
+    },
+    "Renaissance": {
+      "fichier": "/images/partis/renaissance.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Renaissance-logotype-officiel.svg",
+      "licence": "CC BY-SA 4.0",
+      "auteur": "Stéphane Séjourné et Valo139",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "Debout la France": {
+      "fichier": "/images/partis/debout-la-france.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Debout_la_France_logo_(2017).svg",
+      "licence": "domaine public"
+    },
+    "Place publique": {
+      "fichier": "/images/partis/place-publique.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Place_publique.svg",
+      "licence": "domaine public"
+    },
+    "Rassemblement national": {
+      "fichier": "/images/partis/rassemblement-national.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Rassemblement_National.svg",
+      "licence": "domaine public"
+    },
+    "La France insoumise": {
+      "fichier": "/images/partis/la-france-insoumise.png",
+      "page": "https://commons.wikimedia.org/wiki/File:LOGO-LFI-2026.png",
+      "licence": "domaine public"
+    },
+    "Horizons": {
+      "fichier": "/images/partis/horizons.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Parti_Politique_Horizons_-_2021.svg",
+      "licence": "domaine public"
+    },
+    "Les Républicains": {
+      "fichier": "/images/partis/les-republicains.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Les_R%C3%A9publicains_-_logo_(France,_2023).svg",
+      "licence": "domaine public"
+    },
+    "Parti communiste français": {
+      "fichier": "/images/partis/pcf.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_%E2%80%93_Parti_communiste_fran%C3%A7ais_(2018).svg",
+      "licence": "domaine public"
+    },
+    "Les Écologistes": {
+      "fichier": "/images/partis/les-ecologistes.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Les_%C3%89cologistes_(France).png",
+      "licence": "domaine public"
+    },
+    "Reconquête": {
+      "fichier": "/images/partis/reconquete.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_du_parti_Reconqu%C3%AAte.svg",
+      "licence": "domaine public"
+    }
+  }
+}

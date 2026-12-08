@@ -1,6 +1,6 @@
 // Règle d'or : bloque la génération si un texte affiché n'a pas de source.
 // Un texte qui n'affirme rien (titre de page, consigne, règle du site) porte data-sans-source="raison".
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'node-html-parser';
 
 const S = JSON.parse(readFileSync('src/data/sources.json', 'utf8'));
@@ -11,6 +11,8 @@ const DOMAINES = {
   candidat: ['attalpresident.fr', 'edouardphilippe.fr', 'melenchon2027.fr', 'fabienroussel2027.fr', 'place-publique.eu', 'dupontaignan.fr', 'lutte-ouvriere.org', 'lesecologistes.fr'],
   media: ['lcp.fr', 'publicsenat.fr', 'franceinfo.fr', 'europe1.fr'],
 };
+const images = JSON.parse(readFileSync('src/data/images.json', 'utf8'));
+const imagesParFichier = Object.fromEntries([...Object.values(images.candidats), ...Object.values(images.partis)].map(i => [i.fichier, i]));
 const BLOCS = 'p,li,dd,td,blockquote,output,tbody tr,option';
 const erreurs = [];
 const pages = readdirSync('dist', { recursive: true }).filter(f => f.endsWith('.html'));
@@ -36,6 +38,12 @@ for (const page of pages) {
     if (s?.type !== 'media') continue;
     const bloc = a.closest('[data-selon]') ?? a.closest('.carte') ?? a.closest('p,li,dd');
     if (!(bloc.getAttribute('data-selon') ?? bloc.text).includes(s.court)) erreurs.push(`${page} : ${s.court} cité sans être nommé dans le texte`);
+  }
+  // Une image doit avoir son crédit dans la même carte, et le fichier doit exister.
+  for (const img of main.querySelectorAll('img')) {
+    const src = img.getAttribute('src'), page_ = imagesParFichier[src]?.page;
+    if (!existsSync(`dist${src}`)) erreurs.push(`${page} : image absente ${src}`);
+    if (!page_ || !img.closest('.carte')?.querySelectorAll('.credit a').some(a => a.getAttribute('href') === page_)) erreurs.push(`${page} : image sans crédit ${src}`);
   }
   for (const b of main.querySelectorAll(BLOCS)) {
     const texte = b.text.replace(/\s+/g, ' ').trim();

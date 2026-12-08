@@ -1,0 +1,5 @@
+---
+// Crédit d'une image : page d'origine sur Wikimedia Commons, auteur et licence.
+const { type, i } = Astro.props;
+---
+<a href={i.page} target="_blank" rel="noopener">{type}</a> : {i.auteur ?? 'Wikimedia Commons'}, {i.licenceUrl ? <a href={i.licenceUrl} target="_blank" rel="noopener">{i.licence}</a> : i.licence}.

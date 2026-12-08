@@ -5,6 +5,8 @@ import Terme from '../../components/Terme.astro';
 import Info from '../../components/Info.astro';
 import d from '../../data/retraites.json';
 import S from '../../data/sources.json';
+import images from '../../data/images.json';
+import Credit from '../../components/Credit.astro';
 // Médias cités dans une carte, à nommer dans le texte (règle des sources).
 const medias = c => [...new Set([c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
 const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
@@ -55,7 +57,10 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
     <div class="cartes" id="cartes">
       {d.candidats.map(c => (
         <article class="carte" data-nom={c.nom}>
-          <div><h3>{c.nom}</h3><p class="meta" data-selon="LCP"><Info i={c.parti} /></p></div>
+          <div class="identite">
+            <img class="portrait" src={images.candidats[c.nom].fichier} alt={`Portrait de ${c.nom}`} width="96" height="112" />
+            <div><h3>{c.nom}</h3><p class="meta" data-selon="LCP"><Info i={c.parti} /></p><img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} /></div>
+          </div>
           <dl>
             <div><dt><Terme id="age-legal">Âge de départ</Terme></dt><dd class="age"><Info i={c.age} /></dd></div>
             <div><dt><Terme id="trimestre">Durée de cotisation</Terme></dt><dd><Info i={c.duree} /></dd></div>
@@ -63,6 +68,7 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
             {c.autre.length > 0 && <div><dt>À savoir</dt><dd><ul>{c.autre.map(i => <li><Info i={i} /></li>)}</ul></dd></div>}
           </dl>
           {medias(c).length > 0 && <p class="src" data-sans-source="attribution">Positions {toutMedia(c) ? '' : 'en partie '}rapportées par {medias(c).join(" et ")}.</p>}
+          <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={images.candidats[c.nom]} /> <Credit type="Logo" i={images.partis[c.parti.texte]} /></p>
         </article>
       ))}
     </div>
@@ -122,7 +128,9 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
   for (const c of cartes) {
     const nom = c.dataset.nom!;
     const b = document.createElement('button');
-    b.type = 'button'; b.textContent = nom; b.setAttribute('aria-pressed', 'false');
+    const photo = c.querySelector<HTMLImageElement>('.portrait')!.cloneNode() as HTMLImageElement;
+    photo.alt = ''; photo.width = photo.height = 32;
+    b.type = 'button'; b.append(photo, nom); b.setAttribute('aria-pressed', 'false');
     b.onclick = () => {
       choix.has(nom) ? choix.delete(nom) : choix.add(nom);
       b.setAttribute('aria-pressed', String(choix.has(nom))); filtrer();
