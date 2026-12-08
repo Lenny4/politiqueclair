@@ -22,11 +22,8 @@ const termes = Object.entries(glossaire) as [string, any][];
 </dialog>
 <dialog id="depute" aria-labelledby="depute-nom">
   <div class="entete"><h2 id="depute-nom"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
-  <dl>
-    <div><dt>Lieu d’élection</dt><dd><span data-champ="4"></span><Ref s="anListe" /></dd></div>
-    <div><dt>Groupe à l’Assemblée</dt><dd><span data-champ="5"></span><Ref s="anHemicycle" /></dd></div>
-    <div><dt>Parti déclaré pour le financement public</dt><dd><span data-champ="6"></span><Ref s="anPartis" /></dd></div>
-  </dl>
+  <dl></dl>
+  <p class="etat" role="status" data-sans-source="état du chargement" hidden></p>
   <a class="bouton" target="_blank" rel="noopener">Sa fiche sur le site de l’Assemblée</a>
 </dialog>
 <script>
@@ -56,11 +53,60 @@ const termes = Object.entries(glossaire) as [string, any][];
   const fiche = document.querySelector<HTMLDialogElement>('#depute');
   let chargement: Promise<Place[]> | undefined;
   const charger = () => chargement ??= fetch('/hemicycle.json').then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).catch(e => { chargement = undefined; throw e; });
-  const ouvrirFiche = (p: Place) => {
+  // Contenu : public/deputes/, refait par scripts/maj-deputes.py. Chaque ligne renvoie à la page officielle qui contient l'information.
+  const el = (nom: string, texte = '', props: object = {}) => Object.assign(document.createElement(nom), { textContent: texte }, props);
+  const lien = (url: string, texte: string) => el('a', texte, { href: url, target: '_blank', rel: 'noopener' });
+  let ouverte = '';
+  const ouvrirFiche = async (p: Place) => {
+    const page = `https://www.assemblee-nationale.fr/dyn/deputes/${ouverte = p[2]}`;
+    const dl = fiche!.querySelector('dl')!, etat = fiche!.querySelector<HTMLElement>('.etat')!;
+    const ligne = (titre: string, contenu?: string | string[] | HTMLElement, source: string | null = page) => {
+      if (!contenu || (Array.isArray(contenu) && !contenu.length)) return;
+      const dd = el('dd'), div = el('div');
+      dd.append(...(contenu instanceof HTMLElement ? [contenu] : [contenu].flat().map(x => el('span', x))));
+      if (source) { const sup = el('sup', '', { className: 'ref' }); const a = lien(source, '[source]'); a.setAttribute('aria-label', `Source : ${titre}, site de l’Assemblée nationale (nouvel onglet)`); sup.append(a); dd.lastElementChild!.append(sup); }
+      div.append(el('dt', titre), dd); dl.append(div);
+    };
     fiche!.querySelector('h2')!.textContent = p[3];
-    fiche!.querySelectorAll<HTMLElement>('[data-champ]').forEach(c => c.textContent = String(p[Number(c.dataset.champ)] || 'Non indiqué'));
-    fiche!.querySelector<HTMLAnchorElement>('.bouton')!.href = `https://www.assemblee-nationale.fr/dyn/deputes/${p[2]}`;
-    fiche!.showModal();
+    fiche!.querySelector<HTMLAnchorElement>('.bouton')!.href = page;
+    dl.replaceChildren();
+    ligne('Lieu d’élection', p[4]);
+    ligne('Groupe à l’Assemblée', p[5]);
+    const groupe = dl.lastElementChild!.querySelector('dd span')!;
+    ligne('Parti déclaré pour le financement public', p[6] || 'Non indiqué');
+    etat.hidden = false; etat.textContent = 'Chargement…';
+    if (!fiche!.open) fiche!.showModal();
+    fiche!.scrollTop = 0;
+    let d: any;
+    try { const r = await fetch(`/deputes/${p[2]}.json`); if (!r.ok) throw r; d = await r.json(); }
+    catch { if (ouverte === p[2]) etat.textContent = 'Le reste de la fiche n’a pas pu être chargé.'; return; }
+    if (ouverte !== p[2]) return; // une autre fiche a été ouverte entre-temps
+    etat.hidden = true;
+    if (d.roleGroupe) groupe.firstChild!.textContent += ` (${d.roleGroupe.toLowerCase()})`;
+    ligne('Mandat en cours', d.depuis && `Depuis le ${d.depuis}`, `${page}/fonctions`);
+    ligne('Commission', d.commission);
+    ligne('Naissance', d.naissance);
+    ligne('Profession', d.profession);
+    ligne('Suppléance', d.suppleant);
+    ligne('Permanence', d.adresses);
+    if (d.fonctions) {
+      const det = el('details');
+      det.append(el('summary', 'Voir la liste'));
+      for (const [type, liste] of Object.entries(d.fonctions) as [string, string[][]][]) {
+        const ul = el('ul');
+        ul.append(...liste.map(([nom, role]) => el('li', role ? `${nom} (${role.toLowerCase()})` : nom)));
+        det.append(el('h3', type), ul);
+      }
+      ligne('Autres fonctions à l’Assemblée', det, null);
+      const sup = el('sup', '', { className: 'ref' }); sup.append(lien(`${page}/fonctions`, '[source]')); det.parentElement!.append(sup);
+    }
+    const liens = Object.entries(d.liens ?? {}) as [string, string][];
+    if (d.hatvp) liens.unshift(['Déclaration d’intérêts et d’activités', d.hatvp]);
+    if (liens.length) {
+      const div = el('div', '', { className: 'liens' });
+      div.append(...liens.map(([nom, url]) => lien(url, nom)));
+      ligne('Liens', div, page);
+    }
   };
   if (fiche) {
     fiche.querySelector('.fermer')!.addEventListener('click', () => fiche.close());
