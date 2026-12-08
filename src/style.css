@@ -67,3 +67,6 @@ html:has(#glossaire[open]){overflow:hidden;scrollbar-gutter:stable}
 .bulle{position:absolute;transform:translate(-50%,calc(-100% - .8rem));background:var(--encre);color:#fff;font-size:.9rem;line-height:1.3;padding:.3rem .6rem;border-radius:.35rem;white-space:nowrap;pointer-events:none}
 #depute{width:min(28rem,calc(100% - 2rem));border:0;border-radius:.75rem;padding:1.5rem;color:inherit;box-shadow:0 .5rem 2rem #1d1a2655}#depute::backdrop{background:#1d1a2688}
 #depute dl{display:grid;gap:.75rem;margin:0 0 1.25rem}#depute dt{font-size:.9rem;color:var(--doux)}#depute dd{margin:0}
+.noms summary{cursor:pointer;color:var(--accent);padding:.6rem 0}.noms ul{list-style:none;margin:0;padding:0;columns:13rem}.noms li{break-inside:avoid}
+.noms button{width:100%;min-height:2.75rem;padding:.4rem .25rem;font:inherit;text-align:left;color:var(--accent);background:none;border:0;text-decoration:underline;cursor:pointer}
+.doigt{display:none}@media (hover:none){.souris{display:none}.doigt{display:inline}}

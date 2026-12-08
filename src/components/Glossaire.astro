@@ -109,4 +109,17 @@ const termes = Object.entries(glossaire) as [string, any][];
       else if (n >= 0) ouvrirFiche(places[n]);
     });
   });
+  // La même chose en liste, pour les doigts et les lecteurs d'écran.
+  panneau.querySelectorAll<HTMLDetailsElement>('.noms').forEach(liste => liste.addEventListener('toggle', async () => {
+    const ul = liste.querySelector('ul')!;
+    if (!liste.open || ul.children.length) return;
+    let places: Place[];
+    try { places = await charger(); } catch { liste.open = false; return; }
+    const siens = places.filter(p => p.length > 2 && liste.dataset.trace!.includes(`M${p[0]} ${p[1]}h0`)).sort((a, b) => a[3].localeCompare(b[3], 'fr'));
+    ul.replaceChildren(...siens.map(p => {
+      const li = document.createElement('li'), b = document.createElement('button');
+      b.type = 'button'; b.textContent = p[3]; b.addEventListener('click', () => ouvrirFiche(p));
+      li.append(b); return li;
+    }));
+  }));
 </script>
