@@ -5,7 +5,9 @@
       "nom": "Nathalie Arthaud",
       "parti": {
         "texte": "Lutte ouvrière",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Nathalie Arthaud (Lutte ouvrière)"
       },
       "age": null,
@@ -14,7 +16,9 @@
       "autre": [
         {
           "texte": "Hausse des pensions et [[indexation|indexation]] sur l’inflation.",
-          "sources": ["arthaud"]
+          "sources": [
+            "arthaud"
+          ]
         }
       ]
     },
@@ -22,33 +26,45 @@
       "nom": "Jean-Luc Mélenchon",
       "parti": {
         "texte": "La France insoumise",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Jean-Luc Mélenchon (La France insoumise)"
       },
       "age": {
         "texte": "60 ans, par étapes",
-        "sources": ["melenchon"],
+        "sources": [
+          "melenchon"
+        ],
         "passage": "restaurer le droit à la retraite à 60 ans à taux plein"
       },
       "duree": {
         "texte": "40 ans",
-        "sources": ["melenchon"],
+        "sources": [
+          "melenchon"
+        ],
         "passage": "40 annuités de cotisations"
       },
       "capi": {
         "texte": "Opposition",
-        "sources": ["fiCapi"],
+        "sources": [
+          "fiCapi"
+        ],
         "passage": "y sont opposés"
       },
       "autre": [
         {
           "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": ["melenchon"],
+          "sources": [
+            "melenchon"
+          ],
           "passage": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans"
         },
         {
           "texte": "Suppression de la [[decote|décote]].",
-          "sources": ["melenchon"],
+          "sources": [
+            "melenchon"
+          ],
           "passage": "Supprimer la décote"
         }
       ]
@@ -57,29 +73,39 @@
       "nom": "Fabien Roussel",
       "parti": {
         "texte": "Parti communiste français",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Fabien Roussel (Parti communiste français)"
       },
       "age": {
         "texte": "60 ans",
-        "sources": ["roussel"],
+        "sources": [
+          "roussel"
+        ],
         "passage": "retour de la retraite à 60 ans à taux plein"
       },
       "duree": null,
       "capi": {
         "texte": "Opposition",
-        "sources": ["fiCapi"],
+        "sources": [
+          "fiCapi"
+        ],
         "passage": "y sont opposés"
       },
       "autre": [
         {
           "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": ["roussel"],
+          "sources": [
+            "roussel"
+          ],
           "passage": "l'abrogation totale de la réforme de 2023"
         },
         {
           "texte": "Contribution des revenus financiers des entreprises.",
-          "sources": ["roussel"],
+          "sources": [
+            "roussel"
+          ],
           "passage": "contribution des revenus financiers des entreprises"
         }
       ]
@@ -88,30 +114,42 @@
       "nom": "Marine Tondelier",
       "parti": {
         "texte": "Les Écologistes",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Marine Tondelier (Les Ecologistes)"
       },
       "age": {
         "texte": "62 ans, avec un objectif de 60 ans",
-        "sources": ["ecolo116"]
+        "sources": [
+          "ecolo116"
+        ]
       },
       "duree": null,
       "capi": {
         "texte": "Opposition",
-        "sources": ["ecolo117"]
+        "sources": [
+          "ecolo117"
+        ]
       },
       "autre": [
         {
           "texte": "[[abrogation|Abrogation]] de l’âge légal à 64 ans.",
-          "sources": ["ecolo116"]
+          "sources": [
+            "ecolo116"
+          ]
         },
         {
           "texte": "Hausse des cotisations vieillesse de 0,2 point par an pendant le quinquennat.",
-          "sources": ["ecolo117"]
+          "sources": [
+            "ecolo117"
+          ]
         },
         {
           "texte": "Candidature en attente d’un vote de son parti, le 13 décembre.",
-          "sources": ["lcpListe"],
+          "sources": [
+            "lcpListe"
+          ],
           "passage": "un vote des militants de son parti"
         }
       ]
@@ -120,27 +158,37 @@
       "nom": "Raphaël Glucksmann",
       "parti": {
         "texte": "Place publique",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Raphaël Glucksmann (Place publique)"
       },
       "age": {
         "texte": "60 ans pour certains, plus tard pour d’autres",
-        "sources": ["placePublique"]
+        "sources": [
+          "placePublique"
+        ]
       },
       "duree": null,
       "capi": {
         "texte": "Opposition",
-        "sources": ["fiCapi"],
+        "sources": [
+          "fiCapi"
+        ],
         "passage": "y sont opposés"
       },
       "autre": [
         {
           "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": ["placePublique"]
+          "sources": [
+            "placePublique"
+          ]
         },
         {
           "texte": "Meilleure prise en compte des carrières pénibles ou hachées.",
-          "sources": ["placePublique"]
+          "sources": [
+            "placePublique"
+          ]
         }
       ]
     },
@@ -148,33 +196,45 @@
       "nom": "Gabriel Attal",
       "parti": {
         "texte": "Renaissance",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Gabriel Attal (Renaissance)"
       },
       "age": {
         "texte": "Plus d’âge légal",
-        "sources": ["attalAge"],
+        "sources": [
+          "attalAge"
+        ],
         "passage": "supprimer l'âge légal de départ et de ne conserver que la durée de cotisation"
       },
       "duree": {
         "texte": "Devient le seul critère",
-        "sources": ["attalAge"],
+        "sources": [
+          "attalAge"
+        ],
         "passage": "supprimer l'âge légal de départ et de ne conserver que la durée de cotisation"
       },
       "capi": {
         "texte": "Oui, à côté de la [[repartition|répartition]]",
-        "sources": ["attalCapi"],
+        "sources": [
+          "attalCapi"
+        ],
         "passage": "introduire un véritable pilier de capitalisation"
       },
       "autre": [
         {
           "texte": "Pension plus basse si on part tôt, plus élevée si on part tard.",
-          "sources": ["attalAge"],
+          "sources": [
+            "attalAge"
+          ],
           "passage": "partir tôt avec une pension moins élevée"
         },
         {
           "texte": "1 000 € d’épargne retraite versés à la naissance.",
-          "sources": ["attalCapi"],
+          "sources": [
+            "attalCapi"
+          ],
           "passage": "plan d’épargne retraite de 1 000 euros"
         }
       ]
@@ -183,28 +243,38 @@
       "nom": "Édouard Philippe",
       "parti": {
         "texte": "Horizons",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Édouard Philippe (Horizons)"
       },
       "age": {
         "texte": "65 ans, en moins de dix ans",
-        "sources": ["philippe"],
+        "sources": [
+          "philippe"
+        ],
         "passage": "Porter progressivement l’âge de départ à 65 ans"
       },
       "duree": {
         "texte": "45 ans",
-        "sources": ["philippe"],
+        "sources": [
+          "philippe"
+        ],
         "passage": "la durée de cotisation à 45 ans"
       },
       "capi": {
         "texte": "Oui, en plus de la [[repartition|répartition]]",
-        "sources": ["philippe"],
+        "sources": [
+          "philippe"
+        ],
         "passage": "retraite par capitalisation collective et individuelle"
       },
       "autre": [
         {
           "texte": "Départs avant 65 ans maintenus pour les [[carriere-longue|carrières longues]] et les personnes en mauvaise santé.",
-          "sources": ["philippe"],
+          "sources": [
+            "philippe"
+          ],
           "passage": "Les personnes dont la santé est fragile"
         }
       ]
@@ -213,34 +283,53 @@
       "nom": "Bruno Retailleau",
       "parti": {
         "texte": "Les Républicains",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Bruno Retailleau (Les Républicains)"
       },
       "age": {
-        "texte": "63 ans minimum ; [[taux-plein|taux plein]] automatique à 65 ans",
-        "sources": ["lcpRetailleau"],
-        "passage": "le départ à taux plein automatique serait fixé à 65 ans"
+        "texte": "63 ans minimum ; [[taux-plein|taux plein]] garanti à 65 ans",
+        "sources": [
+          "retailleauAge"
+        ],
+        "passage": "Partir dès 63 ans sera un droit"
       },
       "duree": {
         "texte": "43 ans",
-        "sources": ["fiRetraites"],
-        "passage": "43 années de cotisation"
+        "sources": [
+          "retailleauAge"
+        ],
+        "passage": "Avec 41 années cotisées sur 43"
       },
       "capi": {
-        "texte": "Oui, pour les jeunes",
-        "sources": ["lcpRetailleau"],
-        "passage": "l'introduction d'une part de retraite par capitalisation"
+        "texte": "Oui, pour chaque salarié, en plus de la [[repartition|répartition]]",
+        "sources": [
+          "retailleauCapi"
+        ],
+        "passage": "Le compte est alimenté par une cotisation de 1 % du salaire"
       },
       "autre": [
         {
-          "texte": "[[decote|Décote]] de 7 % par an.",
-          "sources": ["lcpRetailleau"],
-          "passage": "une décote de 7 % par an"
+          "texte": "[[decote|Décote]] d’environ 7 % par année de départ avant 65 ans.",
+          "sources": [
+            "retailleauAge"
+          ],
+          "passage": "Chaque année de départ avant 65 ans"
         },
         {
-          "texte": "L’âge du [[taux-plein|taux plein]] suivrait l’espérance de vie.",
-          "sources": ["lcpRetailleau"],
-          "passage": "l'âge de départ à taux plein progressera également"
+          "texte": "Les deux âges suivraient l’espérance de vie.",
+          "sources": [
+            "retailleauAge"
+          ],
+          "passage": "Ils évolueront ensuite avec l'espérance de vie"
+        },
+        {
+          "texte": "Les moyens des [[carriere-longue|carrières longues]] iraient aux branches, pour traiter la pénibilité métier par métier.",
+          "sources": [
+            "retailleauPenible"
+          ],
+          "passage": "consacrée aux carrières longues sera confiée aux partenaires sociaux"
         }
       ]
     },
@@ -296,20 +385,26 @@
       "nom": "Nicolas Dupont-Aignan",
       "parti": {
         "texte": "Debout la France",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Nicolas Dupont-Aignan (Debout la France)"
       },
       "age": null,
       "duree": null,
       "capi": {
         "texte": "Oui, 10 000 € versés à la naissance",
-        "sources": ["nda"],
+        "sources": [
+          "nda"
+        ],
         "passage": "capital de 10 000 euros"
       },
       "autre": [
         {
           "texte": "Pensions [[indexation|indexées]] sur l’inflation.",
-          "sources": ["nda"],
+          "sources": [
+            "nda"
+          ],
           "passage": "maintenant l’indexation de leur pension sur l’inflation"
         }
       ]
@@ -318,38 +413,52 @@
       "nom": "Marine Le Pen",
       "parti": {
         "texte": "Rassemblement national",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Marine Le Pen (Rassemblement national)"
       },
       "age": {
         "texte": "De 60 à 62 ans, selon l’âge d’entrée dans la vie active",
-        "sources": ["senatLePen"],
+        "sources": [
+          "senatLePen"
+        ],
         "passage": "cinq paliers, de 60 à 62 ans"
       },
       "duree": {
         "texte": "De 40 à 42 ans",
-        "sources": ["senatLePen"],
+        "sources": [
+          "senatLePen"
+        ],
         "passage": "cotisé 40 annuités"
       },
       "capi": {
         "texte": "Oui, obligatoire",
-        "sources": ["senatLePen"],
+        "sources": [
+          "senatLePen"
+        ],
         "passage": "ce dispositif serait obligatoire et universel"
       },
       "autre": [
         {
           "texte": "[[decote|Décote]] plus forte et validation des trimestres durcie.",
-          "sources": ["senatLePen"],
+          "sources": [
+            "senatLePen"
+          ],
           "passage": "la décote, appliquée aux pensions"
         },
         {
           "texte": "[[taux-plein|Taux plein]] à 67 ans conservé.",
-          "sources": ["senatLePen"],
+          "sources": [
+            "senatLePen"
+          ],
           "passage": "partir à taux plein à 67 ans"
         },
         {
           "texte": "Candidature en attente d’une décision de justice, sur son pourvoi en cassation.",
-          "sources": ["lcpListe"],
+          "sources": [
+            "lcpListe"
+          ],
           "passage": "dans l'attente de la décision sur son pourvoi en cassation"
         }
       ]
@@ -358,24 +467,32 @@
       "nom": "Éric Zemmour",
       "parti": {
         "texte": "Reconquête",
-        "sources": ["lcpListe"],
+        "sources": [
+          "lcpListe"
+        ],
         "passage": "Zemmour (Reconquête)"
       },
       "age": {
         "texte": "64 ans, puis 65 ans à partir de 2032",
-        "sources": ["e1Direct"],
+        "sources": [
+          "e1Direct"
+        ],
         "passage": "64 ans puis 65 ans à partir de 2032"
       },
       "duree": null,
       "capi": {
         "texte": "Oui, pour remplacer la [[repartition|répartition]] en 20 à 30 ans",
-        "sources": ["e1Capi"],
+        "sources": [
+          "e1Capi"
+        ],
         "passage": "transition vers un système fondé sur la capitalisation"
       },
       "autre": [
         {
           "texte": "Les personnes nées avant 1980 resteraient entièrement dans la [[repartition|répartition]].",
-          "sources": ["e1Capi"],
+          "sources": [
+            "e1Capi"
+          ],
           "passage": "Les personnes nées avant 1980 resteraient intégralement"
         }
       ]
@@ -432,17 +549,77 @@
     }
   ],
   "votes": [
-    ["La France insoumise", 0, 60, 0],
-    ["Gauche démocrate et républicaine (dont PCF)", 1, 11, 0],
-    ["Écologiste et Social", 30, 0, 4],
-    ["Socialistes", 67, 0, 0],
-    ["LIOT", 17, 0, 3],
-    ["Les Démocrates", 11, 1, 18],
-    ["Ensemble pour la République", 3, 5, 67],
-    ["Horizons", 0, 29, 1],
-    ["Droite Républicaine", 8, 25, 9],
-    ["Union des droites", 0, 14, 0],
-    ["Rassemblement National", 112, 0, 0],
-    ["Non inscrits", 6, 1, 2]
+    [
+      "La France insoumise",
+      0,
+      60,
+      0
+    ],
+    [
+      "Gauche démocrate et républicaine (dont PCF)",
+      1,
+      11,
+      0
+    ],
+    [
+      "Écologiste et Social",
+      30,
+      0,
+      4
+    ],
+    [
+      "Socialistes",
+      67,
+      0,
+      0
+    ],
+    [
+      "LIOT",
+      17,
+      0,
+      3
+    ],
+    [
+      "Les Démocrates",
+      11,
+      1,
+      18
+    ],
+    [
+      "Ensemble pour la République",
+      3,
+      5,
+      67
+    ],
+    [
+      "Horizons",
+      0,
+      29,
+      1
+    ],
+    [
+      "Droite Républicaine",
+      8,
+      25,
+      9
+    ],
+    [
+      "Union des droites",
+      0,
+      14,
+      0
+    ],
+    [
+      "Rassemblement National",
+      112,
+      0,
+      0
+    ],
+    [
+      "Non inscrits",
+      6,
+      1,
+      2
+    ]
   ]
 }

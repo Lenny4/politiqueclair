@@ -89,3 +89,7 @@ th .logo-mini{width:4.5em;max-width:none;height:1.6em;margin-right:.75em;vertica
 .definition>h3{margin-top:1.5rem}.definition .credit,#candidat .credit{font-size:.75rem;color:var(--doux);overflow-wrap:anywhere;margin:1rem 0 0}
 #candidat dl{display:grid;gap:.75rem;margin:1rem 0 1.25rem}#candidat dt{font-size:.9rem;color:var(--doux)}#candidat dd{margin:0}#candidat .meta{margin:0}
 .references summary{cursor:pointer;color:var(--accent)}
+@media (max-width:40rem){
+  .puces{display:grid;grid-template-columns:1fr 1fr}.puce{min-width:0;border-radius:.75rem}.puce label{padding:0 .4rem 0 .6rem}.puce button{flex:1;min-width:0;padding-right:.3rem;gap:.4rem;font-size:.85rem;line-height:1.2}.puce .portrait{flex:none}
+  table{min-width:0}.barre{display:none}th,td{padding:.5rem .3rem}th .logo-mini{display:block;margin:0 0 .2rem;object-position:left}
+}

@@ -181,13 +181,6 @@
     "date": "novembre 2026",
     "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf#page=2"
   },
-  "lcpRetailleau": {
-    "type": "media",
-    "court": "LCP",
-    "nom": "LCP, « Bruno Retailleau veut un âge minimal de départ à 63 ans »",
-    "date": "23 septembre 2026",
-    "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
-  },
   "lcpListe": {
     "type": "media",
     "court": "LCP",
@@ -201,13 +194,6 @@
     "nom": "Public Sénat, « Que contient la réforme des retraites présentée par Marine Le Pen ? »",
     "date": "17 novembre 2026",
     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
-  },
-  "fiRetraites": {
-    "type": "media",
-    "court": "franceinfo",
-    "nom": "franceinfo, « Que proposent les principaux candidats pour les retraites ? »",
-    "date": "consulté le 8 décembre 2026",
-    "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html"
   },
   "fiCapi": {
     "type": "media",
@@ -698,5 +684,117 @@
     "nom": "Régions et peuples solidaires, « Bureau fédéral »",
     "date": "consulté le 8 décembre 2026",
     "url": "https://www.federation-rps.org/la-federation/bureau-federal"
+  },
+  "retailleauAge": {
+    "type": "candidat",
+    "court": "Bruno Retailleau",
+    "nom": "Programme de Bruno Retailleau, « Pouvoir partir dès 63 ans, à 65 ans pour un taux plein garanti »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.avecretailleau.fr/projet/mesure/d"
+  },
+  "retailleauCapi": {
+    "type": "candidat",
+    "court": "Bruno Retailleau",
+    "nom": "Programme de Bruno Retailleau, « Donner à chaque salarié un capital pour sa retraite »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.avecretailleau.fr/projet/mesure/donner-a-chaque-francais-un-capital-pour-sa-retraite"
+  },
+  "retailleauPenible": {
+    "type": "candidat",
+    "court": "Bruno Retailleau",
+    "nom": "Programme de Bruno Retailleau, « Traiter la pénibilité métier par métier »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.avecretailleau.fr/projet/mesure/traiter-la-penibilite-metier-par-metier"
+  },
+  "fiZemmour": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo, page consacrée à Éric Zemmour",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.franceinfo.fr/politique/eric-zemmour/"
+  },
+  "fiPeyiA": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Le député Jean-Philippe Nilor crée son mouvement politique »",
+    "date": "février 2019",
+    "url": "https://la1ere.franceinfo.fr/martinique/depute-jean-philippe-nilor-cree-son-mouvement-politique-baptise-peyi-676269.html"
+  },
+  "fiPeyiA2": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Le parti politique martiniquais Péyi-A fait sa rentrée »",
+    "date": "septembre 2024",
+    "url": "https://la1ere.franceinfo.fr/martinique/le-parti-politique-martiniquais-peyi-a-fait-sa-rentree-1525709.html"
+  },
+  "fiTapura": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Edouard Fritch et Lana Tetuanui, candidats officiels du Tapura aux sénatoriales »",
+    "date": "2026",
+    "url": "https://la1ere.franceinfo.fr/polynesie/tahiti/polynesie-francaise/edouard-fritch-et-lana-tetuanui-candidats-officiels-du-tapura-aux-senatoriales-1712089.html"
+  },
+  "fiTerritoriales": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Territoriales 2023 : trois questions pour comprendre les élections locales en Polynésie »",
+    "date": "2023",
+    "url": "https://la1ere.franceinfo.fr/territoriales-2023-trois-questions-pour-comprendre-les-elections-locales-en-polynesie-1382098.html"
+  },
+  "fiAhip": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), entretien avec Nicole Sanquer",
+    "date": "2026",
+    "url": "https://la1ere.franceinfo.fr/polynesie/il-faut-avoir-le-courage-politique-d-interroger-notre-population-sur-l-avenir-institutionnel-affirme-nicole-sanquer-1744026.html"
+  },
+  "fiGnc": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Générations NC prône l’union pour les élections provinciales »",
+    "date": "2026",
+    "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/generations-nc-prone-l-union-pour-les-elections-provinciales-et-souhaite-conforter-sonia-backes-a-la-presidence-de-la-province-sud-1692836.html"
+  },
+  "fiGnc2": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Le Rassemblement souhaite une union la plus large possible du camp non indépendantiste »",
+    "date": "2026",
+    "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/provinciales-2026-le-rassemblement-souhaite-une-union-la-plus-large-possible-du-camp-non-independantiste-1700491.html"
+  },
+  "fiArchipel": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Candidats déclarés et panorama des partis politiques » à Saint-Pierre-et-Miquelon",
+    "date": "2026",
+    "url": "https://la1ere.franceinfo.fr/saintpierremiquelon/municipales-2026-a-saint-pierre-et-miquelon-candidats-declares-et-panorama-des-partis-politiques-1670259.html"
+  },
+  "fiPlr": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « L’Union des forces progressistes de La Réunion fait sa rentrée »",
+    "date": "août 2026",
+    "url": "https://la1ere.franceinfo.fr/reunion/l-union-des-forces-progressistes-de-la-reunion-fait-sa-rentree-avec-l-election-presidentielle-en-ligne-de-mire-1733552.html"
+  },
+  "fiRezistans": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « L’ARCP et le FG974 laissent place à un nouveau parti »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://la1ere.franceinfo.fr/reunion/l-arcp-et-le-fg974-laissent-place-un-nouveau-parti-rezistans-egalite-974-373881.html"
+  },
+  "fiRezistans2": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Les députés Jean-Hugues Ratenon et Perceval Gaillard appellent Emmanuel Macron à respecter les résultats »",
+    "date": "juillet 2024",
+    "url": "https://la1ere.franceinfo.fr/reunion/les-deputes-jean-hugues-ratenon-et-perceval-gaillard-appellent-emmanuel-macron-a-respecter-les-resultats-des-elections-legislatives-1509278.html"
+  },
+  "fiPpdg": {
+    "type": "media",
+    "court": "franceinfo",
+    "nom": "franceinfo (La 1ère), « Le PPDG s’ancre dans sa revendication autonomiste »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://la1ere.franceinfo.fr/guadeloupe/le-ppdg-s-ancre-dans-sa-revendication-autonomiste-1444496.html"
   }
 }

@@ -99,7 +99,7 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]
     <h2>Qui a voté la suspension ?</h2>
     <p>Le 12 novembre 2025, l’Assemblée a approuvé en <Terme id="lecture">première lecture</Terme> la suspension de la réforme : <strong>255 pour, 146 contre, 104 abstentions</strong><Ref s="scrutin" passage="Synthèse du vote" />.</p>
     <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. La France insoumise a voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans », a dit Mathilde Panot<Ref s="seance" passage="Voter pour le décalage de la réforme des retraites" />. La Droite républicaine a annoncé voter contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" passage="dans un pays ruiné" />.</p>
-    <p class="meta" data-sans-source="légende">Groupes rangés de la gauche vers la droite. &nbsp; <span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</p>
+    <p class="meta" data-sans-source="légende">Groupes rangés de la gauche vers la droite. <span class="barre">&nbsp; <span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</span></p>
     <div class="defile" tabindex="0" role="region" aria-label="Votes par groupe"><table>
       <thead><tr><th scope="col">Groupe</th><th scope="col">Pour</th><th scope="col">Contre</th><th scope="col">Abst.</th><td class="barre"></td></tr></thead>
       <tbody>{d.votes.map(([g, p, c, a]) => (

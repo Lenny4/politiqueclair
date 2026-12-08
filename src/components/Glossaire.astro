@@ -23,7 +23,7 @@ const termes = (Object.entries(glossaire) as [string, any][]).map(([id, t]) => [
   {termes.map(([id, t, c]) => (
     <article class="definition" id={`def-${id}`} data-titre={t.titre} hidden>
       {t.texte.map((i: any) => <p>{i.texte}<Ref s={i.sources} passage={i.passage} /></p>)}
-      {!t.texte.length && <p data-sans-source="absence">Nous n’avons pas encore de présentation de ce parti.</p>}
+      {!t.texte.length && <p data-sans-source="absence">Nous n’avons pas trouvé de présentation fiable de ce parti.</p>}
       {c && <><h3>Candidature à la présidentielle de 2027</h3>
         <button type="button" class="lien-candidat bloc" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog"><img class="portrait" src={c.photo.fichier} alt="" width="64" height="75" loading="lazy" /><span><strong>{c.nom}</strong><br />Voir sa fiche</span></button>
         <p class="meta">{c.info.texte}<Ref s={c.info.sources} passage={c.info.passage} />.{c.statut.map(s => <> {s.texte.replace(/\.$/, '')}, selon LCP<Ref s={s.sources} passage={s.passage} />.</>)}</p></>}

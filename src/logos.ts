@@ -54,7 +54,7 @@ export const logoDe = (texte: string) => { const m = [...texte.matchAll(motif)][
 /** HTML d'un texte, avec les noms cliquables. Le texte reçu doit déjà être du HTML sûr. */
 export const avecLiens = (texte: string) => texte.replace(motif, (mot, ...g) => {
   const { terme, candidat, logo } = lienDe(g.slice(0, LIENS.length));
-  return `${logo ? `<img class="logo-mini" src="${logo}" alt="">` : ''}<button type="button" class="${candidat ? `lien-candidat" data-candidat="${candidat}` : `terme" data-terme="${terme}`}" aria-haspopup="dialog" title="Voir la fiche">${mot}</button>`;
+  return `<button type="button" class="${candidat ? `lien-candidat" data-candidat="${candidat}` : `terme" data-terme="${terme}`}" aria-haspopup="dialog" title="Voir la fiche">${logo ? `<img class="logo-mini" src="${logo}" alt="">` : ''}${mot}</button>`;
 });
 
 const VIDES = /^(area|base|br|col|embed|hr|img|input|link|meta|source|track|wbr)$/i;

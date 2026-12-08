@@ -751,7 +751,22 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti de Martinique, créé en 2019 par Jean-Philippe Nilor et Marcellin Nadeau, selon franceinfo.",
+        "sources": [
+          "fiPeyiA"
+        ],
+        "passage": "tout nouveau parti politique créé par le député"
+      },
+      {
+        "texte": "Marcellin Nadeau en était coprésident en septembre 2024, selon franceinfo.",
+        "sources": [
+          "fiPeyiA2"
+        ],
+        "passage": "le coprésident de Péyi-A"
+      }
+    ]
   },
   "parti-rezistans-egalite-974": {
     "titre": "Rézistan's Égalité 974",
@@ -762,7 +777,22 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti de La Réunion, qui met en avant la justice sociale. Il est né d’une fusion avec le Front de gauche local, selon franceinfo.",
+        "sources": [
+          "fiRezistans"
+        ],
+        "passage": "ont fusionné pour peser"
+      },
+      {
+        "texte": "Jean-Hugues Ratenon et Perceval Gaillard en sont membres, selon franceinfo.",
+        "sources": [
+          "fiRezistans2"
+        ],
+        "passage": "dont font partie les deux députés"
+      }
+    ]
   },
   "parti-pour-la-reunion": {
     "titre": "Pour la Réunion",
@@ -773,7 +803,15 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti de La Réunion, mené par Huguette Bello, selon franceinfo.",
+        "sources": [
+          "fiPlr"
+        ],
+        "passage": "la cheffe de file du PLR"
+      }
+    ]
   },
   "parti-ppdg": {
     "titre": "Parti progressiste démocratique guadeloupéen",
@@ -784,7 +822,15 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti de Guadeloupe, favorable à l’autonomie, dirigé par Jacques Bangou lors de son 9e congrès, selon franceinfo.",
+        "sources": [
+          "fiPpdg"
+        ],
+        "passage": "du parti dirigé par Jacques Bangou"
+      }
+    ]
   },
   "parti-progres-974": {
     "titre": "Progrès-974",
@@ -806,7 +852,22 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti autonomiste de Polynésie française, selon franceinfo.",
+        "sources": [
+          "fiTerritoriales"
+        ],
+        "passage": "les formations autonomistes sont donc beaucoup plus nombreuses"
+      },
+      {
+        "texte": "Qui le dirige : Nicole Sanquer, présidente, selon franceinfo.",
+        "sources": [
+          "fiAhip"
+        ],
+        "passage": "députée et présidente de A Here ia Porinetia"
+      }
+    ]
   },
   "parti-archipel-demain": {
     "titre": "Archipel demain",
@@ -817,7 +878,15 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti de Saint-Pierre-et-Miquelon, fondé en 1985. Il réunit des personnes de droite et de gauche et n’est lié à aucun mouvement national, selon franceinfo.",
+        "sources": [
+          "fiArchipel"
+        ],
+        "passage": "Il a été fondé en 1985"
+      }
+    ]
   },
   "parti-ambition-reunion": {
     "titre": "Association ambition Réunion",
@@ -839,7 +908,15 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti autonomiste de Polynésie française, présidé par Édouard Fritch, selon franceinfo.",
+        "sources": [
+          "fiTapura"
+        ],
+        "passage": "Le président du Tapura Huiraatira"
+      }
+    ]
   },
   "parti-generations-nc": {
     "titre": "Générations NC",
@@ -850,6 +927,21 @@
         "anHemicycle"
       ]
     },
-    "texte": []
+    "texte": [
+      {
+        "texte": "Un parti de Nouvelle-Calédonie, du camp loyaliste, opposé à l’indépendance, selon franceinfo.",
+        "sources": [
+          "fiGnc"
+        ],
+        "passage": "éviter à tout prix une désunion du camp loyaliste"
+      },
+      {
+        "texte": "Qui le dirige : Nicolas Metzdorf, président, selon franceinfo.",
+        "sources": [
+          "fiGnc2"
+        ],
+        "passage": "de son président Nicolas Metzdorf"
+      }
+    ]
   }
 }
