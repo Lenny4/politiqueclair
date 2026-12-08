@@ -27,12 +27,26 @@
     "date": "juin 2026",
     "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf#page=5"
   },
-  "corCapi": {
+  "corCapi3": {
     "type": "officiel",
     "court": "COR",
-    "nom": "COR, « Répartition et capitalisation », parties 1.1 et 1.2",
+    "nom": "COR, « Répartition et capitalisation », p. 3 du PDF",
     "date": "18 décembre 2025",
-    "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Doc_06_R%C3%A9partition%20%C3%A0%20Capitalisation.pdf"
+    "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Doc_06_R%C3%A9partition%20%C3%A0%20Capitalisation.pdf#page=3"
+  },
+  "corCapi4": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "COR, « Répartition et capitalisation », p. 4 du PDF",
+    "date": "18 décembre 2025",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Doc_06_R%C3%A9partition%20%C3%A0%20Capitalisation.pdf#page=4"
+  },
+  "corCapi6": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "COR, « Répartition et capitalisation », p. 6 du PDF",
+    "date": "18 décembre 2025",
+    "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Doc_06_R%C3%A9partition%20%C3%A0%20Capitalisation.pdf#page=6"
   },
   "cc70": {
     "type": "officiel",
@@ -163,9 +177,9 @@
   "arthaud": {
     "type": "candidat",
     "court": "Lutte ouvrière",
-    "nom": "Dépliant de campagne de Nathalie Arthaud",
+    "nom": "Dépliant de campagne de Nathalie Arthaud, p. 2",
     "date": "novembre 2026",
-    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf"
+    "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf#page=2"
   },
   "lcpRetailleau": {
     "type": "media",

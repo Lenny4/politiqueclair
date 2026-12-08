@@ -24,10 +24,14 @@ for (const page of pages) {
   const main = parse(readFileSync(`dist/${page}`, 'utf8')).querySelector('main');
   if (!main) { erreurs.push(`${page} : pas de <main>`); continue; }
   for (const s of main.querySelectorAll('sup.ref')) if (!s.querySelector('a')) erreurs.push(`${page} : appel de source non numéroté`);
-  for (const a of main.querySelectorAll('sup.ref a')) if (!main.querySelector(a.getAttribute('href'))) erreurs.push(`${page} : référence absente ${a.getAttribute('href')}`);
+  // L'appel mène droit à la source, la même que celle de la liste en bas de page.
+  for (const a of main.querySelectorAll('sup.ref a')) {
+    const href = a.getAttribute('href'), url = main.querySelector(`#ref-${a.getAttribute('data-n')}`)?.querySelectorAll('a')[1]?.getAttribute('href');
+    if (!url || href.split('#:~:')[0] !== url) erreurs.push(`${page} : référence absente ou différente ${href}`);
+  }
   // Un média doit être nommé dans le texte qui le cite.
   for (const a of main.querySelectorAll('sup.ref a')) {
-    const li = main.querySelector(a.getAttribute('href'));
+    const li = main.querySelector(`#ref-${a.getAttribute('data-n')}`);
     const s = parUrl[li?.querySelectorAll('a')[1]?.getAttribute('href')];
     if (s?.type !== 'media') continue;
     const bloc = a.closest('[data-selon]') ?? a.closest('.carte') ?? a.closest('p,li,dd');

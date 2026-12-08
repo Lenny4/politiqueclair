@@ -15,9 +15,9 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
     <div class="essentiel">
       <h2>L’essentiel</h2>
       <ul>
-        <li>La réforme de 2023 porte peu à peu l’âge légal de 62 à 64 ans<Ref s="cc70" />. Elle est <strong>suspendue jusqu’en 2028</strong><Ref s="spSuspension" />.</li>
+        <li>La réforme de 2023 porte peu à peu l’âge légal de 62 à 64 ans<Ref s="cc70" />. Elle est <strong>suspendue jusqu’en 2028</strong><Ref s="spSuspension" passage="sont suspendus jusqu’en 2028" />.</li>
         <li>Sans nouvelle loi, <strong>elle reprendra</strong> en 2028<Ref s="csr" />.</li>
-        <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="roussel" /> <strong>à 65 ans</strong><Ref s="philippe" />. L’un d’eux veut supprimer l’âge légal<Ref s="attalAge" />.</li>
+        <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="roussel" passage="retour de la retraite à 60 ans à taux plein" /> <strong>à 65 ans</strong><Ref s="philippe" passage="Porter progressivement l’âge de départ à 65 ans" />. L’un d’eux veut supprimer l’âge légal<Ref s="attalAge" passage="supprimer l'âge légal de départ et de ne conserver que la durée de cotisation" />.</li>
       </ul>
     </div>
     <nav class="sommaire" aria-label="Dans cette page"><a href="#vous">Et pour vous ?</a><a href="#chiffres">Les chiffres</a><a href="#candidats">Les candidats</a><a href="#debat">Le débat</a><a href="#vote">Le vote</a><a href="#references">Les sources</a></nav>
@@ -25,14 +25,14 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
 
   <section id="vous">
     <h2>Et pour vous ?</h2>
-    <p>Voici la règle actuelle pour le cas général. On peut partir plus tôt dans certains cas : carrière longue, incapacité permanente après un accident du travail ou une maladie professionnelle, exposition à l’amiante<Ref s="spAge" />.</p>
+    <p>Voici la règle actuelle pour le cas général. On peut partir plus tôt dans certains cas : carrière longue, incapacité permanente après un accident du travail ou une maladie professionnelle, exposition à l’amiante<Ref s="spAge" passage="Vous pouvez partir en retraite anticipée avant l'âge minimum de départ" />.</p>
     <div class="outil">
       <label>Votre année de naissance
         <select id="naissance" data-sans-source="saisie">{d.ages.map(a => <option value={a.cle} data-age={a.age} data-trim={a.trim}>{a.label}</option>)}</select>
       </label>
-      <output for="naissance">Départ possible dès <strong id="r-age">{d.ages[0].age}</strong>, avec <span id="r-trim">{d.ages[0].trim}</span> trimestres pour une pension sans décote<Ref s="assurance" /></output>
+      <output for="naissance">Départ possible dès <strong id="r-age">{d.ages[0].age}</strong>, avec <span id="r-trim">{d.ages[0].trim}</span> trimestres pour une pension sans décote<Ref s="assurance" passage="Évolution prévisionnelle de l'âge de départ à la retraite" /></output>
     </div>
-    <p>À 67 ans, la décote disparaît même s’il vous manque des trimestres<Ref s="assurance" />.</p>
+    <p>À 67 ans, la décote disparaît même s’il vous manque des trimestres<Ref s="assurance" passage="La retraite est calculée au taux maximum à partir d’un certain âge" />.</p>
   </section>
 
   <section id="chiffres">
@@ -64,7 +64,7 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
         </article>
       ))}
     </div>
-    <p><strong>Répartition :</strong> les cotisations des actifs paient directement les pensions des retraités. <strong>Capitalisation :</strong> les cotisations sont épargnées et investies sur les marchés financiers<Ref s="corCapi" />.</p>
+    <p><strong>Répartition :</strong> les cotisations des actifs paient directement les pensions des retraités<Ref s="corCapi3" />. <strong>Capitalisation :</strong> les cotisations sont épargnées et investies sur les marchés financiers<Ref s="corCapi4" />.</p>
   </section>
 
   <section id="debat">
@@ -72,28 +72,28 @@ const toutMedia = c => [c.age, c.duree, c.capi, ...c.autre].filter(Boolean).flat
     <div class="debats">
       <div class="debat"><h3>Partir plus tard</h3><div>
         <p><strong>Pour.</strong> Le recul de l’âge de départ contient la hausse des dépenses, selon le COR<Ref s="cor5" />.</p>
-        <p><strong>Contre.</strong> Il faut garantir des années de retraite en bonne santé, surtout aux ouvriers et aux métiers pénibles, dit Fabien Roussel<Ref s="roussel" />.</p>
+        <p><strong>Contre.</strong> Il faut garantir des années de retraite en bonne santé, surtout aux ouvriers et aux métiers pénibles, dit Fabien Roussel<Ref s="roussel" passage="garantir des années de retraite en bonne santé" />.</p>
       </div></div>
       <div class="debat"><h3>Partir plus tôt</h3><div>
-        <p><strong>Pour.</strong> La retraite est une conquête sociale qui permet le droit au repos, dit le programme de Jean-Luc Mélenchon<Ref s="melenchon" />.</p>
+        <p><strong>Pour.</strong> La retraite est une conquête sociale qui permet le droit au repos, dit le programme de Jean-Luc Mélenchon<Ref s="melenchon" passage="La retraite est une conquête sociale essentielle" />.</p>
         <p><strong>Contre.</strong> Bloquer l’âge légal à 63 ans coûterait 13 Md€ aux finances publiques en 2035, dont 5,8 Md€ pour les retraites, selon la Cour des comptes<Ref s="cc72" />.</p>
       </div></div>
       <div class="debat"><h3>Ajouter de la capitalisation</h3><div>
-        <p><strong>Pour.</strong> Cela coûte moins cher aux comptes publics et finance l’économie, dit Gabriel Attal<Ref s="attalCapi" />.</p>
-        <p><strong>Contre.</strong> Le rendement dépend des risques financiers et des variations des marchés, rappelle le COR<Ref s="corCapi" />.</p>
+        <p><strong>Pour.</strong> Cela coûte moins cher aux comptes publics et finance l’économie, dit Gabriel Attal<Ref s="attalCapi" passage="coûte moins cher aux comptes publics" />.</p>
+        <p><strong>Contre.</strong> Le rendement dépend des risques financiers et des variations des marchés, rappelle le COR<Ref s="corCapi6" />.</p>
       </div></div>
     </div>
   </section>
 
   <section id="vote">
     <h2>Qui a voté la suspension ?</h2>
-    <p>Le 12 novembre 2025, l’Assemblée a approuvé en première lecture la suspension de la réforme : <strong>255 pour, 146 contre, 104 abstentions</strong><Ref s="scrutin" />.</p>
-    <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. La France insoumise a voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans », a dit Mathilde Panot<Ref s="seance" />. La Droite républicaine a annoncé voter contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" />.</p>
+    <p>Le 12 novembre 2025, l’Assemblée a approuvé en première lecture la suspension de la réforme : <strong>255 pour, 146 contre, 104 abstentions</strong><Ref s="scrutin" passage="Synthèse du vote" />.</p>
+    <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. La France insoumise a voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans », a dit Mathilde Panot<Ref s="seance" passage="Voter pour le décalage de la réforme des retraites" />. La Droite républicaine a annoncé voter contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" passage="dans un pays ruiné" />.</p>
     <p class="meta" data-sans-source="légende"><span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</p>
     <div class="defile" tabindex="0" role="region" aria-label="Votes par groupe"><table>
       <thead><tr><th scope="col">Groupe</th><th scope="col">Pour</th><th scope="col">Contre</th><th scope="col">Abst.</th><td class="barre"></td></tr></thead>
       <tbody>{d.votes.map(([g, p, c, a]) => (
-        <tr><th scope="row">{g}<Ref s="scrutin" /></th><td>{p}</td><td>{c}</td><td>{a}</td><td class="barre" aria-hidden="true"><div class="piste"><i class="pour" style={`flex:${p}`}></i><i class="contre" style={`flex:${c}`}></i><i class="abst" style={`flex:${a}`}></i></div></td></tr>
+        <tr><th scope="row">{g}<Ref s="scrutin" passage="Répartition des votes par groupe" /></th><td>{p}</td><td>{c}</td><td>{a}</td><td class="barre" aria-hidden="true"><div class="piste"><i class="pour" style={`flex:${p}`}></i><i class="contre" style={`flex:${c}`}></i><i class="abst" style={`flex:${a}`}></i></div></td></tr>
       ))}</tbody>
     </table></div>
   </section>

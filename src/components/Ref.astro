@@ -1,9 +1,13 @@
 ---
-// Appel de source. Le numéro et la liste des références sont ajoutés par src/middleware.ts.
+// Appel de source : ouvre directement la source. Le numéro et la liste des références sont ajoutés par src/middleware.ts.
+// `passage` : phrase recopiée à l'identique de la page source ; le navigateur s'y rend et la surligne. Pour un PDF, mettre #page=N dans l'adresse.
 import sources from '../data/sources.json';
-const { s } = Astro.props;
+const { s, passage } = Astro.props;
 const ids: string[] = [s].flat().filter(Boolean);
 if (!ids.length) throw new Error(`Information sans source sur ${Astro.url.pathname}`);
 for (const id of ids) if (!(id in sources)) throw new Error(`Source inconnue : « ${id} » (${Astro.url.pathname})`);
+if (passage && (ids.length > 1 || (sources as any)[ids[0]].url.includes('#'))) throw new Error(`Passage impossible pour « ${ids} » : une seule source, sans # dans son adresse`);
+// Le tiret a un sens particulier dans « :~:text= » : il doit être encodé.
+const ancre = passage && encodeURIComponent(passage).replace(/-/g, '%2D').replace(/'/g, '%27');
 ---
-{ids.map(id => <sup class="ref" data-ref={id}></sup>)}
+{ids.map(id => <sup class="ref" data-ref={id} data-ancre={ancre ?? ''}></sup>)}
