@@ -1,0 +1,1010 @@
+{
+ "id": "grand-age-handicap",
+ "titre": "Grand âge et handicap",
+ "question": "Qui aide les personnes dépendantes, et qui paie ?",
+ "description": "Ehpad, aide à domicile, proches aidants, allocations, école : l’essentiel sur le grand âge et le handicap, avec les propositions des candidats à la présidentielle 2027.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "L’argent public consacré à cette aide atteint **95,7 Md€ en 2024**. La Sécurité sociale en paie 61 %, l’État 24 % et les départements 14 %, sans compter ce que paient les familles{{grand-age-handicap-cnsa10}}.",
+  "En [[ehpad|Ehpad]], la Sécurité sociale paie les soins, et les départements la plus grande part de l’aide au quotidien. **L’hébergement est à votre charge**, avec des aides possibles{{grand-age-handicap-tarif|est à la charge du résident qui, en fonction de sa situation financière}}. Les sénateurs veulent étendre à toute la France une réforme de ce financement{{senatSecu|ils ont pérennisé et généralisé la réforme du financement des Ehpad}}.",
+  "À l’école, les députés ont voté pour que les [[aesh|AESH]] deviennent fonctionnaires{{grand-age-handicap-scrutin}}. Le Sénat a reçu le texte le 29 octobre 2026{{grand-age-handicap-senat-aesh|transmis au Sénat le 29 octobre 2026}} : **la règle n’a pas changé**.",
+  "Les candidats ont des priorités différentes. Pour **les Ehpad** : les retirer aux groupes à but lucratif{{grand-age-handicap-melenchon|Collectiviser les EHPAD privés à but lucratif}}, créer des places{{grand-age-handicap-villepin15|Construire 100 000 places d’EHPAD et de logements intermédiaires pour le grand âge}}, ajouter du personnel{{grand-age-handicap-dlf-dep|Augmenter de 25 % du taux d’encadrement en EHPAD}} ou les rafraîchir l’été{{grand-age-handicap-attal-clim|Les écoles et les EHPAD sont rafraîchis en priorité}}. Pour **l’[[aah|AAH]]** : l’augmenter{{grand-age-handicap-melenchon|en revalorisant l’allocation aux adultes handicapés (AAH) à hauteur du SMIC}}, ou faciliter son cumul avec un salaire{{grand-age-handicap-philippe|le cumul intégral de l’AAH et des revenus du travail pendant un an}}."
+ ],
+ "vous": [
+  "**Vous avez besoin d’aide à la maison ?** Dès 60 ans, demandez l’[[apa|Apa]] à votre département. Elle va jusqu’à 2 080,33 € par mois{{grand-age-handicap-apa|Au maximum 2 080,33 €}}. Vous ne payez rien si vos ressources ne dépassent pas 933,89 € par mois{{grand-age-handicap-apa|Jusqu'à 933,89 €}}.",
+  "**Vous ne pouvez pas payer l’Ehpad ?** L’aide sociale à l’hébergement peut régler la différence. Vos enfants peuvent devoir participer{{grand-age-handicap-ash|ses obligés alimentaires (enfants, gendres, belles-filles)}}. Le département peut se rembourser sur votre succession{{grand-age-handicap-ash|Le département peut récupérer l'ASH versée}}.",
+  "**Vous aidez un proche ?** Le congé de proche aidant peut être indemnisé 66,64 € par jour{{grand-age-handicap-conge|66,64 €}}, dans la limite de 66 jours par personne aidée{{grand-age-handicap-conge|dans la limite de 66 jours par personne aidée}}.",
+  "**Vous êtes handicapé ?** L’AAH va jusqu’à 1 041,59 € par mois{{grand-age-handicap-aah|le montant maximal de l'AAH qui est de 1 041,59 €}}. La demande passe par la [[mdph|MDPH]], qui répondait en 4,8 mois en moyenne en 2024{{grand-age-handicap-cnsa17}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "2 164 €",
+   "texte": "par mois en moyenne pour une chambre seule dans un Ehpad habilité à l’aide sociale en 2024, et 3 128 € dans les autres{{grand-age-handicap-prix}}"
+  },
+  {
+   "valeur": "1,39 million",
+   "texte": "de personnes touchent l’Apa fin 2024, dont 832 100 à domicile{{grand-age-handicap-cnsa13}}"
+  },
+  {
+   "valeur": "9,3 millions",
+   "texte": "de personnes environ disaient en 2021 aider régulièrement un proche handicapé ou en perte d’autonomie{{grand-age-handicap-cnsa26}}"
+  },
+  {
+   "valeur": "39 000",
+   "texte": "élèves, environ, attendent l’accompagnant auquel ils ont droit à la rentrée 2026{{grand-age-handicap-aesh|élèves ayant droit à un accompagnement humain étaient sans solution}}"
+  }
+ ],
+ "explication": [
+  "**Et pour 2027 ?** Le gouvernement a proposé 44,4 Md€ pour la branche autonomie de la Sécurité sociale, soit 2,5 % de plus{{grand-age-handicap-alerte|prévoit une hausse de 2,5 % de l’objectif de dépenses}}. Le conseil de la CNSA, la caisse qui gère cet argent, juge que c’est insuffisant{{grand-age-handicap-alerte|Cette progression reste insuffisante au regard de l’évolution des besoins}}. Il craint aussi que l’Apa à domicile vous laisse davantage à payer{{grand-age-handicap-alerte|L’augmentation du reste à charge qui pourrait en résulter}}. Ce [[budget-secu|budget]] n’est pas encore voté{{anSecu|Nouvelle lecture à l'Assemblée nationale}}."
+ ],
+ "rubriques": [
+  [
+   "ehpad",
+   "Ehpad et hébergement",
+   "ehpad"
+  ],
+  [
+   "domicile",
+   "Aide à domicile"
+  ],
+  [
+   "aidants",
+   "Proches aidants"
+  ],
+  [
+   "allocations",
+   "Allocations handicap",
+   "aah"
+  ],
+  [
+   "acces",
+   "Accessibilité"
+  ],
+  [
+   "ecole",
+   "École",
+   "aesh"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "ehpad": {
+    "texte": "Embaucher, d’après une liste des besoins établie par le personnel",
+    "sources": [
+     "grand-age-handicap-arthaud"
+    ]
+   },
+   "domicile": null,
+   "aidants": null,
+   "allocations": {
+    "texte": "Indexer les revenus sur l’inflation, y compris ceux des personnes handicapées qui vivent d’allocations",
+    "sources": [
+     "grand-age-handicap-arthaud-prix"
+    ],
+    "passage": "Ça l’est pour ceux qui sont obligés de vivre d’allocations"
+   },
+   "acces": null,
+   "ecole": {
+    "texte": "Dénonce le manque d’AESH",
+    "sources": [
+     "grand-age-handicap-arthaud-aesh"
+    ],
+    "passage": "On manque d’enseignants, d’infirmières, d’AESH"
+   }
+  },
+  "melenchon": {
+   "ehpad": {
+    "texte": "Créer 10 000 places par an en Ehpad public pendant cinq ans, retirer les Ehpad au secteur lucratif",
+    "sources": [
+     "grand-age-handicap-melenchon"
+    ],
+    "passage": "Créer 10 000 places par an en établissement d’hébergement"
+   },
+   "domicile": {
+    "texte": "Faire payer par la Sécu les soins, l’accompagnement et l’aménagement du logement",
+    "sources": [
+     "grand-age-handicap-melenchon"
+    ],
+    "passage": "Prendre en charge les conditions du maintien à domicile"
+   },
+   "aidants": {
+    "texte": "Créer un statut d’aidant familial, avec rémunération, formation et repos",
+    "sources": [
+     "grand-age-handicap-melenchon"
+    ],
+    "passage": "Créer un véritable statut d’aidant familial, avec une rémunération réelle"
+   },
+   "allocations": {
+    "texte": "Porter l’AAH au niveau du Smic",
+    "sources": [
+     "grand-age-handicap-melenchon"
+    ],
+    "passage": "en revalorisant l’allocation aux adultes handicapés (AAH) à hauteur du SMIC"
+   },
+   "acces": {
+    "texte": "Imposer 100 % de logements neufs accessibles, aider à adapter les anciens",
+    "sources": [
+     "grand-age-handicap-melenchon"
+    ],
+    "passage": "imposer 100 % de logements accessibles dans les constructions neuves"
+   },
+   "ecole": {
+    "texte": "Rendre les AESH fonctionnaires, en recruter, et ne plus en partager un entre plusieurs élèves",
+    "sources": [
+     "grand-age-handicap-melenchon"
+    ],
+    "passage": "Créer un corps de fonctionnaires pour les personnels d’accompagnement des élèves"
+   }
+  },
+  "roussel": {
+   "ehpad": {
+    "texte": "Créer 300 000 emplois en Ehpad, mettre les Ehpad des groupes privés sous tutelle (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-roussel22a"
+    ],
+    "passage": "il sera créé sur trois ans 300 000 emplois en Ehpad"
+   },
+   "domicile": {
+    "texte": "Créer 100 000 postes d’aides à domicile et un service national d’aide à l’autonomie (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-roussel22a"
+    ],
+    "passage": "300 000 emplois en Ehpad et 100 000 aides à domicile"
+   },
+   "aidants": {
+    "texte": "Créer un statut des aidants, avec un congé plus long et mieux indemnisé (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-roussel22a"
+    ],
+    "passage": "avec une augmentation de l’indemnité et de la durée du congé"
+   },
+   "allocations": {
+    "texte": "Créer un revenu d’existence pour les personnes qui ne peuvent pas travailler (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-roussel22b"
+    ],
+    "passage": "un revenu d’existence sera destiné aux personnes qui ne peuvent travailler"
+   },
+   "acces": {
+    "texte": "Rétablir l’obligation d’adapter les logements neufs au handicap (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-roussel22b"
+    ],
+    "passage": "sera rétablie pour les logements neufs"
+   },
+   "ecole": {
+    "texte": "Garantir un AESH dès la rentrée à chaque élève qui en a besoin, créer un statut",
+    "sources": [
+     "grand-age-handicap-roussel"
+    ]
+   }
+  },
+  "tondelier": {
+   "ehpad": {
+    "texte": "Développer les Ehpad publics ou de l’économie sociale, avec des tarifs encadrés et progressifs",
+    "sources": [
+     "grand-age-handicap-tondelier128"
+    ]
+   },
+   "domicile": {
+    "texte": "Revaloriser l’Apa à domicile, développer les services de soins et d’aide à domicile",
+    "sources": [
+     "grand-age-handicap-tondelier128"
+    ]
+   },
+   "aidants": {
+    "texte": "Créer un statut des aidants familiaux et mieux rémunérer leur congé",
+    "sources": [
+     "grand-age-handicap-tondelier128"
+    ]
+   },
+   "allocations": {
+    "texte": "Augmenter l’AAH de 250 €, avec une réponse en 3 mois maximum",
+    "sources": [
+     "grand-age-handicap-tondelier143"
+    ]
+   },
+   "acces": {
+    "texte": "Rendre accessibles logements et espaces publics, sanctionner le non-respect de la loi",
+    "sources": [
+     "grand-age-handicap-tondelier143"
+    ]
+   },
+   "ecole": {
+    "texte": "Titulariser les 144 000 AESH, une classe accessible au moins dans chaque école",
+    "sources": [
+     "grand-age-handicap-tondelier143"
+    ]
+   }
+  },
+  "glucksmann": {
+   "ehpad": {
+    "texte": "Sortir les Ehpad de la logique marchande",
+    "sources": [
+     "grand-age-handicap-glucksmann"
+    ],
+    "passage": "Nous démarchandiserons les EHPAD et les crèches"
+   },
+   "domicile": {
+    "texte": "Coordonner les aides, garantir l’accompagnement et l’aide à domicile",
+    "sources": [
+     "grand-age-handicap-glucksmann56"
+    ]
+   },
+   "aidants": {
+    "texte": "Créer un service de relais et de répit, travailler à une indemnité d’aidant familial",
+    "sources": [
+     "grand-age-handicap-glucksmann56"
+    ]
+   },
+   "allocations": null,
+   "acces": {
+    "texte": "Rendre à nouveau obligatoire l’accessibilité de tous les logements neufs",
+    "sources": [
+     "grand-age-handicap-glucksmann58"
+    ]
+   },
+   "ecole": null
+  },
+  "lassalle": {
+   "ehpad": null,
+   "domicile": {
+    "texte": "Revaloriser le statut et le salaire des aides à domicile (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-lassalle"
+    ],
+    "passage": "Revaloriser le statut et le salaire des aides à domicile"
+   },
+   "aidants": {
+    "texte": "Revaloriser le statut et le salaire des aidants de personnes handicapées (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-lassalle"
+    ],
+    "passage": "Revaloriser le statut et le salaire des aidants"
+   },
+   "allocations": {
+    "texte": "Supprimer les seuils d’âge de la prestation de compensation du handicap (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-lassalle"
+    ],
+    "passage": "Supprimer les seuils d’âge de la prestation de compensation"
+   },
+   "acces": {
+    "texte": "Adapter logements, centres de loisirs et équipements urbains (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-lassalle"
+    ],
+    "passage": "Adapter les logements, centres de loisirs et équipements urbains"
+   },
+   "ecole": {
+    "texte": "Généraliser le temps plein des AESH à 24 heures, payé 1 700 € nets (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-lassalle"
+    ],
+    "passage": "Généraliser les temps plein à 24 heures"
+   }
+  },
+  "polony": {
+   "ehpad": {
+    "texte": "Créer des places réservées aux personnes handicapées âgées, former le personnel des Ehpad au handicap",
+    "sources": [
+     "grand-age-handicap-polony"
+    ],
+    "passage": "Créer des places dédiées aux personnes handicapées vieillissantes"
+   },
+   "domicile": {
+    "texte": "Aider les personnes handicapées âgées à rester chez elles, avec des équipements de mobilité",
+    "sources": [
+     "grand-age-handicap-polony"
+    ],
+    "passage": "Faciliter le maintien à domicile par des équipements de mobilité"
+   },
+   "aidants": {
+    "texte": "Créer un congé handicap de 16 semaines, indemnisé selon le salaire",
+    "sources": [
+     "grand-age-handicap-polony"
+    ],
+    "passage": "Instaurer un congé handicap de 16 semaines"
+   },
+   "allocations": {
+    "texte": "Laisser une part de l’AAH à ceux qui travaillent, quel que soit leur revenu",
+    "sources": [
+     "grand-age-handicap-polony"
+    ],
+    "passage": "puissent en conserver une part lorsqu’ils travaillent"
+   },
+   "acces": {
+    "texte": "Plan pour les gares et métros, fonds national pour les communes",
+    "sources": [
+     "grand-age-handicap-polony"
+    ],
+    "passage": "pour rendre accessibles les gares et les réseaux de métro"
+   },
+   "ecole": {
+    "texte": "Rendre les AESH fonctionnaires, ouvrir des classes et des places spécialisées",
+    "sources": [
+     "grand-age-handicap-polony"
+    ],
+    "passage": "Créer un véritable statut de fonctionnaire pour les AESH"
+   }
+  },
+  "riner": {
+   "ehpad": null,
+   "domicile": null,
+   "aidants": null,
+   "allocations": null,
+   "acces": null,
+   "ecole": null
+  },
+  "villepin": {
+   "ehpad": {
+    "texte": "Construire 100 000 places d’Ehpad et de logements intermédiaires en dix ans",
+    "sources": [
+     "grand-age-handicap-villepin15"
+    ],
+    "passage": "Construire 100 000 places d’EHPAD et de logements intermédiaires pour le grand âge"
+   },
+   "domicile": null,
+   "aidants": {
+    "texte": "Inscrire l’aidant dans le code du travail, reconnaître une qualité de « travailleur aidant »",
+    "sources": [
+     "grand-age-handicap-villepin14"
+    ],
+    "passage": "notamment l’inscription de la définition de l’aidant"
+   },
+   "allocations": {
+    "texte": "Refondre la prestation de compensation du handicap, sans barrière d’âge à 60 ans",
+    "sources": [
+     "grand-age-handicap-villepin14"
+    ],
+    "passage": "en supprimant notamment la barrière d’âge de 60 ans"
+   },
+   "acces": {
+    "texte": "Rendre accessibles les services publics essentiels d’ici 2029, tous les bâtiments publics d’ici 2035",
+    "sources": [
+     "grand-age-handicap-villepin14"
+    ],
+    "passage": "d’ici 2029 et de tous les bâtiments publics d’ici 2035"
+   },
+   "ecole": {
+    "texte": "Un enseignant référent formé pour piloter l’inclusion et répartir les AESH",
+    "sources": [
+     "grand-age-handicap-villepin14"
+    ],
+    "passage": "des établissements scolaires par un enseignant référent formé"
+   }
+  },
+  "attal": {
+   "ehpad": {
+    "texte": "Rafraîchir en priorité les Ehpad et les écoles",
+    "sources": [
+     "grand-age-handicap-attal-clim"
+    ],
+    "passage": "Les écoles et les EHPAD sont rafraîchis en priorité"
+   },
+   "domicile": null,
+   "aidants": null,
+   "allocations": null,
+   "acces": null,
+   "ecole": {
+    "texte": "Créer un corps professionnel pour les AESH, avec formation et carrière",
+    "sources": [
+     "grand-age-handicap-attal"
+    ],
+    "passage": "veut créer un véritable corps professionnel pour les AESH"
+   }
+  },
+  "philippe": {
+   "ehpad": {
+    "texte": "Créer 100 000 logements adaptés ou partagés d’ici 2035, entre le domicile et l’établissement",
+    "sources": [
+     "grand-age-handicap-philippe"
+    ],
+    "passage": "veut créer 100 000 logements adaptés, inclusifs, partagés ou intergénérationnels"
+   },
+   "domicile": {
+    "texte": "Garantir à chaque personne âgée une équipe de soins coordonnée par son médecin traitant",
+    "sources": [
+     "grand-age-handicap-philippe-sante"
+    ],
+    "passage": "une équipe de soins traitante, coordonnée par son médecin traitant"
+   },
+   "aidants": {
+    "texte": "Garantir 15 jours de répit par an aux aidants les plus mobilisés",
+    "sources": [
+     "grand-age-handicap-philippe"
+    ],
+    "passage": "une garantie nationale de 15 jours de répit par an"
+   },
+   "allocations": {
+    "texte": "Autoriser le cumul complet de l’AAH et d’un salaire pendant un an",
+    "sources": [
+     "grand-age-handicap-philippe"
+    ],
+    "passage": "le cumul intégral de l’AAH et des revenus du travail pendant un an"
+   },
+   "acces": {
+    "texte": "Soutenir les communes pour rendre accessibles les centres-villes et les centres-bourgs",
+    "sources": [
+     "grand-age-handicap-philippe"
+    ],
+    "passage": "Des centres-villes et des centres-bourgs accessibles"
+   },
+   "ecole": {
+    "texte": "Une loi pour mieux relier l’école et les services spécialisés",
+    "sources": [
+     "grand-age-handicap-philippe"
+    ],
+    "passage": "pour organiser enfin la continuité entre l’école"
+   }
+  },
+  "retailleau": {
+   "ehpad": null,
+   "domicile": null,
+   "aidants": null,
+   "allocations": {
+    "texte": "Conserver les aides spécifiques au handicap dans sa réforme des allocations familiales",
+    "sources": [
+     "grand-age-handicap-retailleau"
+    ],
+    "passage": "les parents seuls, le logement et le handicap"
+   },
+   "acces": null,
+   "ecole": null
+  },
+  "lisnard": {
+   "ehpad": null,
+   "domicile": null,
+   "aidants": null,
+   "allocations": null,
+   "acces": null,
+   "ecole": null
+  },
+  "dupont-aignan": {
+   "ehpad": {
+    "texte": "Augmenter de 25 % le personnel des Ehpad, aider ceux qui y restent plus de 4 ans",
+    "sources": [
+     "grand-age-handicap-dlf-dep"
+    ],
+    "passage": "Augmenter de 25 % du taux d’encadrement en EHPAD"
+   },
+   "domicile": {
+    "texte": "Baisser la TVA sur l’adaptation des logements, créer un guichet unique",
+    "sources": [
+     "grand-age-handicap-dlf-dep"
+    ],
+    "passage": "diminuer la TVA sur les travaux d’aménagement"
+   },
+   "aidants": {
+    "texte": "Mieux compter l’aide apportée à un proche dans le calcul de la retraite",
+    "sources": [
+     "grand-age-handicap-dlf-dep"
+    ],
+    "passage": "Mieux prendre en compte le rôle d’aidant pour le calcul de la retraite"
+   },
+   "allocations": {
+    "texte": "Augmenter l’AAH d’environ 300 € en cas de handicap lourd",
+    "sources": [
+     "grand-age-handicap-dlf-han"
+    ],
+    "passage": "(AAH) d’environ 300 euros pour les personnes en situation de handicap lourd"
+   },
+   "acces": {
+    "texte": "Fixer une échéance pour appliquer la loi de 2005 sur l’accessibilité",
+    "sources": [
+     "grand-age-handicap-dlf-han"
+    ],
+    "passage": "Élaborer un calendrier et un plan d’action concrets"
+   },
+   "ecole": {
+    "texte": "Recruter des AESH, avec trois élèves au maximum par AESH en classe",
+    "sources": [
+     "grand-age-handicap-dlf-han"
+    ],
+    "passage": "Limiter la mutualisation des AESH à trois élèves par classe"
+   }
+  },
+  "le-pen": {
+   "ehpad": {
+    "texte": "Un infirmier présent 24 h sur 24 et un médecin coordinateur dans chaque établissement (projet de 2022)",
+    "sources": [
+     "grand-age-handicap-lepen22"
+    ],
+    "passage": "doit être doté d’un médecin coordinateur et d’un infirmier présent"
+   },
+   "domicile": null,
+   "aidants": null,
+   "allocations": null,
+   "acces": null,
+   "ecole": null
+  },
+  "zemmour": {
+   "ehpad": null,
+   "domicile": null,
+   "aidants": null,
+   "allocations": null,
+   "acces": null,
+   "ecole": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Rendre les AESH fonctionnaires",
+   "pour": "Selon le rapport de l’Assemblée nationale, les AESH gagnent 1 030 € nets par mois en moyenne{{grand-age-handicap-aesh|la rémunération mensuelle d’un AESH reste de 1 030 euros net}}. D’où des départs fréquents et des difficultés à recruter{{grand-age-handicap-aesh|une rotation très rapide des effectifs d’AESH}}.",
+   "contre": "Selon la Cour des comptes, compter d’abord sur les AESH a des effets discutables. Leur présence peut, à moyen terme, freiner l’autonomie de l’élève{{grand-age-handicap-cour121}}. Le coût dépasserait 4 Md€ par an, selon une députée opposée au texte, citée dans le rapport de l’Assemblée{{grand-age-handicap-aesh|il exige plus de 4 milliards d’euros par an}}."
+  },
+  {
+   "titre": "Augmenter l’AAH",
+   "pour": "Selon un rapport du Sénat de 2025, beaucoup de personnes handicapées vivent sous le seuil de pauvreté{{grand-age-handicap-senat-aah|vivent déjà sous le seuil de pauvreté}}.",
+   "contre": "Selon ce rapport, l’AAH coûte déjà 44 % de plus qu’en 2019, soit 14,6 Md€ prévus en 2026{{grand-age-handicap-senat-aah|une progression de 44 % pour s'établir à 14,6 milliards d'euros}}. La Cour des comptes notait en 2019 qu’elle est souvent deux fois plus élevée que le RSA{{grand-age-handicap-cour-aah}}."
+  },
+  {
+   "titre": "Plus de soignants en Ehpad",
+   "pour": "Selon la Cour des comptes, en 2022, les soignants n’étaient pas assez nombreux pour garantir un accompagnement de qualité{{grand-age-handicap-cour-ehpad|les effectifs de soignants demeurent insuffisants pour garantir un accompagnement}}.",
+   "contre": "Selon la Cour, il faut aussi mieux organiser le travail et mieux former{{grand-age-handicap-cour-ehpad|passe par une amélioration de l’organisation du travail}}. Un rapport du Sénat de 2024 juge difficile d’atteindre 8 postes pour 10 résidents, car le métier attire peu{{grand-age-handicap-senat|l'atteinte de cette cible représente un défi}}. Il déconseille un taux obligatoire{{grand-age-handicap-senat|il ne serait pas pertinent d'imposer un taux réglementaire aux Ehpad}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté pour rendre les AESH fonctionnaires ?",
+  "texte": [
+   "Le **29 octobre 2026**, l’Assemblée nationale a adopté en première [[lecture|lecture]] une proposition de loi qui crée un corps de fonctionnaires de catégorie B pour les AESH, par 166 voix contre 16, et 123 abstentions{{grand-age-handicap-scrutin}}.",
+   "Le Sénat ne s’est pas encore prononcé{{grand-age-handicap-senat-aesh|transmis au Sénat le 29 octobre 2026}}. Voter contre ou s’abstenir ne veut pas dire refuser tout statut : en commission, une députée opposée au texte disait ne pas être contre un statut{{grand-age-handicap-aesh|Nous ne sommes pas opposés à un statut}}."
+  ],
+  "pour": 166,
+  "contre": 16,
+  "abst": 123,
+  "groupes": [
+   [
+    "La France insoumise",
+    68,
+    0,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    12,
+    0,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    34,
+    0,
+    0
+   ],
+   [
+    "Socialistes",
+    41,
+    0,
+    0
+   ],
+   [
+    "LIOT",
+    4,
+    0,
+    0
+   ],
+   [
+    "Les Démocrates",
+    0,
+    7,
+    0
+   ],
+   [
+    "Ensemble pour la République",
+    0,
+    6,
+    23
+   ],
+   [
+    "Horizons",
+    0,
+    2,
+    8
+   ],
+   [
+    "Droite Républicaine",
+    7,
+    0,
+    3
+   ],
+   [
+    "Union des droites",
+    0,
+    0,
+    10
+   ],
+   [
+    "Rassemblement National",
+    0,
+    1,
+    79
+   ],
+   [
+    "Non inscrits",
+    0,
+    0,
+    0
+   ]
+  ],
+  "source": "grand-age-handicap-scrutin"
+ },
+ "sources": {
+  "grand-age-handicap-cnsa10": {
+   "type": "officiel",
+   "court": "CNSA",
+   "nom": "CNSA, « Les chiffres clés de l’aide à l’autonomie 2026 », page 10",
+   "date": "publié en juin 2026",
+   "url": "https://www.cnsa.fr/sites/default/files/2026-06/PUB-CNSA-CC2026-WEB-ACCESS.pdf#page=10",
+   "preuve": "C’est le montant total de la contribution des finances publiques"
+  },
+  "grand-age-handicap-cnsa13": {
+   "type": "officiel",
+   "court": "CNSA",
+   "nom": "CNSA, « Les chiffres clés de l’aide à l’autonomie 2026 », page 13",
+   "date": "publié en juin 2026",
+   "url": "https://www.cnsa.fr/sites/default/files/2026-06/PUB-CNSA-CC2026-WEB-ACCESS.pdf#page=13",
+   "preuve": "C’est le nombre de bénéficiaires de l’APA en décembre 2024"
+  },
+  "grand-age-handicap-cnsa17": {
+   "type": "officiel",
+   "court": "CNSA",
+   "nom": "CNSA, « Les chiffres clés de l’aide à l’autonomie 2026 », page 17",
+   "date": "publié en juin 2026",
+   "url": "https://www.cnsa.fr/sites/default/files/2026-06/PUB-CNSA-CC2026-WEB-ACCESS.pdf#page=17",
+   "preuve": "traitement des demandes"
+  },
+  "grand-age-handicap-cnsa26": {
+   "type": "officiel",
+   "court": "CNSA",
+   "nom": "CNSA, « Les chiffres clés de l’aide à l’autonomie 2026 », page 26",
+   "date": "publié en juin 2026",
+   "url": "https://www.cnsa.fr/sites/default/files/2026-06/PUB-CNSA-CC2026-WEB-ACCESS.pdf#page=26",
+   "preuve": "de personnes environ déclarent apporter"
+  },
+  "grand-age-handicap-prix": {
+   "type": "officiel",
+   "court": "CNSA",
+   "nom": "CNSA, « En 2024, un écart moyen de 1 000 euros par mois entre les chambres habilitées à l’aide sociale en Ehpad et les autres »",
+   "date": "publié en mars 2026",
+   "url": "https://www.cnsa.fr/sites/default/files/2026-04/PUB_RS-n27_Prix-EHPAD_2024_vf.pdf#page=1",
+   "preuve": "coûte 2 164 euros par mois dans les EHPAD habilités à l’ASH"
+  },
+  "grand-age-handicap-tarif": {
+   "type": "officiel",
+   "court": "CNSA",
+   "nom": "CNSA, « Réforme de la tarification des Ehpad »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.cnsa.fr/budget-et-financement/modeles-tarifaires/reforme-de-la-tarification-des-ehpad"
+  },
+  "grand-age-handicap-alerte": {
+   "type": "officiel",
+   "court": "CNSA",
+   "nom": "Conseil de la CNSA, avis sur le budget de la Sécurité sociale pour 2027",
+   "date": "publié le 16 octobre 2026",
+   "url": "https://www.cnsa.fr/actualites/plfss-2027-le-conseil-de-la-cnsa-alerte-sur-un-financement-de-lautonomie-en-retard-sur"
+  },
+  "grand-age-handicap-apa": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Allocation personnalisée d’autonomie (Apa) »",
+   "date": "vérifié le 1er décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10009"
+  },
+  "grand-age-handicap-aah": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Allocation aux adultes handicapés (AAH) »",
+   "date": "vérifié le 14 septembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12242"
+  },
+  "grand-age-handicap-ash": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Aide sociale à l’hébergement d’une personne âgée »",
+   "date": "vérifié le 1er janvier 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2444"
+  },
+  "grand-age-handicap-conge": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Congé de proche aidant »",
+   "date": "vérifié le 15 juin 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16920"
+  },
+  "grand-age-handicap-aesh": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 3382 sur la création d’un corps de fonctionnaires pour les accompagnants d’élèves handicapés",
+   "date": "déposé le 21 octobre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3382.html"
+  },
+  "grand-age-handicap-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin public n° 9203",
+   "date": "29 octobre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9203",
+   "preuve": "L'Assemblée nationale a adopté"
+  },
+  "grand-age-handicap-senat-aesh": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, dossier de la proposition de loi sur les accompagnants d’élèves handicapés",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/ppl26-127.html"
+  },
+  "grand-age-handicap-senat": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport d’information « Situation des Ehpad »",
+   "date": "publié en septembre 2024",
+   "url": "https://www.senat.fr/rap/r23-778/r23-778_mono.html"
+  },
+  "grand-age-handicap-cour121": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’inclusion scolaire des élèves en situation de handicap », page 121",
+   "date": "publié le 16 septembre 2024",
+   "url": "https://www.ccomptes.fr/sites/default/files/2024-09/20240916-Inclusion-scolaire-des-enfants-en-situation-de-handicap.pdf#page=121",
+   "preuve": "constituer un obstacle à la prise"
+  },
+  "grand-age-handicap-arthaud": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de campagne, page 12",
+   "date": "juin 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=12",
+   "preuve": "dions au personnel des hôpitaux, des Ehpad"
+  },
+  "grand-age-handicap-arthaud-prix": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial « Le 29 septembre et après, faisons éclater notre colère ! »",
+   "date": "septembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/29-septembre-apres-faisons-eclater-colere-197439.html"
+  },
+  "grand-age-handicap-melenchon": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, chapitre « Mettre en sécurité sociale »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2"
+  },
+  "grand-age-handicap-roussel22a": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, programme de Fabien Roussel en 2022, objectif 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/objectif_2"
+  },
+  "grand-age-handicap-roussel22b": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, programme de Fabien Roussel en 2022, objectif 6",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/objectif_6"
+  },
+  "grand-age-handicap-roussel": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, plan Jeunesse 2027-2032, page 7",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=7",
+   "preuve": "dont la situation le justifie"
+  },
+  "grand-age-handicap-tondelier128": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 128",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=128",
+   "preuve": "service public de la dépendance"
+  },
+  "grand-age-handicap-tondelier143": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 143",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=143",
+   "preuve": "Augmenter de 250€ l’Allocation aux Adultes Handicapés"
+  },
+  "grand-age-handicap-glucksmann56": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 56",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=56",
+   "preuve": "Soutenir les proches aidants"
+  },
+  "grand-age-handicap-glucksmann58": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 58",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=58",
+   "preuve": "Rétablir l’obligation d’accessibilité"
+  },
+  "grand-age-handicap-glucksmann": {
+   "type": "candidat",
+   "court": "Raphaël Glucksmann",
+   "nom": "Raphaël Glucksmann, lettre aux Français",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/posts/2fgDdljEIy36rgxBjRyiQZ/raphael-glucksmann-sa-lettre-aux-francais"
+  },
+  "grand-age-handicap-lassalle": {
+   "type": "candidat",
+   "court": "Jean Lassalle",
+   "nom": "Résistons !, projet de Jean Lassalle en 2022",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "grand-age-handicap-polony": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, plan handicap",
+   "date": "publié le 1er décembre 2026",
+   "url": "https://www.npolony.fr/projet/handicap"
+  },
+  "grand-age-handicap-villepin14": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, programme, chapitre 14",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html"
+  },
+  "grand-age-handicap-villepin15": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, programme, chapitre 15",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html"
+  },
+  "grand-age-handicap-attal": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Un véritable corps professionnel pour les AESH »",
+   "date": "1er septembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/corps-professionnel-aesh"
+  },
+  "grand-age-handicap-attal-clim": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, mesure « Droit à la climatisation »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation"
+  },
+  "grand-age-handicap-philippe": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme, « Handicap »",
+   "date": "mis à jour le 20 novembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/handicap"
+  },
+  "grand-age-handicap-philippe-sante": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme, « Santé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/sante"
+  },
+  "grand-age-handicap-retailleau": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, « Verser 240 euros par mois par enfant mineur »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur"
+  },
+  "grand-age-handicap-dlf-dep": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, « Dépendance et fin de vie »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/dependance-fin-de-vie/"
+  },
+  "grand-age-handicap-dlf-han": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, « Handicap »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/handicap/"
+  },
+  "grand-age-handicap-lepen22": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Duel Macron - Le Pen : quelles sont les propositions des candidats en matière de santé ? »",
+   "date": "avril 2022",
+   "url": "https://www.publicsenat.fr/actualites/politique/duel-macron-le-pen-quelles-sont-les-propositions-des-candidats-en-matiere-de-sante"
+  },
+  "grand-age-handicap-arthaud-aesh": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Nathalie Arthaud, éditorial de Lutte ouvrière sur la mobilisation du 6 octobre 2026",
+   "date": "octobre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/vive-mobilisation-lyceenne-faisons-naitre-travailleurs-mardi-6-octobre-mobilises-197642.html"
+  },
+  "grand-age-handicap-senat-aah": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport sur le budget 2026 « Solidarité, insertion et égalité des chances »",
+   "date": "novembre 2025",
+   "url": "https://www.senat.fr/rap/l25-139-329/l25-139-329_mono.html"
+  },
+  "grand-age-handicap-cour-aah": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’allocation aux adultes handicapés », page 32",
+   "date": "publié en novembre 2019",
+   "url": "https://www.ccomptes.fr/sites/default/files/2023-10/20191125-rapport-allocations-adultes-handicapes.pdf#page=32",
+   "preuve": "est fréquemment le double de celui du RSA"
+  },
+  "grand-age-handicap-cour-ehpad": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La prise en charge médicale des personnes âgées en Ehpad »",
+   "date": "publié en février 2022",
+   "url": "https://www.ccomptes.fr/fr/publications/la-prise-en-charge-medicale-des-personnes-agees-en-ehpad"
+  }
+ },
+ "glossaire": {
+  "ehpad": {
+   "titre": "Ehpad",
+   "texte": [
+    {
+     "texte": "Établissement d’hébergement pour personnes âgées dépendantes. C’est une maison de retraite avec des soignants.",
+     "sources": [
+      "grand-age-handicap-tarif"
+     ],
+     "passage": "établissements d’hébergement pour personnes âgées dépendantes"
+    }
+   ]
+  },
+  "apa": {
+   "titre": "Apa",
+   "texte": [
+    {
+     "texte": "Allocation personnalisée d’autonomie. Le département la verse aux personnes d’au moins 60 ans qui ont besoin d’aide au quotidien, chez elles ou en établissement.",
+     "sources": [
+      "grand-age-handicap-apa"
+     ],
+     "passage": "les dépenses nécessaires pour vous permettre de rester à votre domicile"
+    }
+   ]
+  },
+  "aah": {
+   "titre": "AAH",
+   "texte": [
+    {
+     "texte": "Allocation aux adultes handicapés. Elle complète les revenus, jusqu’à 1 041,59 € par mois.",
+     "sources": [
+      "grand-age-handicap-aah"
+     ],
+     "passage": "le montant maximal de l'AAH qui est de 1 041,59 €"
+    }
+   ]
+  },
+  "aesh": {
+   "titre": "AESH",
+   "texte": [
+    {
+     "texte": "Accompagnant d’élèves en situation de handicap. Cette personne, employée sous contrat, aide l’élève en classe.",
+     "sources": [
+      "grand-age-handicap-aesh"
+     ],
+     "passage": "qui interviennent en milieu scolaire pour participer à l’inclusion"
+    }
+   ]
+  },
+  "mdph": {
+   "titre": "MDPH",
+   "texte": [
+    {
+     "texte": "Maison départementale des personnes handicapées. Elle étudie les demandes d’aide des enfants et des adultes handicapés.",
+     "sources": [
+      "grand-age-handicap-cnsa17"
+     ]
+    }
+   ]
+  }
+ }
+}

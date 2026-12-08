@@ -1,0 +1,1248 @@
+{
+ "id": "agriculture",
+ "titre": "Agriculture et nature",
+ "question": "Comment produire, avec quels pesticides et quelle eau ?",
+ "description": "Revenus agricoles, pesticides, eau, Mercosur, chasse : l’essentiel et les propositions des candidats à la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "Une **loi d’urgence agricole** a été promulguée le 18 août 2026{{agriculture-dossier|Loi n°2026-796 du mardi 18 août 2026}}. Elle vise à doubler le stockage d’eau pour l’agriculture d’ici 2035{{agriculture-loi}}.",
+  "**Les [[neonicotinoide|néonicotinoïdes]] restent interdits**{{agriculture-cc|est interdite l'utilisation de produits phytopharmaceutiques}}. Mais cette loi permet des exceptions, pendant trois ans au plus, pour la betterave, la cerise, la pomme et la noisette{{agriculture-cc|production, selon le cas, de betteraves sucrières, de cerises, de pommes}}.",
+  "**L’accord avec le [[mercosur|Mercosur]]** s’applique à titre provisoire depuis le 1er mai 2026, malgré l’opposition de la France{{agriculture-mercosur|s'applique à titre provisoire depuis le 1er mai 2026}}.",
+  "Les candidats s’opposent sur **les pesticides** : en sortir peu à peu{{agriculture-ton29}}, réduire leur usage de moitié{{agriculture-villepin|Réduire de moitié l’usage des phytosanitaires d’ici 2030}} ou en réautoriser certains{{agriculture-ret-anses|Autoriser de nouveau l'usage de certains néonicotinoïdes}}. Sur **l’eau**, les idées vont de l’arrêt des projets de [[bassine|bassines]]{{agriculture-mel-nature|un moratoire sur les mégabassines sera décrété}} à un stockage accéléré{{agriculture-philippe|veut accélérer le stockage de l’eau agricole, en plaçant}}. Sur **le Mercosur**, certains veulent rejeter l’accord{{agriculture-lepen|Le rejet des accords de libre-échange (comme le Mercosur)}}, d’autres le refusent « en l’état »{{agriculture-attal-merc|Refuser le traité Mercosur en l'état}} ou veulent en garder l’essentiel{{agriculture-lisnard-merc|il fallait garder l’essentiel de l’accord du Mercosur}}."
+ ],
+ "vous": [
+  "**Vous achetez un produit importé.** Il a pu être traité avec un pesticide interdit en Europe{{agriculture-ue|traités avec des substances non autorisées dans l’Union européenne}}. Les traces doivent rester sous une limite européenne{{agriculture-ue|restent inférieurs à une limite maximale}}. La viande aux hormones de croissance est interdite{{agriculture-ue|il est interdit d’importer des viandes dont la croissance}}.",
+  "**Vous voulez chasser.** Il faut passer un examen, possible dès 15 ans{{agriculture-permis|l'examen du permis à partir de 15 ans}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "349 600",
+   "texte": "fermes en métropole en 2023, soit 29 % de moins qu’en 2010{{agriculture-fermes}}"
+  },
+  {
+   "valeur": "36 200 €",
+   "texte": "de résultat courant avant impôts par exploitant en 2023, en moyenne : 12 000 € pour les céréales, 106 300 € pour les porcs{{agriculture-resultat}}"
+  },
+  {
+   "valeur": "62 %",
+   "texte": "de l’eau consommée en France l’est par l’agriculture, qui représente 11 % des prélèvements{{agriculture-senat|62 % de l'eau consommée en France}}"
+  },
+  {
+   "valeur": "- 36 %",
+   "texte": "d’oiseaux des milieux agricoles entre 1989 et 2021{{agriculture-oiseaux|leurs populations chutant respectivement de 36 %}}"
+  }
+ ],
+ "explication": [
+  "**Prélever ou consommer ?** Une grande partie de l’eau prélevée retourne à la nature{{agriculture-prelev|une grande partie est rendue à la nature après utilisation}}. L’eau « consommée », elle, s’évapore ou est absorbée par les plantes{{agriculture-prelev|s’être évaporée ou avoir été absorbée par les plantes}}.",
+  "**Qui fixe les prix ?** Les lois Égalim, depuis 2018, veulent mieux payer les agriculteurs. Depuis 2021, la part du prix liée aux matières premières agricoles n’est plus négociable entre industriels et distributeurs{{agriculture-senat|la non-négociabilité de la part du prix correspondant}}. Mais l’efficacité de la première loi a été contestée : les revenus n’ont pas augmenté comme prévu{{agriculture-senat|les revenus agricoles n'ont pas augmenté comme}}."
+ ],
+ "rubriques": [
+  [
+   "revenu",
+   "Revenus et fermes"
+  ],
+  [
+   "pesticides",
+   "Pesticides et normes"
+  ],
+  [
+   "commerce",
+   "Accords commerciaux",
+   "clause-miroir"
+  ],
+  [
+   "eau",
+   "Eau",
+   "bassine"
+  ],
+  [
+   "nature",
+   "Nature et chasse"
+  ],
+  [
+   "animaux",
+   "Élevage et animaux"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "revenu": null,
+   "pesticides": {
+    "texte": "S’opposer à la loi d’urgence agricole, qui permet de réutiliser des pesticides interdits",
+    "sources": [
+     "agriculture-arthaud-edito"
+    ],
+    "passage": "Outre la possibilité de réutiliser des pesticides interdits"
+   },
+   "commerce": {
+    "texte": "Voir dans le Mercosur un « chiffon rouge » qui cache la domination des grands groupes (2024)",
+    "sources": [
+     "agriculture-arthaud-prod"
+    ],
+    "passage": "Le Mercosur, agité comme un chiffon rouge, cache l’essentiel"
+   },
+   "eau": {
+    "texte": "S’opposer aux méga-bassines, vues comme une « privatisation de l’eau »",
+    "sources": [
+     "agriculture-arthaud-edito"
+    ],
+    "passage": "C’est une privatisation de l’eau par les plus gros producteurs"
+   },
+   "nature": {
+    "texte": "Interdire la chasse à courre (déclaration de 2022)",
+    "sources": [
+     "agriculture-arthaud-anim"
+    ],
+    "passage": "L’interdiction de la chasse à courre, loisir cruel"
+   },
+   "animaux": {
+    "texte": "Supprimer les conditions « scandaleuses » d’élevage et d’abattage, en mettant fin à la course au profit (déclaration de 2022)",
+    "sources": [
+     "agriculture-arthaud-anim"
+    ],
+    "passage": "supprimer les conditions scandaleuses d’élevage ou d’abattage"
+   }
+  },
+  "melenchon": {
+   "revenu": {
+    "texte": "Prix planchers pour les agriculteurs et encadrement des marges des industriels et de la grande distribution",
+    "sources": [
+     "agriculture-mel"
+    ],
+    "passage": "en instaurant des prix planchers pour les agriculteurs"
+   },
+   "pesticides": {
+    "texte": "Interdire d’abord le glyphosate et les néonicotinoïdes, puis réduire peu à peu les autres pesticides",
+    "sources": [
+     "agriculture-mel-nature"
+    ],
+    "passage": "à commencer par le glyphosate et les néonicotinoïdes"
+   },
+   "commerce": {
+    "texte": "Rompre avec l’accord avec le Mercosur",
+    "sources": [
+     "agriculture-mel-forets"
+    ],
+    "passage": "Rompre avec les accords internationaux qui augmentent la déforestation"
+   },
+   "eau": {
+    "texte": "Suspendre les projets de mégabassines",
+    "sources": [
+     "agriculture-mel-nature"
+    ],
+    "passage": "un moratoire sur les mégabassines sera décrété"
+   },
+   "nature": {
+    "texte": "Interdire la chasse à courre, le déterrage et les autres pratiques jugées cruelles",
+    "sources": [
+     "agriculture-mel"
+    ],
+    "passage": "Interdire les pratiques de chasse, de pêche et de"
+   },
+   "animaux": {
+    "texte": "Interdire les fermes-usines ; fixer des normes d’accès à l’air libre et de surface minimale",
+    "sources": [
+     "agriculture-mel"
+    ],
+    "passage": "Interdire les fermes-usines"
+   }
+  },
+  "roussel": {
+   "revenu": {
+    "texte": "Prix plancher fixé par des offices publics, production par production (2024)",
+    "sources": [
+     "agriculture-pcf"
+    ],
+    "passage": "seront chargés d’établir un prix plancher"
+   },
+   "pesticides": {
+    "texte": "Plan de sortie des pesticides de synthèse, avec un accompagnement de tous les agriculteurs (2024)",
+    "sources": [
+     "agriculture-pcf"
+    ],
+    "passage": "plan de sortie efficace des usages des pesticides de synthèse"
+   },
+   "commerce": {
+    "texte": "Remettre en cause les traités de libre-échange (2024)",
+    "sources": [
+     "agriculture-pcf"
+    ],
+    "passage": "Remettre en cause les traités de libre-échange"
+   },
+   "eau": null,
+   "nature": null,
+   "animaux": {
+    "texte": "Aide spécifique à l’élevage nourri à l’herbe (2024)",
+    "sources": [
+     "agriculture-pcf"
+    ],
+    "passage": "Soutenir l’élevage herbager au moyen d’une aide couplée spécifique"
+   }
+  },
+  "tondelier": {
+   "revenu": {
+    "texte": "Prix planchers et affichage obligatoire de la répartition des marges",
+    "sources": [
+     "agriculture-ton48"
+    ]
+   },
+   "pesticides": {
+    "texte": "Sortir progressivement des pesticides de synthèse d’ici 2050 ; interdire tout de suite les plus dangereux",
+    "sources": [
+     "agriculture-ton29"
+    ]
+   },
+   "commerce": {
+    "texte": "Ne pas ratifier les accords en attente avec, entre autres, le Mercosur et le Canada",
+    "sources": [
+     "agriculture-ton64"
+    ]
+   },
+   "eau": {
+    "texte": "Suspendre tous les projets de méga-bassines",
+    "sources": [
+     "agriculture-ton41"
+    ]
+   },
+   "nature": {
+    "texte": "Un jour sans chasse par semaine, pendant les jours fériés et les vacances scolaires ; interdire la chasse à courre",
+    "sources": [
+     "agriculture-ton36"
+    ]
+   },
+   "animaux": {
+    "texte": "Interdire les fermes-usines et l’élevage en cage",
+    "sources": [
+     "agriculture-ton37"
+    ]
+   }
+  },
+  "glucksmann": {
+   "revenu": {
+    "texte": "Prix planchers rémunérateurs",
+    "sources": [
+     "agriculture-glp34a"
+    ]
+   },
+   "pesticides": {
+    "texte": "Interdire les pesticides les plus néfastes, dont le glyphosate et les néonicotinoïdes",
+    "sources": [
+     "agriculture-glp35b"
+    ]
+   },
+   "commerce": {
+    "texte": "S’opposer aux traités comme celui avec le Mercosur",
+    "sources": [
+     "agriculture-glp34b"
+    ]
+   },
+   "eau": {
+    "texte": "Refuser les méga-bassines ; planifier les prélèvements et chercher des solutions locales avec les agriculteurs",
+    "sources": [
+     "agriculture-glp35a"
+    ]
+   },
+   "nature": {
+    "texte": "Suspendre la chasse des espèces menacées",
+    "sources": [
+     "agriculture-glp30a"
+    ]
+   },
+   "animaux": {
+    "texte": "Supprimer par étapes l’élevage en cage, au niveau européen",
+    "sources": [
+     "agriculture-glp30b"
+    ]
+   }
+  },
+  "lassalle": {
+   "revenu": {
+    "texte": "Donner les aides européennes aux paysans « qui respectent leur terre et leurs bêtes » (projet de 2022)",
+    "sources": [
+     "agriculture-lassalle"
+    ],
+    "passage": "pour que les aides aillent aux paysans qui respectent"
+   },
+   "pesticides": null,
+   "commerce": {
+    "texte": "Interrompre la négociation d’accords d’investissement comme le CETA, avec le Canada (projet de 2022)",
+    "sources": [
+     "agriculture-lassalle"
+    ],
+    "passage": "interrompre la négociation de tels accords"
+   },
+   "eau": null,
+   "nature": {
+    "texte": "Défendre la chasse et la pêche traditionnelles ; sortir des directives européennes sur les oiseaux et les habitats (projet de 2022)",
+    "sources": [
+     "agriculture-lassalle"
+    ],
+    "passage": "la chasse et la pêche traditionnelles, qui font partie du patrimoine"
+   },
+   "animaux": {
+    "texte": "La présence des ours, loups et lynx est jugée incompatible avec les troupeaux (projet de 2022)",
+    "sources": [
+     "agriculture-lassalle"
+    ],
+    "passage": "est incompatible avec la présence de prédateurs"
+   }
+  },
+  "polony": {
+   "revenu": {
+    "texte": "Loi sur un revenu minimum : aucun agriculteur à temps plein sous le Smic",
+    "sources": [
+     "agriculture-polony"
+    ],
+    "passage": "Aucun agriculteur travaillant à temps plein ne doit gagner moins"
+   },
+   "pesticides": {
+    "texte": "Supprimer deux normes agricoles pour chaque norme créée",
+    "sources": [
+     "agriculture-polony"
+    ],
+    "passage": "Lorsqu’une nouvelle norme est créée, deux anciennes doivent disparaître"
+   },
+   "commerce": {
+    "texte": "Imposer des clauses miroirs sur les produits importés",
+    "sources": [
+     "agriculture-polony-fi"
+    ],
+    "passage": "l'imposition de clauses miroirs sur les produits importés"
+   },
+   "eau": {
+    "texte": "Stocker davantage l’eau des périodes humides pour les périodes sèches",
+    "sources": [
+     "agriculture-polony-eau"
+    ],
+    "passage": "stocker davantage l’eau des périodes humides"
+   },
+   "nature": {
+    "texte": "Donner plus de moyens humains et financiers à l’Office national des forêts",
+    "sources": [
+     "agriculture-polony-foret"
+    ],
+    "passage": "Redonner des moyens humains et financiers à l’Office national des forêts"
+   },
+   "animaux": null
+  },
+  "riner": {
+   "revenu": {
+    "texte": "Investir dans l’agriculture, entre autres, en empruntant surtout auprès des Français",
+    "sources": [
+     "agriculture-riner"
+    ],
+    "passage": "pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture"
+   },
+   "pesticides": null,
+   "commerce": null,
+   "eau": null,
+   "nature": null,
+   "animaux": null
+  },
+  "villepin": {
+   "revenu": {
+    "texte": "Statut pour les fermes familiales, avec un objectif de 400 000 à la fin du quinquennat",
+    "sources": [
+     "agriculture-villepin"
+    ],
+    "passage": "Créer un statut d’exploitations familiales visant à maintenir 400 000"
+   },
+   "pesticides": {
+    "texte": "Réduire de moitié l’usage des pesticides d’ici 2030",
+    "sources": [
+     "agriculture-villepin"
+    ],
+    "passage": "Réduire de moitié l’usage des phytosanitaires d’ici 2030"
+   },
+   "commerce": {
+    "texte": "Contrôles, traçabilité et clauses miroirs sur les produits importés",
+    "sources": [
+     "agriculture-villepin-agri"
+    ],
+    "passage": "Il faut rétablir l’équilibre par des contrôles"
+   },
+   "eau": {
+    "texte": "Plan de partage de l’eau à l’horizon 2050, avec des volumes attribués collectivement chaque année",
+    "sources": [
+     "agriculture-villepin"
+    ],
+    "passage": "Construire un plan de partage des ressources en eau"
+   },
+   "nature": {
+    "texte": "Protéger fortement 15 % du territoire, contre 5,9 % selon lui aujourd’hui",
+    "sources": [
+     "agriculture-villepin"
+    ],
+    "passage": "Déployer des espaces sanctuaires de la biodiversité, soumis"
+   },
+   "animaux": {
+    "texte": "Élevages très concentrés : plus d’exigences de traçabilité, de contrôle, d’environnement et de santé",
+    "sources": [
+     "agriculture-villepin-agri"
+    ],
+    "passage": "Ces exploitations doivent en contrepartie assumer des exigences plus élevées"
+   }
+  },
+  "attal": {
+   "revenu": {
+    "texte": "Prix planchers liés aux coûts de production pour le lait, la viande et les céréales",
+    "sources": [
+     "agriculture-attal-prix"
+    ],
+    "passage": "Des prix planchers indexés sur les coûts réels de production"
+   },
+   "pesticides": {
+    "texte": "Pas d’interdiction sans solution ; pas de règles plus strictes que celles de l’Europe",
+    "sources": [
+     "agriculture-attal-prix"
+    ],
+    "passage": "d'interdiction sans solution, pas de surtransposition des normes"
+   },
+   "commerce": {
+    "texte": "Refuser l’accord avec le Mercosur en l’état ; clauses miroirs dans tous les accords",
+    "sources": [
+     "agriculture-attal-merc"
+    ],
+    "passage": "Refuser le traité Mercosur en l'état"
+   },
+   "eau": {
+    "texte": "Soutenir les petites retenues d’eau agricoles, intégrées au paysage",
+    "sources": [
+     "agriculture-attal-eau"
+    ],
+    "passage": "Un soutien aux petites retenues d'eau agricoles"
+   },
+   "nature": null,
+   "animaux": {
+    "texte": "Simplifier l’agrandissement et la mise aux normes des bâtiments d’élevage",
+    "sources": [
+     "agriculture-attal-elev"
+    ],
+    "passage": "Des procédures allégées pour agrandir"
+   }
+  },
+  "philippe": {
+   "revenu": {
+    "texte": "Transmission des fermes sans impôt, pour aider les jeunes à s’installer",
+    "sources": [
+     "agriculture-philippe"
+    ],
+    "passage": "un super Dutreil agricole permettant de défiscaliser les transmissions"
+   },
+   "pesticides": {
+    "texte": "Aucune règle française en plus des règles européennes",
+    "sources": [
+     "agriculture-philippe"
+    ],
+    "passage": "aucune règle française ne viendra plus s’ajouter"
+   },
+   "commerce": null,
+   "eau": {
+    "texte": "Accélérer le stockage de l’eau agricole ; réutiliser 10 % des eaux usées traitées",
+    "sources": [
+     "agriculture-philippe"
+    ],
+    "passage": "veut accélérer le stockage de l’eau agricole, en plaçant"
+   },
+   "nature": {
+    "texte": "Inscrire le développement agricole dans la Charte de l’environnement",
+    "sources": [
+     "agriculture-philippe"
+    ],
+    "passage": "inscrire le développement agricole dans la Charte de l’environnement"
+   },
+   "animaux": null
+  },
+  "retailleau": {
+   "revenu": {
+    "texte": "Rendre non négociable la part du prix liée aux matières premières ; renforcer les contrats écrits",
+    "sources": [
+     "agriculture-ret-nego"
+    ],
+    "passage": "Sanctuariser la part non négociable liée aux matières premières"
+   },
+   "pesticides": {
+    "texte": "Réautoriser certains néonicotinoïdes, dont l’acétamipride, s’ils sont permis en Europe",
+    "sources": [
+     "agriculture-ret-anses"
+    ],
+    "passage": "Autoriser de nouveau l'usage de certains néonicotinoïdes"
+   },
+   "commerce": {
+    "texte": "Contrôler davantage les importations ; s’opposer à l’entrée de l’Ukraine dans le marché agricole européen",
+    "sources": [
+     "agriculture-ret-nego"
+    ],
+    "passage": "S'opposer à l'intégration de l'Ukraine au marché agricole européen"
+   },
+   "eau": {
+    "texte": "Classer le stockage d’eau agricole d’intérêt général majeur ; sans réponse dans les délais, projet accepté",
+    "sources": [
+     "agriculture-ret-eau"
+    ],
+    "passage": "comme relevant de l'intérêt général majeur"
+   },
+   "nature": {
+    "texte": "Supprimer l’Office français de la biodiversité ; police de l’environnement confiée à la gendarmerie, hors chasse",
+    "sources": [
+     "agriculture-ret-ofb"
+    ],
+    "passage": "Supprimer l'Office français de la biodiversité et revenir"
+   },
+   "animaux": {
+    "texte": "Réviser les seuils des règles environnementales applicables aux élevages",
+    "sources": [
+     "agriculture-ret-ue"
+    ],
+    "passage": "les seuils ICPE applicables aux élevages"
+   }
+  },
+  "lisnard": {
+   "revenu": {
+    "texte": "Transférer une partie des charges sociales vers la valeur ajoutée",
+    "sources": [
+     "agriculture-lisnard"
+    ],
+    "passage": "transfert d’une part des charges vers la valeur ajoutée"
+   },
+   "pesticides": {
+    "texte": "Usage « raisonné » des pesticides « sur base scientifique » ; pas de règles plus strictes que celles de l’Europe",
+    "sources": [
+     "agriculture-lisnard"
+    ],
+    "passage": "l’usage raisonné des phytosanitaires sur base scientifique"
+   },
+   "commerce": {
+    "texte": "Garder l’essentiel de l’accord avec le Mercosur, mais en sortir l’élevage",
+    "sources": [
+     "agriculture-lisnard-merc"
+    ],
+    "passage": "il fallait garder l’essentiel de l’accord du Mercosur"
+   },
+   "eau": {
+    "texte": "Oui aux bassines si elles sont justifiées techniquement et décidées localement",
+    "sources": [
+     "agriculture-lisnard"
+    ],
+    "passage": "oui aux bassines, lorsqu’elles sont techniquement justifiées"
+   },
+   "nature": {
+    "texte": "Moins bétonner les sols en encourageant la densité, sans l’objectif « zéro artificialisation nette »",
+    "sources": [
+     "agriculture-lisnard-eco"
+    ],
+    "passage": "mais par une incitation à la densité"
+   },
+   "animaux": null
+  },
+  "dupont-aignan": {
+   "revenu": {
+    "texte": "Prix garantis pour le lait, la viande et les céréales, avec quotas ; fin des cotisations sociales agricoles",
+    "sources": [
+     "agriculture-nda"
+    ],
+    "passage": "garantis seront rétablis sur quelques grandes productions agricoles"
+   },
+   "pesticides": {
+    "texte": "Moratoire sur les normes « bureaucratiques » de l’Union européenne",
+    "sources": [
+     "agriculture-nda-plan"
+    ],
+    "passage": "Moratoire sur les normes bureaucratiques de l’UE"
+   },
+   "commerce": {
+    "texte": "Rompre des accords de libre-échange, dont le CETA (Canada) et le Mercosur s’il est approuvé malgré la France",
+    "sources": [
+     "agriculture-nda"
+    ],
+    "passage": "Rompre les accords déloyaux de libre-échange"
+   },
+   "eau": null,
+   "nature": {
+    "texte": "Dissoudre l’Office français de la biodiversité et rattacher ses agents aux préfectures",
+    "sources": [
+     "agriculture-nda-rural"
+    ],
+    "passage": "dissoudre l’Office Français de la Biodiversité"
+   },
+   "animaux": {
+    "texte": "Label « Bien-être animal » ; négocier avec les cultes un abattage avec étourdissement",
+    "sources": [
+     "agriculture-nda-anim"
+    ],
+    "passage": "une solution respectueuse des traditions qui permette un abattage"
+   }
+  },
+  "le-pen": {
+   "revenu": {
+    "texte": "Baisser les impôts de production et faciliter la transmission des fermes gardées au moins 10 ans",
+    "sources": [
+     "agriculture-lepen"
+    ],
+    "passage": "nous engagerons la baisse des impôts de production"
+   },
+   "pesticides": {
+    "texte": "Outre-mer : indemniser en priorité les victimes du chlordécone, un pesticide",
+    "sources": [
+     "agriculture-lepen-om"
+    ],
+    "passage": "l'indemnisation des victimes du chlordécone sera"
+   },
+   "commerce": {
+    "texte": "Rejeter les accords de libre-échange comme celui avec le Mercosur",
+    "sources": [
+     "agriculture-lepen"
+    ],
+    "passage": "Le rejet des accords de libre-échange (comme le Mercosur)"
+   },
+   "eau": {
+    "texte": "Outre-mer : plan d’urgence pour réparer les réseaux, créer des retenues et dessaler l’eau",
+    "sources": [
+     "agriculture-lepen-om"
+    ],
+    "passage": "L'État pilotera un plan d'urgence pour l'eau"
+   },
+   "nature": null,
+   "animaux": null
+  },
+  "zemmour": {
+   "revenu": null,
+   "pesticides": {
+    "texte": "Fin des règles plus strictes que celles de l’Europe",
+    "sources": [
+     "agriculture-zemmour-n"
+    ]
+   },
+   "commerce": {
+    "texte": "Rejeter l’accord avec le Mercosur",
+    "sources": [
+     "agriculture-zemmour"
+    ]
+   },
+   "eau": null,
+   "nature": null,
+   "animaux": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Garantir un prix plancher aux agriculteurs",
+   "pour": "Dans les contrats, un prix plancher protège le producteur quand les cours varient, selon l’étude d’impact du gouvernement{{agriculture-impact}}.",
+   "contre": "Imposer des prix planchers par la loi pose des problèmes politiques et juridiques, au regard de la Constitution et des traités, selon le rapport du Sénat{{agriculture-senat|difficultés politiques et juridiques de niveau constitutionnel et conventionnel}}."
+  },
+  {
+   "titre": "Développer le stockage de l’eau",
+   "pour": "Avec plus de pluie l’hiver et moins l’été, stocker davantage « apparaît comme une solution », selon le rapport du Sénat{{agriculture-senat|le renforcement de ces capacités apparaît comme une solution}}.",
+   "contre": "Seules la réduction des prélèvements et une utilisation raisonnée de l’eau peuvent être une solution de long terme, selon la Cour des comptes{{agriculture-cour|stratégie déterminée de réduction des prélèvements}}."
+  },
+  {
+   "titre": "Réautoriser certains néonicotinoïdes",
+   "pour": "La France interdit des insecticides permis en Europe : cela crée une concurrence déloyale et menace des filières comme la cerise ou la pomme, selon le rapport du Sénat{{agriculture-senat|créant une concurrence déloyale entre les producteurs}}.",
+   "contre": "Ces produits ont des effets sur les insectes pollinisateurs, les oiseaux, l’eau et les sols, et des risques pour la santé, selon le Conseil constitutionnel{{agriculture-cc|Ces produits ont des incidences sur la biodiversité}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté la loi d’urgence agricole ?",
+  "texte": [
+   "Le 20 juillet 2026, les députés ont adopté la version finale de la loi par 296 voix contre 224, avec 41 abstentions{{agriculture-scrutin|Deuxième séance du lundi 20 juillet 2026}}.",
+   "Le vote porte sur tout le texte : eau, pesticides, loup, contrats agricoles. Un député a pu l’approuver ou le rejeter pour une seule de ces mesures. Le Conseil constitutionnel a ensuite annulé plusieurs articles{{agriculture-cc|Sont contraires à la Constitution les dispositions suivantes}}."
+  ],
+  "pour": 296,
+  "contre": 224,
+  "abst": 41,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    71,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    0,
+    15,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    0,
+    38,
+    0
+   ],
+   [
+    "Socialistes",
+    0,
+    66,
+    2
+   ],
+   [
+    "LIOT",
+    8,
+    4,
+    11
+   ],
+   [
+    "Les Démocrates",
+    19,
+    11,
+    6
+   ],
+   [
+    "Ensemble pour la République",
+    51,
+    15,
+    16
+   ],
+   [
+    "Horizons",
+    24,
+    3,
+    4
+   ],
+   [
+    "Droite Républicaine",
+    48,
+    0,
+    0
+   ],
+   [
+    "Union des droites",
+    17,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    122,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    7,
+    1,
+    2
+   ]
+  ],
+  "source": "agriculture-scrutin"
+ },
+ "sources": {
+  "agriculture-dossier": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, dossier du projet de loi d’urgence agricole",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/projet_loi_urgence_pour_protection_et_souverainete_agricoles"
+  },
+  "agriculture-loi": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, loi d’urgence agricole, texte adopté définitivement, p. 21 du PDF",
+   "date": "adopté en juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0337_texte-adopte-seance.pdf#page=21",
+   "preuve": "l’État se fixe comme objectif le doublement des volumes de stockage d’eau pour les usages agricoles d’ici à 2035"
+  },
+  "agriculture-cc": {
+   "type": "officiel",
+   "court": "Conseil constitutionnel",
+   "nom": "Conseil constitutionnel, décision n° 2026-914 DC",
+   "date": "14 août 2026",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026914DC.htm"
+  },
+  "agriculture-mercosur": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, réponse du gouvernement sur l’accord avec le Mercosur",
+   "date": "publié le 29 octobre 2026",
+   "url": "https://www.senat.fr/questions/base/2026/qSEQ260408306.html"
+  },
+  "agriculture-miroir": {
+   "type": "officiel",
+   "court": "Cour de justice de l’UE",
+   "nom": "Cour de justice de l’Union européenne, communiqué n° 135/26",
+   "date": "29 septembre 2026",
+   "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-09/cp260135fr.pdf#page=1",
+   "preuve": "clauses dites « miroirs » imposant l’obligation de respecter des normes de production équivalentes"
+  },
+  "agriculture-ue": {
+   "type": "officiel",
+   "court": "Commission européenne",
+   "nom": "Commission européenne, « Accord commercial UE - Mercosur : distinguer le vrai du faux »",
+   "date": "27 avril 2026",
+   "url": "https://france.representation.ec.europa.eu/informations-et-evenements/informations/accord-commercial-ue-mercosur-distinguer-le-vrai-du-faux-2026-04-27_fr"
+  },
+  "agriculture-senat": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport n° 762 sur le projet de loi d’urgence agricole",
+   "date": "17 juin 2026",
+   "url": "https://www.senat.fr/rap/l25-762/l25-762_mono.html"
+  },
+  "agriculture-eau-senat": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport n° 142 sur l’avenir de l’eau",
+   "date": "novembre 2022",
+   "url": "https://www.senat.fr/rap/r22-142/r22-142_mono.html"
+  },
+  "agriculture-cour": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La gestion quantitative de l’eau en période de changement climatique »",
+   "date": "17 juillet 2023",
+   "url": "https://www.ccomptes.fr/fr/publications/la-gestion-quantitative-de-leau-en-periode-de-changement-climatique"
+  },
+  "agriculture-impact": {
+   "type": "officiel",
+   "court": "Étude d’impact",
+   "nom": "Gouvernement, étude d’impact du projet de loi d’urgence agricole, p. 413 du PDF",
+   "date": "avril 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b2632_etude-impact.pdf#page=413",
+   "preuve": "en garantissant un prix plancher protecteur pour le producteur"
+  },
+  "agriculture-fermes": {
+   "type": "officiel",
+   "court": "Agreste",
+   "nom": "Agreste (ministère de l’Agriculture), Mémento 2025, p. 10 du PDF",
+   "date": "janvier 2026",
+   "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/MemSta2025/M%C3%A9mento%20France_2025.pdf#page=10",
+   "preuve": "349 623"
+  },
+  "agriculture-resultat": {
+   "type": "officiel",
+   "court": "Agreste",
+   "nom": "Agreste (ministère de l’Agriculture), Mémento 2025, p. 21 du PDF",
+   "date": "janvier 2026",
+   "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/MemSta2025/M%C3%A9mento%20France_2025.pdf#page=21",
+   "preuve": "De fortes disparités de résultat selon les orientations productives"
+  },
+  "agriculture-oiseaux": {
+   "type": "officiel",
+   "court": "Notre-environnement",
+   "nom": "Ministère de la Transition écologique, « Les oiseaux communs de métropole »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.notre-environnement.gouv.fr/themes/biodiversite/la-connaissance-de-la-biodiversite-ressources/article/les-oiseaux-communs-de-metropole"
+  },
+  "agriculture-permis": {
+   "type": "officiel",
+   "court": "Service public",
+   "nom": "Service public, « Examen du permis de chasser »",
+   "date": "vérifié le 17 juillet 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2088"
+  },
+  "agriculture-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin public n° 8427",
+   "date": "20 juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8427",
+   "preuve": "Deuxième séance du lundi 20 juillet 2026"
+  },
+  "agriculture-arthaud-edito": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial « La politique écologique conséquente, c’est de renverser le capitalisme »",
+   "date": "20 juillet 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/politique-ecologique-consequente-cest-renverser-capitalisme-195906.html"
+  },
+  "agriculture-arthaud-prod": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial « Producteurs, sauvons-nous nous-mêmes ! »",
+   "date": "18 novembre 2024",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/producteurs-sauvons-nous-nous-memes-179691.html"
+  },
+  "agriculture-arthaud-anim": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Nathalie Arthaud, courrier sur la condition animale",
+   "date": "11 février 2022",
+   "url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-condition-animale"
+  },
+  "agriculture-mel": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Pour une bifurcation écologique et sociale »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+  },
+  "agriculture-mel-forets": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Le goût du futur »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1"
+  },
+  "agriculture-mel-nature": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, plan de restauration de la nature",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/"
+  },
+  "agriculture-pcf": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, « 15 propositions pour répondre à la crise agricole »",
+   "date": "7 février 2024",
+   "url": "https://www.pcf.fr/un_pacte_d_avenir_avec_tous_les_agriculteurs_de_notre_pays_15_propositions_pour_r_pondre_la_crise_agricole"
+  },
+  "agriculture-ton29": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 29 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=29",
+   "preuve": "Planifier une sortie progressive des pesticides de synthèse"
+  },
+  "agriculture-ton36": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 36 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=36",
+   "preuve": "Adopter une journée sans chasse un jour par semaine"
+  },
+  "agriculture-ton37": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 37 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=37",
+   "preuve": "Interdire les fermes usines et l’élevage en cage"
+  },
+  "agriculture-ton41": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 41 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=41",
+   "preuve": "Décréter un moratoire sur tous les projets de méga-"
+  },
+  "agriculture-ton48": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 48 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=48",
+   "preuve": "en adoptant des prix planchers"
+  },
+  "agriculture-ton64": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 64 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=64",
+   "preuve": "Ne pas ratifier les accords européens en attente"
+  },
+  "agriculture-glp30a": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 30 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=30",
+   "preuve": "Instaurer un moratoire sur la chasse des espèces menacées"
+  },
+  "agriculture-glp30b": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 30 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=30",
+   "preuve": "la disparition par étape de l’élevage en cage"
+  },
+  "agriculture-glp34a": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 34 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=34",
+   "preuve": "Garantir le revenu des agriculteurs par la mise en place de prix planchers"
+  },
+  "agriculture-glp34b": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 34 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=34",
+   "preuve": "s’opposer aux traités comme le Mercosur"
+  },
+  "agriculture-glp35a": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 35 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=35",
+   "preuve": "Refuser les méga-bassines au profit de solutions"
+  },
+  "agriculture-glp35b": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 35 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=35",
+   "preuve": "en interdisant les pesticides les plus néfastes, glyphosate"
+  },
+  "agriculture-lassalle": {
+   "type": "candidat",
+   "court": "Jean Lassalle",
+   "nom": "Jean Lassalle, Résistons !, programme de 2022",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "agriculture-polony": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Sans paysan, il y a moins de France »",
+   "date": "30 mai 2026",
+   "url": "https://www.npolony.fr/projet/paysans"
+  },
+  "agriculture-polony-eau": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « L’eau ne doit plus être une politique de crise »",
+   "date": "19 novembre 2026",
+   "url": "https://www.npolony.fr/projet/eau"
+  },
+  "agriculture-riner": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Teddy Riner, site de campagne",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/"
+  },
+  "agriculture-villepin": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, programme, chapitre 22",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html"
+  },
+  "agriculture-villepin-agri": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, « Pour la souveraineté agricole et alimentaire »",
+   "date": "25 février 2026",
+   "url": "https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html"
+  },
+  "agriculture-attal-prix": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Des prix planchers indexés sur les coûts de production »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles"
+  },
+  "agriculture-attal-merc": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Refuser le traité Mercosur »",
+   "date": "4 juin 2026",
+   "url": "https://attalpresident.fr/programme/mesures/refuser-mercosur"
+  },
+  "agriculture-attal-eau": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Soutenir les petites retenues d’eau agricoles »",
+   "date": "10 août 2026",
+   "url": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles"
+  },
+  "agriculture-attal-elev": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, mesure sur les bâtiments d’élevage",
+   "date": "11 septembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/extension-batiments-elevage"
+  },
+  "agriculture-philippe": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme, « Adaptation climatique »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
+  },
+  "agriculture-ret-nego": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Rééquilibrer les négociations commerciales »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/encadrer-les-negociations-et-controler-les-importations"
+  },
+  "agriculture-ret-anses": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, mesure sur les évaluations de l’Anses",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/ne-plus-jamais-evaluer-deux-fois-ce-qui-l-a-deja-ete"
+  },
+  "agriculture-ret-eau": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Permettre aux agriculteurs de stocker l’eau »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/permettre-aux-agriculteurs-de-stocker-l-eau"
+  },
+  "agriculture-ret-ofb": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Supprimer l’OFB »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-l-ofb-et-accelerer-les-autorisations-sanitaires"
+  },
+  "agriculture-ret-ue": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Aligner les règles agricoles sur l’Europe »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/aligner-les-regles-agricoles-sur-l-europe"
+  },
+  "agriculture-lisnard": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, programme « Agriculture »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/"
+  },
+  "agriculture-lisnard-merc": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, « Quel candidat défend les agriculteurs ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/"
+  },
+  "agriculture-nda": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet « Agriculture »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/agriculture/"
+  },
+  "agriculture-nda-rural": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet sur le monde rural",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/"
+  },
+  "agriculture-nda-anim": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet « Bien-être animal »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/bien-etre-animal/"
+  },
+  "agriculture-nda-plan": {
+   "type": "candidat",
+   "court": "Nicolas Dupont-Aignan",
+   "nom": "Nicolas Dupont-Aignan, « Plan de sauvetage pour notre agriculture »",
+   "date": "novembre 2026",
+   "url": "https://www.dupontaignan.fr/actualite/communique-plan-de-sauvetage-pour-notre-agriculture/"
+  },
+  "agriculture-lepen": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, déplacement au Sommet de l’élevage",
+   "date": "7 octobre 2026",
+   "url": "https://marinelepen.com/deplacements"
+  },
+  "agriculture-zemmour": {
+   "type": "candidat",
+   "court": "Reconquête",
+   "nom": "Reconquête, tract « Non à l’accord Mercosur », p. 2 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf#page=2",
+   "preuve": "Le rejet immédiat et définitif de l’accord MERCOSUR"
+  },
+  "agriculture-zemmour-n": {
+   "type": "candidat",
+   "court": "Reconquête",
+   "nom": "Reconquête, tract « Non à l’accord Mercosur », p. 2 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf#page=2",
+   "preuve": "La fin de la surtransposition des normes européennes"
+  },
+  "agriculture-prelev": {
+   "type": "officiel",
+   "court": "Notre-environnement",
+   "nom": "Ministère de la Transition écologique, « Comment est utilisée l’eau douce en France ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.notre-environnement.gouv.fr/themes/economie/l-utilisation-des-ressources-naturelles-ressources/article/les-prelevements-d-eau-douce-par-usages-et-par-ressources"
+  },
+  "agriculture-lepen-om": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, « La France au grand large : une vision pour l’outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+  },
+  "agriculture-polony-fi": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, les propositions de Natacha Polony",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.franceinfo.fr/politique/natacha-polony/"
+  },
+  "agriculture-polony-foret": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Une forêt qui ne brûle pas est un investissement »",
+   "date": "14 juillet 2026",
+   "url": "https://www.npolony.fr/projet/forets"
+  },
+  "agriculture-lisnard-eco": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, « Quel candidat défend une écologie pragmatique et non punitive ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/"
+  }
+ },
+ "glossaire": {
+  "neonicotinoide": {
+   "titre": "Néonicotinoïde",
+   "texte": [
+    {
+     "texte": "Famille d’insecticides utilisée notamment en agriculture. L’acétamipride en fait partie.",
+     "sources": [
+      "agriculture-senat"
+     ],
+     "passage": "substances insecticides utilisées notamment en"
+    }
+   ]
+  },
+  "mercosur": {
+   "titre": "Mercosur",
+   "texte": [
+    {
+     "texte": "Alliance économique d’Amérique du Sud. L’accord avec l’Union européenne concerne l’Argentine, le Brésil, le Paraguay et l’Uruguay.",
+     "sources": [
+      "agriculture-ue"
+     ],
+     "passage": "est constituée de l’Argentine, du Brésil, de l’Uruguay"
+    }
+   ]
+  },
+  "bassine": {
+   "titre": "Bassine",
+   "texte": [
+    {
+     "texte": "Réserve d’eau en plaine, remplie par pompage et non par l’eau de pluie qui ruisselle.",
+     "sources": [
+      "agriculture-eau-senat"
+     ],
+     "passage": "qualifiées de « bassines », dans la mesure où"
+    }
+   ]
+  },
+  "clause-miroir": {
+   "titre": "Clause miroir",
+   "texte": [
+    {
+     "texte": "Clause d’un accord commercial qui impose aux produits importés des normes de production équivalentes à celles de l’Union européenne.",
+     "sources": [
+      "agriculture-miroir"
+     ]
+    }
+   ]
+  }
+ }
+}

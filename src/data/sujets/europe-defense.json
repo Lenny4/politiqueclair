@@ -1,0 +1,1276 @@
+{
+ "id": "europe-defense",
+ "titre": "Europe, défense et monde",
+ "question": "Quelle armée, quelles alliances, quelle Europe ?",
+ "description": "Union européenne, Otan, Ukraine, Proche-Orient, armées et service national : les chiffres et les positions des candidats à la présidentielle de 2027.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "La France dépense plus pour ses armées : une loi d’août 2026 ajoute **36 Md€** d’ici 2030{{europe-defense-lpm|prévoit 36 milliards d’euros de ressources supplémentaires}}.",
+  "La France est membre de l’[[europe-defense-otan|Otan]]. Ses pays se sont engagés à atteindre **3,5 % du [[pib|PIB]]** pour la défense en 2035{{europe-defense-finances|par une cible fixée à 3,5 % du PIB, à l'horizon de 2035}}.",
+  "La guerre continue en **Ukraine** : début décembre 2026, Paris et Londres réclamaient un cessez-le-feu immédiat{{europe-defense-londres|nous voulons un cessez-le-feu immédiat en Ukraine}}. Des négociations ont repris à Abou Dhabi{{europe-defense-paysbas|Nous saluons la reprise de négociations à Abou Dhabi}}.",
+  "La France a reconnu l’**État de Palestine**{{europe-defense-palestine|la France et 14 autres pays ont reconnu l’État de Palestine}}. À Gaza, elle demande à Israël de cesser de violer le cessez-le-feu{{europe-defense-gaza|It is imperative that the Israeli army cease its violations}} et au Hamas de rendre les armes{{europe-defense-gaza|It is imperative that Hamas, a terrorist movement, disarm}}."
+ ],
+ "vous": [
+  "**Vous avez 16 ans ?** Le recensement citoyen est obligatoire, pour les filles comme pour les garçons{{europe-defense-recensement|Faire son recensement citoyen est obligatoire}}. Vous participez ensuite à une Journée défense et citoyenneté{{europe-defense-jdc|vous devez participer à une JDC}}.",
+  "**Vous avez de 18 à 25 ans ?** Vous pouvez être volontaire pour un service militaire de dix mois{{europe-defense-finances|création d'un service national volontaire de dix mois}}, payé environ 800 € brut par mois{{europe-defense-an2695|bénéficieront d’une solde d’environ 800 euros brut par mois}}.",
+  "**Vous payez des impôts ?** Ils financent l’armée et la part de la France dans le budget européen. Cette part est estimée à 30,9 Md€ pour 2027{{europe-defense-ue|au profit de l'Union européenne à 30 906 millions d'euros}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "63,3 Md€",
+   "texte": "de budget prévu pour les armées en 2027, le double de 2015{{europe-defense-finances|passant de 31,4 milliards d'euros à 63,3 milliards d'euros}}."
+  },
+  {
+   "valeur": "2,1 %",
+   "texte": "du [[pib|PIB]] : l’effort de défense de la France en 2025{{europe-defense-finances|estimé à environ 2,1 % du PIB en 2025}}."
+  },
+  {
+   "valeur": "30,9 Md€",
+   "texte": "versés par l’État à l’Union européenne, prévision pour 2027{{europe-defense-ue|au profit de l'Union européenne à 30 906 millions d'euros}}."
+  },
+  {
+   "valeur": "10 sur 27",
+   "texte": "pays de l’Union européenne ont un service militaire obligatoire{{europe-defense-an2695|ont aujourd’hui un service militaire obligatoire}}."
+  }
+ ],
+ "explication": [
+  "L’Otan a un [[europe-defense-commandement|commandement intégré]]. De Gaulle l’a quitté en 1966 en restant dans l’alliance{{europe-defense-defeuro|tout en demeurant au sein de l'Alliance}}. La France y est revenue en 2009{{europe-defense-defeuro|Cette singularité a pris fin en 2009}}. Quitter le commandement et quitter l’Otan sont donc deux choses différentes.",
+  "La France décide seule de l’emploi de ses armes nucléaires : elle ne participe pas au groupe nucléaire de l’Otan{{europe-defense-defeuro|à l'exception notable du Groupe des plans nucléaires}}. En mars 2026, le Président a ordonné d’augmenter le nombre de têtes nucléaires{{europe-defense-finances|j'ai ordonné d'augmenter le nombre de têtes nucléaires}}."
+ ],
+ "rubriques": [
+  [
+   "ue",
+   "Union européenne"
+  ],
+  [
+   "otan",
+   "Otan",
+   "europe-defense-otan"
+  ],
+  [
+   "ukraine",
+   "Ukraine et Russie"
+  ],
+  [
+   "proche-orient",
+   "Proche et Moyen-Orient"
+  ],
+  [
+   "armee",
+   "Armées"
+  ],
+  [
+   "service",
+   "Service national"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "ue": {
+    "texte": "Pour son parti, quitter l’UE pour retrouver de la souveraineté est « une diversion ».",
+    "sources": [
+     "europe-defense-arthaud-ue"
+    ],
+    "passage": "retrouver de la souveraineté ? Une diversion et un mensonge"
+   },
+   "otan": null,
+   "ukraine": {
+    "texte": "Y voit une guerre entre oligarques russes et capitalistes occidentaux.",
+    "sources": [
+     "europe-defense-arthaud-ukraine"
+    ],
+    "passage": "des oligarques russes ou des capitalistes occidentaux"
+   },
+   "proche-orient": {
+    "texte": "Dénonce la politique de Netanyahou et « l’ordre impérialiste ».",
+    "sources": [
+     "europe-defense-arthaud-proche-orient"
+    ]
+   },
+   "armee": {
+    "texte": "Contre la rallonge de 36 Md€ et le nouveau porte-avions.",
+    "sources": [
+     "europe-defense-arthaud-armee"
+    ]
+   },
+   "service": {
+    "texte": "Critique le nouveau service volontaire, une étape « dans la marche à la guerre ».",
+    "sources": [
+     "europe-defense-arthaud-service"
+    ],
+    "passage": "une étape supplémentaire dans la marche à la guerre"
+   }
+  },
+  "melenchon": {
+   "ue": {
+    "texte": "Rester dans l’UE et l’euro, mais désobéir aux règles qui bloquent son programme.",
+    "sources": [
+     "europe-defense-melenchon-ue"
+    ],
+    "passage": "désobéissons aux règles bloquantes en parallèle"
+   },
+   "otan": {
+    "texte": "Quitter tout de suite le commandement intégré, puis l’Otan par étapes.",
+    "sources": [
+     "europe-defense-melenchon-otan"
+    ],
+    "passage": "Se retirer immédiatement du commandement intégré de l’OTAN"
+   },
+   "ukraine": {
+    "texte": "Obtenir un cessez-le-feu, le retrait des troupes russes et des négociations.",
+    "sources": [
+     "europe-defense-melenchon-otan"
+    ],
+    "passage": "obtenir un cessez-le-feu, le retrait des troupes russes"
+   },
+   "proche-orient": {
+    "texte": "Sanctionner le gouvernement Netanyahou. Suspendre l’accord entre l’UE et Israël.",
+    "sources": [
+     "europe-defense-melenchon-otan"
+    ],
+    "passage": "Mettre en place des sanctions contre le gouvernement Netanyahou"
+   },
+   "armee": {
+    "texte": "Refuser l’objectif de 5 % du PIB pour la défense.",
+    "sources": [
+     "europe-defense-melenchon-otan"
+    ],
+    "passage": "de 5 % du PIB consacré aux dépenses de défense"
+   },
+   "service": {
+    "texte": "Service citoyen obligatoire de neuf mois avant 25 ans, au Smic, avec une formation militaire initiale.",
+    "sources": [
+     "europe-defense-melenchon-service"
+    ],
+    "passage": "Mettre en place une conscription citoyenne de neuf mois"
+   }
+  },
+  "roussel": {
+   "ue": null,
+   "otan": {
+    "texte": "Sortir de l’Otan.",
+    "sources": [
+     "europe-defense-roussel-otan"
+    ],
+    "passage": "Il propose donc que la France sorte de l'OTAN"
+   },
+   "ukraine": {
+    "texte": "Agir par la diplomatie pour un accord rapide. Ne pas envoyer de militaires français.",
+    "sources": [
+     "europe-defense-roussel-ukraine"
+    ],
+    "passage": "mette son poids diplomatique au service d'un accord rapide"
+   },
+   "proche-orient": {
+    "texte": "Reconnaître l’État de Palestine et « passer aux sanctions » (déclaration de 2024).",
+    "sources": [
+     "europe-defense-media-roussel"
+    ],
+    "passage": "Si la France a une chose à faire, c'est de reconnaître l'État de Palestine"
+   },
+   "armee": {
+    "texte": "Geler les budgets militaires.",
+    "sources": [
+     "europe-defense-roussel-armee"
+    ],
+    "passage": "Fabien Roussel propose de geler les budgets militaires"
+   },
+   "service": null
+  },
+  "tondelier": {
+   "ue": {
+    "texte": "Passer à une Europe fédérale.",
+    "sources": [
+     "europe-defense-tondelier-ue"
+    ]
+   },
+   "otan": {
+    "texte": "Garder l’Otan à court terme et bâtir une défense européenne autonome des États-Unis.",
+    "sources": [
+     "europe-defense-tondelier-otan"
+    ]
+   },
+   "ukraine": {
+    "texte": "Fournir du matériel militaire à l’Ukraine.",
+    "sources": [
+     "europe-defense-tondelier-ukraine"
+    ]
+   },
+   "proche-orient": {
+    "texte": "Suspendre l’accord entre l’UE et Israël. Embargo sur les livraisons d’armes.",
+    "sources": [
+     "europe-defense-tondelier-proche-orient"
+    ]
+   },
+   "armee": {
+    "texte": "Créer un commandement militaire européen.",
+    "sources": [
+     "europe-defense-tondelier-armee"
+    ]
+   },
+   "service": null
+  },
+  "glucksmann": {
+   "ue": {
+    "texte": "Aller vers une Europe fédérale, avec des votes à la majorité plutôt qu’à l’unanimité.",
+    "sources": [
+     "europe-defense-glucksmann-ue"
+    ]
+   },
+   "otan": null,
+   "ukraine": {
+    "texte": "Augmenter fortement l’aide militaire à l’Ukraine.",
+    "sources": [
+     "europe-defense-glucksmann-ukraine"
+    ]
+   },
+   "proche-orient": {
+    "texte": "Suspendre l’accord entre l’UE et Israël. Sanctionner les acteurs de la colonisation.",
+    "sources": [
+     "europe-defense-glucksmann-proche-orient"
+    ],
+    "passage": "Sanctionner les acteurs de la colonisation illégale"
+   },
+   "armee": {
+    "texte": "Étendre la protection nucléaire française aux autres pays européens.",
+    "sources": [
+     "europe-defense-glucksmann-nuc"
+    ]
+   },
+   "service": {
+    "texte": "Service civique obligatoire de dix mois.",
+    "sources": [
+     "europe-defense-media-34"
+    ],
+    "passage": "Raphaël Glucksmann propose un service civique obligatoire d'une durée de dix mois"
+   }
+  },
+  "lassalle": {
+   "ue": {
+    "texte": "Revoir ce que la France verse au budget européen (projet de 2022)",
+    "sources": [
+     "europe-defense-lassalle-ue"
+    ]
+   },
+   "otan": {
+    "texte": "Préparer la sortie de l’Otan (projet de 2022)",
+    "sources": [
+     "europe-defense-lassalle-otan"
+    ]
+   },
+   "ukraine": null,
+   "proche-orient": null,
+   "armee": {
+    "texte": "Créer une garde nationale pour appuyer l’armée (projet de 2022)",
+    "sources": [
+     "europe-defense-lassalle-armee"
+    ]
+   },
+   "service": {
+    "texte": "Service national universel, militaire ou civil, du 15 septembre au 15 juin (projet de 2022)",
+    "sources": [
+     "europe-defense-lassalle-service"
+    ]
+   }
+  },
+  "polony": {
+   "ue": {
+    "texte": "Garder l’euro. « Ni Bruxelles ni Washington » ne doivent décider à la place des Français.",
+    "sources": [
+     "europe-defense-polony-euro",
+     "europe-defense-polony-ue"
+    ]
+   },
+   "otan": null,
+   "ukraine": {
+    "texte": "Refuser l’escalade et bâtir une nouvelle organisation de la sécurité en Europe.",
+    "sources": [
+     "europe-defense-polony-ukraine"
+    ],
+    "passage": "bâtissant une nouvelle architecture de sécurité européenne"
+   },
+   "proche-orient": null,
+   "armee": null,
+   "service": null
+  },
+  "riner": {
+   "ue": {
+    "texte": "Renforcer la voix de la France dans les institutions européennes.",
+    "sources": [
+     "europe-defense-riner-ue"
+    ],
+    "passage": "Renforcer la voix de la France dans les institutions européennes"
+   },
+   "otan": null,
+   "ukraine": {
+    "texte": "Dit que ce n’est « pas notre guerre ». Demander aux Français s’il faut soutenir l’Ukraine.",
+    "sources": [
+     "europe-defense-media-riner"
+    ],
+    "passage": "devons-nous soutenir l'Ukraine, financièrement et militairement"
+   },
+   "proche-orient": null,
+   "armee": {
+    "texte": "Investir dans la défense.",
+    "sources": [
+     "europe-defense-riner-ue"
+    ],
+    "passage": "investir dans sa défense"
+   },
+   "service": null
+  },
+  "villepin": {
+   "ue": {
+    "texte": "Créer un conseil de sécurité européen avec les pays volontaires.",
+    "sources": [
+     "europe-defense-villepin-ue"
+    ],
+    "passage": "créer un conseil de sécurité européen avec les États membres volontaires"
+   },
+   "otan": {
+    "texte": "Réformer l’Otan pour y créer un pilier européen.",
+    "sources": [
+     "europe-defense-villepin-ue"
+    ],
+    "passage": "y inscrire un pilier de défense européen"
+   },
+   "ukraine": {
+    "texte": "Faire durer l’aide financière et militaire à l’Ukraine.",
+    "sources": [
+     "europe-defense-villepin-ukraine"
+    ],
+    "passage": "effort de soutien financier et de défense à l’Ukraine"
+   },
+   "proche-orient": {
+    "texte": "Conférence de paix pour la Palestine, accord UE-Israël sous conditions.",
+    "sources": [
+     "europe-defense-villepin-ukraine"
+    ],
+    "passage": "conférence de mise en œuvre de la paix en Palestine"
+   },
+   "armee": {
+    "texte": "Viser 3,5 % du PIB pour la défense.",
+    "sources": [
+     "europe-defense-villepin-armee"
+    ],
+    "passage": "visant les 3,5 % du PIB consacrés à la défense"
+   },
+   "service": {
+    "texte": "Service militaire volontaire : passer de 1 600 à 5 000 places.",
+    "sources": [
+     "europe-defense-villepin-armee"
+    ],
+    "passage": "sera augmenté de 1 600 à 5 000 places"
+   }
+  },
+  "attal": {
+   "ue": {
+    "texte": "Fusion économique, technologique et écologique avec un petit groupe de pays.",
+    "sources": [
+     "europe-defense-attal-ue"
+    ],
+    "passage": "Engager une fusion économique, technologique et écologique avec un noyau dur"
+   },
+   "otan": null,
+   "ukraine": {
+    "texte": "Saisir l’argent russe gelé en Europe pour aider l’Ukraine.",
+    "sources": [
+     "europe-defense-attal-ukraine"
+    ],
+    "passage": "Saisir les avoirs russes gelés en Europe"
+   },
+   "proche-orient": {
+    "texte": "Associer l’Europe aux discussions sur le nucléaire iranien.",
+    "sources": [
+     "europe-defense-media-attal"
+    ],
+    "passage": "l'Europe doit être associée aux discussions"
+   },
+   "armee": {
+    "texte": "Étendre la protection nucléaire française à l’Europe.",
+    "sources": [
+     "europe-defense-attal-armee"
+    ],
+    "passage": "Étendre le parapluie nucléaire français"
+   },
+   "service": {
+    "texte": "Service civique obligatoire d’un mois au moins.",
+    "sources": [
+     "europe-defense-attal-service"
+    ],
+    "passage": "service civique obligatoire d’un mois au moins"
+   }
+  },
+  "philippe": {
+   "ue": {
+    "texte": "Achever le marché unique européen.",
+    "sources": [
+     "europe-defense-philippe-ue"
+    ],
+    "passage": "L’achèvement du marché unique européen"
+   },
+   "otan": {
+    "texte": "Faire entrer l’Ukraine dans l’Otan.",
+    "sources": [
+     "europe-defense-philippe-otan"
+    ],
+    "passage": "l’Ukraine a vocation à intégrer l’OTAN"
+   },
+   "ukraine": {
+    "texte": "Soutenir pleinement l’Ukraine et l’arrimer à l’UE.",
+    "sources": [
+     "europe-defense-philippe-otan"
+    ],
+    "passage": "Soutenir pleinement l’Ukraine"
+   },
+   "proche-orient": null,
+   "armee": {
+    "texte": "Une loi pour agrandir les armées. Moderniser la dissuasion nucléaire.",
+    "sources": [
+     "europe-defense-philippe-otan"
+    ],
+    "passage": "Une loi de massification de nos armées"
+   },
+   "service": {
+    "texte": "Rétablir un service national obligatoire et universel.",
+    "sources": [
+     "europe-defense-philippe-otan"
+    ],
+    "passage": "rétablir un service national obligatoire et universel"
+   }
+  },
+  "retailleau": {
+   "ue": {
+    "texte": "Rester dans l’UE, mais écarter ses règles si elles dépassent ses pouvoirs ou violent la Constitution.",
+    "sources": [
+     "europe-defense-retailleau-ue"
+    ],
+    "passage": "Ce n'est ni un Frexit ni une sortie du droit européen"
+   },
+   "otan": null,
+   "ukraine": {
+    "texte": "Maintenir l’aide à l’Ukraine au même niveau.",
+    "sources": [
+     "europe-defense-media-32"
+    ],
+    "passage": "vouloir maintenir au même niveau l’aide à l’Ukraine"
+   },
+   "proche-orient": null,
+   "armee": {
+    "texte": "Rallonge de 50 Md€ pour les armées d’ici 2030, au lieu de 36.",
+    "sources": [
+     "europe-defense-media-33"
+    ],
+    "passage": "est venu lui-même dans l'hémicycle pour défendre"
+   },
+   "service": {
+    "texte": "Rétablir un service national obligatoire.",
+    "sources": [
+     "europe-defense-media-34"
+    ],
+    "passage": "ils plaident, eux aussi, pour le retour d’un service national obligatoire"
+   }
+  },
+  "lisnard": {
+   "ue": {
+    "texte": "Rester dans l’UE, sans l’affaiblir, mais être dispensé de ses règles d’asile et d’immigration.",
+    "sources": [
+     "europe-defense-lisnard-ue"
+    ],
+    "passage": "ne veut ni sortir de l’Union européenne ni l’affaiblir"
+   },
+   "otan": null,
+   "ukraine": {
+    "texte": "Contrer la Russie et envoyer des armes à l’Ukraine (déclaration de 2024).",
+    "sources": [
+     "europe-defense-lisnard-ukraine"
+    ],
+    "passage": "l'urgence pour l'Ukraine, c'est d'envoyer des armes"
+   },
+   "proche-orient": null,
+   "armee": {
+    "texte": "Augmenter le budget de la défense.",
+    "sources": [
+     "europe-defense-lisnard-armee"
+    ],
+    "passage": "il faut augmenter le budget de la défense"
+   },
+   "service": {
+    "texte": "Rétablir un service national obligatoire.",
+    "sources": [
+     "europe-defense-media-34"
+    ],
+    "passage": "ils plaident, eux aussi, pour le retour d’un service national obligatoire"
+   }
+  },
+  "dupont-aignan": {
+   "ue": {
+    "texte": "Organiser un référendum sur l’appartenance de la France à l’UE.",
+    "sources": [
+     "europe-defense-dupont-aignan-ue"
+    ],
+    "passage": "Organiser un référendum sur l’appartenance de la France à l’Union européenne"
+   },
+   "otan": {
+    "texte": "Sortir du commandement intégré de l’Otan.",
+    "sources": [
+     "europe-defense-dupont-aignan-otan"
+    ],
+    "passage": "Sortir du commandement militaire intégré de l’OTAN"
+   },
+   "ukraine": {
+    "texte": "Arrêter tout soutien à l’Ukraine et donner la priorité aux efforts de paix.",
+    "sources": [
+     "europe-defense-media-32"
+    ],
+    "passage": "qui veulent couper court à toute forme de soutien"
+   },
+   "proche-orient": {
+    "texte": "Œuvrer à un accord de paix durable entre Israël et les Palestiniens.",
+    "sources": [
+     "europe-defense-dupont-aignan-otan"
+    ],
+    "passage": "accord de paix durable entre Israël et les Palestiniens"
+   },
+   "armee": {
+    "texte": "Porter le budget de la défense à 2,5 % du PIB.",
+    "sources": [
+     "europe-defense-dupont-aignan-armee"
+    ],
+    "passage": "atteindre le chiffre raisonnable de 2,5% du PIB"
+   },
+   "service": {
+    "texte": "Service civique obligatoire de trois mois, avec une année militaire en option.",
+    "sources": [
+     "europe-defense-dupont-aignan-armee"
+    ],
+    "passage": "Instaurer un service national civique obligatoire de trois mois"
+   }
+  },
+  "le-pen": {
+   "ue": {
+    "texte": "Plafonner à 5 Md€ la contribution de la France. Refuser tout nouvel élargissement de l’UE.",
+    "sources": [
+     "europe-defense-le-pen-ue"
+    ],
+    "passage": "plafonnement strict à 5 milliards d’euros"
+   },
+   "otan": {
+    "texte": "Sortir du commandement intégré de l’Otan.",
+    "sources": [
+     "europe-defense-media-42"
+    ],
+    "passage": "favorable à une sortie du commandement militaire intégré de l'Otan"
+   },
+   "ukraine": {
+    "texte": "Arrêter l’aide financière dans les six mois. Prête à garder une aide matérielle, y compris militaire.",
+    "sources": [
+     "europe-defense-media-32"
+    ],
+    "passage": "mettre fin dans les six mois au soutien financier"
+   },
+   "proche-orient": {
+    "texte": "Revenir sur la reconnaissance de l’État de Palestine.",
+    "sources": [
+     "europe-defense-media-43"
+    ],
+    "passage": "vouloir revenir sur la reconnaissance de l’État de Palestine"
+   },
+   "armee": {
+    "texte": "Respecter le budget militaire voté. Garder une armée et une arme nucléaire nationales, sans partage.",
+    "sources": [
+     "europe-defense-le-pen-armee"
+    ],
+    "passage": "Notre défense ne sera pas déléguée, ni mutualisée"
+   },
+   "service": {
+    "texte": "Service militaire obligatoire de trois mois.",
+    "sources": [
+     "europe-defense-media-34"
+    ],
+    "passage": "Marine Le Pen veut un service militaire obligatoire de trois mois"
+   }
+  },
+  "zemmour": {
+   "ue": null,
+   "otan": {
+    "texte": "Sortir du commandement intégré de l’Otan, en restant dans l’alliance (programme de 2022).",
+    "sources": [
+     "europe-defense-media-44"
+    ],
+    "passage": "défend une sortie du commandement militaire intégré"
+   },
+   "ukraine": {
+    "texte": "Arrêter tout soutien à l’Ukraine et donner la priorité aux efforts de paix.",
+    "sources": [
+     "europe-defense-media-32"
+    ],
+    "passage": "qui veulent couper court à toute forme de soutien"
+   },
+   "proche-orient": null,
+   "armee": {
+    "texte": "Investir massivement dans la défense (déclaration de 2024).",
+    "sources": [
+     "europe-defense-media-45"
+    ],
+    "passage": "a appelé à un grand plan de défense français"
+   },
+   "service": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Quitter le commandement intégré de l’Otan ?",
+   "pour": "Le retour de 2009 a eu des bénéfices « mitigés », selon l’ancien ministre Hubert Védrine, cité par le Sénat{{europe-defense-defeuro|quels que soient les bénéfices, qu'il a jugés mitigés}}. La contribution à l’Otan augmente de 10 % par an{{europe-defense-salmon|en progression annuelle de 10 %}} sans bilan de ce qu’elle rapporte à l’armée, selon un rapport d’un député RN{{europe-defense-salmon|aucune évaluation des retours pour nos armées}}.",
+   "contre": "Une nouvelle sortie ne serait « comprise par personne » et ferait perdre de l’influence à la France, estimait le même Hubert Védrine en 2012{{europe-defense-defeuro|Elle ne serait comprise par personne ni aux États-Unis ni en Europe}}."
+  },
+  {
+   "titre": "Augmenter encore le budget des armées ?",
+   "pour": "La hausse prévue ne suffit pas pour atteindre l’objectif de l’Otan, selon la commission des finances du Sénat{{europe-defense-finances|ne permet pas de suivre une trajectoire linéaire compatible avec cet objectif}}.",
+   "contre": "Elle oblige à freiner les autres dépenses publiques{{europe-defense-finances|suppose un net ajustement sur le reste des finances publiques}}, selon la même commission, qui s’appuie sur le Haut Conseil des finances publiques."
+  },
+  {
+   "titre": "Rendre le service national obligatoire ?",
+   "pour": "Volontaire ou obligatoire, le service militaire donne plus de soldats et une population mieux préparée, selon un rapport de l’Assemblée{{europe-defense-an2695|apparaît donc comme le moyen privilégié de massifier les armées européennes}}.",
+   "contre": "Un service obligatoire coûterait jusqu’à 30 Md€ en cinq ans, selon un rapport du Sénat de 2017{{europe-defense-raffarin|jusqu'à 30 milliards d'euros sur 5 ans}}."
+  }
+ ],
+ "vote": {
+  "titre": "Le vote sur le budget des armées",
+  "texte": [
+   "Le 1er juillet 2026, l’Assemblée a définitivement adopté la nouvelle [[europe-defense-lpm|loi de programmation militaire]]{{europe-defense-vote}}. Elle ajoute 36 Md€ et crée le service national volontaire{{europe-defense-lpm|service national pour les Français volontaires de 18 à 25 ans}}."
+  ],
+  "pour": 375,
+  "contre": 113,
+  "abst": 2,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    62,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    0,
+    14,
+    1
+   ],
+   [
+    "Écologiste et Social",
+    1,
+    36,
+    1
+   ],
+   [
+    "Socialistes",
+    46,
+    1,
+    0
+   ],
+   [
+    "LIOT",
+    19,
+    0,
+    0
+   ],
+   [
+    "Les Démocrates",
+    26,
+    0,
+    0
+   ],
+   [
+    "Ensemble pour la République",
+    86,
+    0,
+    0
+   ],
+   [
+    "Horizons",
+    35,
+    0,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    44,
+    0,
+    0
+   ],
+   [
+    "Union des droites",
+    14,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    97,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    7,
+    0,
+    0
+   ]
+  ],
+  "source": "europe-defense-vote"
+ },
+ "sources": {
+  "europe-defense-lpm": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « La loi en clair », loi actualisant la programmation militaire",
+   "date": "2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-actualisant-la-programmation-militaire-pour-les-annees-2024-a-2030-et-portant-diverses-dispositions-interessant-la-defense.html"
+  },
+  "europe-defense-finances": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, commission des finances, avis sur la loi de programmation militaire",
+   "date": "2026",
+   "url": "https://www.senat.fr/rap/a25-654/a25-654_mono.html"
+  },
+  "europe-defense-an2695": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2695 sur la loi de programmation militaire",
+   "date": "2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2695-tI.html"
+  },
+  "europe-defense-raffarin": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport d’information sur la défense, n° 562",
+   "date": "2017",
+   "url": "https://www.senat.fr/rap/r16-562/r16-562_mono.html"
+  },
+  "europe-defense-defeuro": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport « Défense européenne : le défi de l’autonomie stratégique »",
+   "date": "juillet 2019",
+   "url": "https://www.senat.fr/rap/r18-626/r18-626_mono.html"
+  },
+  "europe-defense-salmon": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport spécial sur le budget de la défense 2026",
+   "date": "2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B1996-tIII-a11.html"
+  },
+  "europe-defense-ue": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, commission des finances, rapport sur la participation de la France au budget de l’Union européenne",
+   "date": "2026",
+   "url": "https://www.senat.fr/rap/l26-156-22/l26-156-22_mono.html"
+  },
+  "europe-defense-londres": {
+   "type": "officiel",
+   "court": "Élysée",
+   "nom": "Élysée, déclaration conjointe de Downing Street et de l’Élysée",
+   "date": "4 décembre 2026",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee"
+  },
+  "europe-defense-paysbas": {
+   "type": "officiel",
+   "court": "Élysée",
+   "nom": "Élysée, déclaration conjointe France-Pays-Bas",
+   "date": "2 décembre 2026",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/declaration-conjointe-government-consultations-france-netherlands"
+  },
+  "europe-defense-gaza": {
+   "type": "officiel",
+   "court": "France à l’ONU",
+   "nom": "Représentation de la France à l’ONU, déclaration sur Gaza (en anglais)",
+   "date": "30 novembre 2026",
+   "url": "https://onu.diplomatie.gouv.fr/en/middle-east-resolution-2803-must-be-fully-implemented"
+  },
+  "europe-defense-palestine": {
+   "type": "officiel",
+   "court": "Diplomatie",
+   "nom": "Ministère de l’Europe et des Affaires étrangères, « Appel de Paris pour la solution à deux États »",
+   "date": "mis à jour le 7 octobre 2026",
+   "url": "https://jp.diplomatie.gouv.fr/fr/appel-de-paris-pour-la-solution-deux-etats-les-societes-civiles-palestiniennes-et-israeliennes"
+  },
+  "europe-defense-recensement": {
+   "type": "officiel",
+   "court": "Service-Public",
+   "nom": "Service-Public, « Recensement citoyen »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F870"
+  },
+  "europe-defense-jdc": {
+   "type": "officiel",
+   "court": "Service-Public",
+   "nom": "Service-Public, « Journée défense et citoyenneté »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F871"
+  },
+  "europe-defense-otan": {
+   "type": "officiel",
+   "court": "Otan",
+   "nom": "Otan, « La défense collective et l’article 5 »",
+   "date": "novembre 2025",
+   "url": "https://www.nato.int/cps/fr/natohq/topics_110496.htm"
+  },
+  "europe-defense-vote": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 7905",
+   "date": "1er juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+   "preuve": "Synthèse du vote"
+  },
+  "europe-defense-arthaud-ue": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, « Qui sommes-nous ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/index.html"
+  },
+  "europe-defense-arthaud-ukraine": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial de Nathalie Arthaud",
+   "date": "23 novembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/lordre-capitaliste-mondial-cest-guerre-210117.html"
+  },
+  "europe-defense-arthaud-proche-orient": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de campagne, page 23",
+   "date": "juin 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=23",
+   "preuve": "Dénoncer la politique de Netanyahou"
+  },
+  "europe-defense-arthaud-armee": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de campagne, page 25",
+   "date": "juin 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=25",
+   "preuve": "votent 36 milliards de rallonge pour l’armée"
+  },
+  "europe-defense-arthaud-service": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial de Nathalie Arthaud",
+   "date": "1er décembre 2025",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/galonnes-cherchent-chair-canon-188858.html"
+  },
+  "europe-defense-melenchon-ue": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Jean-Luc Mélenchon, programme, « Un monde ordonné », chapitre 1",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1"
+  },
+  "europe-defense-melenchon-otan": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Jean-Luc Mélenchon, programme, « Un monde ordonné », chapitre 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2"
+  },
+  "europe-defense-melenchon-service": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Jean-Luc Mélenchon, programme, « Le goût du futur », chapitre 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2"
+  },
+  "europe-defense-roussel-otan": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Fabien Roussel, « Sortie de l’Otan »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis"
+  },
+  "europe-defense-roussel-armee": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Fabien Roussel, « Gel des budgets militaires »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires"
+  },
+  "europe-defense-tondelier-ue": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Les Écologistes, programme, page 190 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=190",
+   "preuve": "Faire un saut fédéral européen."
+  },
+  "europe-defense-tondelier-otan": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Les Écologistes, programme, page 192 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=192",
+   "preuve": "Nous ne pouvons pas nous priver de l’Alliance atlantique à court terme"
+  },
+  "europe-defense-tondelier-ukraine": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Les Écologistes, programme, page 197 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=197",
+   "preuve": "Fournir du matériel militaire"
+  },
+  "europe-defense-tondelier-proche-orient": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Les Écologistes, programme, page 202 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=202",
+   "preuve": "Adopter un embargo sur les livraisons d’armes"
+  },
+  "europe-defense-tondelier-armee": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Les Écologistes, programme, page 195 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=195",
+   "preuve": "Créer un commandement militaire intégré européen"
+  },
+  "europe-defense-glucksmann-ue": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Place publique, projet, page 12",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=12",
+   "preuve": "passant à la majorité qualifiée"
+  },
+  "europe-defense-glucksmann-ukraine": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Place publique, projet, page 11",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=11",
+   "preuve": "Augmenter drastiquement l’aide militaire à l’Ukraine"
+  },
+  "europe-defense-glucksmann-nuc": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Place publique, projet, page 11",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=11",
+   "preuve": "étendre la dissuasion nucléaire française"
+  },
+  "europe-defense-glucksmann-proche-orient": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, « L’Europe doit s’élever contre la colonisation israélienne »",
+   "date": "21 août 2026",
+   "url": "https://place-publique.eu/posts/2i0gWFYaKIzY29qXbIwzpP/l-europe-doit-s-elever-contre-la-colonisation-israelienne"
+  },
+  "europe-defense-lassalle-ue": {
+   "type": "candidat",
+   "court": "Projet 2022",
+   "nom": "Jean Lassalle, projet de 2022, page 11",
+   "date": "février 2022",
+   "url": "https://resistons-france.fr/wp-content/uploads/2022/03/Programme-A4-V5-25_02_22.pdf#page=11",
+   "preuve": "Revoir la participation financière de la France au budget européen"
+  },
+  "europe-defense-lassalle-otan": {
+   "type": "candidat",
+   "court": "Projet 2022",
+   "nom": "Jean Lassalle, projet de 2022, page 11",
+   "date": "février 2022",
+   "url": "https://resistons-france.fr/wp-content/uploads/2022/03/Programme-A4-V5-25_02_22.pdf#page=11",
+   "preuve": "Préparer notre désengagement de l’OTAN."
+  },
+  "europe-defense-lassalle-armee": {
+   "type": "candidat",
+   "court": "Projet 2022",
+   "nom": "Jean Lassalle, projet de 2022, page 11",
+   "date": "février 2022",
+   "url": "https://resistons-france.fr/wp-content/uploads/2022/03/Programme-A4-V5-25_02_22.pdf#page=11",
+   "preuve": "Créer une Garde Nationale pour doter notre armée"
+  },
+  "europe-defense-lassalle-service": {
+   "type": "candidat",
+   "court": "Projet 2022",
+   "nom": "Jean Lassalle, projet de 2022, page 2",
+   "date": "février 2022",
+   "url": "https://resistons-france.fr/wp-content/uploads/2022/03/Programme-A4-V5-25_02_22.pdf#page=2",
+   "preuve": "Service national universel"
+  },
+  "europe-defense-polony-ue": {
+   "type": "candidat",
+   "court": "Communiqué",
+   "nom": "Natacha Polony, communiqué",
+   "date": "31 octobre 2026",
+   "url": "https://www.npolony.fr/communiques",
+   "preuve": "Ni Bruxelles ni Washington ne doivent se substituer"
+  },
+  "europe-defense-polony-ukraine": {
+   "type": "candidat",
+   "court": "Vidéo",
+   "nom": "Natacha Polony, vidéo",
+   "date": "29 octobre 2026",
+   "url": "https://www.npolony.fr/videos?v=9r9h8VQtmlQ"
+  },
+  "europe-defense-riner-ue": {
+   "type": "candidat",
+   "court": "Site",
+   "nom": "Teddy Riner, site de campagne",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/"
+  },
+  "europe-defense-villepin-ue": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Dominique de Villepin, programme, chapitre 10",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html"
+  },
+  "europe-defense-villepin-ukraine": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Dominique de Villepin, programme, chapitre 11",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html"
+  },
+  "europe-defense-villepin-armee": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Dominique de Villepin, programme, chapitre 6",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+  },
+  "europe-defense-attal-ue": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Gabriel Attal, programme, « États-Unis d’Europe »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe"
+  },
+  "europe-defense-attal-ukraine": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Gabriel Attal, programme, « Saisir les avoirs russes gelés »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles"
+  },
+  "europe-defense-attal-armee": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Gabriel Attal, programme, bouclier antimissile et parapluie nucléaire",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire"
+  },
+  "europe-defense-attal-service": {
+   "type": "candidat",
+   "court": "Site",
+   "nom": "Gabriel Attal, « Rencontres de l’avenir » à Saint-Raphaël",
+   "date": "8 novembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-rencontres-avenir-saint-raphael-france-premiere-puissance-europe-dix-ans"
+  },
+  "europe-defense-philippe-ue": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Édouard Philippe, programme, « Entreprises »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises"
+  },
+  "europe-defense-philippe-otan": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Édouard Philippe, programme, « Défense »",
+   "date": "novembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/defense"
+  },
+  "europe-defense-retailleau-ue": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, droit européen",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du"
+  },
+  "europe-defense-media-32": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Aide à l’Ukraine : que proposent les candidats à la présidentielle ? »",
+   "date": "16 novembre 2026",
+   "url": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+  },
+  "europe-defense-media-33": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "LCP, « Défense : au Sénat, rejet surprise de l’enveloppe supplémentaire »",
+   "date": "3 juin 2026",
+   "url": "https://lcp.fr/actualites/defense-au-senat-rejet-surprise-de-l-enveloppe-supplementaire-de-36-milliards-d-euros"
+  },
+  "europe-defense-media-34": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Trente ans après sa suppression, le service national redevient un enjeu politique »",
+   "date": "19 novembre 2026",
+   "url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/trente-ans-apres-sa-suppression-le-service-national-redevient-un-enjeu-politique-pour-la-presidentielle_8289488.html"
+  },
+  "europe-defense-lisnard-ue": {
+   "type": "candidat",
+   "court": "Parti",
+   "nom": "Nouvelle Énergie, « Que pense David Lisnard de l’Union européenne ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/"
+  },
+  "europe-defense-lisnard-ukraine": {
+   "type": "candidat",
+   "court": "Parti",
+   "nom": "Nouvelle Énergie, position de David Lisnard sur l’Ukraine",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/"
+  },
+  "europe-defense-lisnard-armee": {
+   "type": "candidat",
+   "court": "Parti",
+   "nom": "Nouvelle Énergie, « Quel candidat veut renforcer l’armée ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/"
+  },
+  "europe-defense-dupont-aignan-ue": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Debout la France, projet, « Affaires européennes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/"
+  },
+  "europe-defense-dupont-aignan-otan": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Debout la France, projet, « Affaires étrangères »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/"
+  },
+  "europe-defense-dupont-aignan-armee": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Debout la France, projet, « Défense »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/defense/"
+  },
+  "europe-defense-le-pen-ue": {
+   "type": "candidat",
+   "court": "Site",
+   "nom": "Marine Le Pen, « Déplacement à Bruxelles »",
+   "date": "14 octobre 2026",
+   "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+  },
+  "europe-defense-media-42": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, article sur la sortie de l’Otan",
+   "date": "2 décembre 2026",
+   "url": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html"
+  },
+  "europe-defense-media-43": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Marine Le Pen souhaite revenir sur la reconnaissance de l’État de Palestine »",
+   "date": "3 décembre 2026",
+   "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-souhaite-revenir-sur-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-presidente_8312739.html"
+  },
+  "europe-defense-media-44": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, « Otan : ce que proposent les principaux candidats »",
+   "date": "2022",
+   "url": "https://www.europe1.fr/politique/otan-ce-que-proposent-les-principaux-candidats-a-la-presidentielle-4100861"
+  },
+  "europe-defense-media-45": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, entretien avec Éric Zemmour",
+   "date": "18 mars 2024",
+   "url": "https://www.europe1.fr/politique/troupes-occidentales-en-ukraine-pour-zemmour-macron-use-dune-technique-de-manipulation-des-masses-4236409"
+  },
+  "europe-defense-roussel-ukraine": {
+   "type": "candidat",
+   "court": "Site",
+   "nom": "Fabien Roussel, actualités de campagne",
+   "date": "29 novembre 2026",
+   "url": "https://www.fabienroussel2027.fr/posts"
+  },
+  "europe-defense-media-roussel": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, entretien avec Fabien Roussel",
+   "date": "9 avril 2024",
+   "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/gaza-ne-soyons-pas-indirectement-complices-de-ce-risque-genocidaire-alerte-fabien-roussel_6476150.html"
+  },
+  "europe-defense-media-riner": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, entretien avec Teddy Riner",
+   "date": "29 novembre 2026",
+   "url": "https://www.franceinfo.fr/elections/video-presidentielle-2027-je-savais-que-ce-n-etait-pas-le-meme-tatami-teddy-riner-revient-sur-les-debuts-de-sa-campagne_8306133.html"
+  },
+  "europe-defense-polony-euro": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Natacha Polony, projet, « Monnaie »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet",
+   "preuve": "Il ne s’agit surtout pas de sortir de l’euro"
+  },
+  "europe-defense-media-attal": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, entretien avec Gabriel Attal",
+   "date": "18 juin 2026",
+   "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-protocole-d-accord-de-paix-au-moyen-orient-est-une-forme-de-soulagement-mais-ne-garantit-pas-la-stabilite-de-la-region-pointe-gabriel-attal_8067182.html"
+  },
+  "europe-defense-le-pen-armee": {
+   "type": "candidat",
+   "court": "Discours",
+   "nom": "Marine Le Pen, discours d’Orléans",
+   "date": "25 octobre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  }
+ },
+ "glossaire": {
+  "europe-defense-otan": {
+   "titre": "Otan",
+   "texte": [
+    {
+     "texte": "Alliance militaire de pays européens et nord-américains. Une attaque contre l’un est considérée comme une attaque contre tous.",
+     "sources": [
+      "europe-defense-otan"
+     ],
+     "passage": "sera considérée comme une attaque contre tous"
+    }
+   ]
+  },
+  "europe-defense-commandement": {
+   "titre": "Commandement intégré",
+   "texte": [
+    {
+     "texte": "L’organisation militaire commune de l’Otan. La France en est sortie en 1966 et y est revenue en 2009.",
+     "sources": [
+      "europe-defense-defeuro"
+     ],
+     "passage": "son retour dans le commandement militaire intégré"
+    }
+   ]
+  },
+  "europe-defense-lpm": {
+   "titre": "Loi de programmation militaire",
+   "texte": [
+    {
+     "texte": "Loi qui fixe les objectifs et les moyens des armées sur plusieurs années. L’actuelle va jusqu’en 2030.",
+     "sources": [
+      "europe-defense-lpm"
+     ],
+     "passage": "prévoit 36 milliards d’euros de ressources supplémentaires"
+    }
+   ]
+  }
+ }
+}

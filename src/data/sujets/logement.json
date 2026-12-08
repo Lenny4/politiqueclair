@@ -1,0 +1,1232 @@
+{
+ "id": "logement",
+ "titre": "Logement",
+ "question": "Comment se loger à un prix abordable ?",
+ "description": "Loyers, logement social, achat, passoires thermiques, propositions des candidats à la présidentielle 2027 : l’essentiel sur le logement, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "**2,8 millions de ménages** attendaient un logement social à l’automne 2025{{logement-attente}}.",
+  "Dans 70 communes, **les loyers du privé sont plafonnés**{{logement-ppl|mis en œuvre dans 9 territoires représentant 70 communes}}. Cet [[encadrement|encadrement des loyers]] devait s’arrêter en novembre 2026. Une loi l’a prolongé de deux ans{{logement-ppl|en le prolongeant de deux années supplémentaires à périmètre constant}}.",
+  "Un logement classé G au DPE ne peut plus être loué avec un bail nouveau ou renouvelé{{logement-decent|Seul un logement appartenant aux classes A à F}}. Les députés ont voté la fin de cette interdiction{{logement-localtis|ayant supprimé l'interdiction de louer les logements classés passoires énergétiques}}. Mais le texte est encore en discussion : **la règle n’a pas changé**{{logement-pjl|Le projet de loi y sera examiné en séance publique}}.",
+  "Les candidats s’opposent sur **les loyers** : les geler puis les encadrer partout{{logement-melenchon|Geler les loyers le temps de déployer un encadrement des loyers}}, laisser les maires choisir{{logement-philippe|de mettre en place ou non l’encadrement des loyers}} ou ne plus les encadrer{{logement-retailleau-loyers|Supprimer les dispositifs d'encadrement des loyers issus de la loi ELAN}}. Sur **le logement social**, les idées vont de 200 000 constructions par an{{logement-roussel|dont 200 000 logements sociaux par an}} à l’attribution selon le travail{{logement-attal-lci|une attribution davantage fondée sur le travail que sur la nationalité}} ou aux seuls Français{{logement-zemmour|les allocations familiales et le logement social aux Français}}."
+ ],
+ "vous": [
+  "**Votre loyer dépasse le plafond de votre commune ?** Vous avez un an pour demander une baisse et le remboursement du trop-payé{{logement-loyers|demander une diminution de loyer et le remboursement des sommes versées en trop}}. La première étape est de saisir la commission départementale de conciliation{{logement-loyers|dans le délai d’un an, le locataire doit saisir la commission}}.",
+  "**Vous avez moins de 30 ans et pas de garant ?** La caution [[visale|Visale]] est gratuite{{logement-visale|peuvent obtenir la garantie Visale, sous certaines conditions}}.",
+  "**Vous n’arrivez plus à payer ?** Après un commandement de payer, vous avez six semaines pour régler la dette{{logement-impayes|Vous avez 6 semaines pour payer ce montant}}. Sans solution de relogement, une expulsion prévue entre le 1er novembre et le 31 mars est reportée{{logement-impayes|alors l'expulsion est reportée après la trêve hivernale}}.",
+  "**Vous cherchez un HLM ?** Il faut en faire la demande et ne pas dépasser un revenu maximum : par exemple 34 996 € de revenus en 2024 pour une personne seule à Paris{{logement-social|Le total des revenus 2024 ne doit pas dépasser 34 996 €}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "2,8 millions",
+   "texte": "de ménages en attente d’un logement social à l’automne 2025{{logement-attente}}"
+  },
+  {
+   "valeur": "373 979",
+   "texte": "logements autorisés à la construction de novembre 2025 à octobre 2026, soit 9,7 % de moins que la moyenne des cinq années d’avant{{logement-permis|373 979 logements ont été autorisés à la construction}}"
+  },
+  {
+   "valeur": "6,76 €",
+   "texte": "par m² : le loyer moyen d’un logement social au 1er janvier 2025{{logement-hlm|Le loyer moyen au 1er janvier 2025 s’élève à 6,76 euros/m²}}"
+  },
+  {
+   "valeur": "3,9 millions",
+   "texte": "de résidences principales classées F ou G, les « [[passoire|passoires énergétiques]] », soit 12,7 %{{logement-passoires|est estimé à environ 3,9 millions de logements}}"
+  }
+ ],
+ "explication": [
+  "**Où en est la loi sur le logement ?** Elle prévoit d’accélérer la construction, d’assouplir les règles sur les passoires et de donner plus de pouvoir aux maires pour attribuer les logements sociaux{{logement-pjl|renforcer les pouvoirs du maire dans l'attribution des logements sociaux}}. Le 2 décembre 2026, députés et sénateurs n’ont pas trouvé d’accord{{logement-pjl|n'est pas parvenue à un accord sur les dispositions}}. Les députés la réexaminent le 15 décembre, les sénateurs en janvier 2027{{logement-pjl|le mardi 15 décembre 2026 puis au Sénat en janvier 2027}}."
+ ],
+ "rubriques": [
+  [
+   "construction",
+   "Construction"
+  ],
+  [
+   "location",
+   "Loyers et location",
+   "encadrement"
+  ],
+  [
+   "social",
+   "Logement social",
+   "loi-sru"
+  ],
+  [
+   "achat",
+   "Achat"
+  ],
+  [
+   "renovation",
+   "Rénovation et DPE",
+   "passoire"
+  ],
+  [
+   "expulsions",
+   "Expulsions et sans-abri"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "construction": {
+    "texte": "Recenser les immeubles inoccupés et planifier la construction",
+    "sources": [
+     "logement-lo"
+    ],
+    "passage": "ils pourront recenser les immeubles inoccupés"
+   },
+   "location": {
+    "texte": "Juge que l’encadrement des loyers actuel « n’y change pas grand-chose »",
+    "sources": [
+     "logement-lo"
+    ],
+    "passage": "d’un encadrement des loyers n'y change pas grand chose"
+   },
+   "social": {
+    "texte": "Refuse la « préférence nationale » pour l’accès au logement",
+    "sources": [
+     "logement-arthaud"
+    ],
+    "passage": "C’est d’instituer « la préférence nationale »"
+   },
+   "achat": null,
+   "renovation": {
+    "texte": "Planifier la rénovation des logements à l’échelle de la société",
+    "sources": [
+     "logement-lo"
+    ],
+    "passage": "la construction et la rénovation des logements nécessaires"
+   },
+   "expulsions": {
+    "texte": "Critique la loi « antisquat » de 2023, qui durcit les procédures",
+    "sources": [
+     "logement-lo"
+    ],
+    "passage": "a durci les procédures contre les locataires en difficulté"
+   }
+  },
+  "melenchon": {
+   "construction": {
+    "texte": "Produire 400 000 logements abordables par an, dont plus de 35 % en utilisant des bâtiments existants",
+    "sources": [
+     "logement-melenchon-btp"
+    ],
+    "passage": "Plus de 35 % de ces logements seront créés"
+   },
+   "location": {
+    "texte": "Geler les loyers, puis les encadrer partout, et à la baisse dans les grandes villes",
+    "sources": [
+     "logement-melenchon"
+    ],
+    "passage": "Geler les loyers le temps de déployer un encadrement des loyers"
+   },
+   "social": {
+    "texte": "Produire 200 000 logements publics par an ; porter le quota de la [[loi-sru|loi SRU]] à 30 %",
+    "sources": [
+     "logement-melenchon"
+    ],
+    "passage": "Rehausser le seuil de logements sociaux à 30 %"
+   },
+   "achat": {
+    "texte": "Développer l’achat non spéculatif, avec le bail réel solidaire",
+    "sources": [
+     "logement-melenchon-btp"
+    ],
+    "passage": "développer l’accession à la propriété non spéculative"
+   },
+   "renovation": {
+    "texte": "Isoler au moins 700 000 logements par an ; payer 100 % des travaux des plus modestes",
+    "sources": [
+     "logement-melenchon-btp"
+    ],
+    "passage": "un dispositif d’appui public de 100 % du montant des travaux"
+   },
+   "expulsions": {
+    "texte": "Interdire les expulsions sans relogement public ; viser « zéro sans-abri » en fin de mandat",
+    "sources": [
+     "logement-melenchon"
+    ],
+    "passage": "Interdire les expulsions locatives sans relogement public"
+   }
+  },
+  "roussel": {
+   "construction": {
+    "texte": "Produire 2 millions de logements en cinq ans et remettre sur le marché 1 million de logements vides",
+    "sources": [
+     "logement-roussel"
+    ],
+    "passage": "deux millions de logements seraient produits en cinq ans"
+   },
+   "location": {
+    "texte": "Dans les villes concernées, créer autant de surface de logement que celle louée aux touristes",
+    "sources": [
+     "logement-roussel"
+    ],
+    "passage": "créer autant de surface de logement que celle louée aux touristes"
+   },
+   "social": {
+    "texte": "Produire 200 000 logements sociaux par an et mieux les répartir, avec une « loi SRU 2 »",
+    "sources": [
+     "logement-roussel"
+    ],
+    "passage": "dont 200 000 logements sociaux par an"
+   },
+   "achat": null,
+   "renovation": {
+    "texte": "Rénover un million de logements chaque année",
+    "sources": [
+     "logement-roussel-ffb"
+    ],
+    "passage": "d’en rénover un million chaque année"
+   },
+   "expulsions": {
+    "texte": "Interdire les expulsions des personnes en difficulté, ouvrir des logements d’urgence toute l’année (projet de 2022)",
+    "sources": [
+     "logement-roussel22"
+    ],
+    "passage": "seront interdites pour les personnes en difficulté"
+   }
+  },
+  "tondelier": {
+   "construction": {
+    "texte": "Relancer la construction de logements sociaux, d’abord sur des zones déjà artificialisées ; réquisitionner des logements vides",
+    "sources": [
+     "logement-tondelier20"
+    ]
+   },
+   "location": {
+    "texte": "Généraliser et pérenniser l’encadrement des loyers ; créer une garantie universelle des loyers",
+    "sources": [
+     "logement-tondelier20"
+    ]
+   },
+   "social": {
+    "texte": "Renforcer les sanctions de la [[loi-sru|loi SRU]] ; viser 30 % de logements sociaux d’ici 2035 là où le marché est le plus tendu",
+    "sources": [
+     "logement-tondelier20"
+    ]
+   },
+   "achat": {
+    "texte": "Aider les ménages modestes, avec la location-accession et l’achat sans le terrain (bail réel solidaire)",
+    "sources": [
+     "logement-tondelier20"
+    ]
+   },
+   "renovation": {
+    "texte": "Viser 500 000 rénovations performantes par an ; maintenir l’interdiction de relouer les classes F en 2028 et E en 2034",
+    "sources": [
+     "logement-tondelier21"
+    ]
+   },
+   "expulsions": {
+    "texte": "Accélérer le « Logement d’abord » ; créer des places d’hébergement ; abroger la loi « Kasbarian »",
+    "sources": [
+     "logement-tondelier119",
+     "logement-tondelier20"
+    ]
+   }
+  },
+  "glucksmann": {
+   "construction": {
+    "texte": "Créer un fonds national pour aider les collectivités à acheter des terrains",
+    "sources": [
+     "logement-glucksmann"
+    ]
+   },
+   "location": {
+    "texte": "Encadrer les loyers dans les zones très tendues ; étendre la caution [[visale|Visale]]",
+    "sources": [
+     "logement-glucksmann"
+    ]
+   },
+   "social": {
+    "texte": "Relever les objectifs annuels de construction de logements sociaux",
+    "sources": [
+     "logement-glucksmann"
+    ]
+   },
+   "achat": {
+    "texte": "Développer massivement l’achat du logement sans le terrain, le bail réel solidaire",
+    "sources": [
+     "logement-glucksmann"
+    ]
+   },
+   "renovation": {
+    "texte": "Accélérer la rénovation des [[passoire|passoires]] et simplifier les normes",
+    "sources": [
+     "logement-glucksmann"
+    ]
+   },
+   "expulsions": {
+    "texte": "Lancer un programme « logement d’abord » ; remplacer la loi « Kasbarian »",
+    "sources": [
+     "logement-glucksmann"
+    ]
+   }
+  },
+  "lassalle": {
+   "construction": null,
+   "location": {
+    "texte": "Mieux contrôler l’encadrement des loyers ; augmenter les APL (projet de 2022)",
+    "sources": [
+     "logement-lassalle"
+    ]
+   },
+   "social": {
+    "texte": "Faire respecter la [[loi-sru|loi SRU]] ; augmenter les logements sociaux à bas loyer (projet de 2022)",
+    "sources": [
+     "logement-lassalle"
+    ]
+   },
+   "achat": {
+    "texte": "Développer la location-accession : le locataire devient propriétaire une fois la valeur du bien payée (projet de 2022)",
+    "sources": [
+     "logement-lassalle"
+    ]
+   },
+   "renovation": null,
+   "expulsions": {
+    "texte": "Assurer un toit à chaque personne sans abri (projet de 2022)",
+    "sources": [
+     "logement-lassalle"
+    ]
+   }
+  },
+  "polony": {
+   "construction": {
+    "texte": "Coupler un programme de construction à des commandes pour les entreprises locales (projet outre-mer)",
+    "sources": [
+     "logement-polony"
+    ],
+    "passage": "de coupler un programme de construction et de réhabilitation"
+   },
+   "location": {
+    "texte": "Réglementer les locations touristiques qui raréfient les logements (projet outre-mer)",
+    "sources": [
+     "logement-polony"
+    ],
+    "passage": "réglementer les locations touristiques lorsque celles-ci raréfient"
+   },
+   "social": {
+    "texte": "Accélérer les logements sociaux et intermédiaires (projet outre-mer)",
+    "sources": [
+     "logement-polony"
+    ],
+    "passage": "Accélérer logements sociaux et intermédiaires"
+   },
+   "achat": null,
+   "renovation": {
+    "texte": "Donner la priorité aux logements sociaux, entre autres, dans un plan national contre la chaleur",
+    "sources": [
+     "logement-polony-chaleur"
+    ],
+    "passage": "Les priorités absolues de ce grand plan national"
+   },
+   "expulsions": null
+  },
+  "riner": {
+   "construction": null,
+   "location": null,
+   "social": null,
+   "achat": null,
+   "renovation": null,
+   "expulsions": null
+  },
+  "villepin": {
+   "construction": {
+    "texte": "Produire 500 000 logements par an, sans toujours construire à neuf",
+    "sources": [
+     "logement-villepin"
+    ],
+    "passage": "pour produire 500 000 logements par an"
+   },
+   "location": {
+    "texte": "Obliger les assureurs habitation à couvrir tous les bailleurs contre les impayés",
+    "sources": [
+     "logement-villepin"
+    ],
+    "passage": "oblige tout assureur habitation à couvrir tout bailleur"
+   },
+   "social": {
+    "texte": "Produire 100 000 logements sociaux par an et créer un logement social coopératif",
+    "sources": [
+     "logement-villepin"
+    ],
+    "passage": "production de 100 000 logements sociaux par an"
+   },
+   "achat": {
+    "texte": "Créer une Banque publique du logement, avec des prêts pour un premier achat",
+    "sources": [
+     "logement-villepin"
+    ],
+    "passage": "par la création d’une Banque publique du logement"
+   },
+   "renovation": {
+    "texte": "Lancer un plan massif de rénovation, d’abord pour les ménages modestes en logement énergivore",
+    "sources": [
+     "logement-villepin-env"
+    ],
+    "passage": "un plan historique, ciblé et massif de rénovation thermique"
+   },
+   "expulsions": {
+    "texte": "Créer 30 000 places d’hébergement, dans une stratégie « logement d’abord »",
+    "sources": [
+     "logement-villepin14"
+    ],
+    "passage": "places d’hébergement pour adopter une stratégie « logement d’abord »"
+   }
+  },
+  "attal": {
+   "construction": {
+    "texte": "Donner deux mois à l’administration pour répondre, sinon c’est oui ; limiter les recours à 18 mois",
+    "sources": [
+     "logement-attal-ffb"
+    ],
+    "passage": "dans un délai de deux mois vaille acceptation"
+   },
+   "location": {
+    "texte": "Étendre la caution [[visale|Visale]] à tous les locataires ; critique l’encadrement des loyers, sans suppression brutale",
+    "sources": [
+     "logement-attal-so"
+    ],
+    "passage": "l'extension de la garantie Visale à l'ensemble des locataires"
+   },
+   "social": {
+    "texte": "Attribuer les logements sociaux davantage selon le travail que selon la nationalité",
+    "sources": [
+     "logement-attal-lci"
+    ],
+    "passage": "une attribution davantage fondée sur le travail que sur la nationalité"
+   },
+   "achat": {
+    "texte": "Créer une banque publique qui finance la moitié de l’achat, à racheter plus tard",
+    "sources": [
+     "logement-attal-lci"
+    ],
+    "passage": "d'acquérir leur résidence principale en deux temps"
+   },
+   "renovation": {
+    "texte": "Voter une loi sur cinq ans pour donner un cadre stable, d’abord à la rénovation énergétique",
+    "sources": [
+     "logement-attal-loi"
+    ],
+    "passage": "d'abord pour la rénovation énergétique"
+   },
+   "expulsions": null
+  },
+  "philippe": {
+   "construction": {
+    "texte": "Construire 4 millions de logements en dix ans ; geler les normes de construction pendant cinq ans",
+    "sources": [
+     "logement-philippe"
+    ],
+    "passage": "veut construire 4 millions de logements en dix ans"
+   },
+   "location": {
+    "texte": "Laisser les maires décider d’encadrer ou non les loyers",
+    "sources": [
+     "logement-philippe"
+    ],
+    "passage": "de mettre en place ou non l’encadrement des loyers"
+   },
+   "social": {
+    "texte": "Confier les attributions aux maires ; revoir chaque année la situation des locataires, avec surloyers",
+    "sources": [
+     "logement-philippe"
+    ],
+    "passage": "l’application systématique de surloyers en cas de dépassement des plafonds"
+   },
+   "achat": {
+    "texte": "Supprimer les « frais de notaire » du premier achat des moins de 35 ans ; prêt à taux zéro à chaque naissance",
+    "sources": [
+     "logement-philippe"
+    ],
+    "passage": "exonérant de droits de mutation l’achat de la première résidence principale"
+   },
+   "renovation": {
+    "texte": "Suspendre l’interdiction de louer les [[passoire|passoires]] pendant cinq ans",
+    "sources": [
+     "logement-philippe"
+    ],
+    "passage": "un moratoire sur l’interdiction de location des passoires thermiques"
+   },
+   "expulsions": {
+    "texte": "Réduire fortement la durée des procédures d’impayés et sanctionner davantage les mauvais payeurs",
+    "sources": [
+     "logement-philippe"
+    ],
+    "passage": "réduire drastiquement la durée des procédures d’impayés"
+   }
+  },
+  "retailleau": {
+   "construction": {
+    "texte": "Diviser les délais par deux par une loi d’urgence : le silence de l’administration vaut accord",
+    "sources": [
+     "logement-retailleau-urba"
+    ],
+    "passage": "une instruction en guichet unique où le silence vaut accord"
+   },
+   "location": {
+    "texte": "Supprimer l’encadrement des loyers",
+    "sources": [
+     "logement-retailleau-loyers"
+    ],
+    "passage": "Supprimer les dispositifs d'encadrement des loyers issus de la loi ELAN"
+   },
+   "social": {
+    "texte": "Remplacer les quotas de la [[loi-sru|loi SRU]] par des contrats locaux, sans objectif hors zones tendues",
+    "sources": [
+     "logement-retailleau-sru"
+    ],
+    "passage": "Aucun objectif ne sera imposé dans les zones non tendues"
+   },
+   "achat": {
+    "texte": "Ouvrir le [[ptz|prêt à taux zéro]] à tout premier achat, neuf ou ancien, partout en France",
+    "sources": [
+     "logement-retailleau-achat"
+    ],
+    "passage": "réservé aux primo-accédants, ouvert sans distinction au neuf et à l'ancien"
+   },
+   "renovation": {
+    "texte": "Supprimer les interdictions de louer liées au DPE, qui resterait informatif",
+    "sources": [
+     "logement-retailleau-dpe"
+    ],
+    "passage": "il ne pourra plus fonder une interdiction administrative de louer"
+   },
+   "expulsions": {
+    "texte": "Expulser les squatteurs sous dix jours ; exécuter les jugements d’expulsion sous trente jours",
+    "sources": [
+     "logement-retailleau-squat"
+    ],
+    "passage": "avec expulsion sous dix jours maximum"
+   }
+  },
+  "lisnard": {
+   "construction": {
+    "texte": "En zone de pénurie, ne plus pénaliser les maires qui autorisent aussi des résidences principales privées",
+    "sources": [
+     "logement-lisnard"
+    ],
+    "passage": "font aussi le choix des résidences principales proposées par le secteur marchand"
+   },
+   "location": {
+    "texte": "Réserver les APL aux personnes qui résident en France depuis au moins cinq ans",
+    "sources": [
+     "logement-lisnard-info"
+    ],
+    "passage": "aux personnes qui résident sur le territoire depuis au moins cinq ans"
+   },
+   "social": {
+    "texte": "Supprimer l’obligation de 20 à 25 % de logements sociaux de la [[loi-sru|loi SRU]]",
+    "sources": [
+     "logement-lisnard"
+    ],
+    "passage": "la suppression de l’article 55 de la loi SRU"
+   },
+   "achat": {
+    "texte": "Supprimer les droits de mutation et l’impôt sur la fortune immobilière",
+    "sources": [
+     "logement-lisnard-impots"
+    ],
+    "passage": "de supprimer les droits de mutation, l’IFI et les droits de succession"
+   },
+   "renovation": {
+    "texte": "Reproche au DPE d’avoir sorti 450 000 logements de l’offre",
+    "sources": [
+     "logement-lisnard-dpe"
+    ],
+    "passage": "a sorti quatre cent cinquante mille logements de l’offre"
+   },
+   "expulsions": {
+    "texte": "Expulser les délinquants des logements HLM",
+    "sources": [
+     "logement-lisnard-hlm"
+    ],
+    "passage": "l’expulsion des délinquants des HLM"
+   }
+  },
+  "dupont-aignan": {
+   "construction": {
+    "texte": "Construire 400 000 logements par an ; mettre fin au « zéro artificialisation nette » des sols",
+    "sources": [
+     "logement-dupont-aignan"
+    ],
+    "passage": "mettre fin à l’objectif de Zéro Artificialisation Nette"
+   },
+   "location": {
+    "texte": "Créer une garantie des impayés, financée par les locataires à hauteur de 1 % du loyer",
+    "sources": [
+     "logement-dupont-aignan"
+    ],
+    "passage": "une garantie universelle des loyers impayés"
+   },
+   "social": {
+    "texte": "Compter l’accession sociale dans le quota de la [[loi-sru|loi SRU]]",
+    "sources": [
+     "logement-dupont-aignan"
+    ],
+    "passage": "en incluant les logements en accession sociale dans le quota"
+   },
+   "achat": {
+    "texte": "Élargir le [[ptz|prêt à taux zéro]] et créer un prêt à taux réduit pour les classes moyennes",
+    "sources": [
+     "logement-dupont-aignan"
+    ],
+    "passage": "Élargir les conditions d’accès du Prêt à Taux Zéro"
+   },
+   "renovation": {
+    "texte": "Abandonner l’interdiction de louer fondée sur le DPE",
+    "sources": [
+     "logement-dupont-aignan"
+    ],
+    "passage": "Abandonner l’interdiction de location de logements sur la base du DPE"
+   },
+   "expulsions": {
+    "texte": "Résilier le bail HLM des locataires reconnus coupables de délinquance",
+    "sources": [
+     "logement-dupont-aignan"
+    ],
+    "passage": "résilier systématiquement le bail des locataires de logements sociaux"
+   }
+  },
+  "le-pen": {
+   "construction": {
+    "texte": "Ouvrir les terrains de l’État, transformer les bureaux vides, supprimer les normes plus strictes que l’Europe",
+    "sources": [
+     "logement-lepen"
+    ],
+    "passage": "d’ouvrir le foncier de l’État et de transformer les bureaux vides"
+   },
+   "location": {
+    "texte": "Réserver les APL aux Français et aux étrangers ayant travaillé cinq ans à temps plein en France",
+    "sources": [
+     "logement-lepen-lcp"
+    ],
+    "passage": "mais les réserver aux Français et aux étrangers ayant travaillé cinq ans"
+   },
+   "social": {
+    "texte": "Abroger la [[loi-sru|loi SRU]] ; donner la priorité aux Français ; viser 100 000 logements sociaux par an",
+    "sources": [
+     "logement-lepen",
+     "logement-lepen-lcp"
+    ]
+   },
+   "achat": {
+    "texte": "Vendre des HLM à leurs locataires",
+    "sources": [
+     "logement-lepen"
+    ],
+    "passage": "le produit de la vente de HLM à leurs locataires sera réinvesti"
+   },
+   "renovation": {
+    "texte": "Supprimer les interdictions de louer liées au DPE, qui resterait informatif",
+    "sources": [
+     "logement-lepen"
+    ],
+    "passage": "ne permettra plus d’interdire la location"
+   },
+   "expulsions": null
+  },
+  "zemmour": {
+   "construction": null,
+   "location": null,
+   "social": {
+    "texte": "Réserver le logement social aux Français",
+    "sources": [
+     "logement-zemmour"
+    ],
+    "passage": "les allocations familiales et le logement social aux Français"
+   },
+   "achat": null,
+   "renovation": null,
+   "expulsions": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Encadrer les loyers",
+   "pour": "Selon un rapport remis au Parlement en mai 2026, cité par le Sénat, l’encadrement a fait baisser les loyers de 2 à 4 % après deux ans{{logement-eval}}.",
+   "contre": "Selon le Sénat, il risque de réduire à long terme le nombre de logements à louer, mais cela n’a pas pu être mesuré. Le même rapport estime qu’il coûte 181 millions d’euros d’impôts par an et profite peu aux plus modestes{{logement-eval}}."
+  },
+  {
+   "titre": "Élargir le prêt à taux zéro",
+   "pour": "Selon un rapport du Sénat de 2024, le réduire quand les ménages ont du mal à emprunter aggrave la crise{{logement-crise}}.",
+   "contre": "Selon un rapport de l’Assemblée, son coût pour l’État va augmenter, car il a été élargi en 2025. Il est aussi classé parmi les dépenses défavorables à l’environnement, car une partie contribue à artificialiser des sols{{logement-ptzcout}}."
+  },
+  {
+   "titre": "Autoriser de nouveau la location des passoires",
+   "pour": "Selon le Sénat, l’interdiction concernait près de 250 000 logements classés G fin 2024, alors que les biens à louer se font rares{{logement-senatdpe}}.",
+   "contre": "Selon le gouvernement, l’obligation vise à lutter contre la « précarité énergétique » des locataires. En 2023, 3,1 millions de ménages étaient dans cette situation{{logement-impact}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté le projet de loi sur le logement ?",
+  "texte": [
+   "Le 24 novembre 2026, les députés ont adopté en première [[lecture|lecture]] le projet de loi sur la relance du logement, par 362 voix contre 118{{logement-localtis|par 362 voix contre 118}}. **Ce vote n’est pas définitif**{{logement-pjl|L'Assemblée nationale a été saisie pour une nouvelle lecture}}.",
+   "Attention : ce vote porte sur tout le texte. Un groupe peut l’avoir approuvé sans être d’accord avec la fin de l’interdiction de louer les passoires. Les Démocrates, qui ont voté pour, ont par exemple demandé un rééquilibrage{{logement-localtis|compte sur la commission mixte paritaire pour retrouver un juste équilibre}}."
+  ],
+  "pour": 362,
+  "contre": 118,
+  "abst": 50,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    65,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    0,
+    15,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    0,
+    37,
+    0
+   ],
+   [
+    "Socialistes",
+    11,
+    1,
+    42
+   ],
+   [
+    "LIOT",
+    18,
+    0,
+    4
+   ],
+   [
+    "Les Démocrates",
+    35,
+    0,
+    0
+   ],
+   [
+    "Ensemble pour la République",
+    84,
+    0,
+    1
+   ],
+   [
+    "Horizons",
+    31,
+    0,
+    2
+   ],
+   [
+    "Droite Républicaine",
+    45,
+    0,
+    0
+   ],
+   [
+    "Union des droites",
+    15,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    116,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    7,
+    0,
+    1
+   ]
+  ],
+  "source": "logement-vote"
+ },
+ "sources": {
+  "logement-attente": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport sur le budget 2026 du logement, p. 7",
+   "date": "octobre 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b1996-tiii-a5_rapport-fond.pdf#page=7",
+   "preuve": "2,8 millions de ménages se trouvent en attente d’un logement social"
+  },
+  "logement-ptzcout": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport sur le budget 2026 du logement, p. 13",
+   "date": "octobre 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_fin/l17b1996-tiii-a5_rapport-fond.pdf#page=13",
+   "preuve": "Les seules dépenses jugées défavorables sont des dépenses fiscales"
+  },
+  "logement-permis": {
+   "type": "officiel",
+   "court": "Ministère du Logement",
+   "nom": "Service statistique du ministère, « Construction de logements : résultats à fin octobre 2026 »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/construction-de-logements-resultats-fin-octobre-2026-france-entiere"
+  },
+  "logement-hlm": {
+   "type": "officiel",
+   "court": "Ministère du Logement",
+   "nom": "Service statistique du ministère, « 5,4 millions de logements locatifs sociaux »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/54-millions-de-logements-locatifs-sociaux-en-france-au-1er-janvier-2025"
+  },
+  "logement-passoires": {
+   "type": "officiel",
+   "court": "Ministère du Logement",
+   "nom": "Service statistique du ministère, « Le parc de logements par classe de performance énergétique »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/le-parc-de-logements-par-classe-de-performance-energetique-au-1er-janvier-2025"
+  },
+  "logement-decent": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Logement à louer décent »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2042"
+  },
+  "logement-loyers": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « En quoi consiste l’encadrement des loyers à respecter en zone tendue ? »",
+   "date": "vérifié le 24 novembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1314"
+  },
+  "logement-impayes": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Loyers impayés et expulsion du locataire »",
+   "date": "vérifié le 6 août 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31272"
+  },
+  "logement-visale": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Garantie Visale »",
+   "date": "vérifié le 23 janvier 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33453"
+  },
+  "logement-ptz": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Prêt à taux zéro (PTZ) »",
+   "date": "vérifié le 15 septembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10871"
+  },
+  "logement-social": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Quelles sont les conditions pour obtenir un logement social ? »",
+   "date": "vérifié le 11 septembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F869"
+  },
+  "logement-pjl": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « Projet de loi visant la relance et la décentralisation du logement »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement.html"
+  },
+  "logement-ppl": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « Proposition de loi pour retrouver la confiance et l’équilibre dans les rapports locatifs »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-pour-retrouver-la-confiance-et-lequilibre-dans-les-rapports-locatifs.html"
+  },
+  "logement-eval": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « L’essentiel » sur la proposition de loi « Rapports locatifs », p. 2",
+   "date": "14 octobre 2026",
+   "url": "https://www.senat.fr/lessentiel/ppl25-217.pdf#page=2",
+   "preuve": "l’efficacité du dispositif pour modérer la hausse des loyers"
+  },
+  "logement-senatdpe": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport sur le projet de loi logement, p. 45",
+   "date": "juillet 2026",
+   "url": "https://www.senat.fr/rap/l25-834/l25-8341.pdf#page=45",
+   "preuve": "Cette sortie du marché locatif de 250 000 logements"
+  },
+  "logement-sru": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport sur le projet de loi logement, p. 88",
+   "date": "juillet 2026",
+   "url": "https://www.senat.fr/rap/l25-834/l25-8341.pdf#page=88",
+   "preuve": "qui prévoit des sanctions importantes contre"
+  },
+  "logement-impact": {
+   "type": "officiel",
+   "court": "Gouvernement",
+   "nom": "Gouvernement, étude d’impact du projet de loi logement, p. 126",
+   "date": "juin 2026",
+   "url": "https://www.senat.fr/leg/etudes-impact/pjl25-801-ei/pjl25-801-ei.pdf#page=126",
+   "preuve": "3,1 millions de ménages sont en situation de précarité énergétique"
+  },
+  "logement-crise": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport d’information sur la crise du logement, p. 9",
+   "date": "avril 2024",
+   "url": "https://www.senat.fr/rap/r23-567/r23-5671.pdf#page=9",
+   "preuve": "réduire le prêt à taux zéro, alors que les ménages ont"
+  },
+  "logement-localtis": {
+   "type": "officiel",
+   "court": "Banque des Territoires",
+   "nom": "Banque des Territoires (Localtis), « Loi Relance logement : adopté à l’Assemblée »",
+   "date": "25 novembre 2026",
+   "url": "https://www.banquedesterritoires.fr/loi-relance-logement-adopte-lassemblee-le-texte-attend-son-arbitrage-final-le-2-decembre"
+  },
+  "logement-vote": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin public n° 10102",
+   "date": "24 novembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10102",
+   "preuve": "sur l'ensemble du projet de loi visant la relance et la décentralisation du logement"
+  },
+  "logement-lo": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, « Logement : un droit fondamental à conquérir »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-nos-idees-et-positions-politiques-logement-un-droit-fondamental-conquerir"
+  },
+  "logement-arthaud": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Nathalie Arthaud, éditorial de Lutte ouvrière",
+   "date": "14 septembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/non-guerre-entre-travailleurs-197063.html"
+  },
+  "logement-melenchon-btp": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Jean-Luc Mélenchon, plan « BTP et logement »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
+  },
+  "logement-melenchon": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Jean-Luc Mélenchon, programme, « Garantir le droit au logement »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3"
+  },
+  "logement-roussel": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, proposition sur le logement",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/3p7Axd7jSoaeJVDVY72OdW/remettre-1-million-de-logements-inoccupes-sur-le-marche-des-residences-principales-et-produire-2-millions-de-logements-en-5-ans"
+  },
+  "logement-roussel-ffb": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, grand oral de la Fédération française du bâtiment",
+   "date": "19 novembre 2026",
+   "url": "https://www.fabienroussel2027.fr/"
+  },
+  "logement-tondelier20": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 20 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=20",
+   "preuve": "Assurer le droit au logement par la généralisation"
+  },
+  "logement-tondelier21": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 21 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=21",
+   "preuve": "atteignant 500 000 rénovations performantes"
+  },
+  "logement-tondelier119": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 119 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=119",
+   "preuve": "sans-abris par l’accélération du « Logement"
+  },
+  "logement-glucksmann": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 64 du PDF",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=64",
+   "preuve": "Encadrer les loyers dans les zones en grande tension"
+  },
+  "logement-lassalle": {
+   "type": "candidat",
+   "court": "Jean Lassalle",
+   "nom": "Jean Lassalle, programme de 2022, p. 10 du PDF",
+   "date": "février 2022",
+   "url": "https://resistons-france.fr/wp-content/uploads/2022/03/Programme-A4-V5-25_02_22.pdf#page=10",
+   "preuve": "Assurer un toit à chaque personne sans abri"
+  },
+  "logement-polony": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, projet « Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "logement-polony-chaleur": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, projet « Canicules »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/canicules"
+  },
+  "logement-villepin": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Dominique de Villepin, programme, chapitre 12",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+  },
+  "logement-villepin-env": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "La France humaniste, article « Santé et environnement »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/sante-et-environnement.html"
+  },
+  "logement-attal-ffb": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal devant la Fédération française du bâtiment",
+   "date": "23 novembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires"
+  },
+  "logement-attal-so": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, propositions pour le logement",
+   "date": "novembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement"
+  },
+  "logement-attal-lci": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « un nouveau modèle social »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social"
+  },
+  "logement-attal-loi": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Gabriel Attal, « Une loi de programmation pour le logement sur cinq ans »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/loi-programmation-logement"
+  },
+  "logement-philippe": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Édouard Philippe, programme, « Logement »",
+   "date": "20 novembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/logement"
+  },
+  "logement-retailleau-urba": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, « Construire plus vite, avec les maires »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-plus-vite-avec-les-maires"
+  },
+  "logement-retailleau-loyers": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, « Supprimer l’encadrement des loyers »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-l-encadrement-des-loyers"
+  },
+  "logement-retailleau-sru": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, « Mettre fin aux quotas SRU »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux"
+  },
+  "logement-retailleau-achat": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, « Faciliter l’achat de son logement »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/faciliter-l-achat-de-son-logement"
+  },
+  "logement-retailleau-dpe": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, « Lever les interdictions de louer liées au DPE »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/lever-les-interdictions-de-louer-liees-au-dpe"
+  },
+  "logement-retailleau-squat": {
+   "type": "candidat",
+   "court": "Projet",
+   "nom": "Bruno Retailleau, projet, « Faire exécuter les expulsions pour squat et impayés »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/accelerer-les-expulsions-pour-squat-ou-impayes"
+  },
+  "logement-lisnard": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+  },
+  "logement-lisnard-impots": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, réponse sur les droits de succession",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/"
+  },
+  "logement-lisnard-dpe": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, réponse sur l’État et les libertés",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-moins-d-etat-et-plus-de-libertes/"
+  },
+  "logement-lisnard-hlm": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, réponse sur le narcotrafic",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-lutter-contre-le-narcotrafic/"
+  },
+  "logement-dupont-aignan": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet « Logement »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/logement/"
+  },
+  "logement-lepen": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, « Libérer la construction »",
+   "date": "19 novembre 2026",
+   "url": "https://www.marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+   "preuve": "abroger les lois SRU et ZAN"
+  },
+  "logement-lepen-lcp": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "LCP, « Marine Le Pen passe son Brevet présidentiel »",
+   "date": "15 novembre 2026",
+   "url": "https://lcp.fr/actualites/permis-gratuit-apl-climatisation-des-ecoles-marine-le-pen-passe-son-brevet-presidentiel",
+   "preuve": "elle défend le principe de \"priorité nationale\""
+  },
+  "logement-zemmour": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Éric Zemmour, « Priorités »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "logement-roussel22": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, programme de Fabien Roussel en 2022, objectif 6",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/objectif_6"
+  },
+  "logement-villepin14": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Dominique de Villepin, programme, chapitre 14",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html"
+  },
+  "logement-lisnard-info": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, comparaison des programmes de David Lisnard et de Marine Le Pen",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.franceinfo.fr/vrai-ou-fake/david-lisnard-fait-il-des-appels-du-pied-a-l-extreme-droite-comme-l-affirme-jean-francois-cope_8296674.html"
+  }
+ },
+ "glossaire": {
+  "encadrement": {
+   "titre": "Encadrement des loyers",
+   "texte": [
+    {
+     "texte": "Dans certaines communes, le propriétaire ne peut pas fixer librement le loyer : il est plafonné selon des loyers de référence.",
+     "sources": [
+      "logement-loyers"
+     ],
+     "passage": "car il est plafonné à l’aide de loyers de référence"
+    }
+   ]
+  },
+  "passoire": {
+   "titre": "DPE et passoire énergétique",
+   "texte": [
+    {
+     "texte": "Le diagnostic de performance énergétique (DPE) classe les logements de A à G. Une « passoire » est un logement classé F ou G.",
+     "sources": [
+      "logement-passoires"
+     ],
+     "passage": "le nombre de « passoires énergétiques » (étiquettes F et G du DPE)"
+    },
+    {
+     "texte": "Pour les baux signés, renouvelés ou reconduits, la location des logements F sera interdite à partir de 2028 et celle des logements E à partir de 2034.",
+     "sources": [
+      "logement-decent"
+     ],
+     "passage": "Seul un logement appartenant aux classes A à D"
+    }
+   ]
+  },
+  "loi-sru": {
+   "titre": "Loi SRU",
+   "texte": [
+    {
+     "texte": "Loi qui oblige certaines communes à avoir assez de logements sociaux. Elle prévoit des sanctions pour celles qui n’en ont pas assez.",
+     "sources": [
+      "logement-sru"
+     ]
+    }
+   ]
+  },
+  "visale": {
+   "titre": "Garantie Visale",
+   "texte": [
+    {
+     "texte": "Caution gratuite pour certains locataires, notamment les moins de 30 ans. Elle remplace un garant en cas d’impayé.",
+     "sources": [
+      "logement-visale"
+     ],
+     "passage": "peuvent obtenir la garantie Visale, sous certaines conditions"
+    }
+   ]
+  },
+  "ptz": {
+   "titre": "Prêt à taux zéro (PTZ)",
+   "texte": [
+    {
+     "texte": "Prêt aidé par l’État, sans intérêts, pour acheter ou construire sa résidence principale. Il complète un autre prêt.",
+     "sources": [
+      "logement-ptz"
+     ],
+     "passage": "en complément d'un autre prêt immobilier"
+    }
+   ]
+  }
+ }
+}

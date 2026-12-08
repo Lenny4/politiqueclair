@@ -1,0 +1,1165 @@
+{
+ "id": "institutions",
+ "titre": "Institutions",
+ "question": "Faut-il changer les règles du pouvoir ?",
+ "description": "Constitution, référendum, proportionnelle, probité, médias, Corse : les règles actuelles et ce que proposent les candidats à la présidentielle de 2027.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "Pour changer la Constitution, l’Assemblée et le Sénat doivent **voter le même texte**{{institutions-constitution|voté par les deux assemblées en termes identiques}}. Il faut ensuite un référendum, ou les trois cinquièmes des voix des parlementaires réunis en Congrès{{institutions-constitution|la majorité des trois cinquièmes des suffrages exprimés}}.",
+  "**Deux projets de révision ont été rejetés en 2026 par une des deux assemblées.** L’Assemblée a rejeté le texte sur la Nouvelle-Calédonie le 2 avril{{institutions-senat-caledonie|rejeté par l'Assemblée nationale le 2 avril 2026}}. Le Sénat a rejeté celui sur l’autonomie de la Corse le 26 octobre{{institutions-senat-corse|rejeté par le Sénat le 26 octobre 2026}}.",
+  "Les députés sont élus **un par circonscription, en deux tours**{{institutions-legislatives|Le mode de scrutin est un scrutin uninominal majoritaire à 2 tours}}. Les prochaines législatives sont prévues en 2029{{institutions-legislatives|Les prochaines élections législatives auront lieu en 2029}}, sauf si le président dissout l’Assemblée avant{{spDates|Sauf cas de dissolution}}.",
+  "Les candidats sont divisés sur plusieurs points : écrire une nouvelle Constitution{{institutions-melenchon|Convoquer une Constituante pour passer à la 6e République}} ou garder l’actuelle{{institutions-lepen-orleans|La Ve République n’a pas besoin d’être remplacée}} ; élire les députés à la [[proportionnelle|proportionnelle]]{{institutions-ecolo162}} ; réduire leur nombre{{institutions-attal-deputes|de 577 députés à 350 et de 348 sénateurs à 200}} ; mieux financer l’audiovisuel public{{institutions-roussel-medias|un financement plus important et garanti dans la durée}} ou le privatiser en partie{{institutions-lisnard-tv|d’autres chaînes pouvant selon lui être fermées, fusionnées ou vendues}}."
+ ],
+ "vous": [
+  "**Voter à la présidentielle :** inscrivez-vous sur les listes électorales au plus tard le 12 mars 2027{{spInscription|vous devez vous inscrire au plus tard le 12 mars 2027}}.",
+  "**Signer une pétition :** au-delà de 500 000 signatures venant d’au moins 30 départements, l’Assemblée peut organiser un débat, sans y être obligée{{institutions-petitions|signée par plus de 500 000 personnes domiciliées dans 30 départements}}.",
+  "**Dans votre commune, votre département ou votre région :** une pétition peut demander qu’un sujet soit inscrit à l’ordre du jour{{institutions-constitution|demander l'inscription à l'ordre du jour de l'assemblée délibérante}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "577",
+   "texte": "députés au maximum, et 348 sénateurs{{institutions-constitution|dont le nombre ne peut excéder cinq cent soixante-dix-sept}}"
+  },
+  {
+   "valeur": "2005",
+   "texte": "année du dernier référendum national. Il portait sur un traité européen{{institutions-ric23}}."
+  },
+  {
+   "valeur": "1 sur 10",
+   "texte": "part des électeurs qui doivent soutenir un [[rip|référendum d’initiative partagée]]{{institutions-constitution|soutenue par un dixième des électeurs inscrits}}"
+  },
+  {
+   "valeur": "3,9 Md€",
+   "texte": "d’argent public pour l’audiovisuel public en 2025{{institutions-arcom|(3 949 M€ pour 2025)}}"
+  }
+ ],
+ "explication": [
+  "**Qui peut lancer un référendum ?** Le président, sur proposition du gouvernement ou des deux assemblées{{institutions-constitution|sur proposition conjointe des deux Assemblées}}. Il peut porter sur les pouvoirs publics, la politique économique, sociale ou environnementale, les services publics et certains traités{{institutions-constitution|tout projet de loi portant sur l'organisation des pouvoirs publics}}. Les citoyens seuls ne peuvent pas en lancer un : il faut aussi un cinquième des parlementaires{{institutions-constitution|à l'initiative d'un cinquième des membres du Parlement}}.",
+  "**D’où vient l’argent de l’audiovisuel public ?** De la redevance jusqu’en 2022, et maintenant de la TVA{{institutions-arcom|est désormais prélevée sur les recettes de la TVA}}."
+ ],
+ "rubriques": [
+  [
+   "constitution",
+   "Constitution"
+  ],
+  [
+   "referendum",
+   "Référendum",
+   "ric"
+  ],
+  [
+   "elections",
+   "Élections et Parlement"
+  ],
+  [
+   "probite",
+   "Probité des élus"
+  ],
+  [
+   "medias",
+   "Médias"
+  ],
+  [
+   "territoires",
+   "Territoires"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "constitution": {
+    "texte": "Renverser l’État, qu’elle juge au service de la bourgeoisie",
+    "sources": [
+     "institutions-arthaud-etat"
+    ],
+    "passage": "de renverser l’État, entièrement au service de la bourgeoisie"
+   },
+   "referendum": null,
+   "elections": {
+    "texte": "Juge que les élections donnent « l’illusion du changement »",
+    "sources": [
+     "institutions-arthaud-elections"
+    ],
+    "passage": "précisément faites pour donner l’illusion du changement"
+   },
+   "probite": null,
+   "medias": null,
+   "territoires": null
+  },
+  "melenchon": {
+   "constitution": {
+    "texte": "Une Assemblée constituante pour passer à la 6e République, puis un référendum ; fin du [[49-3|49.3]]",
+    "sources": [
+     "institutions-melenchon"
+    ],
+    "passage": "Convoquer une Constituante pour passer à la 6e République"
+   },
+   "referendum": {
+    "texte": "Créer un [[ric|RIC]] pour révoquer des élus, proposer ou abroger une loi, modifier la Constitution",
+    "sources": [
+     "institutions-melenchon"
+    ],
+    "passage": "peuvent révoquer des élus, proposer ou abroger une loi"
+   },
+   "elections": {
+    "texte": "[[proportionnelle|Proportionnelle]] à l’Assemblée, vote obligatoire et dès 16 ans",
+    "sources": [
+     "institutions-melenchon"
+    ],
+    "passage": "Élire l’Assemblée nationale au scrutin proportionnel"
+   },
+   "probite": {
+    "texte": "Interdire l’entrée du Parlement aux lobbyistes ; rendre inéligibles les condamnés pour corruption",
+    "sources": [
+     "institutions-melenchon"
+    ],
+    "passage": "interdire l’entrée du Parlement aux lobbyistes et leurs cadeaux"
+   },
+   "medias": {
+    "texte": "Loi contre la concentration des médias ; contribution progressive pour l’audiovisuel public",
+    "sources": [
+     "institutions-melenchon"
+    ],
+    "passage": "Adopter une loi anti-concentration dans les médias"
+   },
+   "territoires": {
+    "texte": "Nouveau statut pour la Corse ; indépendance de la Nouvelle-Calédonie en 2028, après un référendum national et un vote local",
+    "sources": [
+     "institutions-melenchon"
+    ],
+    "passage": "Organiser l’accession de la Kanaky-Nouvelle-Calédonie à l’indépendance"
+   }
+  },
+  "roussel": {
+   "constitution": null,
+   "referendum": null,
+   "elections": {
+    "texte": "Juge que la [[proportionnelle|proportionnelle]] n’est « pas la priorité » (déclaration de 2025)",
+    "sources": [
+     "institutions-europe1"
+    ],
+    "passage": "\"pas la priorité\" du leader communiste"
+   },
+   "probite": null,
+   "medias": {
+    "texte": "Donner plus d’argent à l’audiovisuel public, avec un financement garanti dans la durée",
+    "sources": [
+     "institutions-roussel-medias"
+    ],
+    "passage": "un financement plus important et garanti dans la durée"
+   },
+   "territoires": {
+    "texte": "Donner des moyens nouveaux aux collectivités",
+    "sources": [
+     "institutions-roussel-maires"
+    ]
+   }
+  },
+  "tondelier": {
+   "constitution": {
+    "texte": "Un seul mandat présidentiel de sept ans ; confier au gouvernement des nominations du président",
+    "sources": [
+     "institutions-ecolo161"
+    ]
+   },
+   "referendum": {
+    "texte": "Créer un [[ric|RIC]] pour proposer ou abroger une loi, après contrôle de constitutionnalité",
+    "sources": [
+     "institutions-ecolo161"
+    ]
+   },
+   "elections": {
+    "texte": "[[proportionnelle|Proportionnelle]] intégrale aux législatives, sans prime majoritaire",
+    "sources": [
+     "institutions-ecolo162"
+    ]
+   },
+   "probite": {
+    "texte": "Inéligibilité à vie pour les élus condamnés pour détournement de fonds publics ou corruption",
+    "sources": [
+     "institutions-ecolo185"
+    ]
+   },
+   "medias": {
+    "texte": "Limiter le nombre de médias qu’un même groupe peut détenir",
+    "sources": [
+     "institutions-ecolo175"
+    ]
+   },
+   "territoires": {
+    "texte": "Plus de pouvoirs et d’autonomie fiscale pour les collectivités (« fédéralisme différencié »)",
+    "sources": [
+     "institutions-ecolo160"
+    ]
+   }
+  },
+  "glucksmann": {
+   "constitution": {
+    "texte": "Fin du [[49-3|49.3]] ; convention citoyenne préparant une assemblée constituante",
+    "sources": [
+     "institutions-pp46"
+    ]
+   },
+   "referendum": {
+    "texte": "Créer un droit d’initiative citoyenne menant à des référendums",
+    "sources": [
+     "institutions-pp47"
+    ]
+   },
+   "elections": {
+    "texte": "[[proportionnelle|Proportionnelle]], de préférence par région",
+    "sources": [
+     "institutions-pp46"
+    ]
+   },
+   "probite": {
+    "texte": "Plus de moyens contre la corruption ; un observatoire de l’intégrité publique",
+    "sources": [
+     "institutions-pp48"
+    ]
+   },
+   "medias": {
+    "texte": "Limiter la concentration des médias ; renforcer l’audiovisuel public",
+    "sources": [
+     "institutions-pp47"
+    ]
+   },
+   "territoires": {
+    "texte": "Nouvelle loi de décentralisation, après concertation",
+    "sources": [
+     "institutions-pp47"
+    ]
+   }
+  },
+  "lassalle": {
+   "constitution": {
+    "texte": "Faire choisir par référendum entre mandat de cinq ans et de sept ans (projet de 2022)",
+    "sources": [
+     "institutions-lassalle"
+    ],
+    "passage": "par référendum entre septennat ou maintien du quinquennat"
+   },
+   "referendum": {
+    "texte": "Créer un [[ric|RIC]] à partir de 700 000 soutiens (projet de 2022)",
+    "sources": [
+     "institutions-lassalle"
+    ],
+    "passage": "une fois recueilli le soutien de 700 000 citoyens"
+   },
+   "elections": {
+    "texte": "Reconnaître le vote blanc (projet de 2022)",
+    "sources": [
+     "institutions-lassalle"
+    ],
+    "passage": "institutionnaliser la reconnaissance effective du vote blanc"
+   },
+   "probite": {
+    "texte": "Faire juger les ministres par la justice ordinaire (projet de 2022)",
+    "sources": [
+     "institutions-lassalle"
+    ],
+    "passage": "placer les Ministres sous le coup de la justice ordinaire"
+   },
+   "medias": {
+    "texte": "Réserver les aides publiques aux médias privés dont les propriétaires sont indépendants (projet de 2022)",
+    "sources": [
+     "institutions-lassalle"
+    ],
+    "passage": "Conditionner le financement public des médias privés"
+   },
+   "territoires": {
+    "texte": "Laisser les communes choisir d’entrer ou non dans une intercommunalité (projet de 2022)",
+    "sources": [
+     "institutions-lassalle"
+    ],
+    "passage": "La commune doit retrouver le choix d’intégrer ou non"
+   }
+  },
+  "polony": {
+   "constitution": {
+    "texte": "Ne pas inscrire dans la Constitution un « État associé » pour la Nouvelle-Calédonie",
+    "sources": [
+     "institutions-polony-outremer"
+    ],
+    "passage": "Pas d'« État associé » inscrit dans la Constitution"
+   },
+   "referendum": {
+    "texte": "Consulter régulièrement le peuple par référendum",
+    "sources": [
+     "institutions-polony-principes"
+    ],
+    "passage": "Le peuple doit être consulté régulièrement par voie référendaire"
+   },
+   "elections": null,
+   "probite": {
+    "texte": "Encadrer les passages entre fonctions publiques et intérêts privés ; protéger les lanceurs d’alerte",
+    "sources": [
+     "institutions-polony-vision"
+    ],
+    "passage": "Nous encadrerons strictement les passages entre fonctions publiques"
+   },
+   "medias": null,
+   "territoires": {
+    "texte": "Corse : plus de capacité d’action locale, mais la même loi pour tous les citoyens",
+    "sources": [
+     "institutions-polony-corse"
+    ],
+    "passage": "Une réelle capacité d’action locale de la collectivité"
+   }
+  },
+  "riner": {
+   "constitution": null,
+   "referendum": null,
+   "elections": null,
+   "probite": null,
+   "medias": null,
+   "territoires": null
+  },
+  "villepin": {
+   "constitution": {
+    "texte": "Écarte une VIe République, jugée impossible à créer dans le cadre actuel ; cherche d’abord une coalition",
+    "sources": [
+     "institutions-villepin2"
+    ],
+    "passage": "des VIe République qui ne peuvent pas advenir"
+   },
+   "referendum": {
+    "texte": "Référendum obligatoire si 5 millions de signatures, après un an de débat",
+    "sources": [
+     "institutions-villepin-inst"
+    ],
+    "passage": "processus référendaire contraignant si 5 millions de signatures"
+   },
+   "elections": {
+    "texte": "Vote dès 16 ans, obligatoire mais sans sanction ; vote blanc reconnu",
+    "sources": [
+     "institutions-villepin8"
+    ],
+    "passage": "Formuler le principe de l’obligation de vote, sans sanctions"
+   },
+   "probite": {
+    "texte": "Donner à la Haute Autorité pour la transparence un pouvoir de sanction (départs vers le privé)",
+    "sources": [
+     "institutions-villepin6"
+    ],
+    "passage": "Créer un pouvoir autonome de sanction administrative de la HATVP"
+   },
+   "medias": {
+    "texte": "Réserver 4 % de l’impôt sur le revenu à l’audiovisuel public ; revoir les seuils de concentration",
+    "sources": [
+     "institutions-villepin3"
+    ],
+    "passage": "Allouer une fraction constante de 4 % de l’impôt sur le revenu"
+   },
+   "territoires": {
+    "texte": "Plus d’autonomie fiscale pour les collectivités",
+    "sources": [
+     "institutions-villepin8"
+    ],
+    "passage": "liberté aux collectivités territoriales par une autonomie fiscale renforcée"
+   }
+  },
+  "attal": {
+   "constitution": {
+    "texte": "Soumettre à référendum une grande réforme institutionnelle, dont un « principe de rapidité »",
+    "sources": [
+     "institutions-attal-reforme"
+    ],
+    "passage": "Elle inscrit dans la Constitution un principe de rapidité"
+   },
+   "referendum": {
+    "texte": "Une journée de référendums par an ; faciliter les référendums locaux",
+    "sources": [
+     "institutions-attal-journee"
+    ],
+    "passage": "une journée référendaire sur les grands choix du pays"
+   },
+   "elections": {
+    "texte": "Passer de 577 à 350 députés et de 348 à 200 sénateurs",
+    "sources": [
+     "institutions-attal-deputes"
+    ],
+    "passage": "de 577 députés à 350 et de 348 sénateurs à 200"
+   },
+   "probite": null,
+   "medias": null,
+   "territoires": {
+    "texte": "Supprimer un échelon de collectivité ; renforcer le rôle du maire",
+    "sources": [
+     "institutions-attal-echelon"
+    ],
+    "passage": "supprimer un échelon de collectivité territoriale et faire disparaître"
+   }
+  },
+  "philippe": {
+   "constitution": null,
+   "referendum": {
+    "texte": "Un référendum pour adopter une règle d’or sur les finances publiques",
+    "sources": [
+     "institutions-philippe-programme"
+    ],
+    "passage": "Une règle d’or adoptée par référendum"
+   },
+   "elections": {
+    "texte": "Garder le scrutin majoritaire ; [[proportionnelle|proportionnelle]] seulement avec le retour du cumul des mandats (déclaration de 2024)",
+    "sources": [
+     "institutions-philippe-scrutin"
+    ],
+    "passage": "très attaché au scrutin majoritaire"
+   },
+   "probite": null,
+   "medias": null,
+   "territoires": {
+    "texte": "Confier aux maires l’attribution des logements sociaux et les aides à la rénovation",
+    "sources": [
+     "institutions-philippe-maires"
+    ],
+    "passage": "confier l'attribution des logements sociaux"
+   }
+  },
+  "retailleau": {
+   "constitution": {
+    "texte": "Permettre de valider par référendum, ou par le Congrès, une loi censurée par le Conseil constitutionnel",
+    "sources": [
+     "institutions-retailleau-censure"
+    ],
+    "passage": "le Président de la République pourra en appeler au peuple"
+   },
+   "referendum": {
+    "texte": "Ouvrir à tous les sujets le référendum sur les lois, sans contrôle ultérieur d’un juge",
+    "sources": [
+     "institutions-retailleau-ref"
+    ],
+    "passage": "Ouvrir le référendum législatif à tout sujet, sans exception"
+   },
+   "elections": {
+    "texte": "Contre la [[proportionnelle|proportionnelle]] aux législatives (déclaration de 2025)",
+    "sources": [
+     "institutions-europe1"
+    ],
+    "passage": "Bruno Retailleau refuse de défendre la proportionnelle"
+   },
+   "probite": null,
+   "medias": null,
+   "territoires": {
+    "texte": "A voté pour le texte sur l’autonomie de la Corse, modifié par le Sénat (octobre 2026)",
+    "sources": [
+     "institutions-senat-scrutin"
+    ],
+    "passage": "Bruno Retailleau, Hervé Reynaud, Samir Rhimini"
+   }
+  },
+  "lisnard": {
+   "constitution": {
+    "texte": "Permettre, à terme, de réviser la Constitution directement par référendum",
+    "sources": [
+     "institutions-lisnard-bayeux"
+    ],
+    "passage": "être révisée directement par référendum"
+   },
+   "referendum": {
+    "texte": "Créer un référendum d’initiative populaire, inspiré de la Suisse",
+    "sources": [
+     "institutions-lisnard-ref"
+    ],
+    "passage": "un véritable référendum d’initiative populaire inspiré de la Suisse"
+   },
+   "elections": null,
+   "probite": null,
+   "medias": {
+    "texte": "Privatiser France 2 ; fermer, fusionner ou vendre d’autres chaînes publiques",
+    "sources": [
+     "institutions-lisnard-tv"
+    ],
+    "passage": "d’autres chaînes pouvant selon lui être fermées, fusionnées ou vendues"
+   },
+   "territoires": {
+    "texte": "Confier aux collectivités l’essentiel des compétences de l’État hors régalien ; trois niveaux",
+    "sources": [
+     "institutions-lisnard-dec"
+    ],
+    "passage": "un schéma à trois niveaux, État, province et bloc communal"
+   }
+  },
+  "dupont-aignan": {
+   "constitution": {
+    "texte": "Revenir au mandat de sept ans ; référendum obligatoire pour modifier la Constitution",
+    "sources": [
+     "institutions-dlf-democratie"
+    ],
+    "passage": "Revenir au septennat avec la possibilité d’un référendum révocatoire"
+   },
+   "referendum": {
+    "texte": "Créer un [[ric|RIC]] à partir d’un million de soutiens, pour la loi ou la Constitution",
+    "sources": [
+     "institutions-dlf-democratie"
+    ],
+    "passage": "dès qu’un million d’inscrits sur les listes électorales"
+   },
+   "elections": {
+    "texte": "500 députés et 300 sénateurs ; vote blanc pris en compte",
+    "sources": [
+     "institutions-dlf-democratie"
+    ],
+    "passage": "Prendre en compte le vote blanc dans les résultats"
+   },
+   "probite": {
+    "texte": "Casier judiciaire vierge obligatoire pour tous les élus ; indemnités parlementaires : -25 %",
+    "sources": [
+     "institutions-dlf-democratie"
+    ],
+    "passage": "Imposer un casier judiciaire vierge obligatoire pour tous les élus"
+   },
+   "medias": {
+    "texte": "Diviser par deux le budget de l’audiovisuel public : 2 chaînes de télé, 2 de radio",
+    "sources": [
+     "institutions-dlf-culture"
+    ],
+    "passage": "Restructurer autour de 2 chaînes de TV et 2 chaînes radio"
+   },
+   "territoires": {
+    "texte": "Supprimer les régions ; laisser les communes libres de se regrouper",
+    "sources": [
+     "institutions-dlf-democratie"
+    ],
+    "passage": "en supprimant les régions et en revenant au couple commune-département"
+   }
+  },
+  "le-pen": {
+   "constitution": {
+    "texte": "Garder la Ve République ; aucun texte, même européen, au-dessus de la Constitution",
+    "sources": [
+     "institutions-lepen-orleans"
+    ],
+    "passage": "La Ve République n’a pas besoin d’être remplacée"
+   },
+   "referendum": {
+    "texte": "Rétablir le droit d’expression des citoyens par le référendum",
+    "sources": [
+     "institutions-lepen-orleans"
+    ],
+    "passage": "rétablirons en particulier grâce au référendum, leur droit d’expression"
+   },
+   "elections": {
+    "texte": "[[proportionnelle|Proportionnelle]] avec une prime pour dégager des majorités",
+    "sources": [
+     "institutions-lepen-orleans"
+    ],
+    "passage": "un mode de scrutin proportionnel, avec prime majoritaire"
+   },
+   "probite": null,
+   "medias": null,
+   "territoires": {
+    "texte": "Fusionner départements et régions ; intercommunalités au choix des maires",
+    "sources": [
+     "institutions-lepen-maires"
+    ]
+   }
+  },
+  "zemmour": {
+   "constitution": {
+    "texte": "Y inscrire la primauté du droit national sur le droit européen (programme des européennes de 2024)",
+    "sources": [
+     "institutions-zemmour-europe"
+    ]
+   },
+   "referendum": {
+    "texte": "Son parti demande un référendum sur l’immigration",
+    "sources": [
+     "institutions-zemmour"
+    ],
+    "passage": "Pour un référendum sur l’immigration !"
+   },
+   "elections": null,
+   "probite": null,
+   "medias": null,
+   "territoires": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Créer un référendum d’initiative citoyenne",
+   "pour": "Selon la rapporteure de l’Assemblée, favorable au texte, le référendum d’initiative partagée est un échec, notamment à cause d’un seuil de soutien élevé{{institutions-ric6}}. En Suisse, une initiative sur dix seulement est acceptée, sans déstabiliser la Constitution{{institutions-ric8}}.",
+   "contre": "Selon une députée opposée au texte, citée dans ce rapport, des minorités organisées ont pu imposer leurs règles à tous en Suisse et en Californie{{institutions-ric44}}."
+  },
+  {
+   "titre": "Donner l’autonomie à la Corse",
+   "pour": "Selon le rapport du Sénat, les outils actuels marchent mal : seules 13 des 73 demandes corses d’adapter une règle ont abouti{{institutions-senat-rapport|seules 13 des 73 demandes d'adaptation}}. Pour le Conseil d’État, l’autonomie ne heurte aucun grand principe de la République{{institutions-corse5}}.",
+   "contre": "Le Conseil d’État a en revanche demandé de ne pas reconnaître une « communauté » corse, contraire selon lui à l’égalité des citoyens. Les députés ont gardé ce mot, note le rapport du Sénat{{institutions-senat-rapport|inconciliable avec les principes d'égalité des citoyens devant la loi}}."
+  },
+  {
+   "titre": "Fusionner département et région",
+   "pour": "Selon un rapport fait à l’Assemblée, la superposition des niveaux entraîne des coûts et de la confusion{{institutions-echelon5}}.",
+   "contre": "Supprimer un échelon ne suffit pas, à lui seul, à faire des économies, selon le rapport Ravignon de 2024, cité lors des débats à l’Assemblée{{institutions-echelon32}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté l’autonomie de la Corse ?",
+  "texte": [
+   "Le 23 juin 2026, l’Assemblée a adopté en première [[lecture|lecture]] le projet « pour une Corse autonome au sein de la République »{{institutions-scrutin|pour une Corse autonome au sein de la République (première lecture)}}.",
+   "Le texte n’est pas entré en vigueur : le Sénat l’a rejeté le 26 octobre{{institutions-senat-corse|rejeté par le Sénat le 26 octobre 2026}}. Il est revenu à l’Assemblée{{institutions-senat-corse|transmis à l'Assemblée nationale le 28 octobre 2026}}."
+  ],
+  "pour": 271,
+  "contre": 202,
+  "abst": 64,
+  "groupes": [
+   [
+    "La France insoumise",
+    60,
+    2,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    6,
+    6,
+    2
+   ],
+   [
+    "Écologiste et Social",
+    27,
+    5,
+    4
+   ],
+   [
+    "Socialistes",
+    41,
+    5,
+    19
+   ],
+   [
+    "LIOT",
+    21,
+    2,
+    0
+   ],
+   [
+    "Les Démocrates",
+    25,
+    0,
+    11
+   ],
+   [
+    "Ensemble pour la République",
+    66,
+    5,
+    11
+   ],
+   [
+    "Horizons",
+    22,
+    0,
+    6
+   ],
+   [
+    "Droite Républicaine",
+    1,
+    34,
+    10
+   ],
+   [
+    "Union des droites",
+    0,
+    17,
+    0
+   ],
+   [
+    "Rassemblement National",
+    0,
+    120,
+    0
+   ],
+   [
+    "Non inscrits",
+    2,
+    6,
+    1
+   ]
+  ],
+  "source": "institutions-scrutin"
+ },
+ "sources": {
+  "institutions-constitution": {
+   "type": "officiel",
+   "court": "Conseil constitutionnel",
+   "nom": "Conseil constitutionnel, texte de la Constitution",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+  },
+  "institutions-legislatives": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Élections législatives »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1943"
+  },
+  "institutions-senat-corse": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, dossier du projet de loi constitutionnelle sur la Corse",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/pjl24-869.html"
+  },
+  "institutions-senat-caledonie": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, dossier du projet de loi constitutionnelle sur la Nouvelle-Calédonie",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/pjl25-023.html"
+  },
+  "institutions-arcom": {
+   "type": "officiel",
+   "court": "Arcom",
+   "nom": "Arcom, « L’audiovisuel public en France »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.arcom.fr/nous-connaitre/notre-institution/laudiovisuel-public-en-france"
+  },
+  "institutions-petitions": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, le parcours d’une pétition",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://petitions.assemblee-nationale.fr/pages/parcours_petition"
+  },
+  "institutions-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 7454 du 23 juin 2026",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7454",
+   "preuve": "Scrutin public n°7454"
+  },
+  "institutions-ric23": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2424 sur le référendum d’initiative citoyenne, page 23",
+   "date": "publié le 4 février 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2424_rapport-fond.pdf#page=23",
+   "preuve": "le dernier référendum, en date du 29 mai 2005"
+  },
+  "institutions-ric6": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2424 sur le référendum d’initiative citoyenne, page 6",
+   "date": "publié le 4 février 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2424_rapport-fond.pdf#page=6",
+   "preuve": "seuil de soutien populaire élevé"
+  },
+  "institutions-ric8": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2424 sur le référendum d’initiative citoyenne, page 8",
+   "date": "publié le 4 février 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2424_rapport-fond.pdf#page=8",
+   "preuve": "seule une initiative populaire sur dix est acceptée"
+  },
+  "institutions-ric44": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2424 sur le référendum d’initiative citoyenne, page 44",
+   "date": "publié le 4 février 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2424_rapport-fond.pdf#page=44",
+   "preuve": "ces dispositifs ont permis à des minorités organisées d’imposer des normes à l’ensemble de la population"
+  },
+  "institutions-corse5": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2865 sur l’autonomie de la Corse, page 5",
+   "date": "publié le 3 juin 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2865_rapport-fond.pdf#page=5",
+   "preuve": "la consécration de cette autonomie ne heurte"
+  },
+  "institutions-senat-rapport": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport n° 85 sur l’autonomie de la Corse",
+   "date": "publié le 21 octobre 2026",
+   "url": "https://www.senat.fr/rap/l26-085/l26-085_mono.html"
+  },
+  "institutions-echelon5": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2606 sur la collectivité unique, page 5",
+   "date": "publié le 30 mars 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2606_rapport-fond.pdf#page=5",
+   "preuve": "générateurs de coûts, de confusions"
+  },
+  "institutions-echelon32": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2606 sur la collectivité unique, page 32",
+   "date": "publié le 30 mars 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2606_rapport-fond.pdf#page=32",
+   "preuve": "la suppression d’un échelon administratif"
+  },
+  "institutions-proportionnelle": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, proposition de loi n° 375 sur le scrutin proportionnel",
+   "date": "déposée le 11 février 2026",
+   "url": "https://www.senat.fr/leg/ppl25-375.html"
+  },
+  "institutions-arthaud-etat": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial de Nathalie Arthaud",
+   "date": "publié le 15 décembre 2025",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/faut-mettre-leconomie-sous-controle-travailleurs-189196.html"
+  },
+  "institutions-arthaud-elections": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial « Le Pen inéligible, et alors ? »",
+   "date": "publié le 31 mars 2025",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/pen-ineligible-183109.html"
+  },
+  "institutions-melenchon": {
+   "type": "candidat",
+   "court": "Programme",
+   "nom": "Jean-Luc Mélenchon, programme, « Le pouvoir au peuple »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1"
+  },
+  "institutions-roussel-medias": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, « Défendre l’audiovisuel public »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/XRvM6DhVKLRek6jmxHS0n/defendre-l-audiovisuel-public-sanctuariser-les-budgets-et-l-independance-des-medias-publics"
+  },
+  "institutions-roussel-maires": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, lettre aux maires, page 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/document/1hqBZutH1WXh9s8F5J2eup/lettre-aux-maires-2027.pdf#page=2",
+   "preuve": "avec des moyens nouveaux pour nos collectivités"
+  },
+  "institutions-ecolo160": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 160",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=160",
+   "preuve": "leviers fiscaux autonomes aux collectivités"
+  },
+  "institutions-ecolo161": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 161",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=161",
+   "preuve": "Etablir un septennat unique"
+  },
+  "institutions-ecolo162": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 162",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=162",
+   "preuve": "Instaurer la proportionnelle intégrale sans prime"
+  },
+  "institutions-ecolo185": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 185",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=185",
+   "preuve": "élus condamnés pour détournement de fonds publics"
+  },
+  "institutions-ecolo175": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 175",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=175",
+   "preuve": "qui interdit à un groupe de détenir plus de deux titres de presse nationale"
+  },
+  "institutions-pp46": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 46",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=46",
+   "preuve": "Instaurer immédiatement la proportionnelle"
+  },
+  "institutions-pp47": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 47",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=47",
+   "preuve": "Porter une nouvelle loi de décentralisation"
+  },
+  "institutions-pp48": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 48",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=48",
+   "preuve": "créer un observatoire de l’intégrité publique"
+  },
+  "institutions-lassalle": {
+   "type": "candidat",
+   "court": "Résistons !",
+   "nom": "Jean Lassalle, projet de 2022",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "institutions-polony-vision": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Ma vision »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/natacha-polony/ma-vision"
+  },
+  "institutions-polony-corse": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Corse »",
+   "date": "publié le 20 juin 2026",
+   "url": "https://www.npolony.fr/projet/corse"
+  },
+  "institutions-villepin2": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, programme, chapitre 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html"
+  },
+  "institutions-villepin-inst": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, projet institutions",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/institutions.html"
+  },
+  "institutions-villepin8": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, programme, chapitre 8",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html"
+  },
+  "institutions-villepin6": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, programme, chapitre 6",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+  },
+  "institutions-villepin3": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, programme, chapitre 3",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
+  },
+  "institutions-attal-reforme": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Soumettre une réforme institutionnelle par référendum »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum"
+  },
+  "institutions-attal-journee": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Une journée référendaire par an »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle"
+  },
+  "institutions-attal-deputes": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « 350 députés et 200 sénateurs »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes"
+  },
+  "institutions-attal-echelon": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Supprimer un échelon de collectivité »",
+   "date": "publié le 2 août 2026",
+   "url": "https://attalpresident.fr/programme/mesures/big-bang-territorial"
+  },
+  "institutions-philippe-programme": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme"
+  },
+  "institutions-philippe-maires": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, « Salon des maires »",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.edouardphilippe.fr/actualites/salon-des-maires-edouard-philippe-entoure-delus-de-terrain-qui-font-sa-campagne"
+  },
+  "institutions-retailleau-censure": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Donner le dernier mot au peuple quand une loi est censurée »",
+   "date": "mis à jour le 22 septembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/lorsque-le-conseil-constitutionnel-censure-une-loi"
+  },
+  "institutions-retailleau-ref": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, élargir le référendum",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et"
+  },
+  "institutions-senat-scrutin": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, scrutin n° 34 du 26 octobre 2026",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/scrutin-public/2026/scr2026-34.html"
+  },
+  "institutions-europe1": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, article sur Bruno Retailleau et la proportionnelle",
+   "date": "publié le 2 juin 2025",
+   "url": "https://www.europe1.fr/politique/toutes-les-options-sont-ouvertes-bruno-retailleau-refuse-de-defendre-la-proportionnelle-et-nexclut-pas-de-quitter-le-gouvernement-756646"
+  },
+  "institutions-lisnard-bayeux": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, le programme de David Lisnard",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/ou-trouver-le-programme-de-david-lisnard/"
+  },
+  "institutions-lisnard-ref": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, les référendums",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-propose-des-referendums/"
+  },
+  "institutions-lisnard-tv": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, les privatisations",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/"
+  },
+  "institutions-lisnard-dec": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, la décentralisation",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-pour-decentraliser-la-france/"
+  },
+  "institutions-dlf-democratie": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, « Refonder et moraliser notre démocratie »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/"
+  },
+  "institutions-dlf-culture": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, « Culture et patrimoine »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/"
+  },
+  "institutions-lepen-orleans": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, discours d’Orléans",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  "institutions-lepen-maires": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, lettre aux maires",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/materiel-de-campagne/01a21885-662a-79be-ade6-1a02188a90c7/telecharger#page=1",
+   "preuve": "la fusion du conseil départemental et régional"
+  },
+  "institutions-zemmour": {
+   "type": "candidat",
+   "court": "Reconquête",
+   "nom": "Reconquête, liste des pétitions",
+   "date": "consulté le 8 décembre 2026",
+   "url": "https://www.parti-reconquete.fr/"
+  },
+  "institutions-polony-principes": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Mes principes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/natacha-polony/mes-principes"
+  },
+  "institutions-polony-outremer": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Outre-mer »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "institutions-philippe-scrutin": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « L’ancien Premier ministre Édouard Philippe annonce être candidat »",
+   "date": "publié le 3 septembre 2024",
+   "url": "https://www.franceinfo.fr/politique/edouard-philippe/l-ancien-premier-ministre-edouard-philippe-annonce-etre-candidat-a-la-prochaine-election-presidentielle_6761212.html"
+  },
+  "institutions-zemmour-europe": {
+   "type": "candidat",
+   "court": "Reconquête",
+   "nom": "Reconquête, programme des européennes de 2024, page 9",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf#page=9",
+   "preuve": "sanctuariser la primauté du droit national"
+  }
+ },
+ "glossaire": {
+  "ric": {
+   "titre": "Référendum d’initiative citoyenne (RIC)",
+   "texte": [
+    {
+     "texte": "Un référendum lancé par des citoyens, sans passer par le président ni par les parlementaires. Il n’existe pas en France au niveau national : une proposition pour le créer a été examinée en 2026.",
+     "sources": [
+      "institutions-ric6"
+     ]
+    }
+   ]
+  },
+  "rip": {
+   "titre": "Référendum d’initiative partagée (RIP)",
+   "texte": [
+    {
+     "texte": "Une proposition de loi soutenue par un cinquième des parlementaires et un dixième des électeurs.",
+     "sources": [
+      "institutions-constitution"
+     ],
+     "passage": "à l'initiative d'un cinquième des membres du Parlement"
+    },
+    {
+     "texte": "Le référendum n’a lieu que si l’Assemblée et le Sénat n’examinent pas la proposition à temps.",
+     "sources": [
+      "institutions-constitution"
+     ],
+     "passage": "n'a pas été examinée par les deux assemblées dans un délai"
+    }
+   ]
+  },
+  "proportionnelle": {
+   "titre": "Proportionnelle",
+   "texte": [
+    {
+     "texte": "Les électeurs votent pour des listes. Les sièges sont répartis entre elles en proportion de leurs voix.",
+     "sources": [
+      "institutions-proportionnelle"
+     ],
+     "passage": "répartis entre toutes les listes à la représentation proportionnelle"
+    }
+   ]
+  }
+ }
+}

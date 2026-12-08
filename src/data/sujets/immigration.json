@@ -171,37 +171,37 @@
   },
   "tondelier": {
    "arrivees": {
-    "texte": "Créer des voies légales d’immigration, permettre les allers-retours avec le pays d’origine (programme des Écologistes)",
+    "texte": "Créer des voies légales d’immigration, permettre les allers-retours avec le pays d’origine",
     "sources": [
      "immigration-tondelier-2"
     ]
    },
    "asile": {
-    "texte": "Limiter les procédures accélérées, droit de travailler dès la demande, allocation augmentée (programme des Écologistes)",
+    "texte": "Limiter les procédures accélérées, droit de travailler dès la demande, allocation augmentée",
     "sources": [
      "immigration-tondelier"
     ]
    },
    "regul": {
-    "texte": "Régulariser travailleurs, étudiants et parents d’élèves selon des critères objectifs (programme des Écologistes)",
+    "texte": "Régulariser travailleurs, étudiants et parents d’élèves selon des critères objectifs",
     "sources": [
      "immigration-tondelier"
     ]
    },
    "expulsions": {
-    "texte": "Supprimer les OQTF automatiques ou inapplicables et la rétention administrative (programme des Écologistes)",
+    "texte": "Supprimer les OQTF automatiques ou inapplicables et la rétention administrative",
     "sources": [
      "immigration-tondelier"
     ]
    },
    "aides": {
-    "texte": "Garantir l’AME, supprimer les délais d’attente pour les soins (programme des Écologistes)",
+    "texte": "Garantir l’AME, supprimer les délais d’attente pour les soins",
     "sources": [
      "immigration-tondelier"
     ]
    },
    "nationalite": {
-    "texte": "Droit du sol pour tous les enfants nés en France, accès facilité à la nationalité (programme des Écologistes)",
+    "texte": "Droit du sol pour tous les enfants nés en France, accès facilité à la nationalité",
     "sources": [
      "immigration-tondelier"
     ]
@@ -209,37 +209,37 @@
   },
   "glucksmann": {
    "arrivees": {
-    "texte": "Créer des voies légales d’immigration de travail, par des accords avec les pays d’origine (projet de Place publique)",
+    "texte": "Créer des voies légales d’immigration de travail, par des accords avec les pays d’origine",
     "sources": [
      "immigration-glucksmann"
     ]
    },
    "asile": {
-    "texte": "Répartir les demandeurs dans l’UE, les laisser travailler dès la demande (projet de Place publique)",
+    "texte": "Répartir les demandeurs dans l’UE, les laisser travailler dès la demande",
     "sources": [
      "immigration-glucksmann"
     ]
    },
    "regul": {
-    "texte": "Faciliter la régularisation des travailleurs sans papiers (projet de Place publique)",
+    "texte": "Faciliter la régularisation des travailleurs sans papiers",
     "sources": [
      "immigration-glucksmann"
     ]
    },
    "expulsions": {
-    "texte": "Ne plus viser un nombre d’OQTF, et appliquer celles délivrées (projet de Place publique)",
+    "texte": "Ne plus viser un nombre d’OQTF, et appliquer celles délivrées",
     "sources": [
      "immigration-glucksmann"
     ]
    },
    "aides": {
-    "texte": "Un guichet unique pour les arrivants : séjour, emploi, santé, formation (projet de Place publique)",
+    "texte": "Un guichet unique pour les arrivants : séjour, emploi, santé, formation",
     "sources": [
      "immigration-glucksmann"
     ]
    },
    "nationalite": {
-    "texte": "Droit de vote des étrangers non européens aux élections locales (projet de Place publique)",
+    "texte": "Droit de vote des étrangers non européens aux élections locales",
     "sources": [
      "immigration-glucksmann-vote"
     ]
@@ -465,42 +465,42 @@
   },
   "lisnard": {
    "arrivees": {
-    "texte": "Diviser par huit les titres de séjour, quotas de main-d’œuvre qualifiée (programme du parti)",
+    "texte": "Diviser par huit les titres de séjour, quotas de main-d’œuvre qualifiée",
     "sources": [
      "immigration-lisnard"
     ],
     "passage": "Diviser par huit la délivrance de titres de séjour"
    },
    "asile": {
-    "texte": "Traiter les demandes d’asile dans les consulats à l’étranger (programme du parti)",
+    "texte": "Traiter les demandes d’asile dans les consulats à l’étranger",
     "sources": [
      "immigration-lisnard"
     ],
     "passage": "Traiter les demandes d’asiles au sein de nos consulats"
    },
    "regul": {
-    "texte": "Aucune régularisation après une entrée illégale (programme du parti)",
+    "texte": "Aucune régularisation après une entrée illégale",
     "sources": [
      "immigration-lisnard-regul"
     ],
     "passage": "supprimer toute possibilité d’être régularisé"
    },
    "expulsions": {
-    "texte": "Rétention jusqu’à 24 mois, expulser les étrangers condamnés pour délits graves (programme du parti)",
+    "texte": "Rétention jusqu’à 24 mois, expulser les étrangers condamnés pour délits graves",
     "sources": [
      "immigration-lisnard"
     ],
     "passage": "Expulser systématiquement les étrangers condamnés pour délits graves"
    },
    "aides": {
-    "texte": "Remplacer l’AME par une aide d’urgence, cinq ans de séjour pour certaines prestations (programme du parti)",
+    "texte": "Remplacer l’AME par une aide d’urgence, cinq ans de séjour pour certaines prestations",
     "sources": [
      "immigration-lisnard"
     ],
     "passage": "Supprimer l’Aide Médicale d’État (AME) et la remplacer"
    },
    "nationalite": {
-    "texte": "Mettre fin à l’automaticité du droit du sol (programme du parti)",
+    "texte": "Mettre fin à l’automaticité du droit du sol",
     "sources": [
      "immigration-lisnard"
     ],
@@ -515,35 +515,35 @@
     ]
    },
    "asile": {
-    "texte": "Réserver l’asile aux personnes menacées individuellement, retour des réfugiés de guerre une fois la paix rétablie (projet du parti)",
+    "texte": "Réserver l’asile aux personnes menacées individuellement, retour des réfugiés de guerre une fois la paix rétablie",
     "sources": [
      "immigration-nda"
     ],
     "passage": "le droit d’asile n’est accordé qu’en cas de menace individuelle"
    },
    "regul": {
-    "texte": "Supprimer la régularisation des étrangers en situation irrégulière (projet du parti)",
+    "texte": "Supprimer la régularisation des étrangers en situation irrégulière",
     "sources": [
      "immigration-nda"
     ],
     "passage": "supprimer la régularisation pour les étrangers en situation irrégulière"
    },
    "expulsions": {
-    "texte": "Expulser à la sortie de prison tout étranger condamné à de la prison ferme (projet du parti)",
+    "texte": "Expulser à la sortie de prison tout étranger condamné à de la prison ferme",
     "sources": [
      "immigration-nda"
     ],
     "passage": "Tout étranger condamné à une prison ferme sera expulsé dès sa sortie"
    },
    "aides": {
-    "texte": "Supprimer l’AME (soins d’urgence seulement) et les aides non contributives aux étrangers (projet du parti)",
+    "texte": "Supprimer l’AME (soins d’urgence seulement) et les aides non contributives aux étrangers",
     "sources": [
      "immigration-nda"
     ],
     "passage": "Supprimer les aides sociales non contributives pour les étrangers"
    },
    "nationalite": {
-    "texte": "Supprimer le droit du sol par référendum, dix ans de résidence pour devenir français (projet du parti)",
+    "texte": "Supprimer le droit du sol par référendum, dix ans de résidence pour devenir français",
     "sources": [
      "immigration-nda"
     ],

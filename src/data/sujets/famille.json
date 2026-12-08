@@ -1,0 +1,1163 @@
+{
+ "id": "famille",
+ "titre": "Famille",
+ "question": "Comment aider les parents et les enfants ?",
+ "description": "Allocations, garde, congés, impôts, réseaux sociaux : les règles actuelles sur la famille et les propositions des candidats à la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "Les allocations familiales commencent **au deuxième enfant**{{famille-af|au moins 2 enfants de moins de 20 ans à charge}}. Avec deux enfants, une famille touche **152,25 € par mois**, ou moins si ses revenus dépassent 79 980 € par an{{famille-af|79 980 € ou moins 152,25 €}}.",
+  "Deux règles ont changé en 2026. Chaque parent salarié peut prendre **un ou deux mois de plus** après une naissance{{famille-conge|1 ou 2 mois de congé pris simultanément}}. Et la hausse des allocations vient à **18 ans**, au lieu de 14 ans, pour les enfants nés à partir de mars 2012{{famille-af|la majoration mensuelle a lieu aux 18 ans}}.",
+  "Les réseaux sociaux **ne sont pas interdits** aux moins de 15 ans : le Parlement l’avait voté, le Conseil constitutionnel l’a refusé en août{{famille-cc|est contraire à la Constitution}}.",
+  "Les candidats s’opposent sur **les aides** : la même somme pour tous{{famille-nda|Rétablir l’universalité des allocations familiales}}, plus pour les revenus modestes{{famille-phi|Elle atteindra 350 € pour les plus modestes}}, ou seulement pour les Français{{famille-zem|les allocations familiales et le logement social aux Français}}. Et sur **la garde** : des crèches publiques gratuites{{famille-mel3|Garantir la gratuité des crèches publiques}}, un livret d’épargne pour créer des places{{famille-att-livret|pour financer la création de places en crèche}} ou des normes plus simples{{famille-ret-fam|simplifier les normes pour ouvrir des crèches plus vite}}."
+ ],
+ "vous": [
+  "**Vous attendez un enfant ?** Prévoyez le [[conge-naissance|congé de naissance]] : 70 % du salaire net le premier mois, 60 % le second{{famille-conge|70 % du salaire net le premier mois}}. Si vous le prévenez à temps, votre employeur ne peut pas refuser{{famille-conge|L’employeur ne peut pas refuser}}.",
+  "**Vous élevez seul un enfant ?** Si l’autre parent ne paie rien, la Caf ou la MSA peut vous verser 200,78 € par mois et par enfant{{famille-asf|s'élève à 200,78 € par mois et par enfant}}. Cette aide s’arrête si vous vivez en couple{{famille-asf|L'ASF est supprimée si vous vivez en couple}}.",
+  "**Un enfant vous semble en danger ?** Appelez le **119** : c’est gratuit et confidentiel, jour et nuit{{famille-119|appel gratuit et confidentiel}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "1,56",
+   "texte": "enfant par femme en 2025, le plus bas niveau depuis la fin de la Première Guerre mondiale{{famille-insee|il s’établit à 1,56 enfant par femme en 2025}}"
+  },
+  {
+   "valeur": "119 Md€",
+   "texte": "dépensés pour les familles et l’enfance en 2024{{famille-cour7}}"
+  },
+  {
+   "valeur": "61 places",
+   "texte": "de garde pour 100 enfants de moins de 3 ans en 2023{{famille-cour9}}"
+  },
+  {
+   "valeur": "21 %",
+   "texte": "des mineurs vivent sous le seuil de pauvreté, contre 15 % de l’ensemble de la population{{famille-cour20}}"
+  }
+ ],
+ "explication": [
+  "**Où vont les 119 Md€ ?** Les prestations familiales en représentent 27 Md€, les droits à la retraite liés aux enfants 27, la garde des jeunes enfants 17, le [[quotient-familial|quotient familial]] 17 et la protection de l’enfance 11{{famille-cour7}}.",
+  "**Et pour 2027 ?** Le projet de [[budget-secu|budget de la Sécurité sociale]] prévoyait au départ de ne pas augmenter les allocations familiales{{senatSecu|un gel des allocations familiales au niveau actuel}}. Il n’est pas définitivement adopté au 9 décembre{{anSecu|Nouvelle lecture à l'Assemblée nationale}}."
+ ],
+ "rubriques": [
+  [
+   "aides",
+   "Aides aux familles"
+  ],
+  [
+   "impots",
+   "Impôts des parents",
+   "quotient-familial"
+  ],
+  [
+   "garde",
+   "Garde des enfants"
+  ],
+  [
+   "conges",
+   "Congés des parents",
+   "conge-naissance"
+  ],
+  [
+   "protection",
+   "Protection de l’enfance"
+  ],
+  [
+   "ecrans",
+   "Écrans et réseaux sociaux"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "aides": {
+    "texte": "Refuser toute baisse des allocations familiales et de l’aide de rentrée scolaire",
+    "sources": [
+     "famille-arthaud"
+    ],
+    "passage": "pas touche aux APL, aux allocations familiales"
+   },
+   "impots": null,
+   "garde": null,
+   "conges": null,
+   "protection": null,
+   "ecrans": null
+  },
+  "melenchon": {
+   "aides": {
+    "texte": "Augmenter l’aide aux parents seuls, la maintenir en cas de remise en couple, et créer un statut « famille monoparentale »",
+    "sources": [
+     "famille-mel2"
+    ],
+    "passage": "déconjugaliser et revaloriser l’allocation de soutien familial"
+   },
+   "impots": {
+    "texte": "Supprimer le [[quotient-conjugal|quotient conjugal]], créer un crédit d’impôt par enfant, ne plus imposer les pensions alimentaires",
+    "sources": [
+     "famille-mele",
+     "famille-mel2"
+    ]
+   },
+   "garde": {
+    "texte": "Ouvrir progressivement 500 000 places d’accueil et rendre les crèches publiques gratuites",
+    "sources": [
+     "famille-mel3"
+    ],
+    "passage": "Garantir la gratuité des crèches publiques"
+   },
+   "conges": {
+    "texte": "Un même congé obligatoire de 20 semaines pour chaque parent",
+    "sources": [
+     "famille-mel3"
+    ],
+    "passage": "d’une durée de 20 semaines par parent"
+   },
+   "protection": {
+    "texte": "Confier la protection de l’enfance à l’État, avec plus de moyens, et aider les jeunes placés jusqu’à 25 ans",
+    "sources": [
+     "famille-mel2"
+    ],
+    "passage": "Recentraliser la protection de l’enfance en augmentant significativement ses moyens"
+   },
+   "ecrans": null
+  },
+  "roussel": {
+   "aides": {
+    "texte": "Un repas à 1 € au plus dans toutes les cantines scolaires (programme de 2022)",
+    "sources": [
+     "famille-rou6"
+    ],
+    "passage": "Le repas à un euro sera généralisé"
+   },
+   "impots": null,
+   "garde": {
+    "texte": "Garantir une place à l’école dès 2 ans (programme de 2022)",
+    "sources": [
+     "famille-rou2"
+    ],
+    "passage": "Le droit à scolarité à 2 ans sera garanti"
+   },
+   "conges": {
+    "texte": "Un congé parental garanti aux deux parents, aussi long que le congé maternité (programme de 2022)",
+    "sources": [
+     "famille-rou5"
+    ],
+    "passage": "s’alignant sur la durée actuelle du congé maternité"
+   },
+   "protection": {
+    "texte": "Aider les jeunes placés jusqu’à 25 ans et donner un avocat à chaque enfant placé (programme de 2022)",
+    "sources": [
+     "famille-rou6"
+    ],
+    "passage": "seront étendus jusqu’à 25 ans"
+   },
+   "ecrans": {
+    "texte": "Éduquer au numérique et obliger les plateformes à supprimer les contenus violents (programme de 2022)",
+    "sources": [
+     "famille-rou6"
+    ],
+    "passage": "Une éducation au numérique sera proposée"
+   }
+  },
+  "tondelier": {
+   "aides": {
+    "texte": "Un même montant d’allocations dès le premier enfant ; hausse de nouveau à 14 ans",
+    "sources": [
+     "famille-ton124"
+    ]
+   },
+   "impots": {
+    "texte": "Revoir le [[quotient-conjugal|quotient conjugal]] et ne plus imposer les pensions alimentaires reçues, sous un plafond",
+    "sources": [
+     "famille-ton138",
+     "famille-ton124"
+    ]
+   },
+   "garde": {
+    "texte": "Garantir un mode de garde proche à chaque parent qui veut reprendre un emploi",
+    "sources": [
+     "famille-ton124"
+    ]
+   },
+   "conges": {
+    "texte": "16 semaines obligatoires pour chaque parent, payées à 100 % ; congé de naissance de trois mois, payé à 80 %",
+    "sources": [
+     "famille-ton124"
+    ]
+   },
+   "protection": {
+    "texte": "Créer un ministère de l’Enfance et un contrôleur indépendant des lieux d’accueil",
+    "sources": [
+     "famille-ton136"
+    ]
+   },
+   "ecrans": {
+    "texte": "Déconseiller les écrans avant 3 ans, les interdire à l’école avant 6 ans, limiter l’addiction aux plateformes",
+    "sources": [
+     "famille-ton81"
+    ]
+   }
+  },
+  "glucksmann": {
+   "aides": null,
+   "impots": null,
+   "garde": {
+    "texte": "Créer un droit garanti à une place de garde, avec recours possible",
+    "sources": [
+     "famille-glu78"
+    ]
+   },
+   "conges": {
+    "texte": "Réformer le congé parental pour plus d’égalité entre femmes et hommes",
+    "sources": [
+     "famille-glu78"
+    ]
+   },
+   "protection": {
+    "texte": "Exclure le privé lucratif, contrôler les départements et limiter le nombre d’enfants suivis par agent",
+    "sources": [
+     "famille-glu57"
+    ]
+   },
+   "ecrans": {
+    "texte": "Interdire les réseaux sociaux aux moins de 15 ans et bannir TikTok",
+    "sources": [
+     "famille-glu21"
+    ]
+   }
+  },
+  "lassalle": {
+   "aides": null,
+   "impots": null,
+   "garde": {
+    "texte": "Encourager les activités périscolaires (projet de 2022)",
+    "sources": [
+     "famille-las"
+    ],
+    "passage": "Encourager les temps d’activités périscolaires"
+   },
+   "conges": null,
+   "protection": {
+    "texte": "Suivi psychologique des élèves victimes de harcèlement (projet de 2022)",
+    "sources": [
+     "famille-las"
+    ],
+    "passage": "Mettre en place un suivi psychologique"
+   },
+   "ecrans": null
+  },
+  "polony": {
+   "aides": null,
+   "impots": null,
+   "garde": null,
+   "conges": {
+    "texte": "Un congé de 16 semaines pour les parents et les proches d’une personne handicapée",
+    "sources": [
+     "famille-pol-han"
+    ],
+    "passage": "Instaurer un congé handicap de 16 semaines"
+   },
+   "protection": {
+    "texte": "Créer une filière judiciaire pour les crimes sexuels et un parquet national spécialisé",
+    "sources": [
+     "famille-pol-enf"
+    ],
+    "passage": "une filière judiciaire dédiée aux crimes sexuels"
+   },
+   "ecrans": null
+  },
+  "riner": {
+   "aides": {
+    "texte": "Prendre en compte les parents seuls dans les politiques publiques, pour protéger emploi, logement et droits",
+    "sources": [
+     "famille-riner"
+    ],
+    "passage": "Il est urgent d'inscrire la monoparentalité dans les politiques publiques"
+   },
+   "impots": null,
+   "garde": null,
+   "conges": null,
+   "protection": null,
+   "ecrans": null
+  },
+  "villepin": {
+   "aides": {
+    "texte": "Répartir plus justement les aides familiales et concentrer les moyens sur la petite enfance",
+    "sources": [
+     "famille-vil-sor"
+    ],
+    "passage": "en répartissant plus justement les avantages familiaux"
+   },
+   "impots": {
+    "texte": "Garder le [[quotient-familial|quotient familial]]",
+    "sources": [
+     "famille-vil-qf"
+    ],
+    "passage": "le quotient familial qui protège le quotidien déjà difficile"
+   },
+   "garde": {
+    "texte": "Organiser un service public local de la petite enfance, avec un plan national et régional des places",
+    "sources": [
+     "famille-vil15"
+    ],
+    "passage": "Formaliser le cadre d’un service public territorial de la petite enfance"
+   },
+   "conges": null,
+   "protection": {
+    "texte": "Mieux recruter et former les familles d’accueil ; aider les jeunes placés de 18 à 25 ans",
+    "sources": [
+     "famille-vil14"
+    ],
+    "passage": "rénovant le recrutement de familles d’accueil de l’ASE"
+   },
+   "ecrans": {
+    "texte": "Interdire le défilement infini qui capte l’attention",
+    "sources": [
+     "famille-vil24"
+    ],
+    "passage": "l’interdiction des algorithmes de défilement infini"
+   }
+  },
+  "attal": {
+   "aides": {
+    "texte": "Créer une carte d’avantages pour les parents seuls : transports, loisirs, garde",
+    "sources": [
+     "famille-att-carte"
+    ],
+    "passage": "Une carte qui ouvre des avantages sur les transports"
+   },
+   "impots": {
+    "texte": "Ne plus imposer les pensions alimentaires reçues pour les enfants",
+    "sources": [
+     "famille-att-pension"
+    ],
+    "passage": "Ne plus imposer les pensions alimentaires perçues pour les enfants"
+   },
+   "garde": {
+    "texte": "Créer un livret d’épargne pour financer de nouvelles places en crèche",
+    "sources": [
+     "famille-att-livret"
+    ],
+    "passage": "pour financer la création de places en crèche"
+   },
+   "conges": null,
+   "protection": {
+    "texte": "Supprimer tout délai pour poursuivre les crimes sexuels sur mineurs",
+    "sources": [
+     "famille-att-crimes"
+    ],
+    "passage": "Rendre imprescriptibles les crimes sexuels commis sur des mineurs"
+   },
+   "ecrans": {
+    "texte": "Soumettre à référendum l’interdiction des réseaux sociaux avant 15 ans",
+    "sources": [
+     "famille-att-res"
+    ],
+    "passage": "Soumettre directement aux Français, par référendum"
+   }
+  },
+  "philippe": {
+   "aides": {
+    "texte": "Une allocation unique dès le premier enfant, jusqu’à 350 € par mois, plus faible si le revenu est élevé",
+    "sources": [
+     "famille-phi"
+    ],
+    "passage": "Elle atteindra 350 € pour les plus modestes"
+   },
+   "impots": {
+    "texte": "Classes moyennes : pas d’impôt sur le revenu les trois premières années de l’enfant. Plus aisés : 3 000 € de moins par an",
+    "sources": [
+     "famille-phi"
+    ],
+    "passage": "Supprimer l’impôt sur le revenu des classes moyennes les trois premières années"
+   },
+   "garde": {
+    "texte": "Lancer un plan « Marshall » pour la garde d’enfants",
+    "sources": [
+     "famille-phi"
+    ],
+    "passage": "Lancer un plan Marshall pour la garde d’enfants"
+   },
+   "conges": {
+    "texte": "Après un congé parental, travailler à 80 % payé 100 % pendant deux mois",
+    "sources": [
+     "famille-phi"
+    ],
+    "passage": "travailler à 80 % tout en étant payé 100 % pendant deux mois"
+   },
+   "protection": {
+    "texte": "Contrôler tous les lieux d’accueil d’enfants au moins tous les trois ans",
+    "sources": [
+     "famille-phi-enf"
+    ],
+    "passage": "qui contrôle tous les lieux d’accueil au moins tous les trois ans"
+   },
+   "ecrans": {
+    "texte": "Réécrire la loi d’interdiction des réseaux sociaux aux moins de 15 ans",
+    "sources": [
+     "famille-phi-enf"
+    ],
+    "passage": "Réécrire la loi d’interdiction des réseaux sociaux aux moins de 15 ans"
+   }
+  },
+  "retailleau": {
+   "aides": {
+    "texte": "240 € par mois et par enfant dès le premier, sans condition de ressources, après cinq ans d’activité professionnelle",
+    "sources": [
+     "famille-ret-240"
+    ],
+    "passage": "Fusionner douze dispositifs en un Revenu familial de 240 euros"
+   },
+   "impots": {
+    "texte": "Remplacer le [[quotient-familial|quotient familial]] par un revenu familial de 240 € par enfant",
+    "sources": [
+     "famille-ret-240"
+    ],
+    "passage": "allocations familiales, majoration pour âge, complément familial et quotient familial"
+   },
+   "garde": {
+    "texte": "Simplifier les normes des crèches et aider les entreprises à financer la garde",
+    "sources": [
+     "famille-ret-fam"
+    ],
+    "passage": "simplifier les normes pour ouvrir des crèches plus vite"
+   },
+   "conges": {
+    "texte": "Un congé de naissance jusqu’aux six mois de l’enfant, pour l’un des parents, payé 70 % du salaire",
+    "sources": [
+     "famille-ret-conge"
+    ],
+    "passage": "Étendre le congé de naissance jusqu'aux six mois de l'enfant"
+   },
+   "protection": {
+    "texte": "Contrôler tout adulte au contact d’enfants, avant l’embauche puis en permanence",
+    "sources": [
+     "famille-ret-enf"
+    ],
+    "passage": "Aucun adulte n'approchera un enfant sans avoir été contrôlé"
+   },
+   "ecrans": null
+  },
+  "lisnard": {
+   "aides": {
+    "texte": "150 € par mois dès le premier enfant, sans condition de ressources, et une prime de naissance de 2 500 € (tribune de 2025)",
+    "sources": [
+     "famille-lis-nat"
+    ],
+    "passage": "une allocation universelle fixée à 150 euros par mois"
+   },
+   "impots": {
+    "texte": "Supprimer le plafond du [[quotient-familial|quotient familial]]",
+    "sources": [
+     "famille-lis"
+    ],
+    "passage": "notamment par le déplafonnement du quotient familial"
+   },
+   "garde": {
+    "texte": "Investir dans les structures d’accueil",
+    "sources": [
+     "famille-lis"
+    ],
+    "passage": "des investissements pour les structures d’accueil"
+   },
+   "conges": {
+    "texte": "Assouplir les congés parentaux (tribune de 2025)",
+    "sources": [
+     "famille-lis-nat"
+    ],
+    "passage": "des dispositifs de congés parentaux assouplis"
+   },
+   "protection": null,
+   "ecrans": null
+  },
+  "dupont-aignan": {
+   "aides": {
+    "texte": "Verser les allocations familiales à tous, sans condition de revenu, et les augmenter avec les prix",
+    "sources": [
+     "famille-nda"
+    ],
+    "passage": "Rétablir l’universalité des allocations familiales"
+   },
+   "impots": {
+    "texte": "Relever à 3 000 € l’avantage du [[quotient-familial|quotient familial]] par demi-part",
+    "sources": [
+     "famille-nda"
+    ],
+    "passage": "En revalorisant le quotient familial à 3 000 € par demi-part"
+   },
+   "garde": {
+    "texte": "Créer 100 000 places de crèche en cinq ans et un chèque pour payer la garde de son choix",
+    "sources": [
+     "famille-nda"
+    ],
+    "passage": "création de 100 000 places de crèches en 5 ans"
+   },
+   "conges": {
+    "texte": "Allonger le congé parental, mieux payé et partagé entre les parents",
+    "sources": [
+     "famille-nda"
+    ],
+    "passage": "Étendre le congé parental, mieux rémunéré et partagé"
+   },
+   "protection": {
+    "texte": "Lancer un plan contre la maltraitance et le harcèlement scolaire",
+    "sources": [
+     "famille-nda"
+    ],
+    "passage": "plan national de prévention de la maltraitance et du harcèlement"
+   },
+   "ecrans": {
+    "texte": "Former parents et enfants aux risques des écrans",
+    "sources": [
+     "famille-nda"
+    ],
+    "passage": "Former et informer les parents comme les enfants"
+   }
+  },
+  "le-pen": {
+   "aides": {
+    "texte": "Réserver les aides au logement aux familles françaises ; supprimer les allocations familiales des familles de récidivistes",
+    "sources": [
+     "famille-ps",
+     "famille-lep-tract"
+    ]
+   },
+   "impots": {
+    "texte": "Compter une part entière dès le deuxième enfant dans le calcul de l’impôt",
+    "sources": [
+     "famille-lep-orl"
+    ],
+    "passage": "la part fiscale pleine dès le deuxième enfant"
+   },
+   "garde": null,
+   "conges": null,
+   "protection": {
+    "texte": "Créer un ministère dédié, des règles identiques partout, et aider les parents avant de placer l’enfant",
+    "sources": [
+     "famille-lep-enf"
+    ],
+    "passage": "La priorité sera d’aider les parents avant de les séparer"
+   },
+   "ecrans": {
+    "texte": "Faire respecter l’interdiction du téléphone à l’école (discours de Jordan Bardella)",
+    "sources": [
+     "famille-bardella"
+    ],
+    "passage": "Nous ferons respecter l’interdiction des téléphones portables"
+   }
+  },
+  "zemmour": {
+   "aides": {
+    "texte": "Réserver les allocations familiales aux Français",
+    "sources": [
+     "famille-zem"
+    ],
+    "passage": "les allocations familiales et le logement social aux Français"
+   },
+   "impots": null,
+   "garde": null,
+   "conges": null,
+   "protection": null,
+   "ecrans": {
+    "texte": "Critique l’interdiction des réseaux sociaux avant 15 ans, par crainte d’une « surveillance générale »",
+    "sources": [
+     "famille-zem-res"
+    ],
+    "passage": "la surveillance générale"
+   }
+  }
+ },
+ "debat": [
+  {
+   "titre": "Ouvrir beaucoup plus de places en crèche",
+   "pour": "Selon la Cour des comptes, 20 % des parents de jeunes enfants les gardent sans l’avoir voulu{{famille-cour21}}. La crèche est, dit-elle, le mode de garde le plus bénéfique au développement de l’enfant{{famille-cour23}}.",
+   "contre": "Selon la même Cour, c’est aussi le mode de garde le plus cher pour la collectivité{{famille-cour23}}. Et le personnel manque : 13 500 postes étaient vacants en 2025{{famille-cour22}}."
+  },
+  {
+   "titre": "Interdire les réseaux sociaux avant 15 ans",
+   "pour": "Selon le Conseil constitutionnel, protéger les enfants de l’addiction, du harcèlement ou de la pornographie peut justifier de limiter leur accès{{famille-cc|De tels objectifs sont de nature à justifier}}.",
+   "contre": "Selon le même Conseil, une interdiction aussi large n’est ni adaptée, ni nécessaire, ni proportionnée{{famille-cc|une atteinte qui n'est pas adaptée, nécessaire et proportionnée}}. Elle oblige aussi les adultes à prouver leur âge{{famille-cc|toute personne, même majeure, fasse la preuve de son âge}}."
+  },
+  {
+   "titre": "Verser une allocation à tous dès le premier enfant",
+   "pour": "Selon la Cour des comptes, une famille d’un enfant reçoit 101 € de prestations par mois, contre 222 € par enfant à partir de trois{{famille-cour21}}. Le pouvoir d’achat de la base des allocations a baissé de 4 % en dix ans{{famille-cour15}}.",
+   "contre": "Selon la même Cour, rien ne prouve que ces aides fassent nettement remonter les naissances, et la Sécurité sociale est en déficit{{famille-cour8}}. Le premier enfant ouvre déjà droit à d’autres aides{{famille-cour21}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté la loi sur la protection des enfants ?",
+  "texte": [
+   "Le 21 juillet 2026, l’Assemblée nationale a adopté ce projet de loi en première lecture : **378 pour, 7 contre, 173 abstentions**{{famille-scrutin}}. Il prévoit notamment de mieux contrôler le passé judiciaire des adultes au contact d’enfants{{famille-dossier|Renforcer le contrôle des antécédents judiciaires}}.",
+   "**Ce n’était pas le vote final.** Le Sénat a modifié le texte le 3 novembre{{famille-dossier|modifié par le Sénat}}. Députés et sénateurs ont ensuite trouvé un accord, examiné à l’Assemblée le 9 décembre{{famille-dossier|Mercredi 9 décembre 2026}}."
+  ],
+  "pour": 378,
+  "contre": 7,
+  "abst": 173,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    0,
+    69
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    5,
+    7,
+    5
+   ],
+   [
+    "Écologiste et Social",
+    3,
+    0,
+    33
+   ],
+   [
+    "Socialistes",
+    0,
+    0,
+    63
+   ],
+   [
+    "LIOT",
+    23,
+    0,
+    0
+   ],
+   [
+    "Les Démocrates",
+    33,
+    0,
+    1
+   ],
+   [
+    "Ensemble pour la République",
+    86,
+    0,
+    2
+   ],
+   [
+    "Horizons",
+    35,
+    0,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    48,
+    0,
+    0
+   ],
+   [
+    "Union des droites",
+    17,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    119,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    9,
+    0,
+    0
+   ]
+  ],
+  "source": "famille-scrutin"
+ },
+ "sources": {
+  "famille-af": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Allocations familiales (famille de 2 enfants ou plus) »",
+   "date": "vérifié le 1er décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13213"
+  },
+  "famille-conge": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Congé supplémentaire de naissance d’un salarié du secteur privé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39685"
+  },
+  "famille-asf": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Allocation de soutien familial (ASF) »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F815"
+  },
+  "famille-qf": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Impôt sur le revenu - Quotient familial d’un couple marié ou pacsé »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2705"
+  },
+  "famille-119": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Enfant en danger : comment le signaler ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F781"
+  },
+  "famille-insee": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, « Bilan démographique 2025 »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/8719824"
+  },
+  "famille-cc": {
+   "type": "officiel",
+   "court": "Conseil constitutionnel",
+   "nom": "Conseil constitutionnel, décision n° 2026-911 DC",
+   "date": "août 2026",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026911DC.htm"
+  },
+  "famille-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 8430",
+   "date": "21 juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8430",
+   "preuve": "Pour l'adoption : 378"
+  },
+  "famille-cour7": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 7",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=7",
+   "preuve": "s’élevait à 119 Md€ en 2024"
+  },
+  "famille-cour8": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 8",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=8",
+   "preuve": "en l’absence d’effet significatif prouvé des prestations familiales sur la natalité"
+  },
+  "famille-cour9": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 9",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=9",
+   "preuve": "61 places pour 100 enfants de moins de trois ans en 2023"
+  },
+  "famille-cour15": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 15",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=15",
+   "preuve": "a baissé de 4 % entre 2015 et 2025"
+  },
+  "famille-cour20": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 20",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=20",
+   "preuve": "21 % au lieu de 15 % pour l’ensemble de la population"
+  },
+  "famille-cour21": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 21",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=21",
+   "preuve": "perçoivent en moyenne un montant de prestations familiales de 101 € par enfant mineur et par mois"
+  },
+  "famille-cour22": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 22",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=22",
+   "preuve": "13 500 postes vacants"
+  },
+  "famille-cour23": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La politique en faveur des familles », page 23",
+   "date": "publié le 24 novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261124-note-thematique-Politique-en-faveur-des-familles.pdf#page=23",
+   "preuve": "La crèche est le mode de garde qui a les effets les plus positifs sur le développement des enfants"
+  },
+  "famille-arthaud": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial de Nathalie Arthaud",
+   "date": "publié le 4 octobre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/vive-mobilisation-lyceenne-faisons-naitre-travailleurs-mardi-6-octobre-mobilises-197642.html"
+  },
+  "famille-mel2": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, « Une République de l’égalité réelle et des droits nouveaux »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+   "preuve": "défiscaliser les pensions alimentaires"
+  },
+  "famille-mel3": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, « Entrer pleinement dans l’ère de l’émancipation des femmes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3"
+  },
+  "famille-mele": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, « Une économie au service des besoins », chapitre 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+   "preuve": "Créer un crédit d’impôt par enfant pour toutes les familles"
+  },
+  "famille-ton81": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 81",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=81",
+   "preuve": "écrans aux enfants de moins de trois ans"
+  },
+  "famille-ton124": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 124",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=124",
+   "preuve": "familiales pour attribuer un même montant"
+  },
+  "famille-ton136": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 136",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=136",
+   "preuve": "Créer un ministère de"
+  },
+  "famille-ton138": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 138",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=138",
+   "preuve": "les mécanismes juridiques et fiscaux qui précarisent les femmes"
+  },
+  "famille-glu21": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 21",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=21",
+   "preuve": "Interdire les réseaux sociaux pour les moins de"
+  },
+  "famille-glu57": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 57",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=57",
+   "preuve": "Sortir la protection de l’enfance de toute logique de profit"
+  },
+  "famille-glu78": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 78",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=78",
+   "preuve": "Réformer le congé parental pour plus d’égalité"
+  },
+  "famille-pol-enf": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Protéger les enfants, priorité absolue de la justice »",
+   "date": "propos du 6 juin 2026",
+   "url": "https://www.npolony.fr/projet/enfants"
+  },
+  "famille-pol-han": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, projet « Handicap »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/handicap"
+  },
+  "famille-riner": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Teddy Riner, « La monoparentalité »",
+   "date": "19 novembre 2026",
+   "url": "https://www.riner2027.fr/evenement/monoparentale"
+  },
+  "famille-vil14": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, chapitre 14",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html"
+  },
+  "famille-vil15": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, chapitre 15",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html"
+  },
+  "famille-vil24": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, chapitre 24",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html"
+  },
+  "famille-vil-qf": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, « Big Bang : la règle républicaine »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html"
+  },
+  "famille-vil-sor": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, discours « Le moment français »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html"
+  },
+  "famille-att-carte": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Créer une carte famille monoparentale »",
+   "date": "28 août 2026",
+   "url": "https://attalpresident.fr/programme/mesures/carte-famille-monoparentale"
+  },
+  "famille-att-pension": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Défiscaliser les pensions alimentaires »",
+   "date": "28 août 2026",
+   "url": "https://attalpresident.fr/programme/mesures/defiscaliser-pensions-alimentaires"
+  },
+  "famille-att-livret": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Créer un livret garde d’enfant pour financer des places en crèche »",
+   "date": "29 septembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/livret-garde-d-enfant"
+  },
+  "famille-att-crimes": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Rendre imprescriptibles les crimes sexuels sur mineurs »",
+   "date": "12 juin 2026",
+   "url": "https://attalpresident.fr/programme/mesures/imprescriptibilite-crimes-sexuels-mineurs"
+  },
+  "famille-att-res": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Interdire les réseaux sociaux aux moins de quinze ans »",
+   "date": "16 août 2026",
+   "url": "https://attalpresident.fr/programme/mesures/reseaux-sociaux-moins-de-quinze-ans"
+  },
+  "famille-phi": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, « Famille »",
+   "date": "mis à jour le 18 novembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/famille"
+  },
+  "famille-phi-enf": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, « Protection de l’enfance »",
+   "date": "mis à jour le 18 novembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance"
+  },
+  "famille-ret-240": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Verser 240 euros par mois par enfant mineur »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur"
+  },
+  "famille-ret-conge": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Prolonger le congé jusqu’aux six mois de l’enfant »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/prolonger-le-conge-jusqu-aux-six-mois-de-l-enfant"
+  },
+  "famille-ret-fam": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, projet « Famille »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/theme/famille"
+  },
+  "famille-ret-enf": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Protéger nos enfants »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/refaire-de-l-ecole-un-sanctuaire-restaurer-l-autorite-et"
+  },
+  "famille-lis": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, « Réussir une nouvelle ambition française »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+  },
+  "famille-nda": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet « Famille »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/famille/"
+  },
+  "famille-lep-enf": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, « Protection de l’enfance : à Moissac, Marine Le Pen annonce une grande cause nationale »",
+   "date": "12 octobre 2026",
+   "url": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale"
+  },
+  "famille-ps": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Politique familiale, allocations, crèches : que proposent les candidats à la présidentielle ? »",
+   "date": "publié le 9 octobre 2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle",
+   "preuve": "les aides personnelles au logement"
+  },
+  "famille-zem": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Éric Zemmour, « Nos priorités pour les Français »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "famille-rou2": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "Parti communiste français, programme, « Objectif 2 »",
+   "date": "programme de 2022, consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/objectif_2"
+  },
+  "famille-rou5": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "Parti communiste français, programme, « Objectif 5 »",
+   "date": "programme de 2022, consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/objectif_5"
+  },
+  "famille-rou6": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "Parti communiste français, programme, « Objectif 6 »",
+   "date": "programme de 2022, consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/objectif_6"
+  },
+  "famille-las": {
+   "type": "candidat",
+   "court": "Résistons !",
+   "nom": "Résistons !, projet de Jean Lassalle",
+   "date": "projet de 2022, consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "famille-lis-nat": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "David Lisnard et Charles Rodwell, « Redresser la natalité : un enjeu national », tribune reprise par Nouvelle Énergie",
+   "date": "11 juin 2025",
+   "url": "https://www.unenouvelleenergie.fr/redresser-la-natalite-un-enjeu-national/"
+  },
+  "famille-lep-tract": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Tract de Marine Le Pen, « Défendons la République », p. 2",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-7f9d-8970-2f05047d2396/telecharger#page=2",
+   "preuve": "Suppression des allocations familiales"
+  },
+  "famille-lep-orl": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, discours à Orléans",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  "famille-bardella": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Jordan Bardella, discours à Orléans, site de Marine Le Pen",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/discours-de-jordan-bardella-a-orleans"
+  },
+  "famille-zem-res": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « L’interdiction des réseaux sociaux aux moins de 15 ans permettrait-elle de “fliquer” la population, comme le dénonce Eric Zemmour ? »",
+   "date": "publié le 29 janvier 2026",
+   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/vrai-ou-faux-l-interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-permettrait-elle-de-fliquer-la-population-comme-le-denonce-eric-zemmour_7767827.html"
+  },
+  "famille-dossier": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, dossier « Projet de loi relatif à la protection des enfants »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/projet_de_loi_relatif_a_la_protection_des_enfants"
+  }
+ },
+ "glossaire": {
+  "quotient-familial": {
+   "titre": "Quotient familial",
+   "texte": [
+    {
+     "texte": "Une règle qui réduit l’impôt des parents. Le revenu du foyer est divisé par un nombre de parts, qui augmente avec les enfants.",
+     "sources": [
+      "famille-qf"
+     ],
+     "passage": "Il a droit à 2 parts. Son quotient familial"
+    },
+    {
+     "texte": "L’avantage est plafonné : 1 807 € au plus par demi-part.",
+     "sources": [
+      "famille-qf"
+     ],
+     "passage": "pour chaque demi-part supplémentaire est limité à 1 807 €"
+    }
+   ]
+  },
+  "quotient-conjugal": {
+   "titre": "Quotient conjugal",
+   "texte": [
+    {
+     "texte": "Le fait de compter deux parts pour un couple marié ou pacsé, dans le calcul de l’impôt sur le revenu.",
+     "sources": [
+      "famille-qf"
+     ],
+     "passage": "il sera multiplié par 2 puisqu'il s'agit d'un couple"
+    }
+   ]
+  },
+  "conge-naissance": {
+   "titre": "Congé supplémentaire de naissance",
+   "texte": [
+    {
+     "texte": "Un congé d’un ou deux mois par parent. Il s’ajoute aux congés de maternité et de paternité.",
+     "sources": [
+      "famille-conge"
+     ],
+     "passage": "Chaque parent peut bénéficier, selon son choix"
+    }
+   ]
+  }
+ }
+}

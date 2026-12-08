@@ -1,0 +1,996 @@
+{
+ "id": "transports-services-publics",
+ "titre": "Transports et services publics",
+ "question": "Comment se déplacer et garder des services près de chez soi ?",
+ "description": "Train, péages, prix des transports, guichets et agents publics : les chiffres, vos droits et les positions de chaque candidat, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "**Le train n’a jamais autant servi** : sa fréquentation a encore augmenté de 4 % en 2025{{transports-services-publics-train25}}. Pour réparer et moderniser le réseau, il est prévu 4,5 Md€ par an à partir de 2028{{transports-services-publics-reseau|jusqu’à atteindre 4,5 milliards d’euros constants par an}}, mais 1 Md€ par an n’est pas encore trouvé{{transports-services-publics-reseau|soit environ 1 milliard d’euros par an, reposent sur des financements externes}}.",
+  "**Une loi sur les transports est en cours d’examen.** Le Sénat l’a adoptée le 28 avril 2026, puis transmise à l’Assemblée{{transports-services-publics-loi|par 310 voix pour et 19 voix contre, le projet de loi-cadre}}.",
+  "**Les grands contrats d’autoroutes se terminent** entre 2031 et 2036{{transports-services-publics-conc}}. Il faudra décider qui gère ces routes ensuite.",
+  "**Les candidats s’opposent.** Pour certains, il faut plus de services publics : renationaliser la SNCF{{transports-services-publics-mel1|Renationaliser la Société nationale des chemins de fer français}}, recruter massivement{{transports-services-publics-rou}}, garantir des guichets{{transports-services-publics-eco87}}. D’autres veulent garder le même nombre de fonctionnaires{{transports-services-publics-vil6|stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques}}, ou moins de postes et plus d’intelligence artificielle{{transports-services-publics-att|recours massif à l'intelligence artificielle dans les administrations}}. D’autres encore veulent supprimer les péages{{transports-services-publics-dup2|stopper les hausses des péages, les supprimer à l’horizon 2030}} ou la plupart des agences de l’État{{transports-services-publics-lep2|la plus grande partie des agences sera supprimée}}."
+ ],
+ "vous": [
+  "**Salariés.** Votre employeur rembourse en général la moitié de votre abonnement de transport public{{transports-services-publics-emp|à hauteur de 50 % du tarif}}.",
+  "**Train en retard.** Vous avez droit à au moins 25 % du prix du billet à partir d’une heure de retard{{transports-services-publics-retard|25 % du prix du billet si le train a entre 1 et 2 heures de retard}}, et 50 % au-delà de deux heures{{transports-services-publics-retard|50 % du prix du billet si le train a plus de 2 heures}}.",
+  "**Bloqué dans une démarche ?** Les conseillers [[transports-services-publics-fs|France services]] vous aident gratuitement et sans rendez-vous{{transports-services-publics-fs|les conseillers vous accompagnent dans vos démarches}}. En cas de problème avec une administration, vous pouvez saisir le Défenseur des droits{{transports-services-publics-aide|Vous pouvez vous adresser au Défenseur des droits si vous avez un problème}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "61 %",
+   "texte": "des usagers ont du mal à faire leurs démarches (enquête de 2024), contre 39 % en 2016{{transports-services-publics-ddd}}"
+  },
+  {
+   "valeur": "2 800",
+   "texte": "maisons France services, qui aident dans les démarches{{transports-services-publics-fs|accédez à une des 2 800 maisons France services}}"
+  },
+  {
+   "valeur": "12,8 Md€",
+   "texte": "de chiffre d’affaires pour les sociétés d’autoroutes en 2024{{transports-services-publics-sca}}"
+  },
+  {
+   "valeur": "5,9 millions",
+   "texte": "d’agents publics fin 2024, hors Mayotte{{transports-services-publics-insee|5 878,2}}"
+  }
+ ],
+ "explication": [
+  "**Qui fixe le prix des péages ?** L’État a confié des autoroutes à des sociétés, par des contrats de [[transports-services-publics-concession|concession]]. Chaque contrat fixe l’évolution des tarifs{{transports-services-publics-peage|sont fixés par le cahier des charges annexé à chaque convention}}, qui changent chaque année au 1er février{{transports-services-publics-peage|l’évolution annuelle des tarifs de péage intervient au 1er février}}.",
+  "**Qui paie les bus et les métros ?** Les usagers, les employeurs et les collectivités{{transports-services-publics-urb|mais également sur les employeurs avec le versement mobilité}}. Les billets ne couvraient que 41 % du coût de fonctionnement en 2019{{transports-services-publics-urb|ne couvraient que 41 % des seules dépenses de fonctionnement}}."
+ ],
+ "rubriques": [
+  [
+   "train",
+   "Train"
+  ],
+  [
+   "prix",
+   "Prix des transports"
+  ],
+  [
+   "autoroutes",
+   "Autoroutes et péages"
+  ],
+  [
+   "proximite",
+   "Services près de chez soi"
+  ],
+  [
+   "agents",
+   "Agents publics"
+  ],
+  [
+   "demarches",
+   "Démarches et numérique"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "train": null,
+   "prix": null,
+   "autoroutes": null,
+   "proximite": null,
+   "agents": {
+    "texte": "Embaucher selon les besoins listés par le personnel : hôpitaux, Ehpad, éducation, transports.",
+    "sources": [
+     "transports-services-publics-art12"
+    ]
+   },
+   "demarches": null
+  },
+  "melenchon": {
+   "train": {
+    "texte": "Renationaliser la SNCF et refuser la concurrence entre compagnies.",
+    "sources": [
+     "transports-services-publics-mel1"
+    ],
+    "passage": "Renationaliser la Société nationale des chemins de fer français"
+   },
+   "prix": {
+    "texte": "Baisser le prix des billets de train et ne plus le laisser varier par algorithme.",
+    "sources": [
+     "transports-services-publics-mel1"
+    ],
+    "passage": "Réduire le prix des billets de train, notamment en mettant fin"
+   },
+   "autoroutes": {
+    "texte": "Renationaliser les autoroutes et revenir sur les hausses de prix passées.",
+    "sources": [
+     "transports-services-publics-mel1"
+    ],
+    "passage": "Renationaliser les autoroutes en revenant sur les hausses de prix passées"
+   },
+   "proximite": {
+    "texte": "École, gare, hôpital et poste à 15 à 30 minutes au plus de chaque logement.",
+    "sources": [
+     "transports-services-publics-mel2"
+    ],
+    "passage": "garantir une distance maximale (de 15 à 30 minutes en voiture"
+   },
+   "agents": {
+    "texte": "Augmenter le [[transports-services-publics-indice|point d’indice]] des fonctionnaires de 10 %.",
+    "sources": [
+     "transports-services-publics-mel4"
+    ],
+    "passage": "Revaloriser la valeur du point d’indice des fonctionnaires de 10 %"
+   },
+   "demarches": {
+    "texte": "Garantir le maintien de guichets physiques.",
+    "sources": [
+     "transports-services-publics-mel3"
+    ],
+    "passage": "Garantir le maintien de l’accès à des guichets physiques"
+   }
+  },
+  "roussel": {
+   "train": null,
+   "prix": null,
+   "autoroutes": null,
+   "proximite": {
+    "texte": "Donner aux collectivités les moyens de développer les services de proximité.",
+    "sources": [
+     "transports-services-publics-rou"
+    ]
+   },
+   "agents": {
+    "texte": "Augmenter le [[transports-services-publics-indice|point d’indice]] de 30 %, recruter massivement et titulariser les contractuels.",
+    "sources": [
+     "transports-services-publics-rou"
+    ]
+   },
+   "demarches": null
+  },
+  "tondelier": {
+   "train": {
+    "texte": "90 % des habitants à moins de 30 minutes d’une gare bien desservie. Redonner les lignes à la SNCF.",
+    "sources": [
+     "transports-services-publics-eco25"
+    ]
+   },
+   "prix": {
+    "texte": "Un ticket mensuel à tarif unique, hors TGV, avec une gratuité ciblée sur les jeunes et les ménages précaires.",
+    "sources": [
+     "transports-services-publics-eco24"
+    ]
+   },
+   "autoroutes": {
+    "texte": "Renationaliser peu à peu les autoroutes.",
+    "sources": [
+     "transports-services-publics-eco25"
+    ]
+   },
+   "proximite": {
+    "texte": "Garantir des guichets physiques dans les administrations.",
+    "sources": [
+     "transports-services-publics-eco87"
+    ]
+   },
+   "agents": {
+    "texte": "Faire suivre l’inflation au [[transports-services-publics-indice|point d’indice]]. +10 % pour une partie des agents.",
+    "sources": [
+     "transports-services-publics-eco55"
+    ]
+   },
+   "demarches": {
+    "texte": "Un droit de faire toutes ses démarches sans internet.",
+    "sources": [
+     "transports-services-publics-eco87"
+    ]
+   }
+  },
+  "glucksmann": {
+   "train": {
+    "texte": "Un plan rail avec les régions : moderniser le réseau, trains légers à la campagne.",
+    "sources": [
+     "transports-services-publics-pp29"
+    ]
+   },
+   "prix": {
+    "texte": "Un pass transport à 1 € par jour pour les moins de 25 ans.",
+    "sources": [
+     "transports-services-publics-glu"
+    ]
+   },
+   "autoroutes": {
+    "texte": "Suspendre les grands projets, utiliser les péages pour les transports durables.",
+    "sources": [
+     "transports-services-publics-pp29"
+    ]
+   },
+   "proximite": {
+    "texte": "Caf, Assurance maladie, impôts : un accès près de chez soi pour chacun.",
+    "sources": [
+     "transports-services-publics-pp48"
+    ]
+   },
+   "agents": {
+    "texte": "Mieux payer les agents et recruter là où il en manque le plus.",
+    "sources": [
+     "transports-services-publics-pp48"
+    ]
+   },
+   "demarches": {
+    "texte": "Utiliser l’intelligence artificielle pour des services plus rapides et accessibles.",
+    "sources": [
+     "transports-services-publics-pp20"
+    ]
+   }
+  },
+  "lassalle": {
+   "train": null,
+   "prix": {
+    "texte": "Transports publics gratuits ou à tarif réduit pour les jeunes (projet de 2022).",
+    "sources": [
+     "transports-services-publics-las"
+    ],
+    "passage": "Étendre la gratuité des transports publics ou la création de tarifs"
+   },
+   "autoroutes": {
+    "texte": "Renationaliser les autoroutes (projet de 2022).",
+    "sources": [
+     "transports-services-publics-las"
+    ],
+    "passage": "EDF, les autoroutes de France et les entreprises liées"
+   },
+   "proximite": null,
+   "agents": null,
+   "demarches": null
+  },
+  "polony": {
+   "train": {
+    "texte": "Garantir un minimum de transports collectifs dans chaque bassin de vie.",
+    "sources": [
+     "transports-services-publics-pol1"
+    ],
+    "passage": "un niveau minimal de transport collectif"
+   },
+   "prix": null,
+   "autoroutes": null,
+   "proximite": null,
+   "agents": {
+    "texte": "Faire des accompagnants d’élèves handicapés (AESH) des fonctionnaires.",
+    "sources": [
+     "transports-services-publics-pol2"
+    ],
+    "passage": "Je ferai des AESH des fonctionnaires à part entière"
+   },
+   "demarches": {
+    "texte": "Handicap : verser les aides essentielles dès le dépôt du dossier complet.",
+    "sources": [
+     "transports-services-publics-pol2"
+    ],
+    "passage": "les aides essentielles seront débloquées sans attendre la décision"
+   }
+  },
+  "riner": {
+   "train": null,
+   "prix": null,
+   "autoroutes": null,
+   "proximite": null,
+   "agents": null,
+   "demarches": null
+  },
+  "villepin": {
+   "train": {
+    "texte": "Priorité aux trains du quotidien, rouvrir de petites lignes.",
+    "sources": [
+     "transports-services-publics-vilA"
+    ],
+    "passage": "remettre la priorité de l’Etat sur les trains du quotidien"
+   },
+   "prix": {
+    "texte": "Un prix unique par kilomètre sur des liaisons quotidiennes, notamment entre préfectures et sous-préfectures.",
+    "sources": [
+     "transports-services-publics-vil12"
+    ],
+    "passage": "à prix unique par kilomètre, entre chaque préfecture et sous-préfecture"
+   },
+   "autoroutes": {
+    "texte": "L’État reprend les autoroutes à la fin des contrats, entre 2031 et 2036.",
+    "sources": [
+     "transports-services-publics-vil23"
+    ],
+    "passage": "en régie directe les autoroutes à la fin des concessions"
+   },
+   "proximite": {
+    "texte": "À la campagne, des services publics essentiels à moins de vingt minutes.",
+    "sources": [
+     "transports-services-publics-vil25"
+    ],
+    "passage": "de services publics et citoyens essentiels dans un rayon de vingt"
+   },
+   "agents": {
+    "texte": "Garder le même nombre de fonctionnaires. Faire suivre l’inflation au [[transports-services-publics-indice|point d’indice]].",
+    "sources": [
+     "transports-services-publics-vil6"
+    ],
+    "passage": "stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques"
+   },
+   "demarches": {
+    "texte": "Simplifier et personnaliser les démarches grâce à l’intelligence artificielle.",
+    "sources": [
+     "transports-services-publics-vil4"
+    ],
+    "passage": "simplification et de personnalisation des démarches administratives grâce à l’IA"
+   }
+  },
+  "attal": {
+   "train": null,
+   "prix": null,
+   "autoroutes": null,
+   "proximite": null,
+   "agents": {
+    "texte": "Supprimer 100 000 postes dans l’État et les collectivités, sans licenciement.",
+    "sources": [
+     "transports-services-publics-att"
+    ],
+    "passage": "supprimer 100 000 postes dans l'État et les collectivités"
+   },
+   "demarches": {
+    "texte": "Deux mois au plus pour répondre à un porteur de projet. Sans réponse, le projet est accepté.",
+    "sources": [
+     "transports-services-publics-att2"
+    ],
+    "passage": "En l'absence de réponse, le silence vaudra accord"
+   }
+  },
+  "philippe": {
+   "train": {
+    "texte": "Porter à 20 % la part du train dans le transport de marchandises.",
+    "sources": [
+     "transports-services-publics-phi1"
+    ],
+    "passage": "Lancer un grand plan fret ferroviaire : porter sa part à 20 %"
+   },
+   "prix": {
+    "texte": "En outre-mer, plus de concurrence sur les transports pour faire baisser les prix.",
+    "sources": [
+     "transports-services-publics-phi3"
+    ],
+    "passage": "plus de concurrence sur les transports pour faire baisser la vie chère"
+   },
+   "autoroutes": null,
+   "proximite": null,
+   "agents": {
+    "texte": "Réduire de 250 000 le nombre de postes de fonctionnaires.",
+    "sources": [
+     "transports-services-publics-phiM"
+    ],
+    "passage": "réduire de 250.000 le nombre de postes de fonctionnaires"
+   },
+   "demarches": {
+    "texte": "Transformer les services publics grâce à l’intelligence artificielle.",
+    "sources": [
+     "transports-services-publics-phi2"
+    ],
+    "passage": "grand plan de transformation des services publics grâce à l’intelligence artificielle"
+   }
+  },
+  "retailleau": {
+   "train": {
+    "texte": "En cas de grève, garantir au moins un tiers des trajets (proposition de loi de 2019).",
+    "sources": [
+     "transports-services-publics-retTrain"
+    ],
+    "passage": "un service correspondant au minimum à un tiers"
+   },
+   "prix": null,
+   "autoroutes": null,
+   "proximite": null,
+   "agents": {
+    "texte": "Ne pas remplacer 150 000 départs à la retraite, déplacer 150 000 agents vers le terrain.",
+    "sources": [
+     "transports-services-publics-ret1"
+    ],
+    "passage": "150 000 départs à la retraite non remplacés"
+   },
+   "demarches": {
+    "texte": "Un assistant numérique, Marianne. Le guichet, le téléphone et le courrier restent.",
+    "sources": [
+     "transports-services-publics-ret2"
+    ],
+    "passage": "le guichet, le téléphone et le courrier resteront accessibles"
+   }
+  },
+  "lisnard": {
+   "train": {
+    "texte": "Investir dans le rail et les routes.",
+    "sources": [
+     "transports-services-publics-lis1"
+    ],
+    "passage": "un plan d’investissement dans les infrastructures routières et ferroviaires"
+   },
+   "prix": null,
+   "autoroutes": null,
+   "proximite": null,
+   "agents": {
+    "texte": "400 000 à 450 000 agents publics en moins en cinq ans, 300 000 remis sur le terrain.",
+    "sources": [
+     "transports-services-publics-lis3"
+    ],
+    "passage": "à peu près quatre cent mille, quatre cent cinquante mille en moins"
+   },
+   "demarches": {
+    "texte": "Numériser les démarches, confier l’instruction des dossiers à l’intelligence artificielle.",
+    "sources": [
+     "transports-services-publics-lis4"
+    ],
+    "passage": "dans un État qui numérise ses démarches"
+   }
+  },
+  "dupont-aignan": {
+   "train": {
+    "texte": "Rénover le réseau classique et mettre fin à l’ouverture à la concurrence.",
+    "sources": [
+     "transports-services-publics-dup1"
+    ],
+    "passage": "Maintenir et rénover le réseau ferroviaire traditionnel"
+   },
+   "prix": null,
+   "autoroutes": {
+    "texte": "Renationaliser les autoroutes sans indemnité, supprimer les péages d’ici 2030.",
+    "sources": [
+     "transports-services-publics-dup2"
+    ],
+    "passage": "stopper les hausses des péages, les supprimer à l’horizon 2030"
+   },
+   "proximite": {
+    "texte": "Améliorer le réseau France services : une maison dans chaque préfecture et sous-préfecture.",
+    "sources": [
+     "transports-services-publics-dup1"
+    ],
+    "passage": "Améliorer le réseau des Maisons France Service"
+   },
+   "agents": {
+    "texte": "Faire suivre l’inflation aux salaires des fonctionnaires.",
+    "sources": [
+     "transports-services-publics-dup3"
+    ],
+    "passage": "les traitements des fonctionnaires sur l’inflation"
+   },
+   "demarches": {
+    "texte": "Le numérique ne doit pas exclure : des services en ligne accessibles à tous.",
+    "sources": [
+     "transports-services-publics-dup4"
+    ],
+    "passage": "La dématérialisation des démarches administratives ne doit jamais devenir"
+   }
+  },
+  "le-pen": {
+   "train": null,
+   "prix": {
+    "texte": "En outre-mer, un bouclier tarifaire pour les voyages des familles séparées par les océans.",
+    "sources": [
+     "transports-services-publics-lep3"
+    ],
+    "passage": "un bouclier tarifaire garantira un prix de continuité"
+   },
+   "autoroutes": null,
+   "proximite": null,
+   "agents": null,
+   "demarches": null
+  },
+  "zemmour": {
+   "train": null,
+   "prix": null,
+   "autoroutes": null,
+   "proximite": null,
+   "agents": {
+    "texte": "Ne pas renouveler 800 000 emplois publics, hors enseignants, police, armée et soignants.",
+    "sources": [
+     "transports-services-publics-zem"
+    ],
+    "passage": "compte ne pas renouveler 800 000 emplois dans ce secteur"
+   },
+   "demarches": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Rendre les transports en commun gratuits",
+   "pour": "Dans les **petits réseaux**, où les bus roulent presque à vide, cela peut être un bon usage de l’argent public, selon la Cour des comptes{{transports-services-publics-urb|la gratuité totale peut relever d’une logique d’efficience de la dépense publique}}.",
+   "contre": "Dans les **grands réseaux**, la gratuité fait perdre beaucoup de recettes et oblige à ajouter des bus et des trains, selon la même Cour{{transports-services-publics-urb|la gratuité entraîne des pertes de recettes significatives}}."
+  },
+  {
+   "titre": "Reprendre les autoroutes avant la fin des contrats",
+   "pour": "Après 2022, les sociétés verseraient encore **environ 40 Md€** à leurs actionnaires, selon une estimation du Sénat en 2020{{transports-services-publics-sen6}}.",
+   "contre": "Racheter les contrats coûterait **45 à 50 Md€**, selon une évaluation du ministère de l’Économie citée par le Sénat en 2020. Il conseille d’attendre leur fin{{transports-services-publics-sen7}}."
+  },
+  {
+   "titre": "Réduire le nombre d’agents publics",
+   "pour": "Leurs salaires représentent **22 % des dépenses publiques** en 2025, selon la Cour des comptes{{transports-services-publics-masse}}. Elle propose 100 000 emplois en moins dans les collectivités d’ici 2030{{transports-services-publics-loc|soit une baisse de 100 000 emplois ou 5,5 %}}.",
+   "contre": "Dans les préfectures, les suppressions de postes **n’ont pas été réalistes** : certains services ne tiennent que par des contrats courts, ce qui les désorganise, selon la même Cour en 2022{{transports-services-publics-pref|source de précarisation et de désorganisation des services}}."
+  }
+ ],
+ "vote": null,
+ "sources": {
+  "transports-services-publics-loi": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Projet de loi-cadre relatif au développement des transports",
+   "date": "avril 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-cadre-relatif-au-developpement-des-transports.html"
+  },
+  "transports-services-publics-reseau": {
+   "type": "officiel",
+   "court": "Autorité de régulation des transports",
+   "nom": "Avis sur le contrat entre l’État et SNCF Réseau",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.autorite-transports.fr/communiques/contrat-de-performance-etat-sncf-reseau-2024-2033-lart-salue-leffort-dinvestissement-mais-appelle-a-en-securiser-le-financement-et-a-preciser-la-strategie-de-long-terme/"
+  },
+  "transports-services-publics-train25": {
+   "type": "officiel",
+   "court": "Autorité de régulation des transports",
+   "nom": "Le transport ferroviaire, premiers chiffres 2025, p. 2",
+   "date": "juillet 2026",
+   "url": "https://www.autorite-transports.fr/wp-content/uploads/2026/07/art-bilan-ferroviaire-france-premiers-chiffres-2025.pdf#page=2",
+   "preuve": "la fréquentation ferroviaire a dépassé de 4 % son niveau de 2024"
+  },
+  "transports-services-publics-conc": {
+   "type": "officiel",
+   "court": "Autorité de régulation des transports",
+   "nom": "Économie des concessions autoroutières, l’essentiel, p. 2",
+   "date": "novembre 2024",
+   "url": "https://autorite-transports.fr/wp-content/uploads/2024/12/20241202_egc3_essentiel.pdf#page=2",
+   "preuve": "entre 2031 et 2036, les sept principales concessions autoroutières"
+  },
+  "transports-services-publics-conc3": {
+   "type": "officiel",
+   "court": "Autorité de régulation des transports",
+   "nom": "Économie des concessions autoroutières, l’essentiel, p. 3",
+   "date": "novembre 2024",
+   "url": "https://autorite-transports.fr/wp-content/uploads/2024/12/20241202_egc3_essentiel.pdf#page=3",
+   "preuve": "où l’usager est le payeur"
+  },
+  "transports-services-publics-peage": {
+   "type": "officiel",
+   "court": "Autorité de régulation des transports",
+   "nom": "Les tarifs des péages",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.autorite-transports.fr/les-autoroutes/les-tarifs-des-peages/"
+  },
+  "transports-services-publics-sca": {
+   "type": "officiel",
+   "court": "Autorité de régulation des transports",
+   "nom": "Comptes 2024 des sociétés d’autoroutes, p. 1",
+   "date": "décembre 2025",
+   "url": "https://www.autorite-transports.fr/wp-content/uploads/2025/12/synthese_des_comptes_sca_2024.pdf#page=1",
+   "preuve": "qui s’établit à 12,8 milliards d’euros"
+  },
+  "transports-services-publics-sen6": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Commission d’enquête sur les concessions autoroutières, synthèse, p. 6",
+   "date": "septembre 2020",
+   "url": "https://www.senat.fr/rap/r19-709-1/r19-709-1-syn.pdf#page=6",
+   "preuve": "les dividendes versés atteindraient environ 40 milliards d’euros"
+  },
+  "transports-services-publics-sen7": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Commission d’enquête sur les concessions autoroutières, synthèse, p. 7",
+   "date": "septembre 2020",
+   "url": "https://www.senat.fr/rap/r19-709-1/r19-709-1-syn.pdf#page=7",
+   "preuve": "entre 45 et 50 milliards d’euros"
+  },
+  "transports-services-publics-urb": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "La contribution des usagers au financement des transports urbains",
+   "date": "septembre 2025",
+   "url": "https://www.ccomptes.fr/fr/publications/la-contribution-des-usagers-au-financement-des-transports-collectifs-urbains"
+  },
+  "transports-services-publics-fs": {
+   "type": "officiel",
+   "court": "France services",
+   "nom": "Site officiel de France services",
+   "date": "consulté en décembre 2026",
+   "url": "https://france-services.gouv.fr/"
+  },
+  "transports-services-publics-ddd": {
+   "type": "officiel",
+   "court": "Défenseur des droits",
+   "nom": "Enquête sur l’accès aux droits, dossier de presse, p. 3",
+   "date": "octobre 2025",
+   "url": "https://www.defenseurdesdroits.fr/sites/default/files/2025-10/ddd_EAD-2024_volume-2_relations-usagers-services-publics_DP.pdf#page=3",
+   "preuve": "61 % des répondants déclarent rencontrer des difficultés"
+  },
+  "transports-services-publics-aide": {
+   "type": "officiel",
+   "court": "Défenseur des droits",
+   "nom": "Faire respecter les droits des usagers des services publics",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.defenseurdesdroits.fr/defendre-les-droits-des-usagers-des-services-publics-194"
+  },
+  "transports-services-publics-insee": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Effectifs dans la fonction publique",
+   "date": "février 2026",
+   "url": "https://www.insee.fr/fr/statistiques/2493501"
+  },
+  "transports-services-publics-masse": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Contribution au rétablissement des finances publiques, p. 18",
+   "date": "novembre 2026",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261109-Contribution-retablissement-finances-publiques.pdf#page=18",
+   "preuve": "s’est élevée à 370 Md€ en 2025, représentant 22 % du total"
+  },
+  "transports-services-publics-loc": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Les finances publiques locales, fascicule 2",
+   "date": "octobre 2024",
+   "url": "https://www.ccomptes.fr/fr/publications/les-finances-publiques-locales-2024-fascicule-2"
+  },
+  "transports-services-publics-pref": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Les effectifs de l’administration territoriale de l’État",
+   "date": "mai 2022",
+   "url": "https://www.ccomptes.fr/fr/publications/les-effectifs-de-ladministration-territoriale-de-letat"
+  },
+  "transports-services-publics-emp": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Remboursement des frais de transport domicile-travail",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19846"
+  },
+  "transports-services-publics-retard": {
+   "type": "officiel",
+   "court": "Union européenne",
+   "nom": "Droits des voyageurs en train",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.europa.eu/youreurope/citizens/travel/passenger-rights/rail/index_fr.htm"
+  },
+  "transports-services-publics-indice": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Traitement indiciaire dans la fonction publique",
+   "date": "décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F461"
+  },
+  "transports-services-publics-retTrain": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Proposition de loi de Bruno Retailleau sur le service minimum de transport",
+   "date": "2 décembre 2019",
+   "url": "https://www.senat.fr/leg/ppl19-166.html"
+  },
+  "transports-services-publics-art12": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de campagne, p. 12 du PDF",
+   "date": "juin 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=12",
+   "preuve": "au personnel des hôpitaux, des Ehpad"
+  },
+  "transports-services-publics-mel1": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon",
+   "date": "2026",
+   "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+  },
+  "transports-services-publics-mel2": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon",
+   "date": "2026",
+   "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3"
+  },
+  "transports-services-publics-mel3": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon",
+   "date": "2026",
+   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7"
+  },
+  "transports-services-publics-mel4": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon",
+   "date": "2026",
+   "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2"
+  },
+  "transports-services-publics-rou": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Tract sur les services publics, p. 2",
+   "date": "2026",
+   "url": "https://www.fabienroussel2027.fr/document/5zX77RBy3IXgDnzyrUW9Dy/tract-service-public.pdf#page=2",
+   "preuve": "Augmenter de 30 % le point d’indice des fonctionnaires"
+  },
+  "transports-services-publics-eco24": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 24",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=24",
+   "preuve": "ticket climat mensuel avec un tarif unique"
+  },
+  "transports-services-publics-eco25": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 25",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=25",
+   "preuve": "les autoroutes afin d’investir dans"
+  },
+  "transports-services-publics-eco55": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 55",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=55",
+   "preuve": "indexation du point d’indice des fonctionnaires sur l’inflation"
+  },
+  "transports-services-publics-eco87": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Programme des Écologistes, p. 87",
+   "date": "2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=87",
+   "preuve": "Créer un droit opposable à la non-connexion administrative"
+  },
+  "transports-services-publics-pp20": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, p. 20 du PDF",
+   "date": "2025",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=20",
+   "preuve": "un levier de transformation des Services Publics"
+  },
+  "transports-services-publics-pp29": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, p. 29 du PDF",
+   "date": "2025",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=29",
+   "preuve": "Lancer un Plan Rail national en lien avec les régions"
+  },
+  "transports-services-publics-pp48": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Projet de Place publique, p. 48 du PDF",
+   "date": "2025",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=48",
+   "preuve": "Garantir à chaque citoyen l’accès aux services publics essentiels"
+  },
+  "transports-services-publics-glu": {
+   "type": "candidat",
+   "court": "Raphaël Glucksmann",
+   "nom": "Livret « révolution écologique », p. 13",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=13",
+   "preuve": "Pass Mobilité Durable Jeunes à 1 euro par jour"
+  },
+  "transports-services-publics-las": {
+   "type": "candidat",
+   "court": "Résistons !",
+   "nom": "Projet de Jean Lassalle",
+   "date": "2022",
+   "url": "https://resistons-france.fr/"
+  },
+  "transports-services-publics-pol1": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet de Natacha Polony, le train",
+   "date": "novembre 2026",
+   "url": "https://www.npolony.fr/projet/train"
+  },
+  "transports-services-publics-pol2": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet de Natacha Polony, le handicap",
+   "date": "2026",
+   "url": "https://www.npolony.fr/projet/handicap"
+  },
+  "transports-services-publics-vilA": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, « La grande adaptation du territoire »",
+   "date": "août 2025",
+   "url": "https://lafrancehumaniste.fr/articles/la-grande-adaptation-du-territoire.html"
+  },
+  "transports-services-publics-vil4": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, proposition 44",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-4.html"
+  },
+  "transports-services-publics-vil6": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, proposition 63",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html"
+  },
+  "transports-services-publics-vil12": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, proposition 112",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html"
+  },
+  "transports-services-publics-vil23": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, proposition 231",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html"
+  },
+  "transports-services-publics-vil25": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Programme de Dominique de Villepin, proposition 255",
+   "date": "2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html"
+  },
+  "transports-services-publics-att": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Cent mille postes en moins dans l’État et les collectivités",
+   "date": "juillet 2026",
+   "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins"
+  },
+  "transports-services-publics-att2": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Deux mois maximum pour répondre à un porteur de projet",
+   "date": "août 2026",
+   "url": "https://attalpresident.fr/programme/mesures/delai-deux-mois-porteurs-projets"
+  },
+  "transports-services-publics-phi1": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, énergie",
+   "date": "2026",
+   "url": "https://www.edouardphilippe.fr/programme/energie"
+  },
+  "transports-services-publics-phi2": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, intelligence artificielle",
+   "date": "2026",
+   "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+  },
+  "transports-services-publics-phi3": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, outre-mer",
+   "date": "2026",
+   "url": "https://www.edouardphilippe.fr/programme/outre-mer"
+  },
+  "transports-services-publics-phiM": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Édouard Philippe présente son projet",
+   "date": "2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et"
+  },
+  "transports-services-publics-ret1": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Simplifier les démarches",
+   "date": "2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/simplifier-les-demarches-et-reduire-les-taches"
+  },
+  "transports-services-publics-ret2": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Créer Marianne, l’assistant administratif",
+   "date": "2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/creer-marianne-l-assistant-administratif-de-chaque-francais"
+  },
+  "transports-services-publics-lis1": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Programme de Nouvelle Énergie",
+   "date": "2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+  },
+  "transports-services-publics-lis3": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "David Lisnard et le nombre de fonctionnaires",
+   "date": "2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/"
+  },
+  "transports-services-publics-lis4": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "David Lisnard et l’intelligence artificielle",
+   "date": "2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-a-une-vision-sur-l-intelligence-artificielle/"
+  },
+  "transports-services-publics-dup1": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/"
+  },
+  "transports-services-publics-dup2": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/"
+  },
+  "transports-services-publics-dup3": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+  },
+  "transports-services-publics-dup4": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Projet de Debout la France",
+   "date": "consulté en décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/handicap/"
+  },
+  "transports-services-publics-lep2": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Plan de redressement budgétaire",
+   "date": "2026",
+   "url": "https://marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france"
+  },
+  "transports-services-publics-lep3": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Projet pour l’outre-mer",
+   "date": "27 novembre 2026",
+   "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+  },
+  "transports-services-publics-zem": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "Éric Zemmour souhaite supprimer 800 000 postes dans la fonction publique",
+   "date": "novembre 2026",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html"
+  }
+ },
+ "glossaire": {
+  "transports-services-publics-concession": {
+   "titre": "Concession d’autoroute",
+   "texte": [
+    {
+     "texte": "Contrat par lequel l’État confie une autoroute à une société. Les péages payés par les usagers financent l’entretien et les travaux.",
+     "sources": [
+      "transports-services-publics-conc3"
+     ]
+    }
+   ]
+  },
+  "transports-services-publics-indice": {
+   "titre": "Point d’indice",
+   "texte": [
+    {
+     "texte": "Base du salaire des agents publics, fixée par décret. Quand elle augmente, leur salaire de base augmente aussi.",
+     "sources": [
+      "transports-services-publics-indice"
+     ],
+     "passage": "Cette valeur est fixée par décret"
+    }
+   ]
+  },
+  "transports-services-publics-fs": {
+   "titre": "France services",
+   "texte": [
+    {
+     "texte": "Lieux d’accueil où l’on fait ses démarches auprès de 12 organismes.",
+     "sources": [
+      "transports-services-publics-fs"
+     ],
+     "passage": "Les maisons France services rassemblent 12 organismes partenaires"
+    }
+   ]
+  }
+ }
+}

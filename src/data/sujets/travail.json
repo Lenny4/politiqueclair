@@ -1,0 +1,1461 @@
+{
+ "id": "travail",
+ "titre": "Travail et industrie",
+ "question": "Temps de travail, chômage, usines : que changer ?",
+ "description": "Temps de travail, chômage, RSA, emploi des jeunes, industrie et commerce : les règles actuelles et les positions des candidats, avec leurs sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "La durée légale du travail est de **35 heures par semaine**{{travail-heures|au-delà de la durée légale (35 heures par semaine}}. Le chômage touche **8,2 %** des actifs{{travail-chomage|s’établit à 8,2 % de la population active}}.",
+  "Depuis le 1er septembre 2026, le chômage après une [[rupture-conventionnelle|rupture conventionnelle]] est **versé moins longtemps** : 15 mois au plus avant 55 ans{{travail-unedic-sept|15 mois pour les allocataires âgés de moins de 55 ans}}.",
+  "Les candidats ne sont pas d’accord sur le **temps de travail**. Certains veulent passer aux 32 heures{{travail-pcf|LA SEMAINE DE TRAVAIL À 32 HEURES}}, ou seulement dans les métiers pénibles ou de nuit{{travail-mel-secu|passer aux 32 heures dans les métiers pénibles ou de nuit}}. D’autres veulent laisser chaque entreprise choisir{{travail-phi-travail|permettre aux entreprises de fixer librement leur temps de travail}}, ou exonérer les [[heures-sup|heures supplémentaires]]{{travail-nda-economie-travail|chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an}}.",
+  "Autres désaccords. Pour les **usines** : nationaliser{{travail-rou-indus|par la nationalisation des banques et des industries stratégiques}}, relocaliser{{travail-attal-rel|en relocalisant une partie de la production}}, ou baisser les impôts de production{{travail-lepen|baisse des impôts de production, allègement des normes, priorité nationale}}. Pour le **chômage** : annuler les réformes passées{{travail-ecolo58}}, ou indemniser moins longtemps{{travail-ret-ch|Limiter à six mois et plafonner l'indemnisation des ruptures conventionnelles}}."
+ ],
+ "vous": [
+  "**Vous faites des heures supplémentaires :** sans accord dans votre entreprise ou votre branche, les huit premières de la semaine sont payées 25 % de plus{{travail-heures|25 % pour les 8 premières heures supplémentaires travaillées}}.",
+  "**Vous signez une [[rupture-conventionnelle|rupture conventionnelle]] :** le chômage dure au plus 15 mois avant 55 ans{{travail-unedic-sept|15 mois pour les allocataires âgés de moins de 55 ans}}, et 20,5 mois à partir de 55 ans{{travail-unedic-sept|20,5 mois pour les allocataires âgés de 55 ans et plus}}.",
+  "**Vous touchez le RSA :** votre contrat d’engagement fixe vos heures d’activité. En principe, 15 à 20 par semaine{{travail-rsa|il est prévu que les allocataires du RSA réalisent 15 à 20 heures}}.",
+  "**Vous avez entre 16 et 25 ans, sans emploi ni formation :** le [[contrat-engagement-jeune|contrat d’engagement jeune]] peut vous apporter jusqu’à 566,17 € par mois{{travail-cej|L'allocation est de 566,17 € par mois maximum}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "8,2 %",
+   "texte": "des actifs sont au chômage, au troisième trimestre 2026{{travail-chomage|s’établit à 8,2 % de la population active}}"
+  },
+  {
+   "valeur": "21 %",
+   "texte": "de chômage chez les 15-24 ans{{travail-chomage|le taux de chômage diminue pour les 15-24 ans}}"
+  },
+  {
+   "valeur": "651,69 €",
+   "texte": "par mois : le RSA d’une personne seule{{travail-rsa|Le montant du RSA pour une personne seule est de 651,69 €}}"
+  },
+  {
+   "valeur": "69,2 Md€",
+   "texte": "de déficit commercial en 2025 : la France achète plus de biens à l’étranger qu’elle n’en vend{{travail-douanes}}"
+  }
+ ],
+ "explication": [
+  "**L’industrie perd-elle des emplois ?** Oui : 24 900 de moins en un an, sans compter l’intérim{{travail-emploi-indus|Il se situe sous son niveau de l’année précédente}}.",
+  "**Où en est l’accord avec le [[mercosur|Mercosur]] ?** Sa partie commerciale s’applique à titre provisoire depuis le 1er mai 2026{{travail-mercosur|The iTA provisionally applies as of 1 May 2026}}."
+ ],
+ "rubriques": [
+  [
+   "temps",
+   "Temps de travail",
+   "heures-sup"
+  ],
+  [
+   "chomage",
+   "Chômage"
+  ],
+  [
+   "rsa",
+   "RSA et aides sociales",
+   "rsa"
+  ],
+  [
+   "jeunes",
+   "Jeunes et formation",
+   "contrat-engagement-jeune"
+  ],
+  [
+   "industrie",
+   "Industrie"
+  ],
+  [
+   "commerce",
+   "Commerce international",
+   "mercosur"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "temps": {
+    "texte": "Répartir le travail entre tous, sans perte de salaire",
+    "sources": [
+     "travail-arthaud-rep"
+    ],
+    "passage": "il faut répartir le travail entre tous, sans perte de salaire"
+   },
+   "chomage": {
+    "texte": "Interdire les licenciements, sous peine de réquisition de l’entreprise",
+    "sources": [
+     "travail-arthaud-lic"
+    ],
+    "passage": "Ce combat commence en se donnant les objectifs"
+   },
+   "rsa": {
+    "texte": "Augmenter les allocations et les indexer sur les prix",
+    "sources": [
+     "travail-arthaud-rep"
+    ],
+    "passage": "une augmentation des salaires, des pensions et des allocations"
+   },
+   "jeunes": null,
+   "industrie": {
+    "texte": "Que les travailleurs exproprient les capitalistes",
+    "sources": [
+     "travail-arthaud-exp"
+    ],
+    "passage": "les travailleurs devront exproprier les capitalistes"
+   },
+   "commerce": {
+    "texte": "Contre le protectionnisme, qui ne protège selon elle « ni l’emploi ni les salaires »",
+    "sources": [
+     "travail-arthaud-prot"
+    ]
+   }
+  },
+  "melenchon": {
+   "temps": {
+    "texte": "32 heures dans les métiers pénibles ou de nuit, sixième semaine de congés payés",
+    "sources": [
+     "travail-mel-secu"
+    ],
+    "passage": "passer aux 32 heures dans les métiers pénibles ou de nuit"
+   },
+   "chomage": {
+    "texte": "Annuler les réformes des règles de calcul, indemniser dès le premier jour",
+    "sources": [
+     "travail-mel-secu"
+    ],
+    "passage": "Indemniser les chômeurs dès le premier jour de la fin de contrat"
+   },
+   "rsa": {
+    "texte": "Supprimer l’obligation de 15 heures d’activité par semaine",
+    "sources": [
+     "travail-mel-secu"
+    ],
+    "passage": "l’obligation de réaliser 15 heures d’activité hebdomadaire"
+   },
+   "jeunes": {
+    "texte": "Réserver la taxe d’apprentissage aux établissements publics",
+    "sources": [
+     "travail-mel-futur"
+    ],
+    "passage": "Réserver la taxe d’apprentissage aux établissements publics à tous les niveaux"
+   },
+   "industrie": {
+    "texte": "Nationaliser ArcelorMittal France",
+    "sources": [
+     "travail-mel-bif"
+    ],
+    "passage": "notamment en nationalisant ArcelorMittal France"
+   },
+   "commerce": {
+    "texte": "Taxe selon les kilomètres parcourus, droits de douane écologiques",
+    "sources": [
+     "travail-mel-bif"
+    ],
+    "passage": "Instaurer une taxe kilométrique aux frontières de la France"
+   }
+  },
+  "roussel": {
+   "temps": {
+    "texte": "Semaine de 32 heures",
+    "sources": [
+     "travail-pcf"
+    ],
+    "passage": "LA SEMAINE DE TRAVAIL À 32 HEURES"
+   },
+   "chomage": null,
+   "rsa": null,
+   "jeunes": {
+    "texte": "Bac professionnel en quatre ans au lieu de trois",
+    "sources": [
+     "travail-rou-jeunes"
+    ]
+   },
+   "industrie": {
+    "texte": "Nationaliser les banques et les industries stratégiques",
+    "sources": [
+     "travail-rou-indus"
+    ],
+    "passage": "par la nationalisation des banques et des industries stratégiques"
+   },
+   "commerce": {
+    "texte": "Remettre en cause les traités de libre-échange (2024)",
+    "sources": [
+     "travail-rou-pcf"
+    ],
+    "passage": "Remettre en cause les traités de libre-échange"
+   }
+  },
+  "tondelier": {
+   "temps": {
+    "texte": "32 heures sans perte de salaire dans les métiers pénibles ou de nuit",
+    "sources": [
+     "travail-ecolo57"
+    ]
+   },
+   "chomage": {
+    "texte": "Abroger les réformes des deux derniers quinquennats",
+    "sources": [
+     "travail-ecolo58"
+    ]
+   },
+   "rsa": {
+    "texte": "Une garantie à 50 % du Smic net, dès 18 ans, à la place du RSA",
+    "sources": [
+     "travail-ecolo119"
+    ]
+   },
+   "jeunes": {
+    "texte": "Plus d’aides à l’apprentissage pour les jeunes peu qualifiés",
+    "sources": [
+     "travail-ecolo125"
+    ]
+   },
+   "industrie": {
+    "texte": "Un fonds souverain alimenté par un « livret industrie »",
+    "sources": [
+     "travail-ecolo77"
+    ]
+   },
+   "commerce": {
+    "texte": "Ne pas ratifier les accords en attente, dont celui avec le Mercosur",
+    "sources": [
+     "travail-ecolo64"
+    ]
+   }
+  },
+  "glucksmann": {
+   "temps": null,
+   "chomage": {
+    "texte": "Abroger la réforme de l’assurance chômage",
+    "sources": [
+     "travail-pp53"
+    ]
+   },
+   "rsa": {
+    "texte": "Un minimum social unique, accessible à tous",
+    "sources": [
+     "travail-pp53b"
+    ]
+   },
+   "jeunes": {
+    "texte": "Un guichet unique pour les jeunes dans chaque territoire",
+    "sources": [
+     "travail-pp42"
+    ]
+   },
+   "industrie": {
+    "texte": "Une loi « Acheter européen » pour les marchés publics",
+    "sources": [
+     "travail-pp14"
+    ]
+   },
+   "commerce": {
+    "texte": "S’opposer aux traités comme celui avec le Mercosur",
+    "sources": [
+     "travail-pp34"
+    ]
+   }
+  },
+  "lassalle": {
+   "temps": null,
+   "chomage": null,
+   "rsa": {
+    "texte": "Étendre le RSA jeunes sur critères de revenus ou de formation (projet de 2022)",
+    "sources": [
+     "travail-lassalle"
+    ],
+    "passage": "RSA jeunes : étendre le dispositif actuel aux jeunes"
+   },
+   "jeunes": {
+    "texte": "Plus d’apprentissage et de stages en entreprise (projet de 2022)",
+    "sources": [
+     "travail-lassalle"
+    ],
+    "passage": "avec un retour systématique à l’apprentissage"
+   },
+   "industrie": {
+    "texte": "Un « plan Marshall » pour la réindustrialisation (projet de 2022)",
+    "sources": [
+     "travail-lassalle"
+    ],
+    "passage": "Définir un plan Marshall pour la réindustrialisation de la France"
+   },
+   "commerce": {
+    "texte": "Interrompre la négociation d’accords comme le CETA (projet de 2022)",
+    "sources": [
+     "travail-lassalle"
+    ],
+    "passage": "interrompre la négociation de tels accords"
+   }
+  },
+  "polony": {
+   "temps": {
+    "texte": "Outre-mer : exonérer de cotisations les heures supplémentaires, au-delà d’un quota",
+    "sources": [
+     "travail-pol-om"
+    ],
+    "passage": "heures supplémentaires exonérées de cotisations salariales et patronales"
+   },
+   "chomage": null,
+   "rsa": null,
+   "jeunes": {
+    "texte": "Un enseignement secondaire plus souple, avec aussi la technique et la fabrication",
+    "sources": [
+     "travail-pol-main"
+    ],
+    "passage": "Un enseignement secondaire plus intégré, plus souple"
+   },
+   "industrie": {
+    "texte": "Pas d’aide publique sans contrepartie productive",
+    "sources": [
+     "travail-pol-prod"
+    ],
+    "passage": "Pas un euro d’aide publique sans contrepartie productive"
+   },
+   "commerce": {
+    "texte": "Réciprocité commerciale et priorité nationale dans les achats",
+    "sources": [
+     "travail-pol-prod"
+    ],
+    "passage": "La réciprocité commerciale, comme la priorité nationale"
+   }
+  },
+  "riner": {
+   "temps": {
+    "texte": "Sortir du « carcan figé » des 35 heures, « mais sans le remettre en question »",
+    "sources": [
+     "travail-riner-lcp"
+    ],
+    "passage": "sortir du carcan figé des 35 heures, mais sans le remettre"
+   },
+   "chomage": null,
+   "rsa": null,
+   "jeunes": {
+    "texte": "Préparer les jeunes « aux défis et aux métiers de demain »",
+    "sources": [
+     "travail-riner"
+    ],
+    "passage": "préparer nos jeunes aux défis et aux métiers de demain"
+   },
+   "industrie": {
+    "texte": "Lever les obstacles administratifs pour les entreprises françaises",
+    "sources": [
+     "travail-riner-mif"
+    ],
+    "passage": "lever les obstacles administratifs et leur donner les moyens"
+   },
+   "commerce": null
+  },
+  "villepin": {
+   "temps": {
+    "texte": "Plus de liberté pour négocier le temps de travail",
+    "sources": [
+     "travail-vil-js"
+    ],
+    "passage": "Laisser davantage de latitude sur la négociation du temps de travail"
+   },
+   "chomage": {
+    "texte": "Un revenu de transition et un droit à se former vers les métiers d’avenir",
+    "sources": [
+     "travail-vil-16"
+    ],
+    "passage": "instaurera un revenu de transition et un droit à la requalification"
+   },
+   "rsa": {
+    "texte": "Loi-cadre contre la pauvreté, avec les crédits d’insertion par le travail rétablis dès 2028",
+    "sources": [
+     "travail-vil-14"
+    ],
+    "passage": "rétablit dès 2028 les crédits de l’insertion"
+   },
+   "jeunes": {
+    "texte": "Garantir un emploi ou une formation à tous les jeunes",
+    "sources": [
+     "travail-vil-15"
+    ],
+    "passage": "Garantir un emploi ou une formation à tous les jeunes"
+   },
+   "industrie": {
+    "texte": "Supprimer les impôts de production",
+    "sources": [
+     "travail-vil-23"
+    ],
+    "passage": "Supprimer les impôts de production dans le cadre de la simplification fiscale"
+   },
+   "commerce": {
+    "texte": "Étendre et améliorer la taxe carbone aux frontières",
+    "sources": [
+     "travail-vil-eu"
+    ],
+    "passage": "la taxe carbone aux frontières (MACF), qui doit être étendue"
+   }
+  },
+  "attal": {
+   "temps": {
+    "texte": "Supprimer le plafond d’heures supplémentaires",
+    "sources": [
+     "travail-attal-hs"
+    ],
+    "passage": "Gabriel Attal propose de supprimer le plafond d'heures supplémentaires"
+   },
+   "chomage": {
+    "texte": "Réformer pour économiser 5 Md€",
+    "sources": [
+     "travail-attal-ac"
+    ],
+    "passage": "dégager 5 milliards d'euros d'économies"
+   },
+   "rsa": {
+    "texte": "Une allocation sociale unique, plafonnée à 75 % du Smic",
+    "sources": [
+     "travail-attal-rsa"
+    ],
+    "passage": "la création d'une allocation sociale unique, plafonnée à 75 % du SMIC"
+   },
+   "jeunes": {
+    "texte": "Un contrat avec une entreprise pour chaque lycéen professionnel",
+    "sources": [
+     "travail-attal-lp"
+    ],
+    "passage": "chaque lycéen professionnel signe un contrat avec une entreprise partenaire"
+   },
+   "industrie": {
+    "texte": "Relocaliser une partie des productions critiques",
+    "sources": [
+     "travail-attal-rel"
+    ],
+    "passage": "en relocalisant une partie de la production"
+   },
+   "commerce": {
+    "texte": "Refuser l’accord avec le Mercosur en l’état",
+    "sources": [
+     "travail-attal-mer"
+    ],
+    "passage": "Refuser le traité Mercosur en l'état"
+   }
+  },
+  "philippe": {
+   "temps": {
+    "texte": "Laisser les entreprises fixer librement leur temps de travail",
+    "sources": [
+     "travail-phi-travail"
+    ],
+    "passage": "permettre aux entreprises de fixer librement leur temps de travail"
+   },
+   "chomage": {
+    "texte": "12 mois d’indemnisation au maximum avant 50 ans",
+    "sources": [
+     "travail-phi-travail"
+    ],
+    "passage": "limiter l’indemnisation chômage à 12 mois au maximum"
+   },
+   "rsa": {
+    "texte": "Suspendre le RSA des délinquants condamnés",
+    "sources": [
+     "travail-phi-securite"
+    ],
+    "passage": "Suspendre automatiquement le RSA pour les délinquants condamnés"
+   },
+   "jeunes": {
+    "texte": "Développer l’apprentissage",
+    "sources": [
+     "travail-phi-travail"
+    ],
+    "passage": "Développer l’apprentissage"
+   },
+   "industrie": {
+    "texte": "Baisser de 50 Md€ les impôts de production",
+    "sources": [
+     "travail-phi-entreprises"
+    ],
+    "passage": "baisser de 50 milliards d’euros les impôts de production"
+   },
+   "commerce": {
+    "texte": "Un prix du carbone aux frontières européennes",
+    "sources": [
+     "travail-phi-entreprises"
+    ],
+    "passage": "un prix du carbone aux frontières européennes"
+   }
+  },
+  "retailleau": {
+   "temps": {
+    "texte": "Heures supplémentaires sans cotisations sociales au-delà de 1 623 heures par an",
+    "sources": [
+     "travail-ret-tr"
+    ],
+    "passage": "Exonérer totalement les heures supplémentaires de cotisations sociales"
+   },
+   "chomage": {
+    "texte": "Six mois d’indemnisation au maximum après une rupture conventionnelle",
+    "sources": [
+     "travail-ret-ch"
+    ],
+    "passage": "Limiter à six mois et plafonner l'indemnisation des ruptures conventionnelles"
+   },
+   "rsa": {
+    "texte": "Remplacer le RSA par un « revenu d’incitation à l’activité »",
+    "sources": [
+     "travail-ret-tr"
+    ],
+    "passage": "Le Revenu d'incitation à l'activité remplace le RSA"
+   },
+   "jeunes": {
+    "texte": "Pré-apprentissage obligatoire de six à douze mois pour les décrocheurs",
+    "sources": [
+     "travail-ret-je"
+    ],
+    "passage": "Instaurer un pré-apprentissage obligatoire de six à douze mois"
+   },
+   "industrie": {
+    "texte": "Un fonds de 600 M€ par an pour moderniser les usines",
+    "sources": [
+     "travail-ret-in"
+    ],
+    "passage": "doté de 600 millions d'euros par an"
+   },
+   "commerce": {
+    "texte": "Des clauses de réciprocité dans tous les accords commerciaux",
+    "sources": [
+     "travail-ret-co"
+    ],
+    "passage": "clauses de réciprocité dans tous les accords commerciaux"
+   }
+  },
+  "lisnard": {
+   "temps": {
+    "texte": "Permettre à tout accord d’entreprise de déroger à la durée légale",
+    "sources": [
+     "travail-lis-35"
+    ],
+    "passage": "permettre à tout accord d’entreprise de déroger à la durée légale"
+   },
+   "chomage": {
+    "texte": "Pour des allocations qui baissent avec le temps (position de 2024)",
+    "sources": [
+     "travail-lis-ch"
+    ],
+    "passage": "il s’est déclaré favorable à la dégressivité des allocations"
+   },
+   "rsa": {
+    "texte": "Une allocation unique, plafonnée à un pourcentage du Smic",
+    "sources": [
+     "travail-lis-au"
+    ],
+    "passage": "en une allocation unique plafonnée à un pourcentage du SMIC"
+   },
+   "jeunes": {
+    "texte": "Permettre l’apprentissage plus jeune",
+    "sources": [
+     "travail-lis-ap"
+    ],
+    "passage": "la limite d’âge pour l’apprentissage sera revue à la baisse"
+   },
+   "industrie": {
+    "texte": "Baisser les impôts de production",
+    "sources": [
+     "travail-lis-in"
+    ],
+    "passage": "baisser les impôts de production"
+   },
+   "commerce": {
+    "texte": "Garder l’essentiel de l’accord avec le Mercosur, sauf l’élevage",
+    "sources": [
+     "travail-lis-ag"
+    ],
+    "passage": "il fallait garder l’essentiel de l’accord du Mercosur"
+   }
+  },
+  "dupont-aignan": {
+   "temps": {
+    "texte": "Heures supplémentaires sans cotisations salariales, jusqu’à 300 heures par an",
+    "sources": [
+     "travail-nda-economie-travail"
+    ],
+    "passage": "chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an"
+   },
+   "chomage": {
+    "texte": "Pas de charges patronales pendant deux ans pour le CDI d’un chômeur depuis cinq ans",
+    "sources": [
+     "travail-nda-economie-travail"
+    ],
+    "passage": "Le CDI d’un chômeur de longue durée (5 ans)"
+   },
+   "rsa": {
+    "texte": "Un délai de cinq ans pour avoir droit au RSA (public concerné non précisé)",
+    "sources": [
+     "travail-nda-sante"
+    ],
+    "passage": "instaurer un délai de carence de 5 ans pour l’aide au logement"
+   },
+   "jeunes": {
+    "texte": "Viser un million d’apprentis",
+    "sources": [
+     "travail-nda-enseignement-superieur"
+    ],
+    "passage": "viser 1 million d’apprentis à la fin du quinquennat"
+   },
+   "industrie": {
+    "texte": "Un fonds de relocalisation de 4 Md€ par an",
+    "sources": [
+     "travail-nda-produire-en-france"
+    ],
+    "passage": "Créer un grand fonds d’investissement et de relocalisation"
+   },
+   "commerce": {
+    "texte": "Renégocier tous les accords de libre-échange en sortant de l’Union européenne",
+    "sources": [
+     "travail-nda-produire-en-france"
+    ],
+    "passage": "renégocier tous les accords de libre-échange à l’occasion de la sortie"
+   }
+  },
+  "le-pen": {
+   "temps": null,
+   "chomage": null,
+   "rsa": {
+    "texte": "Réserver le RSA et les aides sans cotisations à ceux qui travaillent en France depuis cinq ans",
+    "sources": [
+     "travail-lepen-fi"
+    ],
+    "passage": "aux personnes qui travaillent depuis cinq ans sur le territoire"
+   },
+   "jeunes": {
+    "texte": "Revaloriser les filières professionnelles et technologiques",
+    "sources": [
+     "travail-lepen"
+    ],
+    "passage": "la revalorisation des filières professionnelles et technologiques"
+   },
+   "industrie": {
+    "texte": "Baisser les impôts de production, priorité nationale dans la commande publique",
+    "sources": [
+     "travail-lepen"
+    ],
+    "passage": "baisse des impôts de production, allègement des normes, priorité nationale"
+   },
+   "commerce": {
+    "texte": "Rejeter les accords de libre-échange, comme celui avec le Mercosur",
+    "sources": [
+     "travail-lepen"
+    ],
+    "passage": "Le rejet des accords de libre-échange (comme le Mercosur)"
+   }
+  },
+  "zemmour": {
+   "temps": null,
+   "chomage": {
+    "texte": "Un an d’indemnisation au lieu de 18 mois ; plus de chômage après une rupture conventionnelle",
+    "sources": [
+     "travail-zem-e1"
+    ],
+    "passage": "Au lieu de 18 mois d'indemnisation, on réduit à un an"
+   },
+   "rsa": {
+    "texte": "Réserver aux Français les aides sociales sans cotisations",
+    "sources": [
+     "travail-zem"
+    ],
+    "passage": "Réserver les aides sociales non-contributives"
+   },
+   "jeunes": {
+    "texte": "Orienter des élèves vers l’enseignement professionnel dès la quatrième",
+    "sources": [
+     "travail-zem-ps"
+    ],
+    "passage": "orienter les élèves vers l’enseignement professionnel dès la quatrième"
+   },
+   "industrie": {
+    "texte": "Alléger les charges des entreprises",
+    "sources": [
+     "travail-zem-ch"
+    ]
+   },
+   "commerce": {
+    "texte": "Rejeter l’accord avec le Mercosur",
+    "sources": [
+     "travail-zem-me"
+    ]
+   }
+  }
+ },
+ "debat": [
+  {
+   "titre": "Faut-il nationaliser ArcelorMittal France ?",
+   "pour": "Selon les rapporteurs de l’Assemblée, le groupe est « une vulnérabilité potentielle pour l’économie française »{{travail-an-arcelor|une vulnérabilité potentielle pour l’économie française}}. Nationaliser trop tard coûte souvent plus cher{{travail-an-arcelor|la nationalisation tardive d’un outil de production stratégique}}.",
+   "contre": "Selon la commission du Sénat, la nationalisation serait coûteuse pour les finances publiques, et inefficace{{travail-senat-contre}}."
+  },
+  {
+   "titre": "Faut-il durcir les règles du chômage ?",
+   "pour": "Selon l’Unédic, demander six mois de travail au lieu de quatre a allongé les CDD en moyenne{{travail-unedic-eval|a allongé en moyenne la durée des CDD}}. Selon le Sénat, les règles de 2026 sur les ruptures conventionnelles feraient économiser 940 M€ par an au bout de trois ans{{travail-senat-rupture|940 M€ d'économies attendues en année pleine}}.",
+   "contre": "Selon l’Unédic, les jours d’embauche en CDD de moins de six mois ont baissé de 9 %{{travail-unedic-eval|jours d’embauche des CDD de moins de 6 mois baisse de 9 %}}. Elle y voit un effet possible « au détriment de certaines opportunités d’emploi »{{travail-unedic-eval|au détriment de certaines opportunités d’emploi}}."
+  },
+  {
+   "titre": "Faut-il exonérer les heures supplémentaires ?",
+   "pour": "Selon la Cour des comptes, l’exonération de cotisations des salariés, rétablie en 2019, a augmenté leur pouvoir d’achat{{travail-hs-gain}}. Les heures supplémentaires ont progressé de 18,8 % entre 2018 et 2022{{travail-hs-volume}}.",
+   "contre": "Selon la Cour, elle a coûté 2,2 Md€ à la Sécurité sociale en 2022, dont 345 M€ pour des heures nouvelles{{travail-hs-cout}}. Depuis 2026, l’État compense cette perte{{travail-hs-etat|Depuis 2026, l'État compense notamment l'exonération}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté la nationalisation d’ArcelorMittal France ?",
+  "texte": [
+   "Le 11 juin 2026, l’Assemblée a adopté la proposition de loi en deuxième lecture : **106 pour, 49 contre, 47 abstentions**{{travail-scrutin}}.",
+   "Ce n’est pas une loi. Le Sénat a rejeté le texte le 25 février 2026{{travail-senat-arcelor|rejeté par le Sénat le 25 février 2026}} et doit le réexaminer le 10 décembre{{travail-senat-arcelor|Discussion en séance publique le 10 décembre 2026}}.",
+   "**Attention :** seuls 202 députés ont voté{{travail-scrutin}}. Et s’abstenir ne veut pas dire refuser toute intervention : le groupe RN s’est dit ouvert à une entrée de l’État au capital{{travail-seance|L’entrée au capital peut être un moyen d’agir}}."
+  ],
+  "pour": 106,
+  "contre": 49,
+  "abst": 47,
+  "groupes": [
+   [
+    "La France insoumise",
+    45,
+    0,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    16,
+    0,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    20,
+    0,
+    0
+   ],
+   [
+    "Socialistes",
+    25,
+    0,
+    0
+   ],
+   [
+    "LIOT",
+    0,
+    1,
+    0
+   ],
+   [
+    "Les Démocrates",
+    0,
+    5,
+    0
+   ],
+   [
+    "Ensemble pour la République",
+    0,
+    30,
+    0
+   ],
+   [
+    "Horizons",
+    0,
+    7,
+    2
+   ],
+   [
+    "Droite Républicaine",
+    0,
+    2,
+    0
+   ],
+   [
+    "Union des droites",
+    0,
+    4,
+    0
+   ],
+   [
+    "Rassemblement National",
+    0,
+    0,
+    45
+   ],
+   [
+    "Non inscrits",
+    0,
+    0,
+    0
+   ]
+  ],
+  "source": "travail-scrutin"
+ },
+ "sources": {
+  "travail-chomage": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, « Le chômage au troisième trimestre 2026 »",
+   "date": "publié le 10 novembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9118603"
+  },
+  "travail-emploi-indus": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, emploi salarié au troisième trimestre 2026",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/9164251"
+  },
+  "travail-unedic-sept": {
+   "type": "officiel",
+   "court": "Unédic",
+   "nom": "Unédic, « Assurance chômage : ce qui change le 1er septembre 2026 »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unedic.org/actualites/assurance-chomage-ce-qui-change-le-1er-septembre-2026"
+  },
+  "travail-unedic-eval": {
+   "type": "officiel",
+   "court": "Unédic",
+   "nom": "Unédic, évaluation de la condition d’ouverture de droit",
+   "date": "publié le 25 septembre 2026",
+   "url": "https://www.unedic.org/publications/reforme-2019-2021-evaluation-de-la-nouvelle-condition-douverture-de-droit"
+  },
+  "travail-senat-rupture": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport n° 488 sur les ruptures conventionnelles",
+   "date": "publié en 2026",
+   "url": "https://www.senat.fr/rap/l25-488/l25-488_mono.html"
+  },
+  "travail-heures": {
+   "type": "officiel",
+   "court": "Service-public",
+   "nom": "Service-public, heures supplémentaires",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2391"
+  },
+  "travail-rsa": {
+   "type": "officiel",
+   "court": "Service-public",
+   "nom": "Service-public, revenu de solidarité active",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19778"
+  },
+  "travail-cej": {
+   "type": "officiel",
+   "court": "Service-public",
+   "nom": "Service-public, contrat d’engagement jeune",
+   "date": "vérifié le 1er avril 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32700"
+  },
+  "travail-douanes": {
+   "type": "officiel",
+   "court": "Douanes",
+   "nom": "Douanes, « Le chiffre du commerce extérieur », année 2025",
+   "date": "publié le 6 février 2026",
+   "url": "https://lekiosque.finances.gouv.fr/fichiers/etudes/thematiques/A2025.pdf#page=1",
+   "preuve": "s’établit à -69,2 Md€"
+  },
+  "travail-mercosur": {
+   "type": "officiel",
+   "court": "Commission européenne",
+   "nom": "Commission européenne, accord entre l’Union européenne et le Mercosur (en anglais)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/mercosur/eu-mercosur-agreement_en"
+  },
+  "travail-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 7380",
+   "date": "vote du 11 juin 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7380",
+   "preuve": "Nombre de votants"
+  },
+  "travail-senat-arcelor": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, dossier sur la nationalisation d’ArcelorMittal France",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/ppl25-170.html"
+  },
+  "travail-seance": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, compte rendu du 11 juin 2026",
+   "date": "séance du 11 juin 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2025-2026/deuxieme-seance-du-jeudi-11-juin-2026"
+  },
+  "travail-an-arcelor": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2872",
+   "date": "publié le 3 juin 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2872.html"
+  },
+  "travail-senat-contre": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, synthèse du rapport n° 216",
+   "date": "publié en décembre 2026",
+   "url": "https://www.senat.fr/rap/l26-216/l26-216-syn.pdf#page=1",
+   "preuve": "la mesure de nationalisation proposée serait coûteuse"
+  },
+  "travail-arthaud-rep": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, éditorial de Lutte ouvrière",
+   "date": "publié le 25 août 2025",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/preparons-nous-lutter-defendre-droit-lexistence-186521.html"
+  },
+  "travail-arthaud-lic": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, éditorial de Lutte ouvrière",
+   "date": "publié le 5 mai 2025",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/interdiction-licenciements-sous-peine-requisition-184019.html"
+  },
+  "travail-arthaud-exp": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Site de campagne de Nathalie Arthaud",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.nathalie-arthaud.info/presidentielle/index.html"
+  },
+  "travail-arthaud-prot": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de l’été 2026",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=18",
+   "preuve": "Le protectionnisme ne protège ni l’emploi ni les salaires"
+  },
+  "travail-mel-secu": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1"
+  },
+  "travail-mel-futur": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2"
+  },
+  "travail-mel-bif": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2"
+  },
+  "travail-pcf": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "Parti communiste français, programme en accueil du site",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.pcf.fr/"
+  },
+  "travail-rou-indus": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, « Doublement de la production industrielle »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/4d34JHC5hVtVk7qm5rShwk/doublement-de-la-production-industrielle"
+  },
+  "travail-rou-jeunes": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, Plan jeunesse 2027-2032",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=4",
+   "preuve": "Le bac professionnel se déroulera en quatre ans"
+  },
+  "travail-ecolo57": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=57",
+   "preuve": "Passer aux 32 heures"
+  },
+  "travail-ecolo58": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=58",
+   "preuve": "7. Refonder l’assurance"
+  },
+  "travail-ecolo119": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=119",
+   "preuve": "Augmenter son montant à 50 % du Smic net"
+  },
+  "travail-ecolo125": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=125",
+   "preuve": "Renforcer les aides à l’apprentissage pour les jeunes à faible niveau de"
+  },
+  "travail-ecolo77": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=77",
+   "preuve": "Créer un fonds souverain assis sur un « livret industrie »"
+  },
+  "travail-ecolo64": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=64",
+   "preuve": "ratifier les accords européens en attente"
+  },
+  "travail-pp53": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=53",
+   "preuve": "Abroger la réforme Macron de l’assurance chômage"
+  },
+  "travail-pp53b": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=53",
+   "preuve": "un minimum social unique, accessible à toutes et tous"
+  },
+  "travail-pp42": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=42",
+   "preuve": "Booster l’emploi des jeunes : créer des guichets"
+  },
+  "travail-pp14": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=14",
+   "preuve": "Porter une loi « Acheter européen »"
+  },
+  "travail-pp34": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=34",
+   "preuve": "s’opposer aux traités comme le Mercosur"
+  },
+  "travail-lassalle": {
+   "type": "candidat",
+   "court": "Jean Lassalle",
+   "nom": "Résistons, projet de Jean Lassalle en 2022",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "travail-pol-om": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet de Natacha Polony",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "travail-pol-main": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet de Natacha Polony",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/main"
+  },
+  "travail-pol-prod": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Projet de Natacha Polony",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/produire"
+  },
+  "travail-riner-mif": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Teddy Riner, salon du Made in France",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/evenement/salonmadeinfrance"
+  },
+  "travail-vil-js": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "La France humaniste, mouvement de Dominique de Villepin",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/justice-sociale.html"
+  },
+  "travail-vil-16": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "La France humaniste, mouvement de Dominique de Villepin",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html"
+  },
+  "travail-vil-15": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "La France humaniste, mouvement de Dominique de Villepin",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html"
+  },
+  "travail-vil-23": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "La France humaniste, mouvement de Dominique de Villepin",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html"
+  },
+  "travail-vil-eu": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "La France humaniste, mouvement de Dominique de Villepin",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html"
+  },
+  "travail-attal-hs": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires"
+  },
+  "travail-attal-ac": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards"
+  },
+  "travail-attal-lp": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/contrat-entreprise-lyceen-professionnel"
+  },
+  "travail-attal-rel": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques"
+  },
+  "travail-attal-mer": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Programme de Gabriel Attal",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/refuser-mercosur"
+  },
+  "travail-phi-travail": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/travail"
+  },
+  "travail-phi-securite": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/securite"
+  },
+  "travail-phi-entreprises": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/entreprises"
+  },
+  "travail-ret-tr": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/theme/travail"
+  },
+  "travail-ret-ch": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-durees-et-plafonner-les-allocations-chomage"
+  },
+  "travail-ret-je": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar"
+  },
+  "travail-ret-in": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/creer-un-fonds-france-production-pour-moderniser-nos-usines"
+  },
+  "travail-ret-co": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la"
+  },
+  "travail-lis-35": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, parti de David Lisnard",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/"
+  },
+  "travail-lis-ch": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, parti de David Lisnard",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/"
+  },
+  "travail-lis-au": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, parti de David Lisnard",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-regrouper-les-aides-sociales-en-une-allocation-unique/"
+  },
+  "travail-lis-ap": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, parti de David Lisnard",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/"
+  },
+  "travail-lis-in": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, parti de David Lisnard",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reindustrialiser-la-france/"
+  },
+  "travail-lis-ag": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, parti de David Lisnard",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/"
+  },
+  "travail-nda-economie-travail": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+  },
+  "travail-nda-sante": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/sante/"
+  },
+  "travail-nda-enseignement-superieur": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/enseignement-superieur/"
+  },
+  "travail-nda-produire-en-france": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/produire-en-france/"
+  },
+  "travail-lepen": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Site de Marine Le Pen, déplacements",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/deplacements"
+  },
+  "travail-zem": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Éric Zemmour, priorités",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "travail-zem-ch": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Éric Zemmour, tract « L’avenir est à nous »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://assets.ericzemmour.fr/ressources/tracts/avenir-est-a-nous.pdf#page=2",
+   "preuve": "alléger les charges des entreprises"
+  },
+  "travail-zem-me": {
+   "type": "candidat",
+   "court": "Éric Zemmour",
+   "nom": "Éric Zemmour, tract sur le Mercosur",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf#page=2",
+   "preuve": "Le rejet immédiat et définitif de l’accord MERCOSUR"
+  },
+  "travail-rou-pcf": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, « 15 propositions pour répondre à la crise agricole »",
+   "date": "7 février 2024",
+   "url": "https://www.pcf.fr/un_pacte_d_avenir_avec_tous_les_agriculteurs_de_notre_pays_15_propositions_pour_r_pondre_la_crise_agricole"
+  },
+  "travail-riner-lcp": {
+   "type": "media",
+   "court": "LCP",
+   "nom": "LCP, « Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+  },
+  "travail-riner": {
+   "type": "candidat",
+   "court": "Teddy Riner",
+   "nom": "Teddy Riner, site de campagne",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/"
+  },
+  "travail-vil-14": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "La France humaniste, mouvement de Dominique de Villepin",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html"
+  },
+  "travail-attal-rsa": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal face aux petits patrons et professions libérales",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci"
+  },
+  "travail-lepen-fi": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, comparaison des programmes de David Lisnard et de Marine Le Pen",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.franceinfo.fr/vrai-ou-fake/david-lisnard-fait-il-des-appels-du-pied-a-l-extreme-droite-comme-l-affirme-jean-francois-cope_8296674.html"
+  },
+  "travail-zem-e1": {
+   "type": "media",
+   "court": "Europe 1",
+   "nom": "Europe 1, « Objectif Élysée 2027 » avec Éric Zemmour",
+   "date": "26 novembre 2026",
+   "url": "https://www.europe1.fr/politique/en-direct-primaire-pouvoir-dachat-fiscalite-ecole-ce-quil-faut-retenir-de-lemission-objectif-elysee-2027-avec-eric-zemmour-1245655"
+  },
+  "travail-zem-ps": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, le grand oral des candidats sur les services publics",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+  },
+  "travail-hs-volume": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « Sécurité sociale 2024 », p. 175 du PDF",
+   "date": "mai 2024",
+   "url": "https://www.ccomptes.fr/sites/default/files/2024-06/20240529-RALFSS-2024.pdf#page=175",
+   "preuve": "leur volume a fortement progressé (+ 18,8 % de 2018 à 2022)"
+  },
+  "travail-hs-gain": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « Sécurité sociale 2024 », p. 179 du PDF",
+   "date": "mai 2024",
+   "url": "https://www.ccomptes.fr/sites/default/files/2024-06/20240529-RALFSS-2024.pdf#page=179",
+   "preuve": "a permis un gain de pouvoir d’achat des salariés"
+  },
+  "travail-hs-cout": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « Sécurité sociale 2024 », p. 179 du PDF",
+   "date": "mai 2024",
+   "url": "https://www.ccomptes.fr/sites/default/files/2024-06/20240529-RALFSS-2024.pdf#page=179",
+   "preuve": "La perte de recettes a atteint 2,2 Md€ en 2022 pour la sécurité sociale, dont 345 M€"
+  },
+  "travail-hs-etat": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, avis n° 139 sur le budget de la Sécurité sociale pour 2027",
+   "date": "publié en 2026",
+   "url": "https://www.senat.fr/rap/a26-139/a26-139_mono.html"
+  }
+ },
+ "glossaire": {
+  "rupture-conventionnelle": {
+   "titre": "Rupture conventionnelle",
+   "texte": [
+    {
+     "texte": "Une fin de contrat décidée d’un commun accord entre l’employeur et le salarié.",
+     "sources": [
+      "travail-senat-rupture"
+     ],
+     "passage": "permet à l'employeur et au salarié de mettre fin"
+    }
+   ]
+  },
+  "heures-sup": {
+   "titre": "Heures supplémentaires",
+   "texte": [
+    {
+     "texte": "Les heures faites à la demande de l’employeur au-delà de la durée légale.",
+     "sources": [
+      "travail-heures"
+     ],
+     "passage": "Toute heure de travail accomplie, à la demande de l'employeur"
+    }
+   ]
+  },
+  "rsa": {
+   "titre": "RSA",
+   "texte": [
+    {
+     "texte": "Le revenu de solidarité active, une aide pour les personnes aux faibles ressources, en général à partir de 25 ans.",
+     "sources": [
+      "travail-rsa"
+     ],
+     "passage": "Vous pouvez demander le RSA si vous êtes âgé d'au moins 25 ans"
+    }
+   ]
+  },
+  "contrat-engagement-jeune": {
+   "titre": "Contrat d’engagement jeune",
+   "texte": [
+    {
+     "texte": "Un accompagnement vers l’emploi pour certains jeunes de 16 à 25 ans. Ce n’est pas un contrat de travail.",
+     "sources": [
+      "travail-cej"
+     ],
+     "passage": "(CEJ) s'adresse sous certaines conditions aux jeunes de 16 à 25 ans"
+    }
+   ]
+  },
+  "mercosur": {
+   "titre": "Mercosur",
+   "texte": [
+    {
+     "texte": "Un groupe de pays d’Amérique du Sud. L’accord avec l’Union européenne concerne l’Argentine, le Brésil, le Paraguay et l’Uruguay.",
+     "sources": [
+      "travail-mercosur"
+     ],
+     "passage": "four Mercosur countries – Argentina, Brazil, Paraguay and Uruguay"
+    }
+   ]
+  }
+ }
+}

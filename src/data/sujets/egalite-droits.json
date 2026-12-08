@@ -1,0 +1,991 @@
+{
+ "id": "egalite-droits",
+ "titre": "Égalité et droits",
+ "question": "Femmes, discriminations, fin de vie : quels droits ?",
+ "description": "Égalité salariale, violences, discriminations, GPA, fin de vie : la loi, les chiffres et les propositions des candidats à la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "**La loi créant un droit à l’aide à mourir** a été promulguée le 18 août 2026{{egalite-droits-senat-fdv|Loi n° 2026-794 du 18 août 2026}}. Elle s’adresse aux adultes atteints d’une maladie grave et incurable, sous conditions{{egalite-droits-cc|atteinte d'une affection grave et incurable, quelle qu'en soit la cause}}. Elle renvoie ses conditions d’application à un décret{{egalite-droits-loi12}}.",
+  "Dans le privé, les femmes gagnent **14 % de moins** que les hommes à temps de travail identique{{egalite-droits-impact}}. Un projet de loi sur la transparence des salaires a été déposé au Sénat en septembre 2026{{egalite-droits-salaires-senat|Procédure accélérée engagée par le Gouvernement le 10 septembre 2026}}.",
+  "Les députés ont adopté en octobre 2026 un texte contre **les violences sexuelles et sexistes**{{egalite-droits-vss|sexuelles et sexistes contre les femmes et les enfants (première lecture)}}. Le Sénat doit encore l’examiner{{egalite-droits-vss-senat|Texte n° 356 adopté par}}.",
+  "Les candidats s’opposent sur **l’aide à mourir** : l’inscrire dans la Constitution{{egalite-droits-melenchon2|le droit de mourir dans la dignité (y compris avec assistance)}}, garder la loi{{egalite-droits-fi-fdv|Marine Le Pen ne prévoit pas de revenir sur la loi votée}} ou l’abroger{{egalite-droits-fi-fdv|J'abrogerai cette loi qui met fin à tous les garde-fous}}, selon franceinfo. Sur **la [[gpa|GPA]]**, les positions vont d’un débat sur son autorisation, selon franceinfo{{egalite-droits-fi-attal|sans transaction commerciale, il se contente de vouloir initier ce débat}}, au refus{{egalite-droits-nda-famille|Refuser catégoriquement la gestation pour autrui (GPA)}}."
+ ],
+ "vous": [
+  "**Vous subissez des violences ?** En danger, appelez le 17 ou le 112, ou envoyez un SMS au 114{{egalite-droits-violences|17, 112 ou par SMS au 114}}. Les femmes peuvent appeler le 3919, gratuit, pour être écoutées et orientées{{egalite-droits-violences|3919 (appel gratuit)}}. En cas de violences conjugales, un juge peut vous protéger avec une [[ordonnance-protection|ordonnance de protection]], même sans plainte{{egalite-droits-violences|même si elles n'ont pas (encore) déposé plainte}}.",
+  "**Vous subissez une [[discrimination|discrimination]] ?** Appelez le Défenseur des droits au 3928, ou contactez-le en ligne : c’est gratuit{{egalite-droits-discrim|vous pouvez saisir gratuitement le Défenseur des droits}}. L’auteur risque jusqu’à 3 ans de prison et 45 000 € d’amende{{egalite-droits-discrim|jusqu'à 3 ans d'emprisonnement et 45 000 € d'amende}}.",
+  "**Vous voulez un enfant ?** La [[pma|PMA]] est ouverte aux couples femme-homme, aux couples de femmes et aux femmes non mariées{{egalite-droits-pma|un couple formé de 2 femmes ou à une femme non mariée}}. La [[gpa|GPA]] est interdite{{egalite-droits-bio}}.",
+  "**Vous voulez changer de sexe à l’état civil ?** Il faut être majeur ou mineur émancipé et saisir un tribunal{{egalite-droits-sexe|Vous devez être majeur ou mineur émancipé}}. Aucun traitement médical n’est exigé{{egalite-droits-sexe|Il n'est pas nécessaire de suivre un traitement médical}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "14 %",
+   "texte": "d’écart de salaire entre femmes et hommes à temps de travail identique, dans le privé, en 2024{{egalite-droits-impact}}"
+  },
+  {
+   "valeur": "238 000",
+   "texte": "femmes victimes de violences dans leur couple, enregistrées par la police et la gendarmerie en 2025{{egalite-droits-miprof}}"
+  },
+  {
+   "valeur": "1,7 million",
+   "texte": "de Français victimes, chaque année, de propos ou d’actes racistes, antisémites ou discriminatoires{{egalite-droits-dilcrah}}"
+  },
+  {
+   "valeur": "291 voix",
+   "texte": "de députés pour la loi sur l’aide à mourir, contre 241, le 15 juillet 2026{{egalite-droits-scrutin|Pour l'adoption : 291}}"
+  }
+ ],
+ "explication": [
+  "**Qui pourra demander l’aide à mourir ?** Il faut avoir au moins 18 ans, être français ou vivre régulièrement en France, et pouvoir exprimer sa volonté librement{{egalite-droits-cc|âgée d'au moins dix-huit ans et être de nationalité française}}. La maladie doit menacer la vie et être à un stade avancé ou terminal{{egalite-droits-cc|qui engage le pronostic vital, en phase avancée ou en phase terminale}}. La souffrance doit résister aux traitements, ou être insupportable si la personne a refusé ou arrêté un traitement{{egalite-droits-cc|qui est soit réfractaire aux traitements, soit insupportable selon la personne}}.",
+  "**Comment ?** La personne prend elle-même le produit mortel. Si elle en est incapable physiquement, un médecin ou un infirmier le lui donne{{egalite-droits-bref|qu'elle se la fasse administrer par un médecin ou par un infirmier}}. Après l’accord du médecin, elle a au moins deux jours pour réfléchir{{egalite-droits-loi6}}. Médecins, infirmiers et pharmaciens peuvent refuser de participer{{egalite-droits-bref|étend aux pharmaciens la clause de conscience individuelle}}."
+ ],
+ "rubriques": [
+  [
+   "salaires",
+   "Salaires femmes-hommes"
+  ],
+  [
+   "violences",
+   "Violences sexuelles et conjugales"
+  ],
+  [
+   "discriminations",
+   "Racisme et discriminations",
+   "discrimination"
+  ],
+  [
+   "familles",
+   "PMA, GPA, couples, genre",
+   "gpa"
+  ],
+  [
+   "findevie",
+   "Fin de vie"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "salaires": {
+    "texte": "Renverser le capitalisme, qui maintient selon Lutte ouvrière les écarts de salaire entre femmes et hommes",
+    "sources": [
+     "egalite-droits-arthaud-femmes"
+    ],
+    "passage": "en particulier celle entre hommes et femmes"
+   },
+   "violences": {
+    "texte": "Renverser le capitalisme : compter sur l’État ou la justice est un « leurre » (Lutte ouvrière)",
+    "sources": [
+     "egalite-droits-arthaud-femmes"
+    ],
+    "passage": "moyens institutionnels pour changer la situation est un leurre"
+   },
+   "discriminations": {
+    "texte": "Refuser que les différences de couleur de peau ou de religion divisent les travailleurs",
+    "sources": [
+     "egalite-droits-arthaud"
+    ]
+   },
+   "familles": null,
+   "findevie": null
+  },
+  "melenchon": {
+   "salaires": {
+    "texte": "Alourdir les amendes et les peines, et priver de marchés publics les entreprises en faute",
+    "sources": [
+     "egalite-droits-melenchon3"
+    ],
+    "passage": "qui ne respectent pas l’égalité salariale femmes/hommes (amendes et refus"
+   },
+   "violences": {
+    "texte": "Adopter une loi contre les violences sexistes et sexuelles et y consacrer 3 Md€",
+    "sources": [
+     "egalite-droits-melenchon3"
+    ],
+    "passage": "allouer les 3 milliards de budget demandés par les associations"
+   },
+   "discriminations": {
+    "texte": "Plan de 1 Md€ contre le racisme ; généraliser les tests anti-discrimination, avec sanctions possibles",
+    "sources": [
+     "egalite-droits-melenchon4"
+    ],
+    "passage": "toutes les formes de racisme et y allouer le milliard"
+   },
+   "familles": {
+    "texte": "Refuser la GPA ; changer de sexe à l’état civil sans juge (pour un mineur, avec l’accord d’un parent)",
+    "sources": [
+     "egalite-droits-melenchon2"
+    ],
+    "passage": "refuser la gestation pour autrui (GPA)"
+   },
+   "findevie": {
+    "texte": "Inscrire dans la Constitution le droit de mourir dans la dignité, « y compris avec assistance »",
+    "sources": [
+     "egalite-droits-melenchon2"
+    ],
+    "passage": "le droit de mourir dans la dignité (y compris avec assistance)"
+   }
+  },
+  "roussel": {
+   "salaires": {
+    "texte": "Contraindre les entreprises à payer les femmes autant que les hommes en un an",
+    "sources": [
+     "egalite-droits-roussel"
+    ],
+    "passage": "payer les femmes autant que les hommes en un an"
+   },
+   "violences": null,
+   "discriminations": null,
+   "familles": {
+    "texte": "A voté pour la loi ouvrant la PMA aux couples de femmes et aux femmes non mariées (vote de 2021)",
+    "sources": [
+     "egalite-droits-bioethique-vote",
+     "egalite-droits-bioethique"
+    ]
+   },
+   "findevie": null
+  },
+  "tondelier": {
+   "salaires": {
+    "texte": "Sanctions financières dissuasives et grilles de salaires affichées par poste",
+    "sources": [
+     "egalite-droits-tondelier138"
+    ]
+   },
+   "violences": {
+    "texte": "Adopter une loi d’ensemble dotée de 3 Md€",
+    "sources": [
+     "egalite-droits-tondelier133"
+    ]
+   },
+   "discriminations": {
+    "texte": "Interdire les contrôles d’identité aléatoires ; pouvoir priver de marchés publics les entreprises condamnées",
+    "sources": [
+     "egalite-droits-tondelier146"
+    ]
+   },
+   "familles": {
+    "texte": "Ouvrir la PMA aux personnes trans, reconnaître les enfants nés de GPA à l’étranger, changer de sexe sans juge",
+    "sources": [
+     "egalite-droits-tondelier141"
+    ]
+   },
+   "findevie": {
+    "texte": "Légaliser l’aide active à mourir (programme écrit avant la loi) et ouvrir les soins palliatifs à tous",
+    "sources": [
+     "egalite-droits-tondelier130"
+    ]
+   }
+  },
+  "glucksmann": {
+   "salaires": {
+    "texte": "Rendre les écarts de salaire transparents et sanctionner davantage les employeurs",
+    "sources": [
+     "egalite-droits-glucksmann78"
+    ]
+   },
+   "violences": {
+    "texte": "Plan de 1 Md€ ; bracelets anti-rapprochement et ordonnances de protection plus rapides",
+    "sources": [
+     "egalite-droits-glucksmann78"
+    ]
+   },
+   "discriminations": {
+    "texte": "Permettre au Défenseur des droits de sanctionner ; généraliser les récépissés de contrôle d’identité",
+    "sources": [
+     "egalite-droits-glucksmann80"
+    ]
+   },
+   "familles": {
+    "texte": "Mêmes droits à la filiation pour les couples de même sexe ; droit à l’autodétermination de genre",
+    "sources": [
+     "egalite-droits-glucksmann79"
+    ]
+   },
+   "findevie": null
+  },
+  "lassalle": {
+   "salaires": null,
+   "violences": null,
+   "discriminations": null,
+   "familles": {
+    "texte": "A voté contre le mariage des couples de même sexe (vote de 2013)",
+    "sources": [
+     "egalite-droits-lassalle"
+    ],
+    "passage": "ouvrant le mariage aux couples de personnes de même sexe"
+   },
+   "findevie": null
+  },
+  "polony": {
+   "salaires": null,
+   "violences": null,
+   "discriminations": null,
+   "familles": null,
+   "findevie": null
+  },
+  "riner": {
+   "salaires": null,
+   "violences": null,
+   "discriminations": null,
+   "familles": null,
+   "findevie": null
+  },
+  "villepin": {
+   "salaires": {
+    "texte": "Inscrire le droit à l’égalité salariale dans la Constitution",
+    "sources": [
+     "egalite-droits-villepin-js"
+    ],
+    "passage": "le droit à l’égalité salariale à l’article 1er de la Constitution"
+   },
+   "violences": {
+    "texte": "3 Md€ par an jusqu’en 2032 et un parquet national spécialisé",
+    "sources": [
+     "egalite-droits-villepin7"
+    ],
+    "passage": "un budget de 3 milliards d’euros par an jusqu’en 2032"
+   },
+   "discriminations": {
+    "texte": "Pouvoir de sanction pour le Défenseur des droits ; CV anonyme dans les entreprises de plus de 50 salariés",
+    "sources": [
+     "egalite-droits-villepin3"
+    ],
+    "passage": "Donner au Défenseur des droits un pouvoir de sanction financière"
+   },
+   "familles": null,
+   "findevie": {
+    "texte": "Généraliser les soins palliatifs : une unité par département d’ici 2030",
+    "sources": [
+     "egalite-droits-villepin15"
+    ],
+    "passage": "au moins une unité de soins palliatifs et une maison"
+   }
+  },
+  "attal": {
+   "salaires": null,
+   "violences": {
+    "texte": "Pour les crimes sur mineurs, premiers actes d’enquête dans les 48 heures après la plainte",
+    "sources": [
+     "egalite-droits-attal-48"
+    ],
+    "passage": "réalisés dans les 48 heures après le dépôt de plainte"
+   },
+   "discriminations": {
+    "texte": "Généraliser les tests à l’embauche et sanctionner les discriminations",
+    "sources": [
+     "egalite-droits-attal-testing"
+    ],
+    "passage": "la généralisation du testing à l’embauche"
+   },
+   "familles": {
+    "texte": "Favorable à une GPA sans but commercial ; veut d’abord ouvrir le débat",
+    "sources": [
+     "egalite-droits-fi-attal"
+    ],
+    "passage": "sans transaction commerciale, il se contente de vouloir initier ce débat"
+   },
+   "findevie": {
+    "texte": "A voté pour la loi créant l’aide à mourir",
+    "sources": [
+     "egalite-droits-scrutin"
+    ],
+    "passage": "droit à l'aide à mourir (lecture définitive)"
+   }
+  },
+  "philippe": {
+   "salaires": null,
+   "violences": {
+    "texte": "Permettre de poursuivre sans limite de temps les crimes commis sur des mineurs",
+    "sources": [
+     "egalite-droits-philippe"
+    ],
+    "passage": "veut rendre imprescriptibles les crimes commis sur des mineurs"
+   },
+   "discriminations": null,
+   "familles": {
+    "texte": "Opposé à la GPA",
+    "sources": [
+     "egalite-droits-fi-philippe"
+    ],
+    "passage": "il est contre la GPA, qui conduit selon lui"
+   },
+   "findevie": null
+  },
+  "retailleau": {
+   "salaires": null,
+   "violences": {
+    "texte": "Après une condamnation pour violence sexuelle sur mineur, interdiction à vie de travailler avec des enfants",
+    "sources": [
+     "egalite-droits-retailleau"
+    ],
+    "passage": "entraînera l'interdiction définitive d'exercer au contact d'enfants"
+   },
+   "discriminations": null,
+   "familles": {
+    "texte": "Interdire bloqueurs de puberté, hormones et chirurgie de transition aux mineurs (proposition de loi de 2024)",
+    "sources": [
+     "egalite-droits-retailleau-genre"
+    ],
+    "passage": "il est interdit de prescrire au patient âgé de moins de dix-huit ans"
+   },
+   "findevie": {
+    "texte": "A voté contre la loi ; bilan au bout d’un an, puis référendum éventuel",
+    "sources": [
+     "egalite-droits-fi-fdv"
+    ],
+    "passage": "Je ferai un bilan au bout d'un an"
+   }
+  },
+  "lisnard": {
+   "salaires": null,
+   "violences": null,
+   "discriminations": null,
+   "familles": {
+    "texte": "Opposé à la GPA",
+    "sources": [
+     "egalite-droits-lisnard-gpa"
+    ],
+    "passage": "a réaffirmé son opposition ferme à la GPA"
+   },
+   "findevie": {
+    "texte": "Opposé à un droit à l’aide à mourir (entretien de 2025, avant la loi)",
+    "sources": [
+     "egalite-droits-lisnard-fdv"
+    ],
+    "passage": "je ne suis pas favorable à une telle loi"
+   }
+  },
+  "dupont-aignan": {
+   "salaires": {
+    "texte": "Baisser les cotisations des entreprises qui respectent l’égalité salariale",
+    "sources": [
+     "egalite-droits-nda-femmes"
+    ],
+    "passage": "un allégement de cotisations pour les entreprises respectant l’égalité salariale"
+   },
+   "violences": {
+    "texte": "Tribunaux dédiés aux violences conjugales, peines plancher, bracelet anti-rapprochement généralisé",
+    "sources": [
+     "egalite-droits-nda-femmes"
+    ],
+    "passage": "Créer des tribunaux dédiés aux affaires de violences conjugales"
+   },
+   "discriminations": null,
+   "familles": {
+    "texte": "Refuser la GPA ; interdire les transitions de genre médicales aux mineurs",
+    "sources": [
+     "egalite-droits-nda-famille"
+    ],
+    "passage": "Interdire définitivement les transitions de genre médicales chez les mineurs"
+   },
+   "findevie": {
+    "texte": "Développer les soins palliatifs ; protéger la vie « de la conception à la mort naturelle »",
+    "sources": [
+     "egalite-droits-nda-famille"
+    ],
+    "passage": "protection de la vie, de la conception à la mort naturelle"
+   }
+  },
+  "le-pen": {
+   "salaires": null,
+   "violences": {
+    "texte": "Ne plus juger les viols sur mineurs comme de simples délits",
+    "sources": [
+     "egalite-droits-le-pen"
+    ],
+    "passage": "fin de la correctionnalisation des viols sur mineurs"
+   },
+   "discriminations": null,
+   "familles": {
+    "texte": "Garder le mariage des couples de même sexe (déclaration de 2022)",
+    "sources": [
+     "egalite-droits-fi-fdv"
+    ],
+    "passage": "que le mariage pour tous resterait un acquis"
+   },
+   "findevie": {
+    "texte": "A voté contre la loi, mais ne prévoit pas de revenir dessus",
+    "sources": [
+     "egalite-droits-fi-fdv"
+    ],
+    "passage": "Marine Le Pen ne prévoit pas de revenir sur la loi votée"
+   }
+  },
+  "zemmour": {
+   "salaires": null,
+   "violences": null,
+   "discriminations": null,
+   "familles": null,
+   "findevie": {
+    "texte": "Abroger la loi sur l’aide à mourir",
+    "sources": [
+     "egalite-droits-fi-fdv"
+    ],
+    "passage": "J'abrogerai cette loi qui met fin à tous les garde-fous"
+   }
+  }
+ },
+ "debat": [
+  {
+   "titre": "Sanctionner davantage les écarts de salaire",
+   "pour": "Selon l’Insee, l’écart existe aussi pour un même emploi dans un même établissement : 3,8 % en 2023{{egalite-droits-insee|est estimé à 3,8 %}}.",
+   "contre": "Selon l’Insee, une partie de l’écart a d’autres causes : les femmes n’occupent pas les mêmes emplois et travaillent plus souvent à temps partiel{{egalite-droits-insee|les femmes n’occupent pas les mêmes emplois}}. Le Conseil d’État rappelle que la règle européenne demande de faire attention aux effets sur les petites et moyennes entreprises{{egalite-droits-ce}}."
+  },
+  {
+   "titre": "Autoriser la GPA sans but commercial",
+   "pour": "Selon un groupe de travail du Sénat, en 2008, l’interdiction ajoute à la souffrance de couples infertiles, et un bon encadrement lèverait les craintes{{egalite-droits-gpa2008|un encadrement idoine permettrait de dissiper les craintes légitimes}}.",
+   "contre": "Selon une étude du Conseil d’État de 2018, c’est une procréation par contrat. Il la juge incompatible avec l’idée qu’on ne dispose pas du corps humain, même sans rémunération{{egalite-droits-bio}}."
+  },
+  {
+   "titre": "Revenir sur l’aide à mourir",
+   "pour": "Selon un rapport du Sénat de janvier 2026, des personnes fragiles peuvent se voir comme un fardeau pour leurs proches. Il y a là une pression sociale{{egalite-droits-rapport|peuvent se vivre comme un fardeau pour leurs proches ou la société}}.",
+   "contre": "Selon le Conseil constitutionnel, le Parlement a voulu garantir la liberté de chacun{{egalite-droits-cc|le législateur a entendu garantir la liberté personnelle et a estimé}}. Il juge que les conditions d’accès respectent la dignité humaine{{egalite-droits-cc|Elles ne méconnaissent pas non plus le principe de sauvegarde}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté la loi sur l’aide à mourir ?",
+  "texte": [
+   "Le 15 juillet 2026, les députés ont voté définitivement la loi sur l’aide à mourir, par 291 voix contre 241{{egalite-droits-scrutin|Pour l'adoption : 291}}. Le Conseil constitutionnel l’a ensuite jugée conforme, en précisant trois points{{egalite-droits-bref|en formulant trois réserves d’interprétation}}.",
+   "Presque tous les groupes se sont divisés : regardez aussi les voix minoritaires{{egalite-droits-scrutin|Nombre de suffrages exprimés : 532}}."
+  ],
+  "pour": 291,
+  "contre": 241,
+  "abst": 29,
+  "groupes": [
+   [
+    "La France insoumise",
+    61,
+    2,
+    3
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    10,
+    2,
+    3
+   ],
+   [
+    "Écologiste et Social",
+    33,
+    2,
+    1
+   ],
+   [
+    "Socialistes",
+    57,
+    4,
+    6
+   ],
+   [
+    "LIOT",
+    10,
+    8,
+    4
+   ],
+   [
+    "Les Démocrates",
+    20,
+    16,
+    0
+   ],
+   [
+    "Ensemble pour la République",
+    64,
+    18,
+    9
+   ],
+   [
+    "Horizons",
+    16,
+    18,
+    1
+   ],
+   [
+    "Droite Républicaine",
+    5,
+    41,
+    2
+   ],
+   [
+    "Union des droites",
+    0,
+    17,
+    0
+   ],
+   [
+    "Rassemblement National",
+    12,
+    106,
+    0
+   ],
+   [
+    "Non inscrits",
+    3,
+    7,
+    0
+   ]
+  ],
+  "source": "egalite-droits-scrutin"
+ },
+ "sources": {
+  "egalite-droits-cc": {
+   "type": "officiel",
+   "court": "Conseil constitutionnel",
+   "nom": "Conseil constitutionnel, décision n° 2026-910 DC, loi relative au droit à l’aide à mourir",
+   "date": "publié le 14 août 2026",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026910DC.htm"
+  },
+  "egalite-droits-bref": {
+   "type": "officiel",
+   "court": "Conseil constitutionnel",
+   "nom": "Conseil constitutionnel, « La décision en bref » (n° 2026-910 DC)",
+   "date": "publié en août 2026",
+   "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-910-dc-du-14-aout-2026"
+  },
+  "egalite-droits-senat-fdv": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, dossier « Droit à l’aide à mourir »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/ppl24-661.html"
+  },
+  "egalite-droits-loi12": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, loi relative au droit à l’aide à mourir, texte définitif, page 12",
+   "date": "voté le 15 juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0332_texte-adopte-provisoire.pdf#page=12",
+   "preuve": "Un décret en Conseil d’État précise les conditions"
+  },
+  "egalite-droits-loi6": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, loi relative au droit à l’aide à mourir, texte définitif, page 6",
+   "date": "voté le 15 juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0332_texte-adopte-provisoire.pdf#page=6",
+   "preuve": "Après un délai de réflexion d’au moins deux jours"
+  },
+  "egalite-droits-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 8280 sur l’aide à mourir",
+   "date": "15 juillet 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+   "preuve": "Première séance du mercredi 15 juillet 2026"
+  },
+  "egalite-droits-vss": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 8705 sur les violences sexuelles et sexistes",
+   "date": "13 octobre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8705"
+  },
+  "egalite-droits-vss-senat": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, dossier « Violences sexuelles et sexistes contre les femmes et les enfants »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/ppl26-045.html"
+  },
+  "egalite-droits-salaires-senat": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, dossier « Transposition de la directive sur la transparence des rémunérations »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/pjl25-944.html"
+  },
+  "egalite-droits-impact": {
+   "type": "officiel",
+   "court": "Gouvernement",
+   "nom": "Gouvernement, étude d’impact du projet de loi sur la transparence des rémunérations, page 7",
+   "date": "septembre 2026",
+   "url": "https://www.senat.fr/leg/etudes-impact/pjl25-944-ei/pjl25-944-ei.pdf#page=7",
+   "preuve": "de 14 % à temps de travail identique"
+  },
+  "egalite-droits-ce": {
+   "type": "officiel",
+   "court": "Conseil d’État",
+   "nom": "Conseil d’État, avis sur le projet de loi transparence des rémunérations, page 8",
+   "date": "23 juillet 2026",
+   "url": "https://www.senat.fr/leg/pjl25-944-avis-ce.pdf#page=8",
+   "preuve": "particulièrement attentifs aux conséquences de la mise en œuvre de la directive"
+  },
+  "egalite-droits-insee": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, « Écart de salaire entre femmes et hommes en 2023 »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.insee.fr/fr/statistiques/8381248"
+  },
+  "egalite-droits-miprof": {
+   "type": "officiel",
+   "court": "Observatoire des violences faites aux femmes",
+   "nom": "Observatoire national des violences faites aux femmes, lettre n° 28, page 6",
+   "date": "publié en novembre 2026",
+   "url": "https://arretonslesviolences.gouv.fr/sites/default/files/2026-11/Lettre%20novembre%202026%20ONVFF_V20261130.pdf#page=6",
+   "preuve": "238 000 femmes victimes parmi les 284 124 victimes"
+  },
+  "egalite-droits-dilcrah": {
+   "type": "officiel",
+   "court": "Dilcrah",
+   "nom": "Dilcrah, Plan national de lutte contre le racisme, l’antisémitisme et les discriminations liées à l’origine 2026-2029, page 2",
+   "date": "publié en 2026",
+   "url": "https://www.dilcrah.gouv.fr/files/2026-09/DILCRAH%20-%20PLAN%20NATIONAL%20DE%20LUTTE%20CONTRE%20LE%20RACISME%2C%20L%27ANTISEMITISME%20ET%20LES%20DISCRIMINATIONS%20LIEES%20A%20L%27ORIGINE%202026-2029%20-%20IMPRESSION.pdf#page=2",
+   "preuve": "près de 1,7 million de Français sont victimes de propos"
+  },
+  "egalite-droits-violences": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Violences conjugales »",
+   "date": "vérifié le 1er décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12544"
+  },
+  "egalite-droits-discrim": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Discrimination »",
+   "date": "vérifié le 10 mars 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19448"
+  },
+  "egalite-droits-travail": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Discrimination au travail »",
+   "date": "vérifié le 20 octobre 2025",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1642"
+  },
+  "egalite-droits-pma": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Assistance médicale à la procréation (AMP) »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31462"
+  },
+  "egalite-droits-sexe": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Modification de la mention du sexe à l’état civil »",
+   "date": "vérifié le 6 août 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34826"
+  },
+  "egalite-droits-bio": {
+   "type": "officiel",
+   "court": "Conseil d’État",
+   "nom": "Conseil d’État, « Révision de la loi de bioéthique », dossier de presse, page 6",
+   "date": "2018",
+   "url": "https://www.conseil-etat.fr/Media/actualites/documents/reprise-_contenus/etudes/dp-bioethique-2018.pdf#page=6",
+   "preuve": "Cette pratique fait l’objet d’une interdiction d’ordre public"
+  },
+  "egalite-droits-gpa2008": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport « Contribution à la réflexion sur la maternité pour autrui »",
+   "date": "juin 2008",
+   "url": "https://www.senat.fr/rap/r07-421/r07-421_mono.html"
+  },
+  "egalite-droits-rapport": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport de la commission des affaires sociales sur le droit à l’aide à mourir",
+   "date": "7 janvier 2026",
+   "url": "https://www.senat.fr/rap/l25-264/l25-264_mono.html"
+  },
+  "egalite-droits-lassalle": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 511 sur le mariage des couples de même sexe",
+   "date": "23 avril 2013",
+   "url": "https://www.assemblee-nationale.fr/dyn/14/scrutins/511"
+  },
+  "egalite-droits-retailleau-genre": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, proposition de loi n° 435 sur les mineurs en questionnement de genre, signée par Bruno Retailleau",
+   "date": "2024",
+   "url": "https://www.senat.fr/leg/ppl23-435.html"
+  },
+  "egalite-droits-fi-fdv": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Présidentielle 2027 : les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l’abroger ? »",
+   "date": "17 juillet 2026",
+   "url": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html"
+  },
+  "egalite-droits-fi-attal": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Avec la GPA, Gabriel Attal veut s’emparer du totem des réformes disruptives »",
+   "date": "26 mai 2026",
+   "url": "https://www.franceinfo.fr/replay-radio/l-edito-politique/edito-avec-la-gpa-gabriel-attal-veut-s-emparer-du-totem-des-reformes-disruptives_7998872.html"
+  },
+  "egalite-droits-fi-philippe": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, ce qu’il faut retenir de l’interview d’Édouard Philippe dans « L’Heure de vérité »",
+   "date": "octobre 2026",
+   "url": "https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html"
+  },
+  "egalite-droits-arthaud": {
+   "type": "candidat",
+   "court": "Nathalie Arthaud",
+   "nom": "Nathalie Arthaud, brochure de l’été 2026, page 16",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.nathalie-arthaud.info/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=16",
+   "preuve": "Ne laissons pas le patronat utiliser nos différences de couleur de peau"
+  },
+  "egalite-droits-melenchon2": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Une République de l’égalité réelle et des droits nouveaux »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2"
+  },
+  "egalite-droits-melenchon3": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Entrer pleinement dans l’ère de l’émancipation des femmes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3"
+  },
+  "egalite-droits-melenchon4": {
+   "type": "candidat",
+   "court": "Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Faire triompher l’égalité contre le racisme et les discriminations »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4"
+  },
+  "egalite-droits-roussel": {
+   "type": "candidat",
+   "court": "Fabien Roussel",
+   "nom": "Fabien Roussel, « Égalité professionnelle femmes-hommes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/4fJ0O6i62ca35JNkayAoXD/egalite-professionnelle-femmes-hommes"
+  },
+  "egalite-droits-tondelier130": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 130",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=130",
+   "preuve": "légaliser l’aide active à mourir"
+  },
+  "egalite-droits-tondelier133": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 133",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=133",
+   "preuve": "violences sexistes et sexuelles (VSS) dotée de 3 milliards"
+  },
+  "egalite-droits-tondelier138": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 138",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=138",
+   "preuve": "sanctions financières dissuasives en cas de manquement"
+  },
+  "egalite-droits-tondelier141": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 141",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=141",
+   "preuve": "mention de sexe à l’état civil libre, gratuit"
+  },
+  "egalite-droits-tondelier146": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, page 146",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=146",
+   "preuve": "Mettre fin au contrôle au faciès"
+  },
+  "egalite-droits-glucksmann78": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 78",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=78",
+   "preuve": "Renforcer l’égalité salariale entre hommes et femmes"
+  },
+  "egalite-droits-glucksmann79": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 79",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=79",
+   "preuve": "Aligner les droits à la filiation des couples LGBTQIA+"
+  },
+  "egalite-droits-glucksmann80": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, page 80",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=80",
+   "preuve": "Renforcer les pouvoirs, les moyens et l’indépendance"
+  },
+  "egalite-droits-villepin-js": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, programme, justice sociale",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/justice-sociale.html"
+  },
+  "egalite-droits-villepin3": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, « Réussir à nouveau », chapitre 3",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html"
+  },
+  "egalite-droits-villepin7": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, « Réussir à nouveau », chapitre 7",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html"
+  },
+  "egalite-droits-villepin15": {
+   "type": "candidat",
+   "court": "Dominique de Villepin",
+   "nom": "Dominique de Villepin, « Réussir à nouveau », chapitre 15",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html"
+  },
+  "egalite-droits-attal-48": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « Garantir les premiers actes d’enquête sous quarante-huit heures »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/premiers-actes-quarante-huit-heures"
+  },
+  "egalite-droits-attal-testing": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, compte rendu de son interview sur France Inter",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-france-inter-smic-droit-au-brut-primaire-2027"
+  },
+  "egalite-droits-philippe": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme, protection de l’enfance",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance"
+  },
+  "egalite-droits-retailleau": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, projet, mesure n° 22",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/refaire-de-l-ecole-un-sanctuaire-restaurer-l-autorite-et"
+  },
+  "egalite-droits-lisnard-gpa": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, « David Lisnard dans La Grande Interview », 29 mai 2026",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/david-lisnard-dans-la-grande-interview-il-faut-augmenter-le-salaire-net-et-cotiser-moins-pour-gagner-plus/"
+  },
+  "egalite-droits-lisnard-fdv": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, entretien de David Lisnard au Point, 16 janvier 2025",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/david-lisnard-je-peux-trouver-dieu-dans-une-foret-une-montagne-ou-dans-la-beaute-dun-opera-de-mozart/"
+  },
+  "egalite-droits-nda-femmes": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, « Combat pour les femmes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/"
+  },
+  "egalite-droits-nda-famille": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, « Famille »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/famille/"
+  },
+  "egalite-droits-le-pen": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, « Protection de l’enfance »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/protection-de-lenfance-a-moissac-marine-le-pen-annonce-une-grande-cause-nationale"
+  },
+  "egalite-droits-arthaud-femmes": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, « La lutte contre l’oppression des femmes »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-feminisme"
+  },
+  "egalite-droits-bioethique-vote": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 3855 sur la loi de bioéthique",
+   "date": "29 juin 2021",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/scrutins/3855",
+   "preuve": "du projet de loi relatif à la bioéthique (lecture définitive)"
+  },
+  "egalite-droits-bioethique": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, dossier de la loi de bioéthique",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/15/dossiers/bioethique_2",
+   "preuve": "pour les couples de femmes et les femmes non mariées"
+  }
+ },
+ "glossaire": {
+  "gpa": {
+   "titre": "GPA",
+   "texte": [
+    {
+     "texte": "Gestation pour autrui : une femme porte un enfant pour d’autres personnes et le leur remet à la naissance. Elle est interdite en France.",
+     "sources": [
+      "egalite-droits-bio"
+     ]
+    }
+   ]
+  },
+  "pma": {
+   "titre": "PMA",
+   "texte": [
+    {
+     "texte": "Procréation médicalement assistée : des techniques médicales pour aider à avoir un enfant. Son nom officiel est AMP, assistance médicale à la procréation.",
+     "sources": [
+      "egalite-droits-pma"
+     ],
+     "passage": "Elle vise à répondre à un projet parental"
+    }
+   ]
+  },
+  "discrimination": {
+   "titre": "Discrimination",
+   "texte": [
+    {
+     "texte": "Traiter moins bien une personne à cause d’un critère interdit par la loi, comme l’origine, le sexe ou l’âge.",
+     "sources": [
+      "egalite-droits-travail"
+     ],
+     "passage": "en se fondant sur un critère interdit par la loi"
+    }
+   ]
+  },
+  "ordonnance-protection": {
+   "titre": "Ordonnance de protection",
+   "texte": [
+    {
+     "texte": "Décision rapide d’un juge pour protéger une victime de violences conjugales. Il peut interdire à la personne violente de l’approcher ou de la contacter.",
+     "sources": [
+      "egalite-droits-violences"
+     ],
+     "passage": "une décision qui permet de protéger en urgence les victimes"
+    }
+   ]
+  }
+ }
+}

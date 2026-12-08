@@ -183,37 +183,37 @@
   },
   "tondelier": {
    "deficit": {
-    "texte": "Stabiliser la dette publique, en misant sur la justice fiscale (programme des Écologistes)",
+    "texte": "Stabiliser la dette publique, en misant sur la justice fiscale",
     "sources": [
      "dette-impots-eco68b"
     ]
    },
    "fortune": {
-    "texte": "Taxe de 2 % au-delà de 100 M€ de patrimoine et retour de l’ISF (programme des Écologistes)",
+    "texte": "Taxe de 2 % au-delà de 100 M€ de patrimoine et retour de l’ISF",
     "sources": [
      "dette-impots-eco66"
     ]
    },
    "heritage": {
-    "texte": "Deux tranches de plus : au-delà de 4 M€ et de 13 M€ (programme des Écologistes)",
+    "texte": "Deux tranches de plus : au-delà de 4 M€ et de 13 M€",
     "sources": [
      "dette-impots-eco66b"
     ]
    },
    "entreprises": {
-    "texte": "Impôt minimal sur les bénéfices des sociétés de plus de 1 Md€ de ventes (programme des Écologistes)",
+    "texte": "Impôt minimal sur les bénéfices des sociétés de plus de 1 Md€ de ventes",
     "sources": [
      "dette-impots-eco66c"
     ]
    },
    "menages": {
-    "texte": "Impôt sur le revenu : baisse pour les basses tranches, 60 % au-delà de 250 000 € (programme des Écologistes)",
+    "texte": "Impôt sur le revenu : baisse pour les basses tranches, 60 % au-delà de 250 000 €",
     "sources": [
      "dette-impots-eco68"
     ]
    },
    "depenses": {
-    "texte": "Moins de subventions à l’école privée, fin des niches nuisibles au climat (programme des Écologistes)",
+    "texte": "Moins de subventions à l’école privée, fin des niches nuisibles au climat",
     "sources": [
      "dette-impots-eco67"
     ]
@@ -240,7 +240,7 @@
     "passage": "les 1% des plus gros héritages"
    },
    "entreprises": {
-    "texte": "Effort fiscal nouveau sur les grands groupes (projet de Place publique)",
+    "texte": "Effort fiscal nouveau sur les grands groupes",
     "sources": [
      "dette-impots-pp85"
     ]
@@ -253,7 +253,7 @@
     "passage": "transférer directement sur la fiche de paie"
    },
    "depenses": {
-    "texte": "Supprimer les dépenses inefficaces (projet de Place publique)",
+    "texte": "Supprimer les dépenses inefficaces",
     "sources": [
      "dette-impots-pp85b"
     ]
@@ -521,7 +521,7 @@
   },
   "lisnard": {
    "deficit": {
-    "texte": "Règle d’or limitant les déficits, sauf pour investir (programme du parti)",
+    "texte": "Règle d’or limitant les déficits, sauf pour investir",
     "sources": [
      "dette-impots-lisDet"
     ],
@@ -571,7 +571,7 @@
     ]
    },
    "fortune": {
-    "texte": "Rétablir un impôt sur les très grandes fortunes, hors résidence principale (projet du parti)",
+    "texte": "Rétablir un impôt sur les très grandes fortunes, hors résidence principale",
     "sources": [
      "dette-impots-ndaF"
     ],

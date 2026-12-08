@@ -1,0 +1,1447 @@
+{
+ "id": "climat-energie",
+ "titre": "Climat et énergie",
+ "question": "Quelle électricité, et qui paie la transition ?",
+ "description": "Nucléaire, éoliennes, factures, voitures, rénovation et objectifs climat : l’essentiel avant la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "En 2025, **les deux tiers de l’électricité** produite en France étaient nucléaires{{climat-energie-elec|la production d’électricité nucléaire (+ 3 %, à 373 TWh)}}. Mais 60 % de l’énergie consommée en France en 2023 venait encore du pétrole, du gaz et du charbon. L’État vise **40 % en 2030**{{climat-energie-bilan13}}.",
+  "L’État veut construire **quatorze réacteurs [[epr|EPR2]]** : six déjà prévus, les premiers pour 2038{{climat-energie-ppe|la construction de six EPR2}}, et huit de plus, annoncés le 8 décembre 2026. Pour ces huit, la décision finale d’investissement est attendue en 2030{{climat-energie-epr8|une nouvelle phase de 8 réacteurs EPR2 supplémentaires}}. Son plan, publié en février 2026, prévoit aussi plus de solaire et d’éolien ; il doit être réexaminé en 2027{{climat-energie-ppe|une clause de revoyure en 2027}}.",
+  "**Les [[zfe|ZFE]] existent toujours.** Le Parlement avait voté leur fin, mais le Conseil constitutionnel l’a annulée en mai 2026, pour une raison de procédure{{climat-energie-zfe|a annulé cette disposition le 21 mai 2026}}. Une nouvelle proposition de loi pour les supprimer a échoué à l’Assemblée en octobre{{climat-energie-zfe|n'a pas été votée par l'Assemblée nationale le 8 octobre 2026}}.",
+  "Les candidats s’opposent sur **le nucléaire** : en sortir{{climat-energie-melenchon|arrêter le programme de nouveau nucléaire (EPR2)}}, s’en tenir pour l’instant à six réacteurs{{climat-energie-villepin1|Il faudra poursuivre le programme des six EPR2}} ou en bâtir quatorze{{climat-energie-philippe|8 EPR supplémentaires, en plus des 6 déjà prévus}} et plus{{climat-energie-roussel-elec|construction de 20 EPR2 et de 12 petits réacteurs}}. Sur **l’éolien**, les idées vont de 100 % de renouvelables{{climat-energie-melenchon|énergies renouvelables au plus tard en 2060}} à l’abandon de tous les projets{{climat-energie-nda-tour|abandonner tous les projets d’éoliennes pour sauver nos paysages}}."
+ ],
+ "vous": [
+  "**Vos revenus sont faibles ?** Le chèque énergie aide à payer les factures : de 48 à 277 € en 2026. Ceux de 2027 partiront à partir du 14 janvier{{climat-energie-cheque|était compris entre 48 € et 277 €}}.",
+  "**Vous rénovez votre logement ?** [[maprimerenov|MaPrimeRénov’]] peut payer de 10 à 80 % d’une rénovation complète, selon vos revenus, dans la limite de 30 000 ou 40 000 € de travaux hors taxes{{climat-energie-mpr|80 % dans la limite d'un plafond de dépenses}}.",
+  "**Vous êtes locataire ?** Depuis 2025, un logement classé G au [[dpe|DPE]] ne peut plus être mis en location, et son bail ne peut plus être renouvelé. Ce sera le cas des logements F en 2028{{climat-energie-dpe|il n'est plus possible de louer un logement}}. Un projet de loi en cours d’examen pourrait modifier cette règle{{climat-energie-pjl|clarifier les obligations de mise en conformité énergétique}}.",
+  "**Vous travaillez loin de chez vous ?** Le [[leasing-social|leasing social]] aide à louer une voiture électrique, si votre revenu fiscal ne dépasse pas 16 880 € par part{{climat-energie-leasing|doit être inférieur ou égal à 16 880 €}} et si vous faites plus de 10 km pour aller au travail, ou plus de 8 000 km par an pour votre métier{{climat-energie-leasing|Vous effectuez plus de 8 000 kilomètres par an}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "67 %",
+   "texte": "de l’électricité produite en 2025 était nucléaire : 373 milliards de kilowattheures sur 559{{climat-energie-elec|la production d’électricité nucléaire (+ 3 %, à 373 TWh)}}"
+  },
+  {
+   "valeur": "9,3 %",
+   "texte": "du budget des ménages est allé à l’énergie en 2024{{climat-energie-cles|les ménages y ont consacré 9,3 % de leur budget}}"
+  },
+  {
+   "valeur": "− 34,3 %",
+   "texte": "de gaz à effet de serre émis en France entre 1990 et 2025{{climat-energie-bilan3}} ; l’objectif est de − 50 % en 2030{{climat-energie-bilan7}}"
+  },
+  {
+   "valeur": "34 %",
+   "texte": "des gaz à effet de serre émis en France en 2025 viennent des transports{{climat-energie-hcc}}"
+  }
+ ],
+ "explication": [
+  "**Que se passe-t-il en 2035 ?** Aujourd’hui, la règle européenne interdit aux voitures neuves d’émettre du CO2 à partir de 2035. En décembre 2025, la Commission européenne a proposé de l’assouplir, pour laisser une place à certaines voitures essence ou hybrides{{climat-energie-ue|carmakers will need to comply with a 90% tailpipe}}. Rien n’est encore adopté : le Parlement européen doit se prononcer{{climat-energie-ue-pe|Awaiting Parliament's position in 1st reading}}.",
+  "**Quel est le but ?** La loi fixe la [[neutralite-carbone|neutralité carbone]] en 2050{{climat-energie-bilan9}}."
+ ],
+ "rubriques": [
+  [
+   "nucleaire",
+   "Nucléaire",
+   "epr"
+  ],
+  [
+   "renouvelables",
+   "Éoliennes et solaire"
+  ],
+  [
+   "prix",
+   "Prix de l’énergie"
+  ],
+  [
+   "voitures",
+   "Voitures"
+  ],
+  [
+   "logement",
+   "Rénovation des logements",
+   "dpe"
+  ],
+  [
+   "climat",
+   "Objectif climat",
+   "neutralite-carbone"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "nucleaire": null,
+   "renouvelables": null,
+   "prix": {
+    "texte": "Confisquer les profits de guerre de TotalEnergies",
+    "sources": [
+     "climat-energie-arthaud-prix"
+    ],
+    "passage": "Il faut confisquer les profits de guerre de Total"
+   },
+   "voitures": null,
+   "logement": null,
+   "climat": {
+    "texte": "Planifier l’économie au niveau international, sans propriété privée des grands moyens de production",
+    "sources": [
+     "climat-energie-arthaud-climat"
+    ],
+    "passage": "Cela nécessite une planification à l’échelle internationale"
+   }
+  },
+  "melenchon": {
+   "nucleaire": {
+    "texte": "Fermer peu à peu les centrales, au plus tard à 60 ans, et arrêter le programme EPR2",
+    "sources": [
+     "climat-energie-melenchon"
+    ],
+    "passage": "arrêter le programme de nouveau nucléaire (EPR2)"
+   },
+   "renouvelables": {
+    "texte": "Passer à 100 % d’énergies renouvelables au plus tard en 2060",
+    "sources": [
+     "climat-energie-melenchon"
+    ],
+    "passage": "énergies renouvelables au plus tard en 2060"
+   },
+   "prix": {
+    "texte": "Rétablir des tarifs réglementés de l’énergie, calculés sur les coûts de production",
+    "sources": [
+     "climat-energie-melenchon"
+    ],
+    "passage": "Remettre en place des tarifs réglementés de l’énergie"
+   },
+   "voitures": {
+    "texte": "Location sociale de petites voitures électriques ; moratoire sur les ZFE actuelles",
+    "sources": [
+     "climat-energie-melenchon"
+    ],
+    "passage": "Décréter un moratoire sur les zones à faibles émissions"
+   },
+   "logement": {
+    "texte": "Isoler 700 000 logements par an ; interdire réellement de louer les passoires thermiques",
+    "sources": [
+     "climat-energie-melenchon"
+    ],
+    "passage": "Refaire l’isolation d’au moins 700 000 logements par an"
+   },
+   "climat": {
+    "texte": "Sortir des énergies fossiles avant 2050",
+    "sources": [
+     "climat-energie-melenchon"
+    ],
+    "passage": "sortie des énergies fossiles avant 2050"
+   }
+  },
+  "roussel": {
+   "nucleaire": {
+    "texte": "Construire 20 EPR2 et 12 petits réacteurs d’ici 2050",
+    "sources": [
+     "climat-energie-roussel-elec"
+    ],
+    "passage": "construction de 20 EPR2 et de 12 petits réacteurs"
+   },
+   "renouvelables": {
+    "texte": "Développer autant les énergies renouvelables que le nucléaire",
+    "sources": [
+     "climat-energie-roussel-elec"
+    ],
+    "passage": "autant sur les énergies renouvelables que sur le nucléaire"
+   },
+   "prix": {
+    "texte": "Baisser gaz et électricité de 30 % : quitter le marché européen et réduire la TVA",
+    "sources": [
+     "climat-energie-roussel-prix"
+    ],
+    "passage": "et de baisser la TVA sur l'énergie"
+   },
+   "voitures": {
+    "texte": "Un million de voitures électriques françaises à moins de 100 € par mois",
+    "sources": [
+     "climat-energie-roussel-voiture"
+    ],
+    "passage": "à moins de 10 000€ à l'achat ou moins de 100€ par mois"
+   },
+   "logement": {
+    "texte": "Rénover un million de logements par an",
+    "sources": [
+     "climat-energie-roussel-log"
+    ],
+    "passage": "rénover un million chaque année"
+   },
+   "climat": {
+    "texte": "Neutralité carbone en 2050, en réduisant aussi les émissions dues aux importations",
+    "sources": [
+     "climat-energie-roussel-climat"
+    ],
+    "passage": "vise à atteindre la neutralité carbone en 2050"
+   }
+  },
+  "tondelier": {
+   "nucleaire": {
+    "texte": "Arrêter le programme EPR2 et fermer les centrales en une vingtaine d’années",
+    "sources": [
+     "climat-energie-tondelier17"
+    ]
+   },
+   "renouvelables": {
+    "texte": "Aider les filières éolienne et solaire ; prêt à taux zéro pour les nouveaux projets",
+    "sources": [
+     "climat-energie-tondelier17"
+    ]
+   },
+   "prix": {
+    "texte": "Baisser les taxes sur l’électricité et séparer son prix de celui du pétrole et du gaz",
+    "sources": [
+     "climat-energie-tondelier16"
+    ]
+   },
+   "voitures": {
+    "texte": "Un million de voitures électriques en location sociale ; garder l’objectif européen de 2035",
+    "sources": [
+     "climat-energie-tondelier23"
+    ]
+   },
+   "logement": {
+    "texte": "500 000 rénovations performantes par an ; tout payer pour les propriétaires à faible revenu",
+    "sources": [
+     "climat-energie-tondelier21"
+    ]
+   },
+   "climat": {
+    "texte": "Neutralité carbone en 2050, avec une loi de programmation climatique",
+    "sources": [
+     "climat-energie-tondelier16"
+    ]
+   }
+  },
+  "glucksmann": {
+   "nucleaire": {
+    "texte": "Prolonger les réacteurs ; en construire de nouveaux",
+    "sources": [
+     "climat-energie-glucksmann15",
+     "climat-energie-glucksmann-pp"
+    ]
+   },
+   "renouvelables": {
+    "texte": "Au moins doubler les capacités d’énergie renouvelable d’ici 2035",
+    "sources": [
+     "climat-energie-glucksmann15"
+    ]
+   },
+   "prix": {
+    "texte": "Pas de hausse de l’électricité au-delà de l’inflation ; moratoire sur ses hausses de taxes",
+    "sources": [
+     "climat-energie-glucksmann16"
+    ]
+   },
+   "voitures": {
+    "texte": "Un million de voitures électriques en location sociale à 100 € par mois, sans apport",
+    "sources": [
+     "climat-energie-glucksmann13"
+    ]
+   },
+   "logement": {
+    "texte": "Un million de pompes à chaleur à 1 € par jour",
+    "sources": [
+     "climat-energie-glucksmann13"
+    ]
+   },
+   "climat": {
+    "texte": "Neutralité carbone en 2050",
+    "sources": [
+     "climat-energie-glucksmann8"
+    ]
+   }
+  },
+  "lassalle": {
+   "nucleaire": {
+    "texte": "Prolonger de 25 ans les centrales ; développer celles de 4e génération (projet de 2022)",
+    "sources": [
+     "climat-energie-lassalle"
+    ],
+    "passage": "prolonger de 25 ans les centrales nucléaires en fin de vie"
+   },
+   "renouvelables": {
+    "texte": "Stopper l’éolien ; développer le solaire et l’énergie de la mer (projet de 2022)",
+    "sources": [
+     "climat-energie-lassalle"
+    ],
+    "passage": "interdire les projets éoliens non validés par les maires"
+   },
+   "prix": {
+    "texte": "Baisser la TVA sur les carburants de 20 à 5,5 % (projet de 2022)",
+    "sources": [
+     "climat-energie-lassalle"
+    ],
+    "passage": "Baisser la TVA sur les hydrocarbures de 20 %"
+   },
+   "voitures": null,
+   "logement": null,
+   "climat": null
+  },
+  "polony": {
+   "nucleaire": {
+    "texte": "Donner à EDF les moyens d’investir, sans concurrence imposée sur les grands réacteurs",
+    "sources": [
+     "climat-energie-polony-edf"
+    ],
+    "passage": "construire et exploiter de grands réacteurs relève d’investissements de long terme"
+   },
+   "renouvelables": {
+    "texte": "Outre-mer : développer le solaire et la géothermie pour réduire le fioul",
+    "sources": [
+     "climat-energie-polony-om"
+    ],
+    "passage": "plans énergétiques territoriaux sur dix ans"
+   },
+   "prix": {
+    "texte": "Taxe flottante sur les carburants : elle baisse quand les prix montent",
+    "sources": [
+     "climat-energie-polony-carb"
+    ],
+    "passage": "La France pourrait remettre en place une TICPE flottante"
+   },
+   "voitures": null,
+   "logement": null,
+   "climat": {
+    "texte": "S’adapter : protéger de la chaleur d’abord écoles, hôpitaux et logements sociaux",
+    "sources": [
+     "climat-energie-polony-chaud"
+    ],
+    "passage": "Les priorités absolues de ce grand plan national"
+   }
+  },
+  "riner": {
+   "nucleaire": null,
+   "renouvelables": null,
+   "prix": null,
+   "voitures": null,
+   "logement": null,
+   "climat": {
+    "texte": "Faire de la transition écologique une opportunité pour l’industrie et l’emploi",
+    "sources": [
+     "climat-energie-riner"
+    ],
+    "passage": "Faire de la transition écologique une opportunité pour nos industries"
+   }
+  },
+  "villepin": {
+   "nucleaire": {
+    "texte": "Construire les six premiers EPR2 ; étudier les coûts avant d’aller plus loin",
+    "sources": [
+     "climat-energie-villepin1"
+    ],
+    "passage": "Il faudra poursuivre le programme des six EPR2"
+   },
+   "renouvelables": {
+    "texte": "Nucléaire et renouvelables ensemble ; choisir chaque technologie selon son prix",
+    "sources": [
+     "climat-energie-villepin1"
+    ],
+    "passage": "C’est nucléaire et renouvelable contre les énergies fossiles"
+   },
+   "prix": {
+    "texte": "Électricité proche de son coût de production pour 95 % de la facture ; carburant entre 1,75 et 2,50 € le litre",
+    "sources": [
+     "climat-energie-villepin12",
+     "climat-energie-villepin1"
+    ]
+   },
+   "voitures": {
+    "texte": "Un million de petites voitures électriques en location sociale",
+    "sources": [
+     "climat-energie-villepin12"
+    ],
+    "passage": "Proposer un million de véhicules électriques compacts en leasing social"
+   },
+   "logement": {
+    "texte": "Rénover en priorité les logements énergivores des ménages modestes",
+    "sources": [
+     "climat-energie-villepin-sante"
+    ],
+    "passage": "priorisant les logements à la fois énergivores et occupés"
+   },
+   "climat": {
+    "texte": "Inscrire la neutralité carbone en 2050 dans la Constitution",
+    "sources": [
+     "climat-energie-villepin1"
+    ],
+    "passage": "En inscrivant l’objectif de la neutralité carbone en 2050"
+   }
+  },
+  "attal": {
+   "nucleaire": {
+    "texte": "Construire 14 EPR, avec l’objectif d’un réacteur par an",
+    "sources": [
+     "climat-energie-attal"
+    ],
+    "passage": "sécuriser le programme de 14 EPR"
+   },
+   "renouvelables": {
+    "texte": "Accélérer le solaire et l’éolien",
+    "sources": [
+     "climat-energie-attal"
+    ],
+    "passage": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer"
+   },
+   "prix": {
+    "texte": "Garantir aux entreprises des prix de l’électricité stables pendant cinq ans",
+    "sources": [
+     "climat-energie-attal-prix"
+    ],
+    "passage": "Les entreprises connaissent le prix de l'électricité pour cinq ans"
+   },
+   "voitures": {
+    "texte": "Ouvrir le bonus et la location sociale aux voitures électriques d’occasion",
+    "sources": [
+     "climat-energie-attal"
+    ],
+    "passage": "amplifier le leasing social et l'ouvrir aux voitures électriques d'occasion"
+   },
+   "logement": {
+    "texte": "Une loi pour fixer les règles de la rénovation énergétique pendant cinq ans",
+    "sources": [
+     "climat-energie-attal-log"
+    ],
+    "passage": "cadre stable sur cinq ans, d'abord pour la rénovation énergétique"
+   },
+   "climat": {
+    "texte": "Réduire de moitié les émissions de gaz à effet de serre en dix ans",
+    "sources": [
+     "climat-energie-attal-ges"
+    ],
+    "passage": "réduire de moitié les émissions de gaz à effet de serre en dix ans"
+   }
+  },
+  "philippe": {
+   "nucleaire": {
+    "texte": "Lancer 8 EPR de plus que les 6 prévus, soit 14",
+    "sources": [
+     "climat-energie-philippe"
+    ],
+    "passage": "8 EPR supplémentaires, en plus des 6 déjà prévus"
+   },
+   "renouvelables": {
+    "texte": "Développer les renouvelables « là où elles sont efficaces », avec le nucléaire",
+    "sources": [
+     "climat-energie-philippe"
+    ],
+    "passage": "développer les renouvelables là où elles sont efficaces"
+   },
+   "prix": {
+    "texte": "Baisser le prix de l’électricité pour les industriels",
+    "sources": [
+     "climat-energie-philippe-prog"
+    ],
+    "passage": "Baisse du prix de l’électricité pour les industriels"
+   },
+   "voitures": {
+    "texte": "La même aide pour une voiture électrique d’occasion que pour une neuve",
+    "sources": [
+     "climat-energie-philippe"
+    ],
+    "passage": "la même aide pour l’achat d’une voiture électrique d’occasion"
+   },
+   "logement": {
+    "texte": "Suspendre l’interdiction de louer les passoires thermiques",
+    "sources": [
+     "climat-energie-philippe-log"
+    ],
+    "passage": "un moratoire sur l’interdiction de location des passoires thermiques"
+   },
+   "climat": {
+    "texte": "Électrifier massivement pour sortir du pétrole et du gaz",
+    "sources": [
+     "climat-energie-philippe"
+    ],
+    "passage": "Électrifier massivement nos usages pour sortir du pétrole et du gaz"
+   }
+  },
+  "retailleau": {
+   "nucleaire": {
+    "texte": "Prolonger les centrales jusqu’à 80 ans ; six EPR2, puis huit de plus si les premiers avancent bien",
+    "sources": [
+     "climat-energie-retailleau-80",
+     "climat-energie-retailleau-epr"
+    ]
+   },
+   "renouvelables": {
+    "texte": "Arrêter de subventionner les nouveaux projets éoliens et solaires",
+    "sources": [
+     "climat-energie-retailleau-eol"
+    ],
+    "passage": "Plus un euro public pour de nouveaux projets éoliens et solaires"
+   },
+   "prix": {
+    "texte": "Baisser les factures d’électricité de 5 à 10 % à partir de 2030",
+    "sources": [
+     "climat-energie-retailleau-prix"
+    ],
+    "passage": "ces mesures visent une baisse de 5 à 10 %"
+   },
+   "voitures": {
+    "texte": "N’appliquer les nouvelles normes automobiles qu’aux nouveaux modèles",
+    "sources": [
+     "climat-energie-retailleau-auto"
+    ],
+    "passage": "Application de toute nouvelle norme automobile aux seuls modèles nouveaux"
+   },
+   "logement": {
+    "texte": "Supprimer les interdictions de louer liées à la performance énergétique",
+    "sources": [
+     "climat-energie-retailleau-dpe"
+    ],
+    "passage": "il ne pourra plus fonder une interdiction administrative de louer"
+   },
+   "climat": {
+    "texte": "Renforcer la taxe carbone sur les produits importés en Europe",
+    "sources": [
+     "climat-energie-retailleau-carbone"
+    ],
+    "passage": "Renforcer le mécanisme d'ajustement carbone aux frontières"
+   }
+  },
+  "lisnard": {
+   "nucleaire": {
+    "texte": "Prolonger les réacteurs jusqu’à 60 ans, construire des EPR et des mini-réacteurs",
+    "sources": [
+     "climat-energie-lisnard-nuc"
+    ],
+    "passage": "la construction d’EPR de nouvelle génération, le déploiement de mini-réacteurs"
+   },
+   "renouvelables": {
+    "texte": "Éoliennes et solaire choisis localement, pour sa propre consommation",
+    "sources": [
+     "climat-energie-lisnard-eco"
+    ],
+    "passage": "Il dit n’avoir rien contre les éoliennes et le solaire"
+   },
+   "prix": {
+    "texte": "Suspendre six mois les certificats d’économies d’énergie : 17 centimes de moins par litre, selon lui",
+    "sources": [
+     "climat-energie-lisnard-carb"
+    ],
+    "passage": "propose de suspendre pendant six mois l’obligation des certificats"
+   },
+   "voitures": {
+    "texte": "Supprimer les ZFE par une loi",
+    "sources": [
+     "climat-energie-lisnard-zfe"
+    ],
+    "passage": "s’engage à supprimer les zones à faibles émissions par une loi"
+   },
+   "logement": null,
+   "climat": {
+    "texte": "Réduire les émissions d’abord par le nucléaire et les barrages, la recherche et la croissance",
+    "sources": [
+     "climat-energie-lisnard-climat"
+    ],
+    "passage": "Il veut y répondre par la décarbonation, d’abord grâce au nucléaire"
+   }
+  },
+  "dupont-aignan": {
+   "nucleaire": {
+    "texte": "Accélérer la construction des EPR2 et des petits réacteurs",
+    "sources": [
+     "climat-energie-nda-eco"
+    ],
+    "passage": "Les programmes de construction des EPR2 et de déploiement des petits réacteurs"
+   },
+   "renouvelables": {
+    "texte": "Abandonner tous les projets d’éoliennes",
+    "sources": [
+     "climat-energie-nda-tour"
+    ],
+    "passage": "abandonner tous les projets d’éoliennes pour sauver nos paysages"
+   },
+   "prix": {
+    "texte": "Diviser par deux le prix de l’électricité, en quittant le marché européen",
+    "sources": [
+     "climat-energie-nda-prod"
+    ],
+    "passage": "Diviser par 2 le prix de l’électricité dès la première année"
+   },
+   "voitures": {
+    "texte": "Supprimer les ZFE et l’interdiction des voitures thermiques neuves en 2035",
+    "sources": [
+     "climat-energie-nda-auto"
+    ],
+    "passage": "Supprimer l’interdiction des véhicules thermiques à l’horizon 2035"
+   },
+   "logement": {
+    "texte": "Abandonner l’interdiction de louer liée à la performance énergétique",
+    "sources": [
+     "climat-energie-nda-log"
+    ],
+    "passage": "Abandonner l’interdiction de location de logements sur la base du DPE"
+   },
+   "climat": {
+    "texte": "Garder le modèle énergétique français et continuer à réduire les gaz à effet de serre",
+    "sources": [
+     "climat-energie-nda-env"
+    ],
+    "passage": "poursuivre nos efforts en matière de réduction de gaz"
+   }
+  },
+  "le-pen": {
+   "nucleaire": {
+    "texte": "Développer le nucléaire (débat à l’Assemblée, 2025)",
+    "sources": [
+     "climat-energie-cr-lepen"
+    ],
+    "passage": "développer notre génie nucléaire, l’hydroélectricité, la géothermie"
+   },
+   "renouvelables": {
+    "texte": "Contre le doublement des éoliennes terrestres et les éoliennes en mer (débat à l’Assemblée, 2025)",
+    "sources": [
+     "climat-energie-cr-lepen"
+    ],
+    "passage": "Nous refusons que vous doubliez le nombre d’éoliennes sur terre"
+   },
+   "prix": {
+    "texte": "Baisser la TVA sur l’énergie à 5,5 % ; fixer en France le prix de l’électricité",
+    "sources": [
+     "climat-energie-lepen-ue"
+    ],
+    "passage": "sera fixée au taux réduit de 5,5 %"
+   },
+   "voitures": null,
+   "logement": {
+    "texte": "Supprimer les interdictions de louer liées à la performance énergétique ; prêt à taux zéro pour rénover",
+    "sources": [
+     "climat-energie-lepen-log",
+     "climat-energie-lepen-energie"
+    ]
+   },
+   "climat": {
+    "texte": "Lier une partie de la contribution de chaque pays au budget européen à ses émissions de CO2",
+    "sources": [
+     "climat-energie-lepen-ue"
+    ],
+    "passage": "dépende de l’intensité carbone de son économie"
+   }
+  },
+  "zemmour": {
+   "nucleaire": {
+    "texte": "Construire 14 EPR et ne pas fermer de réacteurs (projet de 2022)",
+    "sources": [
+     "climat-energie-zemmour-nuc"
+    ],
+    "passage": "création de 14 nouveaux EPR"
+   },
+   "renouvelables": null,
+   "prix": {
+    "texte": "Baisser les taxes sur les carburants de 40 centimes",
+    "sources": [
+     "climat-energie-zemmour"
+    ],
+    "passage": "40 centimes de baisse de taxes sur les carburants"
+   },
+   "voitures": null,
+   "logement": null,
+   "climat": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Arrêter de construire des réacteurs nucléaires",
+   "pour": "Selon la Cour des comptes, en janvier 2025, le programme EPR2 avait pris du retard et n’avait ni devis abouti ni plan de financement. Sa rentabilité était « inconnue »{{climat-energie-epr|la rentabilité du programme EPR 2 reste à ce jour inconnue}}.",
+   "contre": "Selon RTE, qui gère le réseau électrique, construire de nouveaux réacteurs a un intérêt économique{{climat-energie-rte|La construction de nouveaux réacteurs nucléaires présente également un intérêt économique}}."
+  },
+  {
+   "titre": "Bloquer les prix ou baisser les taxes sur l’énergie",
+   "pour": "Selon la Cour des comptes, les boucliers tarifaires, qui ont limité les hausses après 2021, ont eu un effet positif sur les prix et sur l’économie{{climat-energie-bouclier|ont eu un impact positif sur les prix et le PIB}}.",
+   "contre": "Selon la même Cour, ces boucliers ont coûté près de 72 Md€ avant recettes, et l’essentiel des aides ne dépendait pas des revenus{{climat-energie-bouclier|non ciblées en fonction des revenus des bénéficiaires}}."
+  },
+  {
+   "titre": "Supprimer les ZFE",
+   "pour": "Selon un rapport du Sénat de 2023, elles risquaient, telles quelles, de pénaliser de nombreux usagers, d’abord les plus fragiles et ceux qui vivent loin des centres-villes{{climat-energie-senat1}}.",
+   "contre": "Selon le ministère de l’Écologie, elles protègent les habitants là où l’air est le plus pollué{{climat-energie-zfe|Les ZFE visent à réduire l'exposition des habitants}}. Toutes sources confondues, la pollution de l’air est liée à 40 000 décès prématurés par an, selon Santé publique France en 2021{{climat-energie-zfe|décès prématurés par an en France sont liées à la pollution}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté la loi sur l’énergie ?",
+  "texte": [
+   "Le 24 juin 2025, l’Assemblée nationale a rejeté en première lecture une proposition de loi fixant les choix d’énergie jusqu’en 2035, par 377 voix contre 142{{climat-energie-scrutin}}. Le plan de l’État a ensuite été publié par le Gouvernement{{climat-energie-ppe|Le Gouvernement publie la troisième Programmation pluriannuelle de l’énergie}}.",
+   "**Attention :** quelques jours plus tôt, les députés y avaient ajouté, à trois voix près{{climat-energie-scrutin-moratoire|sur l'amendement n° 486 de M. Nury}}, un arrêt des nouveaux projets éoliens et solaires{{climat-energie-cr|un moratoire sur le développement de l’éolien et du photovoltaïque}}. Des députés ont voté contre la loi à cause de cet ajout{{climat-energie-cr|a malheureusement complètement déséquilibré le texte}}, d’autres parce qu’ils la jugeaient aussi trop favorable au nucléaire{{climat-energie-cr|calibrée pour le tout-nucléaire, en un véritable manifeste}}."
+  ],
+  "pour": 142,
+  "contre": 377,
+  "abst": 47,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    71,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    0,
+    13,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    0,
+    37,
+    0
+   ],
+   [
+    "Socialistes",
+    0,
+    66,
+    0
+   ],
+   [
+    "LIOT",
+    0,
+    23,
+    0
+   ],
+   [
+    "Les Démocrates",
+    0,
+    36,
+    0
+   ],
+   [
+    "Ensemble pour la République",
+    0,
+    90,
+    1
+   ],
+   [
+    "Horizons",
+    0,
+    34,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    2,
+    0,
+    46
+   ],
+   [
+    "Union des droites",
+    16,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    122,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    2,
+    7,
+    0
+   ]
+  ],
+  "source": "climat-energie-scrutin"
+ },
+ "sources": {
+  "climat-energie-elec": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Service des statistiques du ministère de l’Écologie, « Chiffres clés de l’énergie 2026 : électricité »",
+   "date": "publié en septembre 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie-2026/fr/15-electricite.php"
+  },
+  "climat-energie-cles": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Service des statistiques du ministère de l’Écologie, « Chiffres clés de l’énergie 2026 »",
+   "date": "publié en septembre 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie-2026/fr/"
+  },
+  "climat-energie-ppe": {
+   "type": "officiel",
+   "court": "Ministère de l’Économie",
+   "nom": "Ministère de l’Économie, « Le Gouvernement publie la troisième Programmation pluriannuelle de l’énergie »",
+   "date": "publié le 12 février 2026",
+   "url": "https://presse.economie.gouv.fr/le-gouvernement-publie-la-troisieme-programmation-pluriannuelle-de-lenergie-une-strategie-pour-la-souverainete-energetique-de-la-france/"
+  },
+  "climat-energie-bilan3": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, bilan climat 2017-2026, page 3",
+   "date": "14 octobre 2026",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/14.10.2026_Bilan_climat_2017-2026.pdf#page=3",
+   "preuve": "Depuis 1990, la baisse atteint 34,3 %"
+  },
+  "climat-energie-bilan7": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, bilan climat 2017-2026, page 7",
+   "date": "14 octobre 2026",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/14.10.2026_Bilan_climat_2017-2026.pdf#page=7",
+   "preuve": "émissions brutes en 2030 par rapport à 1990 à - 50 %"
+  },
+  "climat-energie-bilan9": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, bilan climat 2017-2026, page 9",
+   "date": "14 octobre 2026",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/14.10.2026_Bilan_climat_2017-2026.pdf#page=9",
+   "preuve": "l’objectif de neutralité carbone en 2050"
+  },
+  "climat-energie-bilan13": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, bilan climat 2017-2026, page 13",
+   "date": "14 octobre 2026",
+   "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/14.10.2026_Bilan_climat_2017-2026.pdf#page=13",
+   "preuve": "finale d'énergie de 60 % en 2023 à 40 % en 2030, puis à 30 % en 2035"
+  },
+  "climat-energie-hcc": {
+   "type": "officiel",
+   "court": "Haut Conseil pour le climat",
+   "nom": "Haut Conseil pour le climat, rapport annuel grand public 2026, page 13",
+   "date": "19 novembre 2026",
+   "url": "https://www.hautconseilclimat.fr/wp-content/uploads/2026/11/HCC_RA_2026_VDef_web-1.pdf#page=13",
+   "preuve": "TRANSPORTS 34 %"
+  },
+  "climat-energie-zfe": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, « Les zones à faibles émissions ou ZFE »",
+   "date": "mis à jour le 8 décembre 2026",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/zones-faibles-emissions-zfe"
+  },
+  "climat-energie-ue": {
+   "type": "officiel",
+   "court": "Commission européenne",
+   "nom": "Commission européenne, « Cars and vans » (en anglais)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://climate.ec.europa.eu/eu-action/transport-decarbonisation/road-transport/cars-and-vans_en"
+  },
+  "climat-energie-cheque": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Comment bénéficier du chèque énergie en 2027 ? »",
+   "date": "publié le 7 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17885"
+  },
+  "climat-energie-mpr": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « MaPrimeRénov’ »",
+   "date": "vérifié le 1er septembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35083"
+  },
+  "climat-energie-dpe": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Diagnostic de performance énergétique »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16096"
+  },
+  "climat-energie-dpe-min": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, « Diagnostic de performance énergétique »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/diagnostic-performance-energetique-dpe"
+  },
+  "climat-energie-snbc": {
+   "type": "officiel",
+   "court": "Ministère de l’Écologie",
+   "nom": "Ministère de l’Écologie, « La stratégie nationale bas-carbone »",
+   "date": "mis à jour le 15 septembre 2026",
+   "url": "https://www.ecologie.gouv.fr/politiques-publiques/strategie-nationale-bas-carbone-snbc"
+  },
+  "climat-energie-leasing": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Location sociale de voitures électriques (leasing social 2026) »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39280"
+  },
+  "climat-energie-critair": {
+   "type": "officiel",
+   "court": "Service Public",
+   "nom": "Service Public, « Vignette Crit’Air »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33371"
+  },
+  "climat-energie-epr": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « La filière EPR : une dynamique nouvelle, des risques persistants »",
+   "date": "14 janvier 2025",
+   "url": "https://www.ccomptes.fr/fr/publications/la-filiere-epr-une-dynamique-nouvelle-des-risques-persistants"
+  },
+  "climat-energie-rte": {
+   "type": "officiel",
+   "court": "RTE",
+   "nom": "RTE, « Futurs énergétiques 2050 »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.rte-france.com/analyses-tendances-et-prospectives/bilan-previsionnel-2050-futurs-energetiques"
+  },
+  "climat-energie-bouclier": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « Les mesures exceptionnelles de lutte contre la hausse des prix de l’énergie »",
+   "date": "15 mars 2024",
+   "url": "https://www.ccomptes.fr/fr/publications/les-mesures-exceptionnelles-de-lutte-contre-la-hausse-des-prix-de-lenergie"
+  },
+  "climat-energie-senat1": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « ZFE-m : sortir de l’impasse », l’essentiel, page 1",
+   "date": "juin 2023",
+   "url": "https://www.senat.fr/rap/r22-738/r22-738-syn.pdf#page=1",
+   "preuve": "risque fort de laisser sur le bord de la route de nombreux usagers"
+  },
+  "climat-energie-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 2653",
+   "date": "24 juin 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2653",
+   "preuve": "sur l'ensemble de la proposition de loi portant programmation nationale pour l'énergie et le climat"
+  },
+  "climat-energie-scrutin-moratoire": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin n° 2580",
+   "date": "juin 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2580"
+  },
+  "climat-energie-cr": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, compte rendu de la première séance du 24 juin 2025",
+   "date": "24 juin 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/premiere-seance-du-mardi-24-juin-2025"
+  },
+  "climat-energie-cr-lepen": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, intervention de Marine Le Pen, première séance du 28 avril 2025",
+   "date": "28 avril 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/premiere-seance-du-lundi-28-avril-2025"
+  },
+  "climat-energie-arthaud-prix": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial de Nathalie Arthaud sur les profits de Total",
+   "date": "2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/profit-total-uns-sang-larmes-autres-193999.html"
+  },
+  "climat-energie-arthaud-climat": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial de Nathalie Arthaud, « La politique écologique conséquente, c’est de renverser le capitalisme »",
+   "date": "20 juillet 2026",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/politique-ecologique-consequente-cest-renverser-capitalisme-195906.html"
+  },
+  "climat-energie-melenchon": {
+   "type": "candidat",
+   "court": "Programme de Jean-Luc Mélenchon",
+   "nom": "Programme de Jean-Luc Mélenchon, chapitre sur la bifurcation écologique",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+  },
+  "climat-energie-roussel-elec": {
+   "type": "candidat",
+   "court": "Site de Fabien Roussel",
+   "nom": "Site de Fabien Roussel, « Doublement de la production d’électricité décarbonée d’ici 2050 »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050"
+  },
+  "climat-energie-roussel-prix": {
+   "type": "candidat",
+   "court": "Site de Fabien Roussel",
+   "nom": "Site de Fabien Roussel, « Diminution de 30 % des prix du gaz et de l’électricité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/6xDKxBBXCBTEznQxPJm2CE/diminution-de-30-des-prix-du-gaz-et-de-l-electricite"
+  },
+  "climat-energie-roussel-voiture": {
+   "type": "candidat",
+   "court": "Site de Fabien Roussel",
+   "nom": "Site de Fabien Roussel, « Production d’un million de véhicules électriques »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/pages/5QZdgWF4QsPVbUoUlYAAls/production-d-un-million-de-vehicules-electriques-en-france-accessibles-a-100-euros-par-mois"
+  },
+  "climat-energie-roussel-climat": {
+   "type": "candidat",
+   "court": "Site de Fabien Roussel",
+   "nom": "Site de Fabien Roussel, « Empreinte 2050 : comment sortir des énergies fossiles et s’adapter ? »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.fabienroussel2027.fr/events/51nMZJa45mjTbeiSJSmhTJ/empreinte-2050-comment-sortir-des-energies-fossiles-et-s-adapter"
+  },
+  "climat-energie-tondelier16": {
+   "type": "candidat",
+   "court": "Programme des Écologistes",
+   "nom": "Programme des Écologistes, page 16",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=16",
+   "preuve": "de la neutralité carbone en 2050"
+  },
+  "climat-energie-tondelier17": {
+   "type": "candidat",
+   "court": "Programme des Écologistes",
+   "nom": "Programme des Écologistes, page 17",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=17",
+   "preuve": "programmes EPR-2 et SMR"
+  },
+  "climat-energie-tondelier21": {
+   "type": "candidat",
+   "court": "Programme des Écologistes",
+   "nom": "Programme des Écologistes, page 21",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=21",
+   "preuve": "atteignant 500 000 rénovations performantes"
+  },
+  "climat-energie-tondelier23": {
+   "type": "candidat",
+   "court": "Programme des Écologistes",
+   "nom": "Programme des Écologistes, page 23",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=23",
+   "preuve": "Maintenir l’objectif de 100 % de véhicules zéro émission en 2035"
+  },
+  "climat-energie-glucksmann8": {
+   "type": "candidat",
+   "court": "Programme de Raphaël Glucksmann",
+   "nom": "Programme de Raphaël Glucksmann, livret écologie, page 8",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=8",
+   "preuve": "la neutralité carbone en 2050"
+  },
+  "climat-energie-glucksmann13": {
+   "type": "candidat",
+   "court": "Programme de Raphaël Glucksmann",
+   "nom": "Programme de Raphaël Glucksmann, livret écologie, page 13",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=13",
+   "preuve": "Leasing social : 1 million de voitures électriques sur 5 ans"
+  },
+  "climat-energie-glucksmann15": {
+   "type": "candidat",
+   "court": "Programme de Raphaël Glucksmann",
+   "nom": "Programme de Raphaël Glucksmann, livret écologie, page 15",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=15",
+   "preuve": "Nous prolongerons et sécuriserons les réacteurs nucléaires existants"
+  },
+  "climat-energie-glucksmann16": {
+   "type": "candidat",
+   "court": "Programme de Raphaël Glucksmann",
+   "nom": "Programme de Raphaël Glucksmann, livret écologie, page 16",
+   "date": "novembre 2026",
+   "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=16",
+   "preuve": "que son prix n’augmente pas plus vite que l’inflation"
+  },
+  "climat-energie-glucksmann-pp": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, acte 1, page 17",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=17",
+   "preuve": "centrales existantes et la construction à temps de"
+  },
+  "climat-energie-lassalle": {
+   "type": "candidat",
+   "court": "Résistons !",
+   "nom": "Résistons !, projet de Jean Lassalle (2022)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://resistons-france.fr/"
+  },
+  "climat-energie-polony-edf": {
+   "type": "candidat",
+   "court": "Site de Natacha Polony",
+   "nom": "Natacha Polony, communiqué « Électricité : libérons EDF du dogme européen de la concurrence ! »",
+   "date": "27 octobre 2026",
+   "url": "https://www.npolony.fr/communiques"
+  },
+  "climat-energie-polony-carb": {
+   "type": "candidat",
+   "court": "Site de Natacha Polony",
+   "nom": "Natacha Polony, « Une taxe flottante sur les carburants »",
+   "date": "23 septembre 2026",
+   "url": "https://www.npolony.fr/projet/carburants"
+  },
+  "climat-energie-polony-chaud": {
+   "type": "candidat",
+   "court": "Site de Natacha Polony",
+   "nom": "Natacha Polony, plan contre les canicules",
+   "date": "22 juin 2026",
+   "url": "https://www.npolony.fr/projet/canicules"
+  },
+  "climat-energie-riner": {
+   "type": "candidat",
+   "court": "Site de Teddy Riner",
+   "nom": "Site de Teddy Riner, engagements prioritaires",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.riner2027.fr/"
+  },
+  "climat-energie-villepin1": {
+   "type": "candidat",
+   "court": "Programme de Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, chapitre 1",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "preuve": "Le prix du carburant sera plafonné à 2,50 euros par litre"
+  },
+  "climat-energie-villepin12": {
+   "type": "candidat",
+   "court": "Programme de Dominique de Villepin",
+   "nom": "Programme de Dominique de Villepin, chapitre 12",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+   "preuve": "pour 95 % de leur facture électrique des prix proches"
+  },
+  "climat-energie-villepin-sante": {
+   "type": "candidat",
+   "court": "Site de Dominique de Villepin",
+   "nom": "Dominique de Villepin, « Santé et environnement : pour une exception sanitaire française »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/sante-et-environnement.html"
+  },
+  "climat-energie-attal": {
+   "type": "candidat",
+   "court": "Programme de Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Réduire notre dépendance énergétique »",
+   "date": "23 septembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2"
+  },
+  "climat-energie-attal-prix": {
+   "type": "candidat",
+   "court": "Programme de Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Garantir la stabilité des prix de l’électricité sur cinq ans »",
+   "date": "17 juin 2026",
+   "url": "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite"
+  },
+  "climat-energie-attal-log": {
+   "type": "candidat",
+   "court": "Programme de Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Une loi de programmation pour le logement sur cinq ans »",
+   "date": "28 septembre 2026",
+   "url": "https://attalpresident.fr/programme/mesures/loi-programmation-logement"
+  },
+  "climat-energie-attal-ges": {
+   "type": "candidat",
+   "court": "Programme de Gabriel Attal",
+   "nom": "Programme de Gabriel Attal, « Réduire de moitié les émissions de GES en dix ans »",
+   "date": "30 mai 2026",
+   "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions"
+  },
+  "climat-energie-philippe": {
+   "type": "candidat",
+   "court": "Programme d’Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, énergie",
+   "date": "mis à jour le 18 novembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/energie"
+  },
+  "climat-energie-philippe-log": {
+   "type": "candidat",
+   "court": "Programme d’Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe, logement",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/logement"
+  },
+  "climat-energie-philippe-prog": {
+   "type": "candidat",
+   "court": "Programme d’Édouard Philippe",
+   "nom": "Programme d’Édouard Philippe",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme"
+  },
+  "climat-energie-retailleau-epr": {
+   "type": "candidat",
+   "court": "Projet de Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Construire les EPR2 dans les coûts et délais prévus »",
+   "date": "mis à jour le 22 septembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus",
+   "preuve": "confirmer la commande de huit EPR2 supplémentaires"
+  },
+  "climat-energie-retailleau-eol": {
+   "type": "candidat",
+   "court": "Projet de Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Cesser de subventionner les éoliennes qui font monter la facture »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les"
+  },
+  "climat-energie-retailleau-prix": {
+   "type": "candidat",
+   "court": "Projet de Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, thème Électricité",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/theme/electricite"
+  },
+  "climat-energie-retailleau-dpe": {
+   "type": "candidat",
+   "court": "Projet de Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Lever les interdictions de louer liées au DPE »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/lever-les-interdictions-de-louer-liees-au-dpe"
+  },
+  "climat-energie-lisnard-nuc": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, position de David Lisnard sur les réacteurs nucléaires",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/"
+  },
+  "climat-energie-lisnard-eco": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, position de David Lisnard sur l’écologie",
+   "date": "mis à jour le 27 novembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/"
+  },
+  "climat-energie-lisnard-carb": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, position de David Lisnard sur le prix du carburant",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/"
+  },
+  "climat-energie-lisnard-zfe": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, position de David Lisnard sur les ZFE",
+   "date": "mis à jour le 16 octobre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-zones-a-faibles-emissions-zfe/"
+  },
+  "climat-energie-lisnard-climat": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, position de David Lisnard sur le réchauffement climatique",
+   "date": "mis à jour le 16 octobre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/que-pense-david-lisnard-du-rechauffement-climatique/"
+  },
+  "climat-energie-nda-eco": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, économie",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+  },
+  "climat-energie-nda-tour": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, tourisme",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/tourisme/"
+  },
+  "climat-energie-nda-prod": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, produire en France",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/produire-en-france/"
+  },
+  "climat-energie-nda-auto": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, transports",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/"
+  },
+  "climat-energie-nda-log": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, logement",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/logement/"
+  },
+  "climat-energie-lepen-ue": {
+   "type": "candidat",
+   "court": "Site de Marine Le Pen",
+   "nom": "Site de Marine Le Pen, « Déplacement à Bruxelles : pour une renaissance européenne »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne"
+  },
+  "climat-energie-lepen-log": {
+   "type": "candidat",
+   "court": "Site de Marine Le Pen",
+   "nom": "Site de Marine Le Pen, plan pour le logement",
+   "date": "novembre 2026",
+   "url": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+   "preuve": "Le DPE restera un outil d’information mais ne permettra plus"
+  },
+  "climat-energie-zemmour": {
+   "type": "candidat",
+   "court": "Site d’Éric Zemmour",
+   "nom": "Site d’Éric Zemmour, priorités",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.ericzemmour.fr/priorites"
+  },
+  "climat-energie-zemmour-nuc": {
+   "type": "media",
+   "court": "Public Sénat",
+   "nom": "Public Sénat, « Présidentielle 2022 : Éric Zemmour détaille son programme »",
+   "date": "mars 2022",
+   "url": "https://www.publicsenat.fr/actualites/non-clause/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme"
+  },
+  "climat-energie-epr8": {
+   "type": "officiel",
+   "court": "Élysée",
+   "nom": "Élysée, « Annonces importantes pour l’avenir », Conseil de politique nucléaire",
+   "date": "8 décembre 2026",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/12/08/annonces-importantes-pour-lavenir"
+  },
+  "climat-energie-ue-pe": {
+   "type": "officiel",
+   "court": "Parlement européen",
+   "nom": "Parlement européen, procédure 2025/0420(COD) (en anglais)",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)"
+  },
+  "climat-energie-pjl": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, « Projet de loi visant la relance et la décentralisation du logement »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-visant-la-relance-et-la-decentralisation-du-logement.html"
+  },
+  "climat-energie-roussel-log": {
+   "type": "candidat",
+   "court": "Site de Fabien Roussel",
+   "nom": "Site de Fabien Roussel, propositions pour le logement devant la Fédération française du bâtiment",
+   "date": "19 novembre 2026",
+   "url": "https://www.fabienroussel2027.fr/"
+  },
+  "climat-energie-retailleau-auto": {
+   "type": "candidat",
+   "court": "Projet de Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Supprimer 100 règles qui pénalisent le plus les entreprises »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-100-regles-qui-penalisent-le-plus-les-entreprises"
+  },
+  "climat-energie-retailleau-carbone": {
+   "type": "candidat",
+   "court": "Projet de Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Contrôler davantage les importations et exiger la réciprocité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la"
+  },
+  "climat-energie-retailleau-80": {
+   "type": "candidat",
+   "court": "Projet de Bruno Retailleau",
+   "nom": "Projet de Bruno Retailleau, « Prolonger les centrales nucléaires jusqu’à 80 ans »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans",
+   "preuve": "Prolonger les centrales nucléaires jusqu’à 80 ans"
+  },
+  "climat-energie-nda-env": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, projet, environnement et énergie",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/environnement-energie/"
+  },
+  "climat-energie-polony-om": {
+   "type": "candidat",
+   "court": "Site de Natacha Polony",
+   "nom": "Natacha Polony, programme pour l’outre-mer",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.npolony.fr/projet/outre-mer"
+  },
+  "climat-energie-lepen-energie": {
+   "type": "candidat",
+   "court": "Site de Marine Le Pen",
+   "nom": "Marine Le Pen, tract « Une énergie moins chère », page 2",
+   "date": "septembre 2026",
+   "url": "https://marinelepen.com/materiel-de-campagne/01a21885-6629-79f3-8970-2f0504345a23/telecharger#page=2",
+   "preuve": "un prêt à taux zéro"
+  }
+ },
+ "glossaire": {
+  "epr": {
+   "titre": "EPR et EPR2",
+   "texte": [
+    {
+     "texte": "Réacteur nucléaire de nouvelle génération. Le premier en France, à Flamanville, a été mis en service en 2024. L’EPR2 est le modèle prévu pour les prochains.",
+     "sources": [
+      "climat-energie-elec"
+     ],
+     "passage": "Avec le réacteur EPR de Flamanville mis en service en 2024"
+    }
+   ]
+  },
+  "zfe": {
+   "titre": "ZFE (zone à faibles émissions)",
+   "texte": [
+    {
+     "texte": "Zone urbaine où la circulation dépend de la vignette Crit’Air, pour limiter la pollution de l’air. Il y en a 25 en France.",
+     "sources": [
+      "climat-energie-zfe"
+     ],
+     "passage": "Il existe actuellement 25 ZFE en France métropolitaine"
+    },
+    {
+     "texte": "Y rouler sans vignette ou avec un véhicule interdit peut coûter jusqu’à 450 €.",
+     "sources": [
+      "climat-energie-critair"
+     ],
+     "passage": "est sanctionné par une amende pouvant aller jusqu'à 450 €"
+    }
+   ]
+  },
+  "dpe": {
+   "titre": "DPE (diagnostic de performance énergétique)",
+   "texte": [
+    {
+     "texte": "Note de A à G donnée à un logement. Les logements classés G ne peuvent plus être loués ; ce sera le tour des F en 2028 et des E en 2034.",
+     "sources": [
+      "climat-energie-dpe"
+     ],
+     "passage": "les logements appartenant à la classe E"
+    },
+    {
+     "texte": "Les logements classés F et G sont appelés passoires énergétiques, ou passoires thermiques.",
+     "sources": [
+      "climat-energie-dpe-min"
+     ],
+     "passage": "Les passoires énergétiques (classes F et G du DPE)"
+    }
+   ]
+  },
+  "maprimerenov": {
+   "titre": "MaPrimeRénov’",
+   "texte": [
+    {
+     "texte": "Aide publique aux travaux de rénovation énergétique du logement, versée par l’Agence nationale de l’habitat.",
+     "sources": [
+      "climat-energie-mpr"
+     ],
+     "passage": "versée par l’Agence nationale de l’habitat"
+    }
+   ]
+  },
+  "leasing-social": {
+   "titre": "Leasing social",
+   "texte": [
+    {
+     "texte": "Location aidée d’une voiture électrique, sous condition de revenus. L’aide est déduite du premier loyer.",
+     "sources": [
+      "climat-energie-leasing"
+     ],
+     "passage": "Le professionnel fait l’avance de l’aide financière"
+    }
+   ]
+  },
+  "neutralite-carbone": {
+   "titre": "Neutralité carbone",
+   "texte": [
+    {
+     "texte": "Équilibre atteint quand les gaz à effet de serre encore émis sont compensés par ce qu’absorbent les « puits de carbone ».",
+     "sources": [
+      "climat-energie-snbc"
+     ],
+     "passage": "est compensé par la capacité d'absorption des puits de carbone"
+    }
+   ]
+  }
+ }
+}

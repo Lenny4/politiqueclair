@@ -1,0 +1,931 @@
+{
+ "id": "laicite",
+ "titre": "Laïcité",
+ "question": "Quelle place pour les religions dans la vie publique ?",
+ "description": "Loi de 1905, école, signes religieux, lieux de culte : les règles, les chiffres et les positions des candidats à la présidentielle 2027, avec les sources.",
+ "maj": "10 décembre 2026",
+ "essentiel": [
+  "Depuis la loi de 1905, l’État **garantit la liberté de croire ou non** et de pratiquer sa religion{{laicite-ceDossier|La République assure la liberté de conscience}}. Il ne paie et ne subventionne aucune religion{{laicite-ceDossier|La République ne reconnaît, ne salarie ni ne subventionne aucun culte}}, sauf exceptions, comme en [[laicite-concordat|Alsace-Moselle]]{{laicite-anDef|financement public des quatre cultes reconnus}}.",
+  "Porter un signe religieux est **libre dans la rue**{{laicite-anMineures|le port de signes religieux au sein de l’espace public est libre}}. C’est interdit aux [[laicite-neutralite|agents publics]]{{laicite-anMineures|des agents publics, en application du principe de neutralité}} et, s’il est très visible, aux élèves des écoles, collèges et lycées publics{{laicite-ceAbaya|une manifestation ostensible d’une appartenance religieuse}}.",
+  "Le Sénat a voté deux textes, **transmis à l’Assemblée** : l’un contre l’[[laicite-entrisme|entrisme]] islamiste, en mai 2026{{laicite-anEntrisme|Proposition de loi, adoptée par le Sénat}} ; l’autre contre les signes politiques ou religieux dans les compétitions sportives, en février 2025{{laicite-anSportTexte|Lors des compétitions départementales, régionales et nationales}}.",
+  "**Les candidats s’opposent** sur la loi de 1905 : certains veulent supprimer ses exceptions{{laicite-pp73}}. Ils s’opposent aussi sur les signes religieux. Pour les uns, la neutralité ne doit pas s’imposer au public{{laicite-eco172}}. D’autres veulent l’étendre aux usagers des services publics{{laicite-retConst|étendre par la loi la neutralité du service public aux usagers}}, interdire le voile aux moins de 15 ans ou l’interdire partout, par étapes, selon franceinfo{{laicite-attVoile|Il défend l'interdiction du voile aux moins de 15 ans}}{{laicite-lepVoile|de manière progressive}}."
+ ],
+ "vous": [
+  "**Dans la rue.** Votre tenue est libre, mais y cacher son visage est puni d’une amende de 150 € maximum{{laicite-anMineures|une contravention de deuxième classe de 150 euros maximum}}.",
+  "**Pendant les études.** À l’université, les étudiants peuvent porter un signe religieux{{laicite-anMineures|Tel est le cas, par exemple, à l’université}}.",
+  "**Au travail.** Le règlement d’une entreprise peut imposer la neutralité religieuse{{laicite-anDef|d’inscrire au sein de leur règlement intérieur}}. Cette règle doit être justifiée et proportionnée{{laicite-anDef|Elles doivent également être proportionnées au but recherché}}.",
+  "**À la cantine.** La commune n’est pas obligée de proposer un menu adapté à votre religion, mais elle peut le faire{{laicite-ceDossier|ne font obstacle à la proposition de repas de substitution}}."
+ ],
+ "chiffres": [
+  {
+   "valeur": "51 %",
+   "texte": "des 18-59 ans disaient ne pas avoir de religion en 2019-2020{{laicite-insee|déclare ne pas avoir de religion}}"
+  },
+  {
+   "valeur": "29 %",
+   "texte": "des 18-59 ans se disaient alors catholiques, 10 % musulmans et 10 % d’une autre religion{{laicite-insee|29 % des personnes âgées de 18 à 59 ans se déclarent catholiques}}"
+  },
+  {
+   "valeur": "11 638",
+   "texte": "atteintes à la laïcité signalées dans les services publics de 2022 à 2024, un nombre « assez faible » selon un rapport de l’Assemblée{{laicite-anDef|on comptabilise en effet 11 638 signalement}}"
+  },
+  {
+   "valeur": "96 %",
+   "texte": "des élèves du privé sous contrat sont dans l’enseignement catholique, selon un rapport de 2023{{laicite-ccPrive|la prépondérance de l’enseignement catholique (96 % des effectifs)}}"
+  }
+ ],
+ "explication": [
+  "**Qui entretient les églises ?** La plupart des églises catholiques appartiennent à l’État ou aux communes. Leur entretien est donc public{{laicite-ceDossier|laissés gratuitement à la disposition des associations cultuelles}}.",
+  "**Que change la loi de 2021 ?** Elle a créé un délit de « [[laicite-separatisme|séparatisme]] », qui punit les menaces contre un agent public pour échapper aux règles communes{{laicite-anDef|la création d’un « délit de séparatisme »}}. Les associations subventionnées doivent signer un [[laicite-cer|contrat d’engagement républicain]]{{laicite-anDef|la création d’un contrat d’engagement républicain}}. Le préfet peut fermer temporairement un lieu de culte où l’on appelle à la haine{{laicite-senat2021|donné au préfet la possibilité de prononcer la fermeture temporaire}}."
+ ],
+ "rubriques": [
+  [
+   "loi",
+   "Loi de 1905, Constitution"
+  ],
+  [
+   "ecole",
+   "École et université"
+  ],
+  [
+   "signes",
+   "Signes religieux en public"
+  ],
+  [
+   "islamisme",
+   "Séparatisme, intégrismes",
+   "laicite-separatisme"
+  ],
+  [
+   "lieux",
+   "Lieux de culte, associations"
+  ]
+ ],
+ "candidats": {
+  "arthaud": {
+   "loi": {
+    "texte": "Séparer complètement les Églises et l’État, y compris en Alsace-Moselle (texte de Lutte ouvrière, 2009)",
+    "sources": [
+     "laicite-loReligions"
+    ],
+    "passage": "Une complète séparation des Églises et de l’État"
+   },
+   "ecole": {
+    "texte": "Arrêter toute subvention à l’enseignement religieux (texte de Lutte ouvrière, 2009)",
+    "sources": [
+     "laicite-loReligions"
+    ],
+    "passage": "Il faut arrêter toute forme de subvention à l'enseignement religieux"
+   },
+   "signes": {
+    "texte": "Dénonce une « surenchère contre le voile » (éditorial de Lutte ouvrière, 2025)",
+    "sources": [
+     "laicite-loEdito"
+    ],
+    "passage": "ils se sont tous engagés dans une surenchère contre le voile"
+   },
+   "islamisme": {
+    "texte": "Combattre les « intégristes » de toutes les religions (texte de Lutte ouvrière, 2009)",
+    "sources": [
+     "laicite-loReligions"
+    ],
+    "passage": "Ces courants politiques sont des adversaires des travailleurs"
+   },
+   "lieux": null
+  },
+  "melenchon": {
+   "loi": {
+    "texte": "Appliquer strictement la laïcité, mettre fin au concordat d’Alsace-Moselle",
+    "sources": [
+     "laicite-mel"
+    ],
+    "passage": "Abroger le concordat d’Alsace-Moselle et les divers statuts spécifiques"
+   },
+   "ecole": {
+    "texte": "Refuser les financements publics pour construire des établissements confessionnels",
+    "sources": [
+     "laicite-mel"
+    ],
+    "passage": "Refuser les financements publics pour la construction d’édifices religieux"
+   },
+   "signes": {
+    "texte": "Interdire aux élus, ministres et préfets d’assister à des cérémonies religieuses au titre de leur fonction",
+    "sources": [
+     "laicite-mel"
+    ],
+    "passage": "Interdire aux élus locaux, parlementaires, ministres et préfets"
+   },
+   "islamisme": {
+    "texte": "Combattre « tous les communautarismes » et l’usage politique des religions",
+    "sources": [
+     "laicite-mel"
+    ],
+    "passage": "Combattre tous les communautarismes et l’usage politique des religions"
+   },
+   "lieux": {
+    "texte": "Abroger les mesures « liberticides » de la loi « séparatisme » et le contrat d’engagement républicain",
+    "sources": [
+     "laicite-melSecu"
+    ],
+    "passage": "Abroger les mesures liberticides de la loi dite"
+   }
+  },
+  "roussel": {
+   "loi": null,
+   "ecole": {
+    "texte": "Critique un texte visant le voile des mères en sortie scolaire (communiqué du PCF, 2019)",
+    "sources": [
+     "laicite-pcfVoile"
+    ],
+    "passage": "son texte attaque exclusivement les femmes musulmanes"
+   },
+   "signes": null,
+   "islamisme": null,
+   "lieux": null
+  },
+  "tondelier": {
+   "loi": {
+    "texte": "Appliquer la loi de 1905, recréer l’Observatoire de la laïcité, nommer un ministre de la Laïcité",
+    "sources": [
+     "laicite-eco173"
+    ]
+   },
+   "ecole": null,
+   "signes": {
+    "texte": "Neutralité pour les agents publics, pas pour les usagers ni les habitants",
+    "sources": [
+     "laicite-eco172"
+    ]
+   },
+   "islamisme": {
+    "texte": "Abroger la loi « séparatisme », utiliser celle de 1905 contre les pratiques « obscurantistes et sectaires »",
+    "sources": [
+     "laicite-eco173"
+    ]
+   },
+   "lieux": null
+  },
+  "glucksmann": {
+   "loi": {
+    "texte": "Abolir peu à peu les régimes qui dérogent à la loi de 1905",
+    "sources": [
+     "laicite-pp73"
+    ]
+   },
+   "ecole": {
+    "texte": "Garantir la laïcité à l’école",
+    "sources": [
+     "laicite-pp73"
+    ]
+   },
+   "signes": null,
+   "islamisme": null,
+   "lieux": {
+    "texte": "Maintenir la protection policière et militaire des lieux juifs et musulmans, la renforcer si nécessaire",
+    "sources": [
+     "laicite-pp80"
+    ]
+   }
+  },
+  "lassalle": {
+   "loi": null,
+   "ecole": null,
+   "signes": null,
+   "islamisme": null,
+   "lieux": null
+  },
+  "polony": {
+   "loi": null,
+   "ecole": {
+    "texte": "Amplifier la formation des enseignants à la défense de la laïcité",
+    "sources": [
+     "laicite-polProf"
+    ],
+    "passage": "poursuivre et amplifier le travail de formation de tous les enseignants"
+   },
+   "signes": null,
+   "islamisme": {
+    "texte": "« Ne plus céder face à l’islamisme »",
+    "sources": [
+     "laicite-polVideo"
+    ],
+    "passage": "ne plus céder face à l’islamisme"
+   },
+   "lieux": null
+  },
+  "riner": {
+   "loi": null,
+   "ecole": null,
+   "signes": {
+    "texte": "Sur le voile dans le sport : penser « plus égalité que s’acharner sur une seule et même religion » (2025)",
+    "sources": [
+     "laicite-riner"
+    ],
+    "passage": "pensons plus égalité que s'acharner sur une seule et même religion"
+   },
+   "islamisme": null,
+   "lieux": null
+  },
+  "villepin": {
+   "loi": {
+    "texte": "Appliquer pleinement la loi de 1905",
+    "sources": [
+     "laicite-vilSorbonne"
+    ],
+    "passage": "La loi de 1905 est une grande loi"
+   },
+   "ecole": {
+    "texte": "Créer une commission laïcité dans chaque école, avec élèves, parents et enseignants",
+    "sources": [
+     "laicite-vilEcole"
+    ],
+    "passage": "en créant une commission laïcité du conseil d’école"
+   },
+   "signes": {
+    "texte": "Critique une « police vestimentaire » autour du voile",
+    "sources": [
+     "laicite-vilPiege"
+    ],
+    "passage": "pris dans les surenchères de la police vestimentaire"
+   },
+   "islamisme": {
+    "texte": "Refuse l’« assimilation de l’islam à l’islamisme »",
+    "sources": [
+     "laicite-vilPiege"
+    ],
+    "passage": "L’assimilation de l’islam à l’islamisme d’abord"
+   },
+   "lieux": null
+  },
+  "attal": {
+   "loi": {
+    "texte": "Défend la laïcité comme une garantie de croire ou de ne pas croire",
+    "sources": [
+     "laicite-attVerite"
+    ],
+    "passage": "défendu la laïcité comme une garantie de liberté"
+   },
+   "ecole": {
+    "texte": "Garder l’interdiction de l’abaya à l’école",
+    "sources": [
+     "laicite-attEcole"
+    ],
+    "passage": "préserver les enfants des influences religieuses"
+   },
+   "signes": {
+    "texte": "Interdire le voile aux moins de 15 ans (propos de 2025)",
+    "sources": [
+     "laicite-attVoile"
+    ],
+    "passage": "Il défend l'interdiction du voile aux moins de 15 ans"
+   },
+   "islamisme": {
+    "texte": "Cite l’« entrisme » parmi trois menaces majeures",
+    "sources": [
+     "laicite-attTf1"
+    ],
+    "passage": "Trois menaces majeures bloquent la sécurité du pays"
+   },
+   "lieux": null
+  },
+  "philippe": {
+   "loi": {
+    "texte": "Veut que l’intégration des étrangers passe par l’adhésion à la laïcité",
+    "sources": [
+     "laicite-phi"
+    ],
+    "passage": "l’adhésion aux valeurs républicaines, notamment la laïcité"
+   },
+   "ecole": null,
+   "signes": null,
+   "islamisme": {
+    "texte": "Combattre l’« islamisme », éradiquer les Frères musulmans et les organisations affiliées",
+    "sources": [
+     "laicite-phi"
+    ],
+    "passage": "veut combattre l’islamisme et éradiquer les Frères musulmans"
+   },
+   "lieux": null
+  },
+  "retailleau": {
+   "loi": {
+    "texte": "Préciser la laïcité et inscrire les « racines judéo-chrétiennes » dans la Constitution",
+    "sources": [
+     "laicite-retConst"
+    ],
+    "passage": "Expliciter dans la Constitution la portée du principe de laïcité"
+   },
+   "ecole": {
+    "texte": "Étendre la neutralité aux accompagnateurs de sorties scolaires",
+    "sources": [
+     "laicite-retEcole"
+    ],
+    "passage": "Étendre la neutralité de la loi de 2004 aux accompagnateurs"
+   },
+   "signes": {
+    "texte": "Pouvoir imposer la neutralité religieuse aux usagers des services publics",
+    "sources": [
+     "laicite-retConst"
+    ],
+    "passage": "étendre par la loi la neutralité du service public aux usagers"
+   },
+   "islamisme": {
+    "texte": "Créer un délit « d’atteinte aux principes fondamentaux de la République » (proposition de loi de 2026)",
+    "sources": [
+     "laicite-senatEntrisme7"
+    ]
+   },
+   "lieux": {
+    "texte": "Exiger l’accord du préfet pour construire un lieu de culte (proposition de loi de 2026)",
+    "sources": [
+     "laicite-senatEntrisme9"
+    ]
+   }
+  },
+  "lisnard": {
+   "loi": null,
+   "ecole": {
+    "texte": "Interdire le voile à l’université",
+    "sources": [
+     "laicite-lisSecu"
+    ],
+    "passage": "interdiction du voile à l’université"
+   },
+   "signes": {
+    "texte": "Interdire les signes « politico-religieux » ostentatoires sur les plages",
+    "sources": [
+     "laicite-lis"
+    ],
+    "passage": "interdire les signes politico-religieux ostentatoires"
+   },
+   "islamisme": {
+    "texte": "Interdire les Frères musulmans et les réseaux salafistes",
+    "sources": [
+     "laicite-lis"
+    ],
+    "passage": "interdire et démanteler les réseaux salafistes"
+   },
+   "lieux": {
+    "texte": "Contrôler toutes les mosquées et fermer celles « à risque »",
+    "sources": [
+     "laicite-lis"
+    ],
+    "passage": "le contrôle effectif de toutes les mosquées"
+   }
+  },
+  "dupont-aignan": {
+   "loi": null,
+   "ecole": {
+    "texte": "Interdire les signes religieux ostentatoires dans l’enseignement supérieur",
+    "sources": [
+     "laicite-ndaSup"
+    ],
+    "passage": "l’interdiction du port de signes religieux ostentatoires"
+   },
+   "signes": {
+    "texte": "Interdire les signes religieux visibles dans les services publics ; les entreprises pourront faire de même",
+    "sources": [
+     "laicite-nda"
+    ],
+    "passage": "Interdire tous les signes religieux visibles dans le service public"
+   },
+   "islamisme": {
+    "texte": "Punir de 10 ans de prison les prédicateurs « subversifs et séditieux »",
+    "sources": [
+     "laicite-nda"
+    ],
+    "passage": "Instaurer une peine de 10 ans de prison"
+   },
+   "lieux": {
+    "texte": "Faire signer un serment à la République avant d’ouvrir une mosquée",
+    "sources": [
+     "laicite-nda"
+    ],
+    "passage": "Conditionner l’ouverture d’une mosquée à la signature"
+   }
+  },
+  "le-pen": {
+   "loi": {
+    "texte": "Inscrire dans la Constitution qu’il n’y a qu’une seule « communauté nationale »",
+    "sources": [
+     "laicite-lepOrleans"
+    ],
+    "passage": "Nous inscrirons ce principe fondateur"
+   },
+   "ecole": {
+    "texte": "Interdire le voile à l’université et pendant les sorties scolaires",
+    "sources": [
+     "laicite-lepVoile"
+    ],
+    "passage": "en commençant par un décret ciblant"
+   },
+   "signes": {
+    "texte": "Interdire le voile progressivement, d’abord dans les fédérations sportives et les bâtiments publics",
+    "sources": [
+     "laicite-lepVoile"
+    ],
+    "passage": "de manière progressive"
+   },
+   "islamisme": {
+    "texte": "Organiser un référendum contre les « idéologies islamistes », interdire les Frères musulmans",
+    "sources": [
+     "laicite-lepVoile"
+    ],
+    "passage": "un référendum dont l'objectif"
+   },
+   "lieux": {
+    "texte": "Lutter contre les « mosquées radicales » et leurs financements",
+    "sources": [
+     "laicite-lepVoile"
+    ],
+    "passage": "contre les mosquées radicales"
+   }
+  },
+  "zemmour": {
+   "loi": null,
+   "ecole": null,
+   "signes": {
+    "texte": "Interdire le voile dans la rue (entretien de 2022)",
+    "sources": [
+     "laicite-zem"
+    ],
+    "passage": "en interdisant par exemple le voile dans la rue"
+   },
+   "islamisme": null,
+   "lieux": null
+  }
+ },
+ "debat": [
+  {
+   "titre": "Abroger la loi de 2021 sur le séparatisme",
+   "pour": "Selon le Sénat, elle a renforcé « le sentiment de défiance des cultes »{{laicite-senat2021|essentiellement conforté le sentiment de défiance des cultes}}, et son délit de séparatisme est resté « largement théorique »{{laicite-senat2021|semble donc être resté un instrument largement théorique}}.",
+   "contre": "Selon le même rapport du Sénat, pouvoir fermer temporairement un lieu de culte est « nécessaire »{{laicite-senat2021|Une mesure nécessaire : la fermeture temporaire}} : cela évite de devoir invoquer le terrorisme{{laicite-senat2021|sans avoir à se fonder sur les dispositions existantes en matière de terrorisme}}."
+  },
+  {
+   "titre": "Interdire le voile aux mineures dans la rue",
+   "pour": "Selon le rapporteur à l’Assemblée, on peut considérer qu’un signe religieux porté par un mineur relève plus du choix des parents que du sien{{laicite-anMineures|davantage de la volonté parentale que de l’intention des mineurs}}.",
+   "contre": "Selon le même rapport, le principe d’égalité peut faire obstacle à une loi qui ne vise qu’un signe religieux et qu’un public{{laicite-anMineures|le respect du principe d’égalité peut également constituer un obstacle}}."
+  },
+  {
+   "titre": "Interdire les signes religieux à l’université",
+   "pour": "Selon le Conseil d’État, la Cour européenne des droits de l’homme laisse aux États une grande liberté sur ce sujet, y compris à l’université{{laicite-ceDossier|La Cour EDH laisse une grande marge de manœuvre aux Etats}}.",
+   "contre": "Selon un rapport de l’Assemblée, la loi garantit aux étudiants la liberté d’expression, s’ils ne perturbent pas les cours{{laicite-anMineures|dans des conditions qui ne portent pas atteinte aux activités}}."
+  }
+ ],
+ "vote": {
+  "titre": "Qui a voté le texte sur les Frères musulmans ?",
+  "texte": [
+   "Le 22 janvier 2026, l’Assemblée a adopté une résolution sur la mouvance des Frères musulmans : **157 pour, 101 contre, 1 abstention**{{laicite-scrutin}}.",
+   "Ce texte n’est pas une loi : il invite l’Union européenne à les considérer comme une organisation terroriste{{laicite-anFreres|invite donc l’UE à considérer la confrérie}}. Le rapport reconnaît que leurs moyens diffèrent de ceux des groupes terroristes, mais juge leur but identique{{laicite-anFreres|diffère donc de celle des groupes terroristes par ses moyens}}. Le groupe socialiste a opposé un avis selon lequel cette mesure ne respecte pas le droit européen{{laicite-anFreres|juridiquement irrecevable dans la mesure où}}."
+  ],
+  "pour": 157,
+  "contre": 101,
+  "abst": 1,
+  "groupes": [
+   [
+    "La France insoumise",
+    0,
+    47,
+    0
+   ],
+   [
+    "Gauche démocrate et républicaine (dont PCF)",
+    0,
+    6,
+    0
+   ],
+   [
+    "Écologiste et Social",
+    0,
+    23,
+    0
+   ],
+   [
+    "Socialistes",
+    0,
+    25,
+    0
+   ],
+   [
+    "LIOT",
+    2,
+    0,
+    0
+   ],
+   [
+    "Les Démocrates",
+    10,
+    0,
+    1
+   ],
+   [
+    "Ensemble pour la République",
+    22,
+    0,
+    0
+   ],
+   [
+    "Horizons",
+    9,
+    0,
+    0
+   ],
+   [
+    "Droite Républicaine",
+    40,
+    0,
+    0
+   ],
+   [
+    "Union des droites",
+    7,
+    0,
+    0
+   ],
+   [
+    "Rassemblement National",
+    65,
+    0,
+    0
+   ],
+   [
+    "Non inscrits",
+    2,
+    0,
+    0
+   ]
+  ],
+  "source": "laicite-scrutin"
+ },
+ "sources": {
+  "laicite-anDef": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2203 sur la définition de la laïcité",
+   "date": "publié en décembre 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2203.html"
+  },
+  "laicite-anMineures": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2338 sur le port du voile par les mineures",
+   "date": "publié en janvier 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2338.html"
+  },
+  "laicite-anFreres": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, rapport n° 2344 sur la mouvance des Frères musulmans",
+   "date": "publié en janvier 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2344.html"
+  },
+  "laicite-scrutin": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, scrutin public n° 5106",
+   "date": "22 janvier 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5106",
+   "preuve": "L'Assemblée nationale a adopté"
+  },
+  "laicite-anEntrisme": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Assemblée nationale, dossier « Lutter contre l’entrisme islamiste en France »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53936"
+  },
+  "laicite-anSportTexte": {
+   "type": "officiel",
+   "court": "Assemblée nationale",
+   "nom": "Proposition de loi n° 993 sur la laïcité dans le sport, adoptée par le Sénat",
+   "date": "19 février 2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B0993.html"
+  },
+  "laicite-ceDossier": {
+   "type": "officiel",
+   "court": "Conseil d’État",
+   "nom": "Conseil d’État, « Le juge administratif et l’application du principe de laïcité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/dossiers-thematiques/le-juge-administratif-et-l-application-du-principe-de-laicite"
+  },
+  "laicite-ceAbaya": {
+   "type": "officiel",
+   "court": "Conseil d’État",
+   "nom": "Conseil d’État, « L’interdiction du port de tenues de type abaya à l’école est conforme à la loi »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.conseil-etat.fr/actualites/laicite-l-interdiction-du-port-de-tenues-de-type-abaya-a-l-ecole-est-conforme-a-la-loi"
+  },
+  "laicite-insee": {
+   "type": "officiel",
+   "court": "Insee",
+   "nom": "Insee, « La diversité religieuse en France »",
+   "date": "publié en 2023",
+   "url": "https://www.insee.fr/fr/statistiques/6793308"
+  },
+  "laicite-ccPrive": {
+   "type": "officiel",
+   "court": "Cour des comptes",
+   "nom": "Cour des comptes, « L’enseignement privé sous contrat »",
+   "date": "publié en 2023",
+   "url": "https://www.ccomptes.fr/fr/publications/lenseignement-prive-sous-contrat"
+  },
+  "laicite-senat2021": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport sur l’application de la loi du 24 août 2021",
+   "date": "publié en mars 2024",
+   "url": "https://www.senat.fr/rap/r23-383/r23-383_mono.html"
+  },
+  "laicite-senatEntrisme6": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport n° 575 sur la proposition de loi contre l’entrisme islamiste, p. 6",
+   "date": "29 avril 2026",
+   "url": "https://www.senat.fr/rap/l25-575/l25-5751.pdf#page=6",
+   "preuve": "une idéologie islamiste politique qui n’appelle pas forcément à des"
+  },
+  "laicite-senatEntrisme7": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport n° 575 sur la proposition de loi contre l’entrisme islamiste, p. 7",
+   "date": "29 avril 2026",
+   "url": "https://www.senat.fr/rap/l25-575/l25-5751.pdf#page=7",
+   "preuve": "L’article 1er modifie le code pénal afin de créer un nouveau délit"
+  },
+  "laicite-senatEntrisme9": {
+   "type": "officiel",
+   "court": "Sénat",
+   "nom": "Sénat, rapport n° 575 sur la proposition de loi contre l’entrisme islamiste, p. 9",
+   "date": "29 avril 2026",
+   "url": "https://www.senat.fr/rap/l25-575/l25-5751.pdf#page=9",
+   "preuve": "en prévoyant un avis conforme du"
+  },
+  "laicite-loReligions": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, « Les religions »",
+   "date": "publié en 2009",
+   "url": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/qui-sommes-nous-religions"
+  },
+  "laicite-loEdito": {
+   "type": "candidat",
+   "court": "Lutte ouvrière",
+   "nom": "Lutte ouvrière, éditorial « Contre le racisme »",
+   "date": "2 juin 2025",
+   "url": "https://www.lutte-ouvriere.org/portail/editoriaux/contre-racisme-divisions-alimentees-par-droite-lextreme-droite-184763.html"
+  },
+  "laicite-mel": {
+   "type": "candidat",
+   "court": "Programme de Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, « Une République laïque »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1"
+  },
+  "laicite-melSecu": {
+   "type": "candidat",
+   "court": "Programme de Jean-Luc Mélenchon",
+   "nom": "Jean-Luc Mélenchon, programme, partie 3, chapitre 4",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4"
+  },
+  "laicite-pcfVoile": {
+   "type": "candidat",
+   "court": "PCF",
+   "nom": "PCF, communiqué sur le voile et les sorties scolaires",
+   "date": "octobre 2019",
+   "url": "https://www.pcf.fr/actualite_en_agitant_le_voile_l_extr_me_droite_la_droite_et_une_partie_du_gouvernement_utilisent_la_vieille_ficelle_du_diviser_pour_mieux_r_gner_ne_tombons_pas_dans_le_pi_ge"
+  },
+  "laicite-eco172": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 172",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=172",
+   "preuve": "La laïcité impose la neutralité au"
+  },
+  "laicite-eco173": {
+   "type": "candidat",
+   "court": "Les Écologistes",
+   "nom": "Les Écologistes, programme, p. 173",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=173",
+   "preuve": "Abroger la loi séparatisme"
+  },
+  "laicite-pp73": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 73",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=73",
+   "preuve": "Garantir la laïcité à l’école"
+  },
+  "laicite-pp80": {
+   "type": "candidat",
+   "court": "Place publique",
+   "nom": "Place publique, projet, p. 80",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf#page=80",
+   "preuve": "Agir pour la sécurité des lieux culturels et religieux"
+  },
+  "laicite-polProf": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, « Professeurs »",
+   "date": "propos du 16 octobre 2026",
+   "url": "https://www.npolony.fr/projet/professeurs"
+  },
+  "laicite-polVideo": {
+   "type": "candidat",
+   "court": "Natacha Polony",
+   "nom": "Natacha Polony, vidéos",
+   "date": "16 octobre 2026",
+   "url": "https://www.npolony.fr/videos"
+  },
+  "laicite-riner": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Port du voile dans le sport : Teddy Riner prône l’égalité »",
+   "date": "24 mars 2025",
+   "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/port-du-voile-dans-le-sport-teddy-riner-prone-l-egalite-plutot-que-s-acharner-sur-une-seule-religion_7149225.html"
+  },
+  "laicite-vilSorbonne": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, « Le moment français »",
+   "date": "27 mars 2026",
+   "url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html"
+  },
+  "laicite-vilEcole": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, « Refonder l’école pour refaire société »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html"
+  },
+  "laicite-vilPiege": {
+   "type": "candidat",
+   "court": "La France humaniste",
+   "nom": "Dominique de Villepin, « La France face au piège identitaire »",
+   "date": "16 novembre 2025",
+   "url": "https://lafrancehumaniste.fr/articles/la-france-face-au-piege-identitaire.html"
+  },
+  "laicite-attEcole": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, entretien sur franceinfo",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-veut-remettre-l-exigence-au-coeur-de-l-ecole-et-transformer-le-modele-francais-sur-france-info"
+  },
+  "laicite-attVerite": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, « L’heure de vérité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-heure-de-verite-temps-d-avance-france"
+  },
+  "laicite-attTf1": {
+   "type": "candidat",
+   "court": "Gabriel Attal",
+   "nom": "Gabriel Attal, entretien sur TF1",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://attalpresident.fr/actualites/gabriel-attal-20h-tf1-quatre-chantiers-capitaux-pour-la-france"
+  },
+  "laicite-attVoile": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « La laïcité est aujourd’hui menacée, estime Gabriel Attal »",
+   "date": "décembre 2025",
+   "url": "https://www.franceinfo.fr/societe/religion/religion-laicite/120-ans-de-la-loi-de-1905-la-laicite-est-aujourd-hui-menacee-estime-gabriel-attal_7665604.html"
+  },
+  "laicite-phi": {
+   "type": "candidat",
+   "court": "Édouard Philippe",
+   "nom": "Édouard Philippe, programme, « Immigration »",
+   "date": "mis à jour le 18 novembre 2026",
+   "url": "https://www.edouardphilippe.fr/programme/immigration"
+  },
+  "laicite-retConst": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Inscrire la laïcité dans la Constitution »",
+   "date": "mis à jour le 22 septembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution"
+  },
+  "laicite-retEcole": {
+   "type": "candidat",
+   "court": "Bruno Retailleau",
+   "nom": "Bruno Retailleau, « Protéger les professeurs et faire respecter la laïcité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion"
+  },
+  "laicite-lis": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, questions sur la laïcité",
+   "date": "mis à jour le 16 octobre 2026",
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-la-laicite-face-a-l-islamisme/"
+  },
+  "laicite-lisSecu": {
+   "type": "candidat",
+   "court": "Nouvelle Énergie",
+   "nom": "Nouvelle Énergie, programme, « Sécurité »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/"
+  },
+  "laicite-nda": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, « Immigration et assimilation »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+  },
+  "laicite-ndaSup": {
+   "type": "candidat",
+   "court": "Debout la France",
+   "nom": "Debout la France, « Enseignement supérieur »",
+   "date": "consulté le 9 décembre 2026",
+   "url": "https://www.debout-la-france.fr/projet/enseignement-superieur/"
+  },
+  "laicite-lepVoile": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Marine Le Pen souhaite interdire le voile islamique de manière progressive »",
+   "date": "16 septembre 2026",
+   "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-souhaite-interdire-le-voile-islamique-de-maniere-progressive_8196287.html"
+  },
+  "laicite-lepOrleans": {
+   "type": "candidat",
+   "court": "Marine Le Pen",
+   "nom": "Marine Le Pen, discours d’Orléans",
+   "date": "25 octobre 2026",
+   "url": "https://www.marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans"
+  },
+  "laicite-zem": {
+   "type": "media",
+   "court": "franceinfo",
+   "nom": "franceinfo, « Éric Zemmour invité du 20 Heures »",
+   "date": "2022",
+   "url": "https://www.franceinfo.fr/politique/parti-reconquete/presidentielle-2022-de-nombreux-musulmans-ne-pratiquent-pas-de-facon-discrete-leur-religion-selon-eric-zemmour-invite-du-20heures_5051980.html"
+  }
+ },
+ "glossaire": {
+  "laicite-concordat": {
+   "titre": "Concordat d’Alsace-Moselle",
+   "texte": [
+    {
+     "texte": "Accord de 1801 toujours appliqué en Alsace et en Moselle, qui n’étaient pas françaises en 1905. Quatre cultes y sont financés : catholique, luthérien, réformé et israélite.",
+     "sources": [
+      "laicite-anDef"
+     ],
+     "passage": "encore régis par le Concordat de 1801"
+    }
+   ]
+  },
+  "laicite-neutralite": {
+   "titre": "Neutralité",
+   "texte": [
+    {
+     "texte": "Obligation pour les agents publics : ils ne peuvent pas montrer leur religion au travail.",
+     "sources": [
+      "laicite-anMineures"
+     ],
+     "passage": "des agents publics, en application du principe de neutralité"
+    }
+   ]
+  },
+  "laicite-separatisme": {
+   "titre": "Séparatisme",
+   "texte": [
+    {
+     "texte": "Pour le Sénat, idéologie « islamiste politique » qui place les lois religieuses au-dessus de celles de la République, sans forcément appeler à la violence.",
+     "sources": [
+      "laicite-senatEntrisme6"
+     ]
+    }
+   ]
+  },
+  "laicite-entrisme": {
+   "titre": "Entrisme",
+   "texte": [
+    {
+     "texte": "Pour le Sénat, stratégie discrète pour prendre de l’influence dans les institutions, afin de faire passer la loi religieuse avant celle de la République.",
+     "sources": [
+      "laicite-senatEntrisme6"
+     ]
+    }
+   ]
+  },
+  "laicite-cer": {
+   "titre": "Contrat d’engagement républicain",
+   "texte": [
+    {
+     "texte": "Contrat que doit signer toute association qui demande une subvention publique. Si elle ne le respecte pas, la subvention peut être retirée.",
+     "sources": [
+      "laicite-anDef"
+     ],
+     "passage": "retirer les subventions accordées en cas de violation"
+    }
+   ]
+  }
+ }
+}

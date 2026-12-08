@@ -246,7 +246,7 @@
    },
    "tva": null,
    "prix": {
-    "texte": "Outre-mer : plafonner les prix des produits essentiels (projet de Place publique).",
+    "texte": "Outre-mer : plafonner les prix des produits essentiels.",
     "sources": [
      "pouvoir-achat-pp65"
     ]
@@ -258,7 +258,7 @@
     ]
    },
    "aides": {
-    "texte": "Aller vers une aide minimale unique, aussi pour les moins de 25 ans (projet de Place publique).",
+    "texte": "Aller vers une aide minimale unique, aussi pour les moins de 25 ans.",
     "sources": [
      "pouvoir-achat-pp53"
     ]

@@ -67,7 +67,7 @@
  "candidats": {
   "arthaud": {
    "police": {
-    "texte": "Contre la présomption de légitime défense des policiers (journal de Lutte ouvrière)",
+    "texte": "Contre la présomption de légitime défense des policiers",
     "sources": [
      "securite-loArmes"
     ],
@@ -84,7 +84,7 @@
     "passage": "Ne plus considérer les consommateurs comme des délinquants"
    },
    "justice": {
-    "texte": "Dénonce le manque de moyens des magistrats (éditorial de Lutte ouvrière)",
+    "texte": "Dénonce le manque de moyens des magistrats",
     "sources": [
      "securite-loJustice"
     ],
