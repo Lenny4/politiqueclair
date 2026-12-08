@@ -10,7 +10,13 @@
         ],
         "passage": "Nathalie Arthaud (Lutte ouvrière)"
       },
-      "age": null,
+      "age": {
+        "texte": "60 ans, selon Ici Roussillon",
+        "sources": [
+          "loIci"
+        ],
+        "passage": "le retour de la retraite à 60 ans"
+      },
       "duree": null,
       "capi": null,
       "reforme": null,
@@ -173,15 +179,19 @@
         ]
       },
       "penible": {
-        "texte": "60 ans en priorité pour ceux qui ont commencé tôt ou exercé un métier pénible",
+        "texte": "60 ans en priorité pour ceux qui ont travaillé tôt et dans des conditions pénibles",
         "sources": [
-          "fiRetraites"
-        ],
-        "passage": "ayant commencé à travailler tôt ou ayant exercé un métier pénible"
+          "ecolo116"
+        ]
       },
-      "pensions": null,
+      "pensions": {
+        "texte": "Minimum contributif et minimum vieillesse relevés peu à peu jusqu’au seuil de pauvreté",
+        "sources": [
+          "ecolo117"
+        ]
+      },
       "finance": {
-        "texte": "Hausse des cotisations vieillesse de 0,2 point par an pendant le quinquennat",
+        "texte": "Hausse des cotisations vieillesse de 0,2 point par an pendant le quinquennat, cotisations étendues à l’épargne salariale",
         "sources": [
           "ecolo117"
         ]
@@ -818,7 +828,13 @@
       "reforme": null,
       "penible": null,
       "pensions": null,
-      "finance": null,
+      "finance": {
+        "texte": "Baisse des dépenses et hausse du taux d’emploi",
+        "sources": [
+          "e1Direct"
+        ],
+        "passage": "On a un plan de baisse des dépenses"
+      },
       "candidature": {
         "texte": "Déclarée",
         "sources": [

@@ -929,5 +929,12 @@
     "nom": "Insee, « Les écarts d’espérance de vie entre cadres et ouvriers »",
     "date": "juillet 2024",
     "url": "https://www.insee.fr/fr/statistiques/8220688?sommaire=8208818"
+  },
+  "loIci": {
+    "type": "candidat",
+    "court": "Ici Roussillon",
+    "nom": "Article d’Ici Roussillon sur le meeting de Nathalie Arthaud, repris par Lutte ouvrière",
+    "date": "29 novembre 2026",
+    "url": "https://www.lutte-ouvriere.org/portail/revue-de-presse/candidate-hors-categorie-nathalie-arthaud-lo-meeting-perpignan-presenter-programme-lutte-210283.html"
   }
 }
