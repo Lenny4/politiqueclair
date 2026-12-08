@@ -22,6 +22,7 @@ const termes = Object.entries(glossaire) as [string, any][];
 </dialog>
 <dialog id="depute" aria-labelledby="depute-nom">
   <div class="entete"><h2 id="depute-nom"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
+  <figure class="photo" hidden></figure>
   <dl></dl>
   <p class="etat" role="status" data-sans-source="état du chargement" hidden></p>
   <a class="bouton" target="_blank" rel="noopener">Sa fiche sur le site de l’Assemblée</a>
@@ -70,6 +71,8 @@ const termes = Object.entries(glossaire) as [string, any][];
     fiche!.querySelector('h2')!.textContent = p[3];
     fiche!.querySelector<HTMLAnchorElement>('.bouton')!.href = page;
     dl.replaceChildren();
+    const photo = fiche!.querySelector<HTMLElement>('.photo')!;
+    photo.hidden = true; photo.replaceChildren();
     ligne('Lieu d’élection', p[4]);
     ligne('Groupe à l’Assemblée', p[5]);
     const groupe = dl.lastElementChild!.querySelector('dd span')!;
@@ -82,6 +85,12 @@ const termes = Object.entries(glossaire) as [string, any][];
     catch { if (ouverte === p[2]) etat.textContent = 'Le reste de la fiche n’a pas pu être chargé.'; return; }
     if (ouverte !== p[2]) return; // une autre fiche a été ouverte entre-temps
     etat.hidden = true;
+    if (d.photo) {
+      const legende = el('figcaption');
+      legende.append(lien(d.photo.page, 'Photo'), ` : ${d.photo.auteur ?? 'Wikimedia Commons'}, `, d.photo.licenceUrl ? lien(d.photo.licenceUrl, d.photo.licence) : d.photo.licence, '.');
+      photo.append(el('img', '', { src: `/images/deputes/${p[2]}.jpg`, alt: `Photo de ${p[3]}` }), legende);
+      photo.hidden = false;
+    }
     if (d.roleGroupe) groupe.firstChild!.textContent += ` (${d.roleGroupe.toLowerCase()})`;
     ligne('Mandat en cours', d.depuis && `Depuis le ${d.depuis}`, `${page}/fonctions`);
     ligne('Commission', d.commission);

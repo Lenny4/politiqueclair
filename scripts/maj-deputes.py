@@ -28,6 +28,7 @@ def jour(d):
 z = zipfile.ZipFile(io.BytesIO(telecharger(ZIP, 'amo.zip')))
 acteurs = {n[12:-5]: json.loads(z.read(n))['acteur'] for n in z.namelist() if '/acteur/' in n}
 organes = {n[12:-5]: json.loads(z.read(n))['organe'] for n in z.namelist() if '/organe/' in n}
+photos = json.load(open('src/data/photos-deputes.json'))  # scripts/maj-photos.py
 ids = [p[2] for p in json.load(open('public/hemicycle.json')) if len(p) > 2]
 
 def fiche(a):
@@ -79,6 +80,7 @@ def fiche(a):
     for nom, q in com: c.setdefault(nom, []).append(q)
     if c: d['commission'] = [f'{nom} ({role(qs).lower()})' for nom, qs in c.items()]
     if fonctions: d['fonctions'] = {t: sorted([nom] if role(qs) == 'Membre' else [nom, role(qs)] for nom, qs in fonctions[t].items()) for t in dict.fromkeys(TYPES.values()) if t in fonctions}
+    if a in photos: d['photo'] = photos[a]
     return a, d
 
 with ThreadPoolExecutor(3) as ex: res = dict(ex.map(fiche, ids))
