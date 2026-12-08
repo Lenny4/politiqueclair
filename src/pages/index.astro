@@ -1,31 +1,58 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ref from '../components/Ref.astro';
+import Credit from '../components/Credit.astro';
+import retraites from '../data/retraites.json';
+import images from '../data/images.json';
+import { idCandidat } from '../logos';
+// Déjà rangés de la gauche vers la droite.
+const candidats = retraites.candidats.map(c => ({ nom: c.nom, photo: (images.candidats as any)[c.nom] }));
+const AVENIR = ['Logement', 'Santé', 'Immigration', 'Énergie', 'Pouvoir d’achat'];
 ---
 <Base titre="PolitiqueClair : comprendre la présidentielle 2027" description="Les grands sujets de la présidentielle 2027 expliqués en cinq minutes, sources à l’appui.">
-  <div class="intro" data-sans-source="présentation du site">
-    <h1>Comprendre avant de voter</h1>
-    <p class="chapo">Les sujets de la présidentielle 2027 expliqués en cinq minutes. Chaque information a sa source : cliquez sur les numéros entre crochets.</p>
-    <a class="bouton" href="/sujets/retraites/">Comprendre les retraites</a>
+  <div class="intro accueil">
+    <div data-sans-source="présentation du site">
+      <h1>Comprendre avant de voter</h1>
+      <p class="chapo">Les sujets de la présidentielle 2027 expliqués en cinq minutes. Chaque information a sa source : cliquez sur les numéros entre crochets.</p>
+      <div class="actions"><a class="bouton" href="/sujets/retraites/">Comprendre les retraites</a><button type="button" class="bouton second mon-depute">Trouver mon député</button></div>
+    </div>
+    <div class="dates">
+      <h2>Dates à retenir</h2>
+      <dl>
+        <div><dt>12 mars 2027</dt><dd>Date limite pour s’inscrire sur les listes électorales (cas général)<Ref s="spInscription" passage="vous devez vous inscrire au plus tard le 12 mars 2027" /> <span class="reste" data-date="2027-03-12"></span></dd></div>
+        <div><dt>18 avril 2027</dt><dd>Premier tour<Ref s="spDates" passage="Le premier tour se déroulera le 18 avril 2027" /> <span class="reste" data-date="2027-04-18"></span></dd></div>
+        <div><dt>2 mai 2027</dt><dd>Second tour<Ref s="spDates" passage="le second tour le 2 mai 2027" /> <span class="reste" data-date="2027-05-02"></span></dd></div>
+      </dl>
+    </div>
   </div>
+  <section data-sans-source="navigation">
+    <h2>Les sujets</h2>
+    <div class="sujets">
+      <a class="sujet" href="/sujets/retraites/"><strong>Retraites</strong><span>À quel âge partir, et qui paie ?</span><span class="suite">Lire en 5 minutes</span></a>
+      <div class="sujet bientot"><strong>À venir</strong><ul>{AVENIR.map(s => <li>{s}</li>)}</ul></div>
+    </div>
+  </section>
+  <section data-sans-source="navigation">
+    <h2>Les candidats</h2>
+    <p>Cliquez sur un visage pour ouvrir la fiche. De la gauche vers la droite. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
+    <article>
+      <ul class="visages">{candidats.map(c => <li><button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog"><img class="portrait" src={c.photo.fichier} alt="" width="96" height="112" loading="lazy" /><span>{c.nom}</span></button></li>)}</ul>
+      <details class="credits-photos"><summary>Crédits des photos</summary><ul>{candidats.map(c => <li class="credit">{c.nom}. <Credit type="Photo" i={c.photo} /></li>)}</ul></details>
+    </article>
+  </section>
   <section data-sans-source="présentation du site">
-    <div class="essentiel">
-      <h2>Qui est votre député&nbsp;?</h2>
-      <p>Choisissez votre circonscription. Nous vous signalerons votre député partout où il apparaît sur le site.</p>
+    <div class="essentiel appel">
+      <div><h2>Qui est votre député&nbsp;?</h2>
+      <p>Choisissez votre circonscription. Nous vous signalerons votre député partout où il apparaît sur le site.</p></div>
       <button type="button" class="bouton mon-depute">Trouver mon député</button>
     </div>
   </section>
-  <section>
-    <h2>Dates à retenir</h2>
-    <dl class="chiffres">
-      <div><dt>12 mars 2027</dt><dd>Date limite pour s’inscrire sur les listes électorales (cas général)<Ref s="spInscription" passage="vous devez vous inscrire au plus tard le 12 mars 2027" /></dd></div>
-      <div><dt>18 avril 2027</dt><dd>Premier tour<Ref s="spDates" passage="Le premier tour se déroulera le 18 avril 2027" /></dd></div>
-      <div><dt>2 mai 2027</dt><dd>Second tour<Ref s="spDates" passage="le second tour le 2 mai 2027" /></dd></div>
-    </dl>
-  </section>
-  <section data-sans-source="navigation">
-    <h2>Sujets</h2>
-    <p><a href="/sujets/retraites/"><strong>Retraites</strong></a> : à quel âge partir, et qui paie ?</p>
-    <p class="vide">À venir : logement, santé, immigration, énergie, pouvoir d’achat.</p>
-  </section>
 </Base>
+<script>
+  // Jours restants, calculés depuis la date du visiteur.
+  const n = new Date(), auj = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+  document.querySelectorAll<HTMLElement>('.reste').forEach(e => {
+    const j = Math.round((Date.parse(e.dataset.date!) - auj) / 864e5);
+    e.textContent = j > 1 ? `dans ${j} jours` : j === 1 ? 'demain' : j === 0 ? 'aujourd’hui' : 'passé';
+  });
+</script>

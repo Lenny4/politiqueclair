@@ -10,8 +10,13 @@ import Credit from '../../components/Credit.astro';
 import { idCandidat, idParti } from '../../logos';
 // Médias cités dans une carte, à nommer dans le texte (règle des sources).
 // Les mêmes rubriques pour tous : une information ajoutée pour un candidat l'est pour les autres, ou vaut « Non trouvé ».
-const infos = c => [c.age, c.duree, c.capi, c.reforme, c.penible, c.pensions, c.finance];
-const medias = c => [...new Set(infos(c).filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
+const rubriques: [cle: string, nom: string, terme?: string][] = [
+  ['age', 'Âge de départ', 'age-legal'], ['duree', 'Durée de cotisation', 'trimestre'], ['capi', 'Capitalisation', 'capitalisation'], ['reforme', 'Réforme de 2023'],
+  ['penible', 'Pénibilité et carrières longues'], ['pensions', 'Montant des pensions'], ['finance', 'Financement'],
+];
+const infos = c => rubriques.map(([cle]) => c[cle]);
+const mediasDe = liste => [...new Set(liste.filter(Boolean).flatMap(i => i.sources).map(id => S[id]).filter(s => s.type === 'media').map(s => s.court))];
+const medias = c => mediasDe(infos(c));
 const toutMedia = c => infos(c).filter(Boolean).flatMap(i => i.sources).every(id => S[id].type === 'media');
 // Un candidat sans parti n'a ni logo, ni fiche de parti.
 const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: `[[${idParti(p.texte)}|${p.texte}]]` });
@@ -29,8 +34,8 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
         <li>Les candidats proposent des âges allant <strong>de 60 ans</strong><Ref s="melenchon" passage="restaurer le droit à la retraite à 60 ans à taux plein" /><Ref s="roussel" passage="retour de la retraite à 60 ans à taux plein" /> <strong>à 65 ans</strong><Ref s="philippe" passage="Porter progressivement l’âge de départ à 65 ans" /><Ref s="neProgramme" passage="la norme de l’âge légal de 65 ans" />. Certains veulent que chacun choisisse son âge de départ<Ref s="villepinRetraites" passage="Chacun part à l’âge qu’il souhaite" /> ou supprimer l’âge légal<Ref s="attalAge" passage="supprimer l'âge légal de départ et de ne conserver que la durée de cotisation" />.</li>
       </ul>
     </div>
-    <nav class="sommaire" aria-label="Dans cette page"><a href="#vous">Et pour vous ?</a><a href="#chiffres">Les chiffres</a><a href="#candidats">Les candidats</a><a href="#debat">Le débat</a><a href="#vote">Le vote</a><a href="#references">Les sources</a></nav>
   </div>
+  <nav class="sommaire" aria-label="Dans cette page"><a href="#vous">Et pour vous ?</a><a href="#chiffres">Les chiffres</a><a href="#candidats">Les candidats</a><a href="#debat">Le débat</a><a href="#vote">Le vote</a><a href="#references">Les sources</a></nav>
 
   <section id="vous">
     <h2>Et pour vous ?</h2>
@@ -39,7 +44,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
       <label>Votre année de naissance
         <select id="naissance" data-sans-source="saisie">{d.ages.map(a => <option value={a.cle} data-age={a.age} data-trim={a.trim}>{a.label}</option>)}</select>
       </label>
-      <output for="naissance">Départ possible dès <strong id="r-age">{d.ages[0].age}</strong>, avec <span id="r-trim">{d.ages[0].trim}</span> <Terme id="trimestre">trimestres</Terme> pour une pension sans <Terme id="decote">décote</Terme><Ref s="assurance" passage="Évolution prévisionnelle de l'âge de départ à la retraite" /></output>
+      <output for="naissance">Départ possible dès <strong id="r-age">{d.ages[0].age}</strong> avec <span id="r-trim">{d.ages[0].trim}</span> <Terme id="trimestre">trimestres</Terme> pour une pension sans <Terme id="decote">décote</Terme><Ref s="assurance" passage="Évolution prévisionnelle de l'âge de départ à la retraite" /></output>
     </div>
     <p>À 67 ans, la <Terme id="decote">décote</Terme> disparaît même s’il vous manque des trimestres<Ref s="assurance" passage="La retraite est calculée au taux maximum à partir d’un certain âge" />.</p>
   </section>
@@ -57,8 +62,18 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
 
   <section id="candidats">
     <h2>Ce que proposent les candidats</h2>
-    <p data-sans-source="consigne">Cochez ceux que vous voulez comparer. Cliquez sur un nom ou une photo pour voir la fiche. Ils sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
-    <div class="puces" id="puces" hidden></div>
+    <p data-sans-source="consigne">Choisissez une question pour comparer les réponses. Cliquez sur un nom ou une photo pour voir la fiche. Les candidats sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
+    <div id="comparateur" hidden>
+      <fieldset class="onglets"><legend>Question à comparer</legend>
+        {rubriques.map(([cle, nom], k) => <label><input type="radio" name="rubrique" value={cle} checked={k === 0} autocomplete="off" />{nom}</label>)}
+        <label><input type="radio" name="rubrique" value="" autocomplete="off" />Toutes les questions</label>
+      </fieldset>
+      <details class="choix"><summary>Choisir les candidats <span id="compte" role="status"></span></summary>
+        <div class="puces" id="puces"></div>
+        <button type="button" class="bouton second" id="tous" hidden>Afficher tous les candidats</button>
+      </details>
+      {rubriques.map(([cle, nom, terme]) => <h3 class="question" data-r={cle} hidden>{terme ? <Terme id={terme}>{nom}</Terme> : nom}</h3>)}
+    </div>
     <div class="cartes" id="cartes">
       {d.candidats.map(c => (
         <article class="carte" id={`carte-${idCandidat(c.nom)}`} data-nom={c.nom} data-candidat={idCandidat(c.nom)}>
@@ -67,13 +82,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
             <div><h3><button type="button" class="lien-candidat" data-candidat={idCandidat(c.nom)} aria-haspopup="dialog" title="Voir la fiche">{c.nom}</button></h3><p class="meta" data-selon="LCP"><Info i={avecTerme(c.parti)} /></p>{images.partis[c.parti.texte] && <img class="logo-parti" src={images.partis[c.parti.texte].fichier} alt={`Logo du parti ${c.parti.texte}`} />}</div>
           </div>
           <dl>
-            <div><dt><Terme id="age-legal">Âge de départ</Terme></dt><dd class="age"><Info i={c.age} /></dd></div>
-            <div><dt><Terme id="trimestre">Durée de cotisation</Terme></dt><dd><Info i={c.duree} /></dd></div>
-            <div><dt><Terme id="capitalisation">Capitalisation</Terme></dt><dd><Info i={c.capi} /></dd></div>
-            <div><dt>Réforme de 2023</dt><dd><Info i={c.reforme} /></dd></div>
-            <div><dt>Pénibilité et carrières longues</dt><dd><Info i={c.penible} /></dd></div>
-            <div><dt>Montant des pensions</dt><dd><Info i={c.pensions} /></dd></div>
-            <div><dt>Financement</dt><dd><Info i={c.finance} /></dd></div>
+            {rubriques.map(([cle, nom, terme]) => <div data-r={cle}><dt>{terme ? <Terme id={terme}>{nom}</Terme> : nom}</dt><dd class={cle}><Info i={c[cle]} />{mediasDe([c[cle]]).length > 0 && !mediasDe([c[cle]]).every(m => c[cle].texte.includes(m)) && <span class="selon">Selon {mediasDe([c[cle]]).join(' et ')}</span>}</dd></div>)}
           </dl>
           {medias(c).length > 0 && <p class="src" data-sans-source="attribution">Positions {toutMedia(c) ? '' : 'en partie '}rapportées par {medias(c).join(" et ")}.</p>}
           <p class="credit" data-sans-source="crédit des images"><Credit type="Photo" i={images.candidats[c.nom]} /> {images.partis[c.parti.texte] && <Credit type="Logo" i={images.partis[c.parti.texte]} />}</p>
@@ -105,6 +114,7 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
     <h2>Qui a voté la suspension ?</h2>
     <p>Le 12 novembre 2025, l’Assemblée a approuvé en <Terme id="lecture">première lecture</Terme> la suspension de la réforme : <strong>255 pour, 146 contre, 104 abstentions</strong><Ref s="scrutin" passage="Synthèse du vote" />.</p>
     <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. Des opposants à la réforme ont voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans »<Ref s="seance" passage="Voter pour le décalage de la réforme des retraites" />. D’autres députés ont voté contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" passage="dans un pays ruiné" />.</p>
+    <div class="total" aria-hidden="true"><span class="pour" style="flex:255">255 pour</span><span class="contre" style="flex:146">146 contre</span><span class="abst" style="flex:104">104 abst.</span></div>
     <p class="meta" data-sans-source="légende">Groupes rangés de la gauche vers la droite. <span class="barre">&nbsp; <span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</span></p>
     <div class="defile" tabindex="0" role="region" aria-label="Votes par groupe"><table>
       <thead><tr><th scope="col">Groupe</th><th scope="col">Pour</th><th scope="col">Contre</th><th scope="col">Abst.</th><td class="barre"></td></tr></thead>
@@ -125,29 +135,65 @@ const avecTerme = (p: any) => !(p.texte in images.partis) ? p : ({ ...p, texte: 
   };
   sel.addEventListener('change', majAge); majAge();
 
-  const boite = document.querySelector('#cartes')!;
-  const puces = document.querySelector<HTMLElement>('#puces')!;
+  // Comparateur : une question à la fois pour tous les candidats, ou les cartes complètes. Sans JavaScript, les cartes complètes.
+  const boite = document.querySelector<HTMLElement>('#cartes')!;
+  const comparateur = document.querySelector<HTMLElement>('#comparateur')!;
+  const puces = document.querySelector<HTMLElement>('#puces')!, compte = document.querySelector('#compte')!, tous = document.querySelector<HTMLElement>('#tous')!;
   const cartes = [...boite.querySelectorAll<HTMLElement>('.carte')];
+  const radios = [...comparateur.querySelectorAll<HTMLInputElement>('[name=rubrique]')];
   const choix = new Set<string>();
-  const filtrer = () => cartes.forEach(c => c.hidden = choix.size > 0 && !choix.has(c.dataset.nom!));
+  const filtrer = () => {
+    cartes.forEach(c => c.hidden = choix.size > 0 && !choix.has(c.dataset.nom!));
+    compte.textContent = choix.size ? `(${choix.size} sur ${cartes.length})` : '(tous affichés)';
+    tous.hidden = !choix.size;
+  };
+  const poser = (r: string) => {
+    radios.forEach(x => x.checked = x.value === r);
+    boite.classList.toggle('liste', !!r);
+    document.querySelectorAll<HTMLElement>('.question').forEach(q => q.hidden = q.dataset.r !== r);
+    boite.querySelectorAll<HTMLElement>('[data-r]').forEach(x => x.classList.toggle('actif', x.dataset.r === r));
+  };
+  const toutDecocher = () => { choix.clear(); puces.querySelectorAll('input').forEach(i => i.checked = false); filtrer(); };
+  radios.forEach(x => x.addEventListener('change', () => poser(x.value)));
+  tous.addEventListener('click', () => { toutDecocher(); puces.querySelector('input')!.focus(); });
   for (const c of cartes) {
     const nom = c.dataset.nom!;
-    const puce = document.createElement('span'), case_ = document.createElement('input'), b = document.createElement('button');
+    const puce = document.createElement('label'), case_ = document.createElement('input');
     const photo = c.querySelector<HTMLImageElement>('.portrait')!.cloneNode() as HTMLImageElement;
     photo.alt = ''; photo.width = photo.height = 32;
-    case_.type = 'checkbox'; case_.autocomplete = 'off'; case_.setAttribute('aria-label', `Comparer ${nom}`);
+    case_.type = 'checkbox'; case_.autocomplete = 'off';
     case_.onchange = () => { case_.checked ? choix.add(nom) : choix.delete(nom); filtrer(); };
-    const zone = document.createElement('label');
-    zone.append(case_);
-    b.type = 'button'; b.className = 'lien-candidat'; b.dataset.candidat = c.dataset.candidat; b.title = 'Voir la fiche'; b.setAttribute('aria-haspopup', 'dialog'); b.append(photo, nom);
-    puce.className = 'puce'; puce.append(zone, b);
+    puce.className = 'puce'; puce.append(case_, photo, nom);
     puces.append(puce);
   }
-  puces.hidden = false;
-  // « Ses propositions » depuis une fiche : la carte peut être cachée par le choix en cours.
+  poser('age'); filtrer();
+  comparateur.hidden = false;
+  // Un lien vers une carte (« Ses propositions ») ou vers un appel de source dans une carte : la montrer en entier.
+  const reveler = (hash: string) => {
+    const cible = /^#(carte|appel)-/.test(hash) && document.getElementById(hash.slice(1));
+    if (!cible || !cible.closest('#cartes')) return false;
+    poser(''); toutDecocher();
+    return cible;
+  };
   document.addEventListener('click', e => {
-    const a = (e.target as Element).closest<HTMLAnchorElement>('a[href*="#carte-"]');
-    if (!a || !document.querySelector(`${a.hash}[hidden]`)) return;
-    choix.clear(); puces.querySelectorAll('input').forEach(i => i.checked = false); filtrer();
+    const a = (e.target as Element).closest<HTMLAnchorElement>('a[href*="#"]');
+    if (a && a.pathname === location.pathname && a.origin === location.origin) reveler(a.hash);
   });
+  const arrivee = reveler(location.hash);
+  if (arrivee) arrivee.scrollIntoView();
+
+  // Sommaire : la partie en cours de lecture.
+  const liens = [...document.querySelectorAll<HTMLAnchorElement>('.sommaire a')];
+  const barre = document.querySelector<HTMLElement>('.sommaire')!;
+  const parties = liens.map(a => document.querySelector<HTMLElement>(a.hash)!);
+  let courant = -2;
+  const situer = () => {
+    const fin = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    const k = fin ? liens.length - 1 : parties.findLastIndex(p => p.getBoundingClientRect().top < 140);
+    if (k === courant) return;
+    courant = k;
+    liens.forEach((a, i) => i === k ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    if (k >= 0) barre.scrollTo({ left: liens[k].offsetLeft - barre.clientWidth / 3 });
+  };
+  addEventListener('scroll', situer, { passive: true }); situer();
 </script>
