@@ -3,6 +3,26 @@
 Source : Wikimedia Commons (photo de l'élément Wikidata portant l'identifiant de l'Assemblée). Les portraits officiels sont interdits de reprise sans accord de l'Assemblée."""
 import html, json, os, re, subprocess, time, urllib.parse
 
+# Photos ambiguës, relues à l'œil : plusieurs personnes sans sujet net, ou visage trop petit. Relire les nouvelles photos après chaque mise à jour.
+EXCLUES = {
+    'Frédérique Meunier, député de la deuxième circonscription de la Corrèze.jpg',
+    'Emmanuel Mandon.jpg',
+    'Alexandra Martin, député de la huitième circonscription des Alpes-Maritimes.jpg',
+    '20260203-P1340553 Taché Emmanuel Wikipedia.jpg',
+    "Katiana Levavasseur, député de la deuxième circonscription de l'Eure.jpg",
+    'Philippe Bonnecarrère député.jpg',
+    'Alexandre Loubet, député de la septième circonscription de la Moselle.jpg',
+    'Sandra Delannoy, député de la troisième circonscription du Nord.jpg',
+    '20240710-P1060009 Clavet Bruno Wikipedia.jpg',
+    '08072025-P1230748 Ronceret Anne-Sophie-Wikipedia.jpg',
+    '03022026-P1340484 Blanchard Benoit Wikipedia.jpg',
+    'Gabrielle Cathala.jpg',
+    '20250128-P1150592 Guibert Julien Wikipedia.jpg',
+    'Philippe Ballard.jpg',
+    'Sylvie ferrer manifestation.jpg',
+    'ErsiliaSoudaisPL.jpg',
+    'Brigitte Liso, Députée du la 4e circonscription du Nord.jpg',
+}
 UA = 'politique-portraits/1.0'
 def curl(*a):
     for essai in range(5):
@@ -17,7 +37,8 @@ wd = json.loads(curl('-G', 'https://query.wikidata.org/sparql', '-H', 'Accept: a
 fichiers = {}
 for b in wd['results']['bindings']:
     a = 'PA' + b['id']['value']
-    if a in ids: fichiers.setdefault(a, urllib.parse.unquote(b['img']['value'].split('/')[-1]).replace('_', ' '))
+    f = urllib.parse.unquote(b['img']['value'].split('/')[-1]).replace('_', ' ')
+    if a in ids and f not in EXCLUES: fichiers.setdefault(a, f)
 infos, titres = {}, sorted(set(fichiers.values()))
 for i in range(0, len(titres), 40):
     d = json.loads(curl('-X', 'POST', 'https://commons.wikimedia.org/w/api.php', '--data-urlencode', 'titles=' + '|'.join('File:' + t for t in titres[i:i + 40]),
