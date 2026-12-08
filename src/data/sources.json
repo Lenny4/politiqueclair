@@ -257,5 +257,61 @@
     "nom": "Assemblée nationale, dossier législatif du budget de la Sécurité sociale pour 2027",
     "date": "consulté le 8 décembre 2026",
     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
+  },
+  "spMontant": {
+    "type": "officiel",
+    "court": "Service Public",
+    "nom": "Service Public, « Montant de la retraite du salarié du secteur privé »",
+    "date": "1er septembre 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21552"
+  },
+  "spCarriere": {
+    "type": "officiel",
+    "court": "Service Public",
+    "nom": "Service Public, « Retraite anticipée pour carrière longue du salarié »",
+    "date": "1er septembre 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13845"
+  },
+  "spRevalo": {
+    "type": "officiel",
+    "court": "Service Public",
+    "nom": "Service Public, revalorisation des retraites de base au 1er janvier 2026",
+    "date": "7 janvier 2026",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17919"
+  },
+  "inseeIndexation": {
+    "type": "officiel",
+    "court": "Insee",
+    "nom": "Insee, « Quelles règles d’indexation des retraites pour diminuer la sensibilité du système à la croissance ? »",
+    "date": "avril 2025",
+    "url": "https://www.insee.fr/fr/statistiques/8563753"
+  },
+  "inseePib": {
+    "type": "officiel",
+    "court": "Insee",
+    "nom": "Insee, définition du produit intérieur brut",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c1365"
+  },
+  "corPresentation": {
+    "type": "officiel",
+    "court": "COR",
+    "nom": "Conseil d’orientation des retraites (COR), présentation",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.cor-retraites.fr/presentation"
+  },
+  "anProcedure": {
+    "type": "officiel",
+    "court": "Assemblée nationale",
+    "nom": "Assemblée nationale, « La procédure législative »",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/travail-legislatif/la-procedure-legislative"
+  },
+  "ccAbrogation": {
+    "type": "officiel",
+    "court": "Conseil constitutionnel",
+    "nom": "Conseil constitutionnel, « Les effets dans le temps des décisions QPC », article de Pascale Deumier",
+    "date": "consulté le 8 décembre 2026",
+    "url": "https://www.conseil-constitutionnel.fr/nouveaux-cahiers-du-conseil-constitutionnel/les-effets-dans-le-temps-des-decisions-qpc-un-droit-des-consequences-des-decisions"
   }
 }

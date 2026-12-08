@@ -1,0 +1,7 @@
+---
+// Mot expliqué : ouvre le panneau de droite. Le mot est le contenu (slot), l'explication est dans src/data/glossaire.json.
+import glossaire from '../data/glossaire.json';
+const { id } = Astro.props;
+if (!(id in glossaire)) throw new Error(`Terme absent du glossaire : « ${id} » (${Astro.url.pathname})`);
+---
+<button type="button" class="terme" data-terme={id} aria-haspopup="dialog" title="Voir l’explication"><slot /><span class="icone" aria-hidden="true">?</span></button>

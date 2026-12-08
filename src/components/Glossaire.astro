@@ -1,0 +1,39 @@
+---
+// Panneau des définitions. src/middleware.ts retire celles des termes absents de la page.
+import Ref from './Ref.astro';
+import glossaire from '../data/glossaire.json';
+import sources from '../data/sources.json';
+---
+<dialog id="glossaire" aria-labelledby="glossaire-titre">
+  <div class="entete"><h2 id="glossaire-titre"></h2><button type="button" class="fermer" aria-label="Fermer">×</button></div>
+  {Object.entries(glossaire).map(([id, t]) => (
+    <article class="definition" id={`def-${id}`} data-titre={t.titre} hidden>
+      {t.texte.map((i: any) => <p>{i.texte}<Ref s={i.sources} passage={i.passage} /></p>)}
+      <div class="lire" data-sans-source="references"><h3>Sources</h3><ul>
+        {[...new Set(t.texte.flatMap(i => i.sources))].map(s => <li><a href={sources[s].url} target="_blank" rel="noopener">{sources[s].nom}</a>, {sources[s].date}.</li>)}
+      </ul></div>
+    </article>
+  ))}
+</dialog>
+<script>
+  const panneau = document.querySelector<HTMLDialogElement>('#glossaire')!;
+  const definitions = [...panneau.querySelectorAll<HTMLElement>('.definition')];
+  const ouvrir = (def: HTMLElement) => {
+    definitions.forEach(d => d.hidden = d !== def);
+    panneau.querySelector('h2')!.textContent = def.dataset.titre!;
+    if (!panneau.open) panneau.showModal();
+    panneau.scrollTop = 0;
+  };
+  document.addEventListener('click', e => {
+    const cible = e.target as Element;
+    const mot = cible.closest<HTMLElement>('.terme');
+    if (mot) return ouvrir(document.getElementById(`def-${mot.dataset.terme}`)!);
+    // « ↑ » d'une source citée seulement dans une définition : le texte est dans le panneau.
+    const retour = cible.closest('a[href^="#appel-"]');
+    const def = retour && document.querySelector(retour.getAttribute('href')!)?.closest<HTMLElement>('.definition');
+    if (def) { e.preventDefault(); ouvrir(def); }
+  });
+  panneau.querySelector('.fermer')!.addEventListener('click', () => panneau.close());
+  // Le contenu remplit le panneau : un appui hors de son cadre est un appui sur le fond.
+  panneau.addEventListener('pointerdown', e => { if (e.target === panneau && e.clientX < panneau.getBoundingClientRect().left) panneau.close(); });
+</script>

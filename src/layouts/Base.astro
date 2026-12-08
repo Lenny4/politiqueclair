@@ -1,5 +1,6 @@
 ---
 import '../style.css';
+import Glossaire from '../components/Glossaire.astro';
 const { titre, description } = Astro.props;
 ---
 <!doctype html>
@@ -18,7 +19,7 @@ const { titre, description } = Astro.props;
     <nav aria-label="Principale"><a href="/sujets/retraites/">Retraites</a><a href="/methode/">Méthode</a></nav>
   </div></header>
   <p class="bandeau">Prototype : contenus en attente de relecture.</p>
-  <main id="contenu"><slot /><div id="references"></div></main>
+  <main id="contenu"><slot /><Glossaire /><div id="references"></div></main>
   <footer class="site"><div class="large">Site indépendant, sans publicité ni cookie. <a href="/methode/">Comment nous travaillons</a></div></footer>
 </body>
 </html>

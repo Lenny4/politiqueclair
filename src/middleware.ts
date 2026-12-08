@@ -6,7 +6,11 @@ export const onRequest = defineMiddleware(async (_, next) => {
   const rep = await next();
   if (!rep.headers.get('content-type')?.includes('text/html')) return rep;
   const ordre: string[] = [];
-  let html = (await rep.text()).replace(/<sup class="ref" data-ref="([^"]+)"(?: data-ancre(?:="([^"]*)")?)?[^>]*><\/sup>/g, (_m, id: string, ancre?: string) => {
+  let html = await rep.text();
+  // Le panneau ne garde que les définitions des termes présents sur la page, et disparaît s'il n'y en a aucune.
+  html = html.replace(/<article class="definition" id="def-([^"]+)"[\s\S]*?<\/article>/g, (def, id: string) => html.includes(`data-terme="${id}"`) ? def : '');
+  if (!html.includes('class="definition"')) html = html.replace(/<dialog id="glossaire"[\s\S]*?<\/dialog>(\s*<script[\s\S]*?<\/script>)?/, '');
+  html = html.replace(/<sup class="ref" data-ref="([^"]+)"(?: data-ancre(?:="([^"]*)")?)?[^>]*><\/sup>/g, (_m, id: string, ancre?: string) => {
     const premier = !ordre.includes(id);
     if (premier) ordre.push(id);
     const n = ordre.indexOf(id) + 1;

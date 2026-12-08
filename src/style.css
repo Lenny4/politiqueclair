@@ -47,3 +47,13 @@ td.barre{width:34%}.piste{display:flex;height:.9rem;gap:2px}.piste i{display:blo
 .references{font-size:.95rem}.references li{margin-bottom:.4rem;overflow-wrap:anywhere}
 :target{background:#fdf1d8}
 .carte ul{margin:0;padding-left:1.1rem}[data-sans-source=absence]{color:var(--doux);font-weight:400}
+.terme{display:inline;font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;text-align:inherit;cursor:pointer;text-decoration:underline dotted;text-underline-offset:.2em}
+.terme .icone{display:inline-flex;align-items:center;justify-content:center;width:1.15rem;height:1.15rem;margin-left:.3rem;border-radius:50%;background:var(--pale);color:var(--accent);font-size:.8rem;font-weight:700;line-height:1;letter-spacing:0;vertical-align:.08em}
+.essentiel .icone{background:#fff}.terme:hover .icone{background:var(--accent);color:#fff}
+#glossaire{position:fixed;inset:0 0 0 auto;margin:0;width:min(27rem,100%);height:100dvh;max-width:none;max-height:none;border:0;padding:1.5rem;background:#fff;color:inherit;overflow-y:auto;overscroll-behavior:contain;box-shadow:-.5rem 0 2rem #1d1a2633}
+#glossaire::backdrop{background:#1d1a2666}
+html:has(#glossaire[open]){overflow:hidden;scrollbar-gutter:stable}
+#glossaire .entete{display:flex;justify-content:space-between;align-items:start;gap:1rem}
+#glossaire .fermer{flex:none;width:2.75rem;height:2.75rem;margin:-.4rem -.4rem 0 0;font-size:1.7rem;line-height:1;border:0;border-radius:.5rem;background:var(--pale);color:var(--accent);cursor:pointer}
+.lire{border-top:1px solid var(--trait);margin-top:1.5rem;padding-top:1rem;font-size:.95rem}.lire ul{margin:.25rem 0 0;padding-left:1.1rem}
+@media (prefers-reduced-motion:no-preference){#glossaire[open]{animation:glisse .2s ease-out}@keyframes glisse{from{transform:translateX(100%)}}}

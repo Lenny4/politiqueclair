@@ -1,5 +1,8 @@
 ---
 import Ref from './Ref.astro';
+import Terme from './Terme.astro';
 const { i } = Astro.props;
+// « [[decote|Décote]] » dans un texte affiche « Décote » avec son explication.
+const morceaux: string[] = i ? i.texte.split(/\[\[(.+?)\]\]/) : [];
 ---
-{i ? <>{i.texte}<Ref s={i.sources} passage={i.passage} /></> : <span data-sans-source="absence">Non trouvé</span>}
+{i ? <>{morceaux.map((m, k) => k % 2 ? <Terme id={m.split('|')[0]}>{m.split('|')[1]}</Terme> : m)}<Ref s={i.sources} passage={i.passage} /></> : <span data-sans-source="absence">Non trouvé</span>}

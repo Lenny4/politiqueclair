@@ -13,7 +13,7 @@
       "capi": null,
       "autre": [
         {
-          "texte": "Hausse des pensions et indexation sur l’inflation.",
+          "texte": "Hausse des pensions et [[indexation|indexation]] sur l’inflation.",
           "sources": ["arthaud"]
         }
       ]
@@ -36,7 +36,7 @@
         "passage": "supprimer l'âge légal de départ et de ne conserver que la durée de cotisation"
       },
       "capi": {
-        "texte": "Oui, à côté de la répartition",
+        "texte": "Oui, à côté de la [[repartition|répartition]]",
         "sources": ["attalCapi"],
         "passage": "introduire un véritable pilier de capitalisation"
       },
@@ -69,7 +69,7 @@
       },
       "autre": [
         {
-          "texte": "Pensions indexées sur l’inflation.",
+          "texte": "Pensions [[indexation|indexées]] sur l’inflation.",
           "sources": ["nda"],
           "passage": "maintenant l’indexation de leur pension sur l’inflation"
         }
@@ -94,7 +94,7 @@
       },
       "autre": [
         {
-          "texte": "Abrogation de la réforme de 2023.",
+          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
           "sources": ["placePublique"]
         },
         {
@@ -127,12 +127,12 @@
       },
       "autre": [
         {
-          "texte": "Décote plus forte et validation des trimestres durcie.",
+          "texte": "[[decote|Décote]] plus forte et validation des trimestres durcie.",
           "sources": ["senatLePen"],
           "passage": "la décote, appliquée aux pensions"
         },
         {
-          "texte": "Taux plein à 67 ans conservé.",
+          "texte": "[[taux-plein|Taux plein]] à 67 ans conservé.",
           "sources": ["senatLePen"],
           "passage": "partir à taux plein à 67 ans"
         }
@@ -162,12 +162,12 @@
       },
       "autre": [
         {
-          "texte": "Abrogation de la réforme de 2023.",
+          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
           "sources": ["melenchon"],
           "passage": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans"
         },
         {
-          "texte": "Suppression de la décote.",
+          "texte": "Suppression de la [[decote|décote]].",
           "sources": ["melenchon"],
           "passage": "Supprimer la décote"
         }
@@ -191,13 +191,13 @@
         "passage": "la durée de cotisation à 45 ans"
       },
       "capi": {
-        "texte": "Oui, en plus de la répartition",
+        "texte": "Oui, en plus de la [[repartition|répartition]]",
         "sources": ["philippe"],
         "passage": "retraite par capitalisation collective et individuelle"
       },
       "autre": [
         {
-          "texte": "Départs avant 65 ans maintenus pour les carrières longues et les personnes en mauvaise santé.",
+          "texte": "Départs avant 65 ans maintenus pour les [[carriere-longue|carrières longues]] et les personnes en mauvaise santé.",
           "sources": ["philippe"],
           "passage": "Les personnes dont la santé est fragile"
         }
@@ -211,7 +211,7 @@
         "passage": "Bruno Retailleau (Les Républicains)"
       },
       "age": {
-        "texte": "63 ans minimum ; taux plein automatique à 65 ans",
+        "texte": "63 ans minimum ; [[taux-plein|taux plein]] automatique à 65 ans",
         "sources": ["lcpRetailleau"],
         "passage": "le départ à taux plein automatique serait fixé à 65 ans"
       },
@@ -227,12 +227,12 @@
       },
       "autre": [
         {
-          "texte": "Décote de 7 % par an.",
+          "texte": "[[decote|Décote]] de 7 % par an.",
           "sources": ["lcpRetailleau"],
           "passage": "une décote de 7 % par an"
         },
         {
-          "texte": "L’âge du taux plein suivrait l’espérance de vie.",
+          "texte": "L’âge du [[taux-plein|taux plein]] suivrait l’espérance de vie.",
           "sources": ["lcpRetailleau"],
           "passage": "l'âge de départ à taux plein progressera également"
         }
@@ -258,7 +258,7 @@
       },
       "autre": [
         {
-          "texte": "Abrogation de la réforme de 2023.",
+          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
           "sources": ["roussel"],
           "passage": "l'abrogation totale de la réforme de 2023"
         },
@@ -287,7 +287,7 @@
       },
       "autre": [
         {
-          "texte": "Abrogation de l’âge légal à 64 ans.",
+          "texte": "[[abrogation|Abrogation]] de l’âge légal à 64 ans.",
           "sources": ["ecolo116"]
         },
         {
@@ -315,13 +315,13 @@
       },
       "duree": null,
       "capi": {
-        "texte": "Oui, pour remplacer la répartition en 20 à 30 ans",
+        "texte": "Oui, pour remplacer la [[repartition|répartition]] en 20 à 30 ans",
         "sources": ["e1Capi"],
         "passage": "transition vers un système fondé sur la capitalisation"
       },
       "autre": [
         {
-          "texte": "Les personnes nées avant 1980 resteraient entièrement dans la répartition.",
+          "texte": "Les personnes nées avant 1980 resteraient entièrement dans la [[repartition|répartition]].",
           "sources": ["e1Capi"],
           "passage": "Les personnes nées avant 1980 resteraient intégralement"
         }
