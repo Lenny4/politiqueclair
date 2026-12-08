@@ -502,5 +502,12 @@
     "nom": "Assemblée nationale, liste des députés",
     "date": "consulté le 8 décembre 2026",
     "url": "https://www2.assemblee-nationale.fr/deputes/liste/tableau"
+  },
+  "circulaireNuances": {
+    "type": "officiel",
+    "court": "Ministère de l’Intérieur",
+    "nom": "Ministère de l’Intérieur, circulaire sur les nuances politiques, annexe 3",
+    "date": "2 février 2026",
+    "url": "https://www.legifrance.gouv.fr/download/file/pdf/cir_45645/CIRC#page=11"
   }
 }

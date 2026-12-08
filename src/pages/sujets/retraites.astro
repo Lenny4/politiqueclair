@@ -54,7 +54,7 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[parti-${images.partis[p.texte].
 
   <section id="candidats">
     <h2>Ce que proposent les candidats</h2>
-    <p data-sans-source="consigne">Choisissez ceux que vous voulez comparer. L’ordre est tiré au sort. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste est établie</a></p>
+    <p data-sans-source="consigne">Choisissez ceux que vous voulez comparer. Ils sont rangés de la gauche vers la droite. Les partis sont indiqués selon LCP. <a href="/methode/">Comment la liste et l’ordre sont établis</a></p>
     <div class="puces" id="puces" hidden></div>
     <div class="cartes" id="cartes">
       {d.candidats.map(c => (
@@ -99,7 +99,7 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[parti-${images.partis[p.texte].
     <h2>Qui a voté la suspension ?</h2>
     <p>Le 12 novembre 2025, l’Assemblée a approuvé en <Terme id="lecture">première lecture</Terme> la suspension de la réforme : <strong>255 pour, 146 contre, 104 abstentions</strong><Ref s="scrutin" passage="Synthèse du vote" />.</p>
     <p><strong>Attention :</strong> un même vote peut avoir des raisons opposées. La France insoumise a voté contre, car « voter pour le décalage de la réforme des retraites, c’est voter pour la retraite à 64 ans », a dit Mathilde Panot<Ref s="seance" passage="Voter pour le décalage de la réforme des retraites" />. La Droite républicaine a annoncé voter contre une suspension « illusoire » dans « un pays ruiné »<Ref s="seance" passage="dans un pays ruiné" />.</p>
-    <p class="meta" data-sans-source="légende"><span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</p>
+    <p class="meta" data-sans-source="légende">Groupes rangés de la gauche vers la droite. &nbsp; <span class="cle pour"></span>Pour &nbsp; <span class="cle contre"></span>Contre &nbsp; <span class="cle abst"></span>Abstention</p>
     <div class="defile" tabindex="0" role="region" aria-label="Votes par groupe"><table>
       <thead><tr><th scope="col">Groupe</th><th scope="col">Pour</th><th scope="col">Contre</th><th scope="col">Abst.</th><td class="barre"></td></tr></thead>
       <tbody>{d.votes.map(([g, p, c, a]) => (
@@ -120,11 +120,6 @@ const avecTerme = (p: any) => ({ ...p, texte: `[[parti-${images.partis[p.texte].
   const boite = document.querySelector('#cartes')!;
   const puces = document.querySelector<HTMLElement>('#puces')!;
   const cartes = [...boite.querySelectorAll<HTMLElement>('.carte')];
-  for (let i = cartes.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [cartes[i], cartes[j]] = [cartes[j], cartes[i]];
-  }
-  boite.append(...cartes);
   const choix = new Set<string>();
   const filtrer = () => cartes.forEach(c => c.hidden = choix.size > 0 && !choix.has(c.dataset.nom!));
   for (const c of cartes) {

@@ -19,59 +19,100 @@
       ]
     },
     {
-      "nom": "Gabriel Attal",
+      "nom": "Jean-Luc Mélenchon",
       "parti": {
-        "texte": "Renaissance",
+        "texte": "La France insoumise",
         "sources": ["lcpListe"],
-        "passage": "Gabriel Attal (Renaissance)"
+        "passage": "Jean-Luc Mélenchon (La France insoumise)"
       },
       "age": {
-        "texte": "Plus d’âge légal",
-        "sources": ["attalAge"],
-        "passage": "supprimer l'âge légal de départ et de ne conserver que la durée de cotisation"
+        "texte": "60 ans, par étapes",
+        "sources": ["melenchon"],
+        "passage": "restaurer le droit à la retraite à 60 ans à taux plein"
       },
       "duree": {
-        "texte": "Devient le seul critère",
-        "sources": ["attalAge"],
-        "passage": "supprimer l'âge légal de départ et de ne conserver que la durée de cotisation"
+        "texte": "40 ans",
+        "sources": ["melenchon"],
+        "passage": "40 annuités de cotisations"
       },
       "capi": {
-        "texte": "Oui, à côté de la [[repartition|répartition]]",
-        "sources": ["attalCapi"],
-        "passage": "introduire un véritable pilier de capitalisation"
+        "texte": "Opposition",
+        "sources": ["fiCapi"],
+        "passage": "y sont opposés"
       },
       "autre": [
         {
-          "texte": "Pension plus basse si on part tôt, plus élevée si on part tard.",
-          "sources": ["attalAge"],
-          "passage": "partir tôt avec une pension moins élevée"
+          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
+          "sources": ["melenchon"],
+          "passage": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans"
         },
         {
-          "texte": "1 000 € d’épargne retraite versés à la naissance.",
-          "sources": ["attalCapi"],
-          "passage": "plan d’épargne retraite de 1 000 euros"
+          "texte": "Suppression de la [[decote|décote]].",
+          "sources": ["melenchon"],
+          "passage": "Supprimer la décote"
         }
       ]
     },
     {
-      "nom": "Nicolas Dupont-Aignan",
+      "nom": "Fabien Roussel",
       "parti": {
-        "texte": "Debout la France",
+        "texte": "Parti communiste français",
         "sources": ["lcpListe"],
-        "passage": "Nicolas Dupont-Aignan (Debout la France)"
+        "passage": "Fabien Roussel (Parti communiste français)"
       },
-      "age": null,
+      "age": {
+        "texte": "60 ans",
+        "sources": ["roussel"],
+        "passage": "retour de la retraite à 60 ans à taux plein"
+      },
       "duree": null,
       "capi": {
-        "texte": "Oui, 10 000 € versés à la naissance",
-        "sources": ["nda"],
-        "passage": "capital de 10 000 euros"
+        "texte": "Opposition",
+        "sources": ["fiCapi"],
+        "passage": "y sont opposés"
       },
       "autre": [
         {
-          "texte": "Pensions [[indexation|indexées]] sur l’inflation.",
-          "sources": ["nda"],
-          "passage": "maintenant l’indexation de leur pension sur l’inflation"
+          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
+          "sources": ["roussel"],
+          "passage": "l'abrogation totale de la réforme de 2023"
+        },
+        {
+          "texte": "Contribution des revenus financiers des entreprises.",
+          "sources": ["roussel"],
+          "passage": "contribution des revenus financiers des entreprises"
+        }
+      ]
+    },
+    {
+      "nom": "Marine Tondelier",
+      "parti": {
+        "texte": "Les Écologistes",
+        "sources": ["lcpListe"],
+        "passage": "Marine Tondelier (Les Ecologistes)"
+      },
+      "age": {
+        "texte": "62 ans, avec un objectif de 60 ans",
+        "sources": ["ecolo116"]
+      },
+      "duree": null,
+      "capi": {
+        "texte": "Opposition",
+        "sources": ["ecolo117"]
+      },
+      "autre": [
+        {
+          "texte": "[[abrogation|Abrogation]] de l’âge légal à 64 ans.",
+          "sources": ["ecolo116"]
+        },
+        {
+          "texte": "Hausse des cotisations vieillesse de 0,2 point par an pendant le quinquennat.",
+          "sources": ["ecolo117"]
+        },
+        {
+          "texte": "Candidature en attente d’un vote de son parti, le 13 décembre.",
+          "sources": ["lcpListe"],
+          "passage": "un vote des militants de son parti"
         }
       ]
     },
@@ -104,77 +145,37 @@
       ]
     },
     {
-      "nom": "Marine Le Pen",
+      "nom": "Gabriel Attal",
       "parti": {
-        "texte": "Rassemblement national",
+        "texte": "Renaissance",
         "sources": ["lcpListe"],
-        "passage": "Marine Le Pen (Rassemblement national)"
+        "passage": "Gabriel Attal (Renaissance)"
       },
       "age": {
-        "texte": "De 60 à 62 ans, selon l’âge d’entrée dans la vie active",
-        "sources": ["senatLePen"],
-        "passage": "cinq paliers, de 60 à 62 ans"
+        "texte": "Plus d’âge légal",
+        "sources": ["attalAge"],
+        "passage": "supprimer l'âge légal de départ et de ne conserver que la durée de cotisation"
       },
       "duree": {
-        "texte": "De 40 à 42 ans",
-        "sources": ["senatLePen"],
-        "passage": "cotisé 40 annuités"
+        "texte": "Devient le seul critère",
+        "sources": ["attalAge"],
+        "passage": "supprimer l'âge légal de départ et de ne conserver que la durée de cotisation"
       },
       "capi": {
-        "texte": "Oui, obligatoire",
-        "sources": ["senatLePen"],
-        "passage": "ce dispositif serait obligatoire et universel"
+        "texte": "Oui, à côté de la [[repartition|répartition]]",
+        "sources": ["attalCapi"],
+        "passage": "introduire un véritable pilier de capitalisation"
       },
       "autre": [
         {
-          "texte": "[[decote|Décote]] plus forte et validation des trimestres durcie.",
-          "sources": ["senatLePen"],
-          "passage": "la décote, appliquée aux pensions"
+          "texte": "Pension plus basse si on part tôt, plus élevée si on part tard.",
+          "sources": ["attalAge"],
+          "passage": "partir tôt avec une pension moins élevée"
         },
         {
-          "texte": "[[taux-plein|Taux plein]] à 67 ans conservé.",
-          "sources": ["senatLePen"],
-          "passage": "partir à taux plein à 67 ans"
-        },
-        {
-          "texte": "Candidature en attente d’une décision de justice, sur son pourvoi en cassation.",
-          "sources": ["lcpListe"],
-          "passage": "dans l'attente de la décision sur son pourvoi en cassation"
-        }
-      ]
-    },
-    {
-      "nom": "Jean-Luc Mélenchon",
-      "parti": {
-        "texte": "La France insoumise",
-        "sources": ["lcpListe"],
-        "passage": "Jean-Luc Mélenchon (La France insoumise)"
-      },
-      "age": {
-        "texte": "60 ans, par étapes",
-        "sources": ["melenchon"],
-        "passage": "restaurer le droit à la retraite à 60 ans à taux plein"
-      },
-      "duree": {
-        "texte": "40 ans",
-        "sources": ["melenchon"],
-        "passage": "40 annuités de cotisations"
-      },
-      "capi": {
-        "texte": "Opposition",
-        "sources": ["fiCapi"],
-        "passage": "y sont opposés"
-      },
-      "autre": [
-        {
-          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": ["melenchon"],
-          "passage": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans"
-        },
-        {
-          "texte": "Suppression de la [[decote|décote]].",
-          "sources": ["melenchon"],
-          "passage": "Supprimer la décote"
+          "texte": "1 000 € d’épargne retraite versés à la naissance.",
+          "sources": ["attalCapi"],
+          "passage": "plan d’épargne retraite de 1 000 euros"
         }
       ]
     },
@@ -244,65 +245,64 @@
       ]
     },
     {
-      "nom": "Fabien Roussel",
+      "nom": "Nicolas Dupont-Aignan",
       "parti": {
-        "texte": "Parti communiste français",
+        "texte": "Debout la France",
         "sources": ["lcpListe"],
-        "passage": "Fabien Roussel (Parti communiste français)"
+        "passage": "Nicolas Dupont-Aignan (Debout la France)"
       },
-      "age": {
-        "texte": "60 ans",
-        "sources": ["roussel"],
-        "passage": "retour de la retraite à 60 ans à taux plein"
-      },
+      "age": null,
       "duree": null,
       "capi": {
-        "texte": "Opposition",
-        "sources": ["fiCapi"],
-        "passage": "y sont opposés"
+        "texte": "Oui, 10 000 € versés à la naissance",
+        "sources": ["nda"],
+        "passage": "capital de 10 000 euros"
       },
       "autre": [
         {
-          "texte": "[[abrogation|Abrogation]] de la réforme de 2023.",
-          "sources": ["roussel"],
-          "passage": "l'abrogation totale de la réforme de 2023"
-        },
-        {
-          "texte": "Contribution des revenus financiers des entreprises.",
-          "sources": ["roussel"],
-          "passage": "contribution des revenus financiers des entreprises"
+          "texte": "Pensions [[indexation|indexées]] sur l’inflation.",
+          "sources": ["nda"],
+          "passage": "maintenant l’indexation de leur pension sur l’inflation"
         }
       ]
     },
     {
-      "nom": "Marine Tondelier",
+      "nom": "Marine Le Pen",
       "parti": {
-        "texte": "Les Écologistes",
+        "texte": "Rassemblement national",
         "sources": ["lcpListe"],
-        "passage": "Marine Tondelier (Les Ecologistes)"
+        "passage": "Marine Le Pen (Rassemblement national)"
       },
       "age": {
-        "texte": "62 ans, avec un objectif de 60 ans",
-        "sources": ["ecolo116"]
+        "texte": "De 60 à 62 ans, selon l’âge d’entrée dans la vie active",
+        "sources": ["senatLePen"],
+        "passage": "cinq paliers, de 60 à 62 ans"
       },
-      "duree": null,
+      "duree": {
+        "texte": "De 40 à 42 ans",
+        "sources": ["senatLePen"],
+        "passage": "cotisé 40 annuités"
+      },
       "capi": {
-        "texte": "Opposition",
-        "sources": ["ecolo117"]
+        "texte": "Oui, obligatoire",
+        "sources": ["senatLePen"],
+        "passage": "ce dispositif serait obligatoire et universel"
       },
       "autre": [
         {
-          "texte": "[[abrogation|Abrogation]] de l’âge légal à 64 ans.",
-          "sources": ["ecolo116"]
+          "texte": "[[decote|Décote]] plus forte et validation des trimestres durcie.",
+          "sources": ["senatLePen"],
+          "passage": "la décote, appliquée aux pensions"
         },
         {
-          "texte": "Hausse des cotisations vieillesse de 0,2 point par an pendant le quinquennat.",
-          "sources": ["ecolo117"]
+          "texte": "[[taux-plein|Taux plein]] à 67 ans conservé.",
+          "sources": ["senatLePen"],
+          "passage": "partir à taux plein à 67 ans"
         },
         {
-          "texte": "Candidature en attente d’un vote de son parti, le 13 décembre.",
+          "texte": "Candidature en attente d’une décision de justice, sur son pourvoi en cassation.",
           "sources": ["lcpListe"],
-          "passage": "un vote des militants de son parti"
+          "passage": "dans l'attente de la décision sur son pourvoi en cassation"
         }
       ]
     },
@@ -384,17 +384,17 @@
     }
   ],
   "votes": [
-    ["Rassemblement National", 112, 0, 0],
-    ["Ensemble pour la République", 3, 5, 67],
     ["La France insoumise", 0, 60, 0],
-    ["Socialistes", 67, 0, 0],
-    ["Droite Républicaine", 8, 25, 9],
-    ["Écologiste et Social", 30, 0, 4],
-    ["Les Démocrates", 11, 1, 18],
-    ["Horizons", 0, 29, 1],
-    ["LIOT", 17, 0, 3],
     ["Gauche démocrate et républicaine (dont PCF)", 1, 11, 0],
+    ["Écologiste et Social", 30, 0, 4],
+    ["Socialistes", 67, 0, 0],
+    ["LIOT", 17, 0, 3],
+    ["Les Démocrates", 11, 1, 18],
+    ["Ensemble pour la République", 3, 5, 67],
+    ["Horizons", 0, 29, 1],
+    ["Droite Républicaine", 8, 25, 9],
     ["Union des droites", 0, 14, 0],
+    ["Rassemblement National", 112, 0, 0],
     ["Non inscrits", 6, 1, 2]
   ]
 }
